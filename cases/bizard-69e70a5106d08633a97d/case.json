@@ -1,0 +1,40 @@
+{
+  "id": "bizard-69e70a5106d08633a97d",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Composition/Donut.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "car_cylinders",
+      "path": "data/semantic/car_cylinders.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-raponi2006_public_raponi2006_public_clinicalMatrix.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "car_cylinders",
+      "fact": "car_cylinders",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "cylinders": {
+          "column": "cylinders"
+        }
+      },
+      "measures": {}
+    }
+  ],
+  "tasks": {}
+}

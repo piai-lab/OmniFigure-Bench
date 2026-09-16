@@ -1,0 +1,60 @@
+{
+  "id": "r-graph-gallery-4b12990f97e080a82e62",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/249-igraph-network-map-a-color.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "network_edges",
+      "path": "data/network_edges.csv"
+    },
+    {
+      "id": "node_classes",
+      "path": "data/node_classes.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "network_edges_record": {
+          "row_index": true
+        },
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "fact": "network_edges",
+      "input_id": "network_edges",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "age_class": {
+          "column": "age_class"
+        },
+        "node": {
+          "column": "node"
+        }
+      },
+      "fact": "node_classes",
+      "input_id": "node_classes",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

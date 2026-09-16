@@ -1,0 +1,50 @@
+{
+  "id": "figureya-6e350774529183d566d2",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa284pairwiseLogrank/FigureYa284pairwiseLogrank.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_patient_pam50_survival",
+      "path": "data/primary_patient_pam50_survival.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "os": {
+          "column": "OS"
+        },
+        "pam50": {
+          "column": "PAM50"
+        },
+        "patient": {
+          "column": "patient"
+        }
+      },
+      "fact": "patient_pam50_survival",
+      "input_id": "primary_patient_pam50_survival",
+      "measures": {
+        "os_time": {
+          "column": "OS.time"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

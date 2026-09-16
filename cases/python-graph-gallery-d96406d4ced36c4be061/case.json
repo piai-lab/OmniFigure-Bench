@@ -1,0 +1,52 @@
+{
+  "id": "python-graph-gallery-d96406d4ced36c4be061",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/91-customize-seaborn-heatmap.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "series_observations",
+      "path": "data/series_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "feature"
+      },
+      "column_selector": {
+        "include": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "series_observations",
+      "input_id": "series_observations",
+      "measure": "value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {}
+}

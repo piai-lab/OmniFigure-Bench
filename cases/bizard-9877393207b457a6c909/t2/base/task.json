@@ -1,0 +1,76 @@
+{
+  "id": "bizard-9877393207b457a6c909",
+  "question": "Use the supplied measurements to produce within-penguin bill length-depth scatter with horizontal stems. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "1a0e23800d97a929c947bfb0f6f1ce078c2670c6ad499f704bafb081a5ea5e82",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "bill_length_mm",
+            "id": "bill_length_mm",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "bill_depth_mm",
+            "id": "bill_depth_mm",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "0f58a683d4cc8a5bd3f0",
+      "inputs": [
+        "0f58a683d4cc8a5bd3f0/design.csv",
+        "0f58a683d4cc8a5bd3f0/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "7434212f5d4ad121d02c",
+      "inputs": [
+        "7434212f5d4ad121d02c/design.csv",
+        "7434212f5d4ad121d02c/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

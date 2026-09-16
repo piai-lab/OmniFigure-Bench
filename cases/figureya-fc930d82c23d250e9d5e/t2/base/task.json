@@ -1,0 +1,129 @@
+{
+  "id": "figureya-fc930d82c23d250e9d5e",
+  "question": "Reproduce the source program's pairwise mutation co-occurrence contingency tables, odds ratios and Fisher tests using ARID1A, CRIPAK, FGFR3, GANAB, KDM6A, MLL2, MLL3, STAG2, TP53, ZFP36L1 measured on the same observational units. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions. Gene values are mutation indicators: 1 means mutated and 0 means wild type.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "864f138a637238ddf12fa835644bf2875d468ebb88bf781bf7b1de1fba7124bd",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "ARID1A",
+            "id": "ARID1A",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "CRIPAK",
+            "id": "CRIPAK",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "FGFR3",
+            "id": "FGFR3",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "GANAB",
+            "id": "GANAB",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "KDM6A",
+            "id": "KDM6A",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "MLL2",
+            "id": "MLL2",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "MLL3",
+            "id": "MLL3",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "STAG2",
+            "id": "STAG2",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "TP53",
+            "id": "TP53",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "ZFP36L1",
+            "id": "ZFP36L1",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "sample",
+            "id": "sample",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "08e6cda90e71a5afa562",
+      "inputs": [
+        "08e6cda90e71a5afa562/measurements.parquet",
+        "08e6cda90e71a5afa562/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "aea1cc31ec00dc06ebe4",
+      "inputs": [
+        "aea1cc31ec00dc06ebe4/measurements.parquet",
+        "aea1cc31ec00dc06ebe4/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

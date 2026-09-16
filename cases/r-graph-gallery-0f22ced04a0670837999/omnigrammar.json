@@ -1,0 +1,121 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-0f22ced04a0670837999",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "node",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "leaf_connections_record",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "hierarchy",
+        "dimensions": [
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "parent"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "child"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "leaf_connections",
+        "dimensions": [
+          {
+            "id": "leaf_connections_record",
+            "ref": "leaf_connections_record"
+          },
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "source"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "target"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "leaf_values",
+        "dimensions": [
+          {
+            "id": "node",
+            "ref": "node"
+          }
+        ],
+        "measures": [
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "source",
+          "target"
+        ],
+        "fact": "hierarchy",
+        "id": "hierarchy_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "leaf_connections_record"
+        ],
+        "fact": "leaf_connections",
+        "id": "leaf_connections_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "node"
+        ],
+        "fact": "leaf_values",
+        "id": "leaf_values_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "hierarchy",
+      "leaf_connections",
+      "leaf_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "6e790085fc6dea18f25e4e0d600f1547213d0b687e9cc66be154618caa57c8c9"
+}

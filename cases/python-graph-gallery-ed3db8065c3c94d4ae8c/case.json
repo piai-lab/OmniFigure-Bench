@@ -1,0 +1,106 @@
+{
+  "id": "python-graph-gallery-ed3db8065c3c94d4ae8c",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-multiple-lines-and-panels.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "author_model_parameters",
+      "path": "data/author_model_parameters.parquet"
+    },
+    {
+      "id": "model_coefficient_draws",
+      "path": "data/model_coefficient_draws.parquet"
+    },
+    {
+      "id": "model_predictor_grid",
+      "path": "data/model_predictor_grid.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "coefficient": {
+          "column": "coefficient"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "author_model_parameters",
+      "input_id": "author_model_parameters",
+      "measures": {
+        "mean": {
+          "column": "mean"
+        },
+        "sd": {
+          "column": "sd"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "draw": {
+          "column": "draw"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "program": {
+          "column": "program"
+        }
+      },
+      "fact": "model_coefficient_draws",
+      "input_id": "model_coefficient_draws",
+      "measures": {
+        "auth_draw": {
+          "column": "auth_draw"
+        },
+        "program_draw": {
+          "column": "program_draw"
+        },
+        "response0_first": {
+          "column": "response0_first"
+        },
+        "response0_second": {
+          "column": "response0_second"
+        },
+        "response1_first": {
+          "column": "response1_first"
+        },
+        "response1_second": {
+          "column": "response1_second"
+        },
+        "response2_first": {
+          "column": "response2_first"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "authoritarianism": {
+          "column": "authoritarianism"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "model_predictor_grid",
+      "input_id": "model_predictor_grid",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,72 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-9b8c0e3ac3cbd46b1df6",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "flower",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.feature",
+        "id": "feature",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "length",
+        "unit": "cm",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "flower",
+            "ref": "flower"
+          },
+          {
+            "id": "feature",
+            "ref": "feature"
+          }
+        ],
+        "measures": [
+          {
+            "id": "length",
+            "ref": "length"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "flower",
+          "feature"
+        ],
+        "fact": "primary_observations",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "74f2aa01a745645a01a8cb4c9f25c4241b272665e395cc5679d78d745057ce5e"
+}

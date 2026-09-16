@@ -1,0 +1,90 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-5405f82dd2c7f787bcbc",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "source_row_name",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "mutation",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "subtype",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "joint_categorical_records",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "source_row_name",
+            "ref": "source_row_name"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "mutation",
+            "ref": "mutation"
+          },
+          {
+            "id": "subtype",
+            "ref": "subtype"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "joint_categorical_records",
+        "id": "joint_categorical_records_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "joint_categorical_records"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "dd9089247c607fe6ab43eaf478980e1b77c35edbdc933c6b2253720e3b17ca2b"
+}

@@ -1,0 +1,71 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-64c9a9c48ca8f1fa4e9b",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.feature",
+        "id": "feature",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.expression",
+        "id": "expression",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "expression",
+        "dimensions": [
+          {
+            "id": "feature",
+            "ref": "feature"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          }
+        ],
+        "measures": [
+          {
+            "id": "expression",
+            "ref": "expression"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "feature",
+          "sample"
+        ],
+        "fact": "expression",
+        "id": "expression_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "expression"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "e69a523e5a11de458746ed41382d5a861b86c98d22196724eae9911d0275b28b"
+}

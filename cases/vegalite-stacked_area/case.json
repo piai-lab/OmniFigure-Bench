@@ -1,0 +1,40 @@
+{
+  "id": "vegalite-stacked_area",
+  "source": {
+    "name": "vega-lite",
+    "url": "https://github.com/vega/vega-lite/blob/f4bb2188709204860329aff2aeaf678c0280c315/examples/specs/stacked_area.vl.json"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "query_001_001",
+      "path": "data/query_001_001.json"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.json",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "date": {
+          "column": "date"
+        },
+        "series": {
+          "column": "series"
+        }
+      },
+      "fact": "observations",
+      "input_id": "query_001_001",
+      "measures": {
+        "count": {
+          "column": "count"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

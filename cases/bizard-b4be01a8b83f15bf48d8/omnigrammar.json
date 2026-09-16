@@ -1,0 +1,71 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-b4be01a8b83f15bf48d8",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "class",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "hwy",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "mi/US_gal"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "class",
+            "ref": "class"
+          }
+        ],
+        "measures": [
+          {
+            "id": "hwy",
+            "ref": "hwy"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "98d78890b5063a454e004c88717d45d1be5aacdd7eb5046be5a8010dff317df7"
+}

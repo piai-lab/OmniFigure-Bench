@@ -1,0 +1,76 @@
+{
+  "id": "bizard-136a77f432dbc89f01aa",
+  "question": "Use the supplied measurements to produce price boxplots within half-carat bins. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "f5c284c1d9fae9ef59c0583d9cc04d22c397e1f6b81d5fa44fdf05387346e129",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "carat_bin",
+            "id": "carat_bin",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "price",
+            "id": "price",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "307d7abf7f5d485996e9",
+      "inputs": [
+        "307d7abf7f5d485996e9/design.csv",
+        "307d7abf7f5d485996e9/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "ccbcaa75921e76d8c699",
+      "inputs": [
+        "ccbcaa75921e76d8c699/design.csv",
+        "ccbcaa75921e76d8c699/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

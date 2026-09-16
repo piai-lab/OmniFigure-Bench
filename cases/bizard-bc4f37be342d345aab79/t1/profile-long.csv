@@ -1,0 +1,427 @@
+entity,role,value
+"{""continent"":""Americas"",""country"":""Trinidad and Tobago"",""year"":2007}",lifeExp,69.819
+"{""continent"":""Europe"",""country"":""Czech Republic"",""year"":2007}",gdpPercap,22833.30851
+"{""continent"":""Americas"",""country"":""Colombia"",""year"":2007}",lifeExp,72.889
+"{""continent"":""Africa"",""country"":""Angola"",""year"":2007}",pop,12420476
+"{""continent"":""Europe"",""country"":""Ireland"",""year"":2007}",lifeExp,78.885
+"{""continent"":""Americas"",""country"":""United States"",""year"":2007}",lifeExp,78.242
+"{""continent"":""Europe"",""country"":""Austria"",""year"":2007}",lifeExp,79.829
+"{""continent"":""Africa"",""country"":""Mozambique"",""year"":2007}",lifeExp,42.082
+"{""continent"":""Africa"",""country"":""Burundi"",""year"":2007}",lifeExp,49.58
+"{""continent"":""Africa"",""country"":""Botswana"",""year"":2007}",gdpPercap,12569.85177
+"{""continent"":""Asia"",""country"":""Afghanistan"",""year"":2007}",pop,31889923
+"{""continent"":""Americas"",""country"":""Ecuador"",""year"":2007}",lifeExp,74.994
+"{""continent"":""Americas"",""country"":""El Salvador"",""year"":2007}",pop,6939688
+"{""continent"":""Europe"",""country"":""France"",""year"":2007}",lifeExp,80.657
+"{""continent"":""Africa"",""country"":""Equatorial Guinea"",""year"":2007}",gdpPercap,12154.08975
+"{""continent"":""Americas"",""country"":""Guatemala"",""year"":2007}",gdpPercap,5186.050003
+"{""continent"":""Europe"",""country"":""Slovak Republic"",""year"":2007}",lifeExp,74.663
+"{""continent"":""Americas"",""country"":""Colombia"",""year"":2007}",pop,44227550
+"{""continent"":""Africa"",""country"":""Mali"",""year"":2007}",lifeExp,54.467
+"{""continent"":""Africa"",""country"":""Morocco"",""year"":2007}",pop,33757175
+"{""continent"":""Africa"",""country"":""Sudan"",""year"":2007}",lifeExp,58.556
+"{""continent"":""Europe"",""country"":""Croatia"",""year"":2007}",lifeExp,75.748
+"{""continent"":""Asia"",""country"":""Vietnam"",""year"":2007}",gdpPercap,2441.576404
+"{""continent"":""Europe"",""country"":""Ireland"",""year"":2007}",gdpPercap,40675.99635
+"{""continent"":""Asia"",""country"":""Sri Lanka"",""year"":2007}",lifeExp,72.396
+"{""continent"":""Africa"",""country"":""South Africa"",""year"":2007}",lifeExp,49.339
+"{""continent"":""Africa"",""country"":""Comoros"",""year"":2007}",gdpPercap,986.1478792
+"{""continent"":""Africa"",""country"":""Congo, Dem. Rep."",""year"":2007}",pop,64606759
+"{""continent"":""Europe"",""country"":""Montenegro"",""year"":2007}",gdpPercap,9253.896111
+"{""continent"":""Americas"",""country"":""Argentina"",""year"":2007}",gdpPercap,12779.37964
+"{""continent"":""Africa"",""country"":""Swaziland"",""year"":2007}",gdpPercap,4513.480643
+"{""continent"":""Americas"",""country"":""El Salvador"",""year"":2007}",gdpPercap,5728.353514
+"{""continent"":""Americas"",""country"":""Brazil"",""year"":2007}",gdpPercap,9065.800825
+"{""continent"":""Africa"",""country"":""Central African Republic"",""year"":2007}",gdpPercap,706.016537
+"{""continent"":""Europe"",""country"":""Hungary"",""year"":2007}",pop,9956108
+"{""continent"":""Africa"",""country"":""Burkina Faso"",""year"":2007}",gdpPercap,1217.032994
+"{""continent"":""Africa"",""country"":""Mauritius"",""year"":2007}",gdpPercap,10956.99112
+"{""continent"":""Africa"",""country"":""Benin"",""year"":2007}",gdpPercap,1441.284873
+"{""continent"":""Asia"",""country"":""Myanmar"",""year"":2007}",pop,47761980
+"{""continent"":""Europe"",""country"":""Portugal"",""year"":2007}",gdpPercap,20509.64777
+"{""continent"":""Africa"",""country"":""Burkina Faso"",""year"":2007}",lifeExp,52.295
+"{""continent"":""Americas"",""country"":""Dominican Republic"",""year"":2007}",gdpPercap,6025.374752
+"{""continent"":""Africa"",""country"":""Kenya"",""year"":2007}",lifeExp,54.11
+"{""continent"":""Americas"",""country"":""Peru"",""year"":2007}",lifeExp,71.421
+"{""continent"":""Asia"",""country"":""Korea, Rep."",""year"":2007}",lifeExp,78.623
+"{""continent"":""Europe"",""country"":""France"",""year"":2007}",gdpPercap,30470.0167
+"{""continent"":""Asia"",""country"":""Sri Lanka"",""year"":2007}",gdpPercap,3970.095407
+"{""continent"":""Americas"",""country"":""Canada"",""year"":2007}",gdpPercap,36319.23501
+"{""continent"":""Americas"",""country"":""Ecuador"",""year"":2007}",gdpPercap,6873.262326
+"{""continent"":""Europe"",""country"":""Bosnia and Herzegovina"",""year"":2007}",pop,4552198
+"{""continent"":""Asia"",""country"":""Oman"",""year"":2007}",gdpPercap,22316.19287
+"{""continent"":""Americas"",""country"":""Mexico"",""year"":2007}",pop,108700891
+"{""continent"":""Europe"",""country"":""Spain"",""year"":2007}",pop,40448191
+"{""continent"":""Europe"",""country"":""Finland"",""year"":2007}",lifeExp,79.313
+"{""continent"":""Africa"",""country"":""Central African Republic"",""year"":2007}",lifeExp,44.741
+"{""continent"":""Europe"",""country"":""Greece"",""year"":2007}",lifeExp,79.483
+"{""continent"":""Europe"",""country"":""Denmark"",""year"":2007}",pop,5468120
+"{""continent"":""Asia"",""country"":""Pakistan"",""year"":2007}",gdpPercap,2605.94758
+"{""continent"":""Africa"",""country"":""Djibouti"",""year"":2007}",lifeExp,54.791
+"{""continent"":""Americas"",""country"":""Nicaragua"",""year"":2007}",lifeExp,72.899
+"{""continent"":""Europe"",""country"":""Belgium"",""year"":2007}",lifeExp,79.441
+"{""continent"":""Europe"",""country"":""Greece"",""year"":2007}",gdpPercap,27538.41188
+"{""continent"":""Americas"",""country"":""Venezuela"",""year"":2007}",lifeExp,73.747
+"{""continent"":""Africa"",""country"":""Gabon"",""year"":2007}",pop,1454867
+"{""continent"":""Africa"",""country"":""Sudan"",""year"":2007}",pop,42292929
+"{""continent"":""Europe"",""country"":""Iceland"",""year"":2007}",lifeExp,81.757
+"{""continent"":""Africa"",""country"":""Sierra Leone"",""year"":2007}",lifeExp,42.568
+"{""continent"":""Africa"",""country"":""Lesotho"",""year"":2007}",gdpPercap,1569.331442
+"{""continent"":""Africa"",""country"":""Swaziland"",""year"":2007}",pop,1133066
+"{""continent"":""Africa"",""country"":""Zimbabwe"",""year"":2007}",pop,12311143
+"{""continent"":""Africa"",""country"":""Zambia"",""year"":2007}",lifeExp,42.384
+"{""continent"":""Europe"",""country"":""France"",""year"":2007}",pop,61083916
+"{""continent"":""Europe"",""country"":""Belgium"",""year"":2007}",gdpPercap,33692.60508
+"{""continent"":""Asia"",""country"":""Malaysia"",""year"":2007}",pop,24821286
+"{""continent"":""Asia"",""country"":""Kuwait"",""year"":2007}",pop,2505559
+"{""continent"":""Americas"",""country"":""Mexico"",""year"":2007}",lifeExp,76.195
+"{""continent"":""Europe"",""country"":""United Kingdom"",""year"":2007}",lifeExp,79.425
+"{""continent"":""Oceania"",""country"":""New Zealand"",""year"":2007}",pop,4115771
+"{""continent"":""Africa"",""country"":""Mali"",""year"":2007}",pop,12031795
+"{""continent"":""Asia"",""country"":""Myanmar"",""year"":2007}",lifeExp,62.069
+"{""continent"":""Africa"",""country"":""Rwanda"",""year"":2007}",gdpPercap,863.0884639
+"{""continent"":""Americas"",""country"":""Nicaragua"",""year"":2007}",pop,5675356
+"{""continent"":""Europe"",""country"":""Romania"",""year"":2007}",lifeExp,72.476
+"{""continent"":""Europe"",""country"":""Turkey"",""year"":2007}",gdpPercap,8458.276384
+"{""continent"":""Asia"",""country"":""Saudi Arabia"",""year"":2007}",pop,27601038
+"{""continent"":""Asia"",""country"":""Cambodia"",""year"":2007}",pop,14131858
+"{""continent"":""Europe"",""country"":""Bosnia and Herzegovina"",""year"":2007}",gdpPercap,7446.298803
+"{""continent"":""Asia"",""country"":""Kuwait"",""year"":2007}",lifeExp,77.588
+"{""continent"":""Asia"",""country"":""Thailand"",""year"":2007}",pop,65068149
+"{""continent"":""Europe"",""country"":""Ireland"",""year"":2007}",pop,4109086
+"{""continent"":""Europe"",""country"":""Montenegro"",""year"":2007}",lifeExp,74.543
+"{""continent"":""Africa"",""country"":""Zambia"",""year"":2007}",pop,11746035
+"{""continent"":""Europe"",""country"":""Romania"",""year"":2007}",gdpPercap,10808.47561
+"{""continent"":""Asia"",""country"":""Singapore"",""year"":2007}",lifeExp,79.972
+"{""continent"":""Asia"",""country"":""Bahrain"",""year"":2007}",pop,708573
+"{""continent"":""Americas"",""country"":""Costa Rica"",""year"":2007}",lifeExp,78.782
+"{""continent"":""Asia"",""country"":""Yemen, Rep."",""year"":2007}",gdpPercap,2280.769906
+"{""continent"":""Europe"",""country"":""Sweden"",""year"":2007}",pop,9031088
+"{""continent"":""Americas"",""country"":""Puerto Rico"",""year"":2007}",lifeExp,78.746
+"{""continent"":""Asia"",""country"":""Lebanon"",""year"":2007}",lifeExp,71.993
+"{""continent"":""Europe"",""country"":""Iceland"",""year"":2007}",pop,301931
+"{""continent"":""Americas"",""country"":""Jamaica"",""year"":2007}",gdpPercap,7320.880262
+"{""continent"":""Oceania"",""country"":""Australia"",""year"":2007}",pop,20434176
+"{""continent"":""Africa"",""country"":""Senegal"",""year"":2007}",pop,12267493
+"{""continent"":""Africa"",""country"":""Congo, Rep."",""year"":2007}",gdpPercap,3632.557798
+"{""continent"":""Asia"",""country"":""Korea, Dem. Rep."",""year"":2007}",pop,23301725
+"{""continent"":""Americas"",""country"":""Paraguay"",""year"":2007}",gdpPercap,4172.838464
+"{""continent"":""Africa"",""country"":""Benin"",""year"":2007}",pop,8078314
+"{""continent"":""Europe"",""country"":""Netherlands"",""year"":2007}",pop,16570613
+"{""continent"":""Africa"",""country"":""Libya"",""year"":2007}",gdpPercap,12057.49928
+"{""continent"":""Africa"",""country"":""Ghana"",""year"":2007}",gdpPercap,1327.60891
+"{""continent"":""Africa"",""country"":""Togo"",""year"":2007}",pop,5701579
+"{""continent"":""Europe"",""country"":""Finland"",""year"":2007}",pop,5238460
+"{""continent"":""Europe"",""country"":""Austria"",""year"":2007}",pop,8199783
+"{""continent"":""Americas"",""country"":""Argentina"",""year"":2007}",pop,40301927
+"{""continent"":""Europe"",""country"":""Turkey"",""year"":2007}",lifeExp,71.777
+"{""continent"":""Americas"",""country"":""Honduras"",""year"":2007}",lifeExp,70.198
+"{""continent"":""Africa"",""country"":""Liberia"",""year"":2007}",pop,3193942
+"{""continent"":""Africa"",""country"":""Guinea"",""year"":2007}",pop,9947814
+"{""continent"":""Europe"",""country"":""Iceland"",""year"":2007}",gdpPercap,36180.78919
+"{""continent"":""Americas"",""country"":""Bolivia"",""year"":2007}",lifeExp,65.554
+"{""continent"":""Americas"",""country"":""Ecuador"",""year"":2007}",pop,13755680
+"{""continent"":""Europe"",""country"":""Albania"",""year"":2007}",lifeExp,76.423
+"{""continent"":""Europe"",""country"":""Italy"",""year"":2007}",gdpPercap,28569.7197
+"{""continent"":""Asia"",""country"":""Indonesia"",""year"":2007}",gdpPercap,3540.651564
+"{""continent"":""Europe"",""country"":""Slovak Republic"",""year"":2007}",pop,5447502
+"{""continent"":""Europe"",""country"":""Belgium"",""year"":2007}",pop,10392226
+"{""continent"":""Africa"",""country"":""Togo"",""year"":2007}",lifeExp,58.42
+"{""continent"":""Asia"",""country"":""Nepal"",""year"":2007}",lifeExp,63.785
+"{""continent"":""Europe"",""country"":""Slovenia"",""year"":2007}",gdpPercap,25768.25759
+"{""continent"":""Africa"",""country"":""Cameroon"",""year"":2007}",lifeExp,50.43
+"{""continent"":""Europe"",""country"":""Albania"",""year"":2007}",gdpPercap,5937.029526
+"{""continent"":""Africa"",""country"":""Malawi"",""year"":2007}",pop,13327079
+"{""continent"":""Americas"",""country"":""Panama"",""year"":2007}",gdpPercap,9809.185636
+"{""continent"":""Europe"",""country"":""Albania"",""year"":2007}",pop,3600523
+"{""continent"":""Africa"",""country"":""Reunion"",""year"":2007}",pop,798094
+"{""continent"":""Europe"",""country"":""Turkey"",""year"":2007}",pop,71158647
+"{""continent"":""Africa"",""country"":""Angola"",""year"":2007}",gdpPercap,4797.231267
+"{""continent"":""Asia"",""country"":""Vietnam"",""year"":2007}",pop,85262356
+"{""continent"":""Asia"",""country"":""Myanmar"",""year"":2007}",gdpPercap,944.0
+"{""continent"":""Europe"",""country"":""Portugal"",""year"":2007}",pop,10642836
+"{""continent"":""Asia"",""country"":""Mongolia"",""year"":2007}",lifeExp,66.803
+"{""continent"":""Africa"",""country"":""Cameroon"",""year"":2007}",pop,17696293
+"{""continent"":""Americas"",""country"":""Peru"",""year"":2007}",pop,28674757
+"{""continent"":""Europe"",""country"":""Greece"",""year"":2007}",pop,10706290
+"{""continent"":""Africa"",""country"":""Rwanda"",""year"":2007}",lifeExp,46.242
+"{""continent"":""Asia"",""country"":""Lebanon"",""year"":2007}",pop,3921278
+"{""continent"":""Americas"",""country"":""United States"",""year"":2007}",gdpPercap,42951.65309
+"{""continent"":""Americas"",""country"":""Cuba"",""year"":2007}",pop,11416987
+"{""continent"":""Americas"",""country"":""Uruguay"",""year"":2007}",pop,3447496
+"{""continent"":""Africa"",""country"":""Tunisia"",""year"":2007}",gdpPercap,7092.923025
+"{""continent"":""Europe"",""country"":""Switzerland"",""year"":2007}",gdpPercap,37506.41907
+"{""continent"":""Asia"",""country"":""Nepal"",""year"":2007}",gdpPercap,1091.359778
+"{""continent"":""Americas"",""country"":""Chile"",""year"":2007}",gdpPercap,13171.63885
+"{""continent"":""Europe"",""country"":""Sweden"",""year"":2007}",gdpPercap,33859.74835
+"{""continent"":""Africa"",""country"":""Burundi"",""year"":2007}",gdpPercap,430.0706916
+"{""continent"":""Asia"",""country"":""Japan"",""year"":2007}",lifeExp,82.603
+"{""continent"":""Americas"",""country"":""Trinidad and Tobago"",""year"":2007}",gdpPercap,18008.50924
+"{""continent"":""Europe"",""country"":""Sweden"",""year"":2007}",lifeExp,80.884
+"{""continent"":""Africa"",""country"":""Gambia"",""year"":2007}",gdpPercap,752.7497265
+"{""continent"":""Africa"",""country"":""Ghana"",""year"":2007}",lifeExp,60.022
+"{""continent"":""Africa"",""country"":""Mauritius"",""year"":2007}",lifeExp,72.801
+"{""continent"":""Africa"",""country"":""Namibia"",""year"":2007}",pop,2055080
+"{""continent"":""Africa"",""country"":""Egypt"",""year"":2007}",pop,80264543
+"{""continent"":""Asia"",""country"":""Hong Kong, China"",""year"":2007}",gdpPercap,39724.97867
+"{""continent"":""Europe"",""country"":""Croatia"",""year"":2007}",gdpPercap,14619.22272
+"{""continent"":""Asia"",""country"":""Indonesia"",""year"":2007}",lifeExp,70.65
+"{""continent"":""Africa"",""country"":""Equatorial Guinea"",""year"":2007}",lifeExp,51.579
+"{""continent"":""Asia"",""country"":""Korea, Rep."",""year"":2007}",pop,49044790
+"{""continent"":""Americas"",""country"":""Jamaica"",""year"":2007}",pop,2780132
+"{""continent"":""Asia"",""country"":""West Bank and Gaza"",""year"":2007}",pop,4018332
+"{""continent"":""Asia"",""country"":""Bahrain"",""year"":2007}",lifeExp,75.635
+"{""continent"":""Africa"",""country"":""Equatorial Guinea"",""year"":2007}",pop,551201
+"{""continent"":""Americas"",""country"":""Panama"",""year"":2007}",pop,3242173
+"{""continent"":""Africa"",""country"":""Nigeria"",""year"":2007}",lifeExp,46.859
+"{""continent"":""Africa"",""country"":""Nigeria"",""year"":2007}",pop,135031164
+"{""continent"":""Africa"",""country"":""Mali"",""year"":2007}",gdpPercap,1042.581557
+"{""continent"":""Europe"",""country"":""United Kingdom"",""year"":2007}",pop,60776238
+"{""continent"":""Asia"",""country"":""Iran"",""year"":2007}",lifeExp,70.964
+"{""continent"":""Africa"",""country"":""Ethiopia"",""year"":2007}",pop,76511887
+"{""continent"":""Europe"",""country"":""Poland"",""year"":2007}",lifeExp,75.563
+"{""continent"":""Europe"",""country"":""Norway"",""year"":2007}",pop,4627926
+"{""continent"":""Americas"",""country"":""Brazil"",""year"":2007}",pop,190010647
+"{""continent"":""Asia"",""country"":""Cambodia"",""year"":2007}",gdpPercap,1713.778686
+"{""continent"":""Africa"",""country"":""Algeria"",""year"":2007}",lifeExp,72.301
+"{""continent"":""Africa"",""country"":""Sao Tome and Principe"",""year"":2007}",pop,199579
+"{""continent"":""Asia"",""country"":""Korea, Dem. Rep."",""year"":2007}",lifeExp,67.297
+"{""continent"":""Asia"",""country"":""Jordan"",""year"":2007}",gdpPercap,4519.461171
+"{""continent"":""Europe"",""country"":""Serbia"",""year"":2007}",gdpPercap,9786.534714
+"{""continent"":""Asia"",""country"":""India"",""year"":2007}",gdpPercap,2452.210407
+"{""continent"":""Americas"",""country"":""Canada"",""year"":2007}",pop,33390141
+"{""continent"":""Africa"",""country"":""Gambia"",""year"":2007}",lifeExp,59.448
+"{""continent"":""Asia"",""country"":""Taiwan"",""year"":2007}",gdpPercap,28718.27684
+"{""continent"":""Asia"",""country"":""Jordan"",""year"":2007}",pop,6053193
+"{""continent"":""Africa"",""country"":""Malawi"",""year"":2007}",lifeExp,48.303
+"{""continent"":""Oceania"",""country"":""New Zealand"",""year"":2007}",lifeExp,80.204
+"{""continent"":""Africa"",""country"":""Tanzania"",""year"":2007}",gdpPercap,1107.482182
+"{""continent"":""Asia"",""country"":""Lebanon"",""year"":2007}",gdpPercap,10461.05868
+"{""continent"":""Africa"",""country"":""Egypt"",""year"":2007}",lifeExp,71.338
+"{""continent"":""Asia"",""country"":""Sri Lanka"",""year"":2007}",pop,20378239
+"{""continent"":""Africa"",""country"":""Tanzania"",""year"":2007}",lifeExp,52.517
+"{""continent"":""Africa"",""country"":""Mauritania"",""year"":2007}",gdpPercap,1803.151496
+"{""continent"":""Africa"",""country"":""Comoros"",""year"":2007}",lifeExp,65.152
+"{""continent"":""Asia"",""country"":""Syria"",""year"":2007}",gdpPercap,4184.548089
+"{""continent"":""Africa"",""country"":""Eritrea"",""year"":2007}",lifeExp,58.04
+"{""continent"":""Europe"",""country"":""Denmark"",""year"":2007}",lifeExp,78.332
+"{""continent"":""Asia"",""country"":""Korea, Dem. Rep."",""year"":2007}",gdpPercap,1593.06548
+"{""continent"":""Asia"",""country"":""Oman"",""year"":2007}",pop,3204897
+"{""continent"":""Europe"",""country"":""Netherlands"",""year"":2007}",lifeExp,79.762
+"{""continent"":""Africa"",""country"":""Reunion"",""year"":2007}",gdpPercap,7670.122558
+"{""continent"":""Europe"",""country"":""Germany"",""year"":2007}",pop,82400996
+"{""continent"":""Asia"",""country"":""Saudi Arabia"",""year"":2007}",gdpPercap,21654.83194
+"{""continent"":""Africa"",""country"":""Lesotho"",""year"":2007}",pop,2012649
+"{""continent"":""Americas"",""country"":""Jamaica"",""year"":2007}",lifeExp,72.567
+"{""continent"":""Americas"",""country"":""Puerto Rico"",""year"":2007}",gdpPercap,19328.70901
+"{""continent"":""Americas"",""country"":""Cuba"",""year"":2007}",lifeExp,78.273
+"{""continent"":""Asia"",""country"":""Singapore"",""year"":2007}",pop,4553009
+"{""continent"":""Europe"",""country"":""Romania"",""year"":2007}",pop,22276056
+"{""continent"":""Asia"",""country"":""Israel"",""year"":2007}",lifeExp,80.745
+"{""continent"":""Asia"",""country"":""Afghanistan"",""year"":2007}",gdpPercap,974.5803384
+"{""continent"":""Americas"",""country"":""Bolivia"",""year"":2007}",pop,9119152
+"{""continent"":""Americas"",""country"":""Brazil"",""year"":2007}",lifeExp,72.39
+"{""continent"":""Europe"",""country"":""Bosnia and Herzegovina"",""year"":2007}",lifeExp,74.852
+"{""continent"":""Africa"",""country"":""Madagascar"",""year"":2007}",lifeExp,59.443
+"{""continent"":""Africa"",""country"":""Zambia"",""year"":2007}",gdpPercap,1271.211593
+"{""continent"":""Asia"",""country"":""West Bank and Gaza"",""year"":2007}",lifeExp,73.422
+"{""continent"":""Europe"",""country"":""Hungary"",""year"":2007}",gdpPercap,18008.94444
+"{""continent"":""Africa"",""country"":""Mauritius"",""year"":2007}",pop,1250882
+"{""continent"":""Asia"",""country"":""Pakistan"",""year"":2007}",lifeExp,65.483
+"{""continent"":""Africa"",""country"":""Sierra Leone"",""year"":2007}",pop,6144562
+"{""continent"":""Europe"",""country"":""Bulgaria"",""year"":2007}",pop,7322858
+"{""continent"":""Africa"",""country"":""Chad"",""year"":2007}",lifeExp,50.651
+"{""continent"":""Asia"",""country"":""Bangladesh"",""year"":2007}",gdpPercap,1391.253792
+"{""continent"":""Asia"",""country"":""Thailand"",""year"":2007}",lifeExp,70.616
+"{""continent"":""Europe"",""country"":""Norway"",""year"":2007}",lifeExp,80.196
+"{""continent"":""Africa"",""country"":""Uganda"",""year"":2007}",pop,29170398
+"{""continent"":""Asia"",""country"":""Mongolia"",""year"":2007}",pop,2874127
+"{""continent"":""Asia"",""country"":""China"",""year"":2007}",lifeExp,72.961
+"{""continent"":""Africa"",""country"":""Kenya"",""year"":2007}",pop,35610177
+"{""continent"":""Europe"",""country"":""Hungary"",""year"":2007}",lifeExp,73.338
+"{""continent"":""Europe"",""country"":""Netherlands"",""year"":2007}",gdpPercap,36797.93332
+"{""continent"":""Europe"",""country"":""Denmark"",""year"":2007}",gdpPercap,35278.41874
+"{""continent"":""Africa"",""country"":""Kenya"",""year"":2007}",gdpPercap,1463.249282
+"{""continent"":""Americas"",""country"":""Uruguay"",""year"":2007}",lifeExp,76.384
+"{""continent"":""Asia"",""country"":""Oman"",""year"":2007}",lifeExp,75.64
+"{""continent"":""Asia"",""country"":""Afghanistan"",""year"":2007}",lifeExp,43.828
+"{""continent"":""Europe"",""country"":""Serbia"",""year"":2007}",lifeExp,74.002
+"{""continent"":""Oceania"",""country"":""Australia"",""year"":2007}",gdpPercap,34435.36744
+"{""continent"":""Africa"",""country"":""Madagascar"",""year"":2007}",pop,19167654
+"{""continent"":""Africa"",""country"":""Cote d'Ivoire"",""year"":2007}",pop,18013409
+"{""continent"":""Africa"",""country"":""Namibia"",""year"":2007}",lifeExp,52.906
+"{""continent"":""Asia"",""country"":""Bahrain"",""year"":2007}",gdpPercap,29796.04834
+"{""continent"":""Africa"",""country"":""Congo, Rep."",""year"":2007}",lifeExp,55.322
+"{""continent"":""Africa"",""country"":""Burundi"",""year"":2007}",pop,8390505
+"{""continent"":""Africa"",""country"":""Tunisia"",""year"":2007}",lifeExp,73.923
+"{""continent"":""Africa"",""country"":""Djibouti"",""year"":2007}",gdpPercap,2082.481567
+"{""continent"":""Africa"",""country"":""Guinea-Bissau"",""year"":2007}",lifeExp,46.388
+"{""continent"":""Americas"",""country"":""Honduras"",""year"":2007}",pop,7483763
+"{""continent"":""Asia"",""country"":""Yemen, Rep."",""year"":2007}",lifeExp,62.698
+"{""continent"":""Africa"",""country"":""Niger"",""year"":2007}",gdpPercap,619.6768924
+"{""continent"":""Africa"",""country"":""Botswana"",""year"":2007}",lifeExp,50.728
+"{""continent"":""Africa"",""country"":""Uganda"",""year"":2007}",gdpPercap,1056.380121
+"{""continent"":""Europe"",""country"":""Switzerland"",""year"":2007}",pop,7554661
+"{""continent"":""Asia"",""country"":""Japan"",""year"":2007}",pop,127467972
+"{""continent"":""Asia"",""country"":""India"",""year"":2007}",lifeExp,64.698
+"{""continent"":""Africa"",""country"":""Benin"",""year"":2007}",lifeExp,56.728
+"{""continent"":""Europe"",""country"":""Bulgaria"",""year"":2007}",lifeExp,73.005
+"{""continent"":""Asia"",""country"":""Yemen, Rep."",""year"":2007}",pop,22211743
+"{""continent"":""Americas"",""country"":""Nicaragua"",""year"":2007}",gdpPercap,2749.320965
+"{""continent"":""Africa"",""country"":""Zimbabwe"",""year"":2007}",gdpPercap,469.7092981
+"{""continent"":""Americas"",""country"":""El Salvador"",""year"":2007}",lifeExp,71.878
+"{""continent"":""Europe"",""country"":""Serbia"",""year"":2007}",pop,10150265
+"{""continent"":""Africa"",""country"":""Congo, Dem. Rep."",""year"":2007}",gdpPercap,277.5518587
+"{""continent"":""Americas"",""country"":""Panama"",""year"":2007}",lifeExp,75.537
+"{""continent"":""Africa"",""country"":""Comoros"",""year"":2007}",pop,710960
+"{""continent"":""Europe"",""country"":""Spain"",""year"":2007}",gdpPercap,28821.0637
+"{""continent"":""Asia"",""country"":""Philippines"",""year"":2007}",lifeExp,71.688
+"{""continent"":""Africa"",""country"":""Ghana"",""year"":2007}",pop,22873338
+"{""continent"":""Europe"",""country"":""Finland"",""year"":2007}",gdpPercap,33207.0844
+"{""continent"":""Asia"",""country"":""Nepal"",""year"":2007}",pop,28901790
+"{""continent"":""Americas"",""country"":""Costa Rica"",""year"":2007}",pop,4133884
+"{""continent"":""Europe"",""country"":""Switzerland"",""year"":2007}",lifeExp,81.701
+"{""continent"":""Americas"",""country"":""Dominican Republic"",""year"":2007}",lifeExp,72.235
+"{""continent"":""Africa"",""country"":""Egypt"",""year"":2007}",gdpPercap,5581.180998
+"{""continent"":""Africa"",""country"":""Rwanda"",""year"":2007}",pop,8860588
+"{""continent"":""Americas"",""country"":""Haiti"",""year"":2007}",pop,8502814
+"{""continent"":""Africa"",""country"":""Gambia"",""year"":2007}",pop,1688359
+"{""continent"":""Americas"",""country"":""Guatemala"",""year"":2007}",lifeExp,70.259
+"{""continent"":""Africa"",""country"":""Somalia"",""year"":2007}",pop,9118773
+"{""continent"":""Europe"",""country"":""Montenegro"",""year"":2007}",pop,684736
+"{""continent"":""Oceania"",""country"":""New Zealand"",""year"":2007}",gdpPercap,25185.00911
+"{""continent"":""Asia"",""country"":""Cambodia"",""year"":2007}",lifeExp,59.723
+"{""continent"":""Oceania"",""country"":""Australia"",""year"":2007}",lifeExp,81.235
+"{""continent"":""Africa"",""country"":""Somalia"",""year"":2007}",lifeExp,48.159
+"{""continent"":""Europe"",""country"":""Norway"",""year"":2007}",gdpPercap,49357.19017
+"{""continent"":""Americas"",""country"":""Argentina"",""year"":2007}",lifeExp,75.32
+"{""continent"":""Africa"",""country"":""Madagascar"",""year"":2007}",gdpPercap,1044.770126
+"{""continent"":""Americas"",""country"":""Puerto Rico"",""year"":2007}",pop,3942491
+"{""continent"":""Americas"",""country"":""Dominican Republic"",""year"":2007}",pop,9319622
+"{""continent"":""Americas"",""country"":""Mexico"",""year"":2007}",gdpPercap,11977.57496
+"{""continent"":""Africa"",""country"":""Senegal"",""year"":2007}",lifeExp,63.062
+"{""continent"":""Asia"",""country"":""Singapore"",""year"":2007}",gdpPercap,47143.17964
+"{""continent"":""Africa"",""country"":""Chad"",""year"":2007}",pop,10238807
+"{""continent"":""Europe"",""country"":""Bulgaria"",""year"":2007}",gdpPercap,10680.79282
+"{""continent"":""Europe"",""country"":""Portugal"",""year"":2007}",lifeExp,78.098
+"{""continent"":""Asia"",""country"":""India"",""year"":2007}",pop,1110396331
+"{""continent"":""Asia"",""country"":""Japan"",""year"":2007}",gdpPercap,31656.06806
+"{""continent"":""Europe"",""country"":""Croatia"",""year"":2007}",pop,4493312
+"{""continent"":""Asia"",""country"":""Iraq"",""year"":2007}",lifeExp,59.545
+"{""continent"":""Africa"",""country"":""Gabon"",""year"":2007}",lifeExp,56.735
+"{""continent"":""Asia"",""country"":""Mongolia"",""year"":2007}",gdpPercap,3095.772271
+"{""continent"":""Africa"",""country"":""South Africa"",""year"":2007}",pop,43997828
+"{""continent"":""Africa"",""country"":""Liberia"",""year"":2007}",lifeExp,45.678
+"{""continent"":""Africa"",""country"":""Congo, Rep."",""year"":2007}",pop,3800610
+"{""continent"":""Europe"",""country"":""Slovenia"",""year"":2007}",lifeExp,77.926
+"{""continent"":""Africa"",""country"":""Malawi"",""year"":2007}",gdpPercap,759.3499101
+"{""continent"":""Africa"",""country"":""Morocco"",""year"":2007}",gdpPercap,3820.17523
+"{""continent"":""Asia"",""country"":""Bangladesh"",""year"":2007}",lifeExp,64.062
+"{""continent"":""Americas"",""country"":""Haiti"",""year"":2007}",lifeExp,60.916
+"{""continent"":""Asia"",""country"":""Iraq"",""year"":2007}",pop,27499638
+"{""continent"":""Asia"",""country"":""Israel"",""year"":2007}",pop,6426679
+"{""continent"":""Africa"",""country"":""Mozambique"",""year"":2007}",gdpPercap,823.6856205
+"{""continent"":""Africa"",""country"":""Tunisia"",""year"":2007}",pop,10276158
+"{""continent"":""Africa"",""country"":""Djibouti"",""year"":2007}",pop,496374
+"{""continent"":""Americas"",""country"":""Colombia"",""year"":2007}",gdpPercap,7006.580419
+"{""continent"":""Americas"",""country"":""Cuba"",""year"":2007}",gdpPercap,8948.102923
+"{""continent"":""Europe"",""country"":""Germany"",""year"":2007}",gdpPercap,32170.37442
+"{""continent"":""Americas"",""country"":""Bolivia"",""year"":2007}",gdpPercap,3822.137084
+"{""continent"":""Asia"",""country"":""Thailand"",""year"":2007}",gdpPercap,7458.396327
+"{""continent"":""Asia"",""country"":""Taiwan"",""year"":2007}",lifeExp,78.4
+"{""continent"":""Asia"",""country"":""Bangladesh"",""year"":2007}",pop,150448339
+"{""continent"":""Africa"",""country"":""Somalia"",""year"":2007}",gdpPercap,926.1410683
+"{""continent"":""Europe"",""country"":""Slovak Republic"",""year"":2007}",gdpPercap,18678.31435
+"{""continent"":""Africa"",""country"":""Eritrea"",""year"":2007}",gdpPercap,641.3695236
+"{""continent"":""Africa"",""country"":""Chad"",""year"":2007}",gdpPercap,1704.063724
+"{""continent"":""Asia"",""country"":""Iraq"",""year"":2007}",gdpPercap,4471.061906
+"{""continent"":""Americas"",""country"":""Venezuela"",""year"":2007}",pop,26084662
+"{""continent"":""Asia"",""country"":""Saudi Arabia"",""year"":2007}",lifeExp,72.777
+"{""continent"":""Asia"",""country"":""West Bank and Gaza"",""year"":2007}",gdpPercap,3025.349798
+"{""continent"":""Africa"",""country"":""Guinea-Bissau"",""year"":2007}",gdpPercap,579.231743
+"{""continent"":""Africa"",""country"":""Central African Republic"",""year"":2007}",pop,4369038
+"{""continent"":""Americas"",""country"":""Paraguay"",""year"":2007}",pop,6667147
+"{""continent"":""Asia"",""country"":""Iran"",""year"":2007}",gdpPercap,11605.71449
+"{""continent"":""Africa"",""country"":""Mozambique"",""year"":2007}",pop,19951656
+"{""continent"":""Africa"",""country"":""Sierra Leone"",""year"":2007}",gdpPercap,862.5407561
+"{""continent"":""Africa"",""country"":""Ethiopia"",""year"":2007}",gdpPercap,690.8055759
+"{""continent"":""Americas"",""country"":""Costa Rica"",""year"":2007}",gdpPercap,9645.06142
+"{""continent"":""Africa"",""country"":""Nigeria"",""year"":2007}",gdpPercap,2013.977305
+"{""continent"":""Asia"",""country"":""Hong Kong, China"",""year"":2007}",lifeExp,82.208
+"{""continent"":""Africa"",""country"":""Guinea"",""year"":2007}",gdpPercap,942.6542111
+"{""continent"":""Africa"",""country"":""Niger"",""year"":2007}",lifeExp,56.867
+"{""continent"":""Africa"",""country"":""Sudan"",""year"":2007}",gdpPercap,2602.394995
+"{""continent"":""Africa"",""country"":""Ethiopia"",""year"":2007}",lifeExp,52.947
+"{""continent"":""Asia"",""country"":""Taiwan"",""year"":2007}",pop,23174294
+"{""continent"":""Africa"",""country"":""Niger"",""year"":2007}",pop,12894865
+"{""continent"":""Europe"",""country"":""Slovenia"",""year"":2007}",pop,2009245
+"{""continent"":""Asia"",""country"":""Hong Kong, China"",""year"":2007}",pop,6980412
+"{""continent"":""Americas"",""country"":""Chile"",""year"":2007}",lifeExp,78.553
+"{""continent"":""Asia"",""country"":""China"",""year"":2007}",pop,1318683096
+"{""continent"":""Americas"",""country"":""Venezuela"",""year"":2007}",gdpPercap,11415.80569
+"{""continent"":""Africa"",""country"":""Cameroon"",""year"":2007}",gdpPercap,2042.09524
+"{""continent"":""Asia"",""country"":""Syria"",""year"":2007}",pop,19314747
+"{""continent"":""Africa"",""country"":""South Africa"",""year"":2007}",gdpPercap,9269.657808
+"{""continent"":""Africa"",""country"":""Algeria"",""year"":2007}",gdpPercap,6223.367465
+"{""continent"":""Africa"",""country"":""Congo, Dem. Rep."",""year"":2007}",lifeExp,46.462
+"{""continent"":""Africa"",""country"":""Burkina Faso"",""year"":2007}",pop,14326203
+"{""continent"":""Europe"",""country"":""Czech Republic"",""year"":2007}",lifeExp,76.486
+"{""continent"":""Asia"",""country"":""Kuwait"",""year"":2007}",gdpPercap,47306.98978
+"{""continent"":""Africa"",""country"":""Cote d'Ivoire"",""year"":2007}",gdpPercap,1544.750112
+"{""continent"":""Asia"",""country"":""Jordan"",""year"":2007}",lifeExp,72.535
+"{""continent"":""Africa"",""country"":""Mauritania"",""year"":2007}",pop,3270065
+"{""continent"":""Americas"",""country"":""Peru"",""year"":2007}",gdpPercap,7408.905561
+"{""continent"":""Europe"",""country"":""Germany"",""year"":2007}",lifeExp,79.406
+"{""continent"":""Asia"",""country"":""Philippines"",""year"":2007}",pop,91077287
+"{""continent"":""Africa"",""country"":""Libya"",""year"":2007}",pop,6036914
+"{""continent"":""Europe"",""country"":""Italy"",""year"":2007}",lifeExp,80.546
+"{""continent"":""Americas"",""country"":""Uruguay"",""year"":2007}",gdpPercap,10611.46299
+"{""continent"":""Europe"",""country"":""Italy"",""year"":2007}",pop,58147733
+"{""continent"":""Asia"",""country"":""Pakistan"",""year"":2007}",pop,169270617
+"{""continent"":""Asia"",""country"":""Indonesia"",""year"":2007}",pop,223547000
+"{""continent"":""Asia"",""country"":""Korea, Rep."",""year"":2007}",gdpPercap,23348.13973
+"{""continent"":""Africa"",""country"":""Liberia"",""year"":2007}",gdpPercap,414.5073415
+"{""continent"":""Africa"",""country"":""Sao Tome and Principe"",""year"":2007}",gdpPercap,1598.435089
+"{""continent"":""Europe"",""country"":""Czech Republic"",""year"":2007}",pop,10228744
+"{""continent"":""Africa"",""country"":""Morocco"",""year"":2007}",lifeExp,71.164
+"{""continent"":""Asia"",""country"":""China"",""year"":2007}",gdpPercap,4959.114854
+"{""continent"":""Africa"",""country"":""Swaziland"",""year"":2007}",lifeExp,39.613
+"{""continent"":""Europe"",""country"":""United Kingdom"",""year"":2007}",gdpPercap,33203.26128
+"{""continent"":""Asia"",""country"":""Israel"",""year"":2007}",gdpPercap,25523.2771
+"{""continent"":""Africa"",""country"":""Sao Tome and Principe"",""year"":2007}",lifeExp,65.528
+"{""continent"":""Americas"",""country"":""Paraguay"",""year"":2007}",lifeExp,71.752
+"{""continent"":""Asia"",""country"":""Malaysia"",""year"":2007}",lifeExp,74.241
+"{""continent"":""Americas"",""country"":""Haiti"",""year"":2007}",gdpPercap,1201.637154
+"{""continent"":""Asia"",""country"":""Philippines"",""year"":2007}",gdpPercap,3190.481016
+"{""continent"":""Africa"",""country"":""Eritrea"",""year"":2007}",pop,4906585
+"{""continent"":""Americas"",""country"":""Guatemala"",""year"":2007}",pop,12572928
+"{""continent"":""Africa"",""country"":""Gabon"",""year"":2007}",gdpPercap,13206.48452
+"{""continent"":""Asia"",""country"":""Iran"",""year"":2007}",pop,69453570
+"{""continent"":""Africa"",""country"":""Algeria"",""year"":2007}",pop,33333216
+"{""continent"":""Americas"",""country"":""Chile"",""year"":2007}",pop,16284741
+"{""continent"":""Africa"",""country"":""Tanzania"",""year"":2007}",pop,38139640
+"{""continent"":""Europe"",""country"":""Spain"",""year"":2007}",lifeExp,80.941
+"{""continent"":""Europe"",""country"":""Austria"",""year"":2007}",gdpPercap,36126.4927
+"{""continent"":""Asia"",""country"":""Syria"",""year"":2007}",lifeExp,74.143
+"{""continent"":""Americas"",""country"":""Canada"",""year"":2007}",lifeExp,80.653
+"{""continent"":""Africa"",""country"":""Mauritania"",""year"":2007}",lifeExp,64.164
+"{""continent"":""Europe"",""country"":""Poland"",""year"":2007}",pop,38518241
+"{""continent"":""Africa"",""country"":""Libya"",""year"":2007}",lifeExp,73.952
+"{""continent"":""Africa"",""country"":""Reunion"",""year"":2007}",lifeExp,76.442
+"{""continent"":""Africa"",""country"":""Botswana"",""year"":2007}",pop,1639131
+"{""continent"":""Europe"",""country"":""Poland"",""year"":2007}",gdpPercap,15389.92468
+"{""continent"":""Asia"",""country"":""Vietnam"",""year"":2007}",lifeExp,74.249
+"{""continent"":""Africa"",""country"":""Lesotho"",""year"":2007}",lifeExp,42.592
+"{""continent"":""Africa"",""country"":""Cote d'Ivoire"",""year"":2007}",lifeExp,48.328
+"{""continent"":""Africa"",""country"":""Namibia"",""year"":2007}",gdpPercap,4811.060429
+"{""continent"":""Africa"",""country"":""Angola"",""year"":2007}",lifeExp,42.731
+"{""continent"":""Americas"",""country"":""Trinidad and Tobago"",""year"":2007}",pop,1056608
+"{""continent"":""Americas"",""country"":""Honduras"",""year"":2007}",gdpPercap,3548.330846
+"{""continent"":""Africa"",""country"":""Guinea"",""year"":2007}",lifeExp,56.007
+"{""continent"":""Americas"",""country"":""United States"",""year"":2007}",pop,301139947
+"{""continent"":""Africa"",""country"":""Senegal"",""year"":2007}",gdpPercap,1712.472136
+"{""continent"":""Africa"",""country"":""Guinea-Bissau"",""year"":2007}",pop,1472041
+"{""continent"":""Africa"",""country"":""Togo"",""year"":2007}",gdpPercap,882.9699438
+"{""continent"":""Asia"",""country"":""Malaysia"",""year"":2007}",gdpPercap,12451.6558
+"{""continent"":""Africa"",""country"":""Zimbabwe"",""year"":2007}",lifeExp,43.487
+"{""continent"":""Africa"",""country"":""Uganda"",""year"":2007}",lifeExp,51.542

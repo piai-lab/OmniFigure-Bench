@@ -1,0 +1,48 @@
+{
+  "id": "python-graph-gallery-3eeaf02bc1380c8e1edb",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-ordered-mirror-barplot.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "country_year_mobility",
+      "path": "data/country_year_mobility.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "academic_year": {
+          "column": "academic_year"
+        },
+        "country_name": {
+          "column": "country_name"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "country_year_mobility",
+      "input_id": "country_year_mobility",
+      "measures": {
+        "participants_x": {
+          "column": "participants_x"
+        },
+        "participants_y": {
+          "column": "participants_y"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

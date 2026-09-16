@@ -1,0 +1,70 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-3843699a6aa47fa144d0",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "gene",
+        "concept": "bio.gene",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "gene_expression",
+        "concept": "measurement.expression",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": [
+          {
+            "id": "gene_expression",
+            "ref": "gene_expression"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "1926400193e317cd0b98a3c0cd9026a3641e9a29a8838b4dc3d0ca0983894cc0"
+}

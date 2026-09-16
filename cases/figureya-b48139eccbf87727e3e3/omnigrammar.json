@@ -1,0 +1,156 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-b48139eccbf87727e3e3",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.feature",
+        "id": "chr",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.variant",
+        "id": "snp",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "genomic.position",
+        "id": "pos",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "type",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.feature",
+        "id": "chromosome",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "statistics.p_value",
+        "id": "p_value",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "chromosome_length",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_variant_associations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "chr",
+            "ref": "chr"
+          },
+          {
+            "id": "snp",
+            "ref": "snp"
+          },
+          {
+            "id": "pos",
+            "ref": "pos"
+          },
+          {
+            "id": "type",
+            "ref": "type"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": [
+          {
+            "id": "p_value",
+            "ref": "p_value"
+          }
+        ]
+      },
+      {
+        "id": "chromosome_lengths",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "chromosome",
+            "ref": "chromosome"
+          }
+        ],
+        "measures": [
+          {
+            "id": "chromosome_length",
+            "ref": "chromosome_length"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "provided_variant_associations",
+        "id": "provided_variant_associations_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "chromosome_lengths",
+        "id": "chromosome_lengths_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_variant_associations",
+      "chromosome_lengths"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "911e82a83ab39b2a8960863cb917e038968e4974bfcef0299b47d107246c8e5e"
+}

@@ -1,0 +1,82 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-1496cf7b9a0be8066acc",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "display_name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "waste_type",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "series_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "display_name",
+            "ref": "display_name"
+          },
+          {
+            "id": "waste_type",
+            "ref": "waste_type"
+          }
+        ],
+        "measures": [
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation",
+          "waste_type"
+        ],
+        "fact": "series_observations",
+        "id": "series_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "series_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "0628080b0ad14e7e7bf8a5677b0bb3f3caf6f94849c593adce8654246bf1ae90"
+}

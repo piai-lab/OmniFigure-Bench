@@ -1,0 +1,1469 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-a3ade13be2b7ac518698",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "categorical",
+        "id": "featurecla",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "scalerank",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "sovereignt",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "sov_a3",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "level",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "type",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "admin",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "geou_dif",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "geounit",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "gu_a3",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "su_dif",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "subunit",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "su_a3",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "brk_diff",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "name_long",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "brk_a3",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "brk_name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "brk_group",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "mapcolor7",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "mapcolor8",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "mapcolor9",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "mapcolor13",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "pop_est",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "pop_rank",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "pop_year",
+        "value": {
+          "kind": "ordinal"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "income_grp",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fips_10",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "iso_a3",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "iso_a3_eh",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "iso_n3_eh",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "un_a3",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "wb_a2",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "wb_a3",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "woe_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "woe_id_eh",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "woe_note",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_iso",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_diff",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_tlc",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_us",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_fr",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_ru",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_es",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_cn",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_tw",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_in",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_np",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_pk",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_de",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_gb",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_br",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_il",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_ps",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_sa",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_eg",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_ma",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_pt",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_ar",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_jp",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_ko",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_vn",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_pl",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_gr",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_it",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "adm0_a3_nl",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "abbrev_len",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "tiny",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "homepart",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "min_zoom",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "min_label",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "max_label",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "label_x",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "label_y",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "ne_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "wikidataid",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_ar",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_bn",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_de",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_en",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_es",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_fa",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_fr",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_el",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_he",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_hi",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_hu",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_it",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_ja",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_ko",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_nl",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_pl",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_pt",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_sv",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_tr",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_uk",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_ur",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_vi",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_zh",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_zht",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_iso",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "tlc_diff",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_tlc",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_us",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_fr",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_ru",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_es",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_cn",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_tw",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_in",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_np",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_pk",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_de",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_gb",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_br",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_il",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_ps",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_sa",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_eg",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_ma",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_pt",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_ar",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_jp",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_ko",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "fclass_vn",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "fclass_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "x",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "ordinal",
+        "id": "column_level",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "matrix_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "featurecla",
+            "ref": "featurecla"
+          },
+          {
+            "id": "scalerank",
+            "ref": "scalerank"
+          },
+          {
+            "id": "sovereignt",
+            "ref": "sovereignt"
+          },
+          {
+            "id": "sov_a3",
+            "ref": "sov_a3"
+          },
+          {
+            "id": "level",
+            "ref": "level"
+          },
+          {
+            "id": "type",
+            "ref": "type"
+          },
+          {
+            "id": "admin",
+            "ref": "admin"
+          },
+          {
+            "id": "adm0_a3",
+            "ref": "adm0_a3"
+          },
+          {
+            "id": "geou_dif",
+            "ref": "geou_dif"
+          },
+          {
+            "id": "geounit",
+            "ref": "geounit"
+          },
+          {
+            "id": "gu_a3",
+            "ref": "gu_a3"
+          },
+          {
+            "id": "su_dif",
+            "ref": "su_dif"
+          },
+          {
+            "id": "subunit",
+            "ref": "subunit"
+          },
+          {
+            "id": "su_a3",
+            "ref": "su_a3"
+          },
+          {
+            "id": "brk_diff",
+            "ref": "brk_diff"
+          },
+          {
+            "id": "name",
+            "ref": "name"
+          },
+          {
+            "id": "name_long",
+            "ref": "name_long"
+          },
+          {
+            "id": "brk_a3",
+            "ref": "brk_a3"
+          },
+          {
+            "id": "brk_name",
+            "ref": "brk_name"
+          },
+          {
+            "id": "brk_group",
+            "ref": "brk_group"
+          },
+          {
+            "id": "mapcolor7",
+            "ref": "mapcolor7"
+          },
+          {
+            "id": "mapcolor8",
+            "ref": "mapcolor8"
+          },
+          {
+            "id": "mapcolor9",
+            "ref": "mapcolor9"
+          },
+          {
+            "id": "mapcolor13",
+            "ref": "mapcolor13"
+          },
+          {
+            "id": "pop_est",
+            "ref": "pop_est"
+          },
+          {
+            "id": "pop_rank",
+            "ref": "pop_rank"
+          },
+          {
+            "id": "pop_year",
+            "ref": "pop_year"
+          },
+          {
+            "id": "income_grp",
+            "ref": "income_grp"
+          },
+          {
+            "id": "fips_10",
+            "ref": "fips_10"
+          },
+          {
+            "id": "iso_a3",
+            "ref": "iso_a3"
+          },
+          {
+            "id": "iso_a3_eh",
+            "ref": "iso_a3_eh"
+          },
+          {
+            "id": "iso_n3_eh",
+            "ref": "iso_n3_eh"
+          },
+          {
+            "id": "un_a3",
+            "ref": "un_a3"
+          },
+          {
+            "id": "wb_a2",
+            "ref": "wb_a2"
+          },
+          {
+            "id": "wb_a3",
+            "ref": "wb_a3"
+          },
+          {
+            "id": "woe_id",
+            "ref": "woe_id"
+          },
+          {
+            "id": "woe_id_eh",
+            "ref": "woe_id_eh"
+          },
+          {
+            "id": "woe_note",
+            "ref": "woe_note"
+          },
+          {
+            "id": "adm0_iso",
+            "ref": "adm0_iso"
+          },
+          {
+            "id": "adm0_diff",
+            "ref": "adm0_diff"
+          },
+          {
+            "id": "adm0_tlc",
+            "ref": "adm0_tlc"
+          },
+          {
+            "id": "adm0_a3_us",
+            "ref": "adm0_a3_us"
+          },
+          {
+            "id": "adm0_a3_fr",
+            "ref": "adm0_a3_fr"
+          },
+          {
+            "id": "adm0_a3_ru",
+            "ref": "adm0_a3_ru"
+          },
+          {
+            "id": "adm0_a3_es",
+            "ref": "adm0_a3_es"
+          },
+          {
+            "id": "adm0_a3_cn",
+            "ref": "adm0_a3_cn"
+          },
+          {
+            "id": "adm0_a3_tw",
+            "ref": "adm0_a3_tw"
+          },
+          {
+            "id": "adm0_a3_in",
+            "ref": "adm0_a3_in"
+          },
+          {
+            "id": "adm0_a3_np",
+            "ref": "adm0_a3_np"
+          },
+          {
+            "id": "adm0_a3_pk",
+            "ref": "adm0_a3_pk"
+          },
+          {
+            "id": "adm0_a3_de",
+            "ref": "adm0_a3_de"
+          },
+          {
+            "id": "adm0_a3_gb",
+            "ref": "adm0_a3_gb"
+          },
+          {
+            "id": "adm0_a3_br",
+            "ref": "adm0_a3_br"
+          },
+          {
+            "id": "adm0_a3_il",
+            "ref": "adm0_a3_il"
+          },
+          {
+            "id": "adm0_a3_ps",
+            "ref": "adm0_a3_ps"
+          },
+          {
+            "id": "adm0_a3_sa",
+            "ref": "adm0_a3_sa"
+          },
+          {
+            "id": "adm0_a3_eg",
+            "ref": "adm0_a3_eg"
+          },
+          {
+            "id": "adm0_a3_ma",
+            "ref": "adm0_a3_ma"
+          },
+          {
+            "id": "adm0_a3_pt",
+            "ref": "adm0_a3_pt"
+          },
+          {
+            "id": "adm0_a3_ar",
+            "ref": "adm0_a3_ar"
+          },
+          {
+            "id": "adm0_a3_jp",
+            "ref": "adm0_a3_jp"
+          },
+          {
+            "id": "adm0_a3_ko",
+            "ref": "adm0_a3_ko"
+          },
+          {
+            "id": "adm0_a3_vn",
+            "ref": "adm0_a3_vn"
+          },
+          {
+            "id": "adm0_a3_pl",
+            "ref": "adm0_a3_pl"
+          },
+          {
+            "id": "adm0_a3_gr",
+            "ref": "adm0_a3_gr"
+          },
+          {
+            "id": "adm0_a3_it",
+            "ref": "adm0_a3_it"
+          },
+          {
+            "id": "adm0_a3_nl",
+            "ref": "adm0_a3_nl"
+          },
+          {
+            "id": "abbrev_len",
+            "ref": "abbrev_len"
+          },
+          {
+            "id": "tiny",
+            "ref": "tiny"
+          },
+          {
+            "id": "homepart",
+            "ref": "homepart"
+          },
+          {
+            "id": "min_zoom",
+            "ref": "min_zoom"
+          },
+          {
+            "id": "min_label",
+            "ref": "min_label"
+          },
+          {
+            "id": "max_label",
+            "ref": "max_label"
+          },
+          {
+            "id": "label_x",
+            "ref": "label_x"
+          },
+          {
+            "id": "label_y",
+            "ref": "label_y"
+          },
+          {
+            "id": "ne_id",
+            "ref": "ne_id"
+          },
+          {
+            "id": "wikidataid",
+            "ref": "wikidataid"
+          },
+          {
+            "id": "name_ar",
+            "ref": "name_ar"
+          },
+          {
+            "id": "name_bn",
+            "ref": "name_bn"
+          },
+          {
+            "id": "name_de",
+            "ref": "name_de"
+          },
+          {
+            "id": "name_en",
+            "ref": "name_en"
+          },
+          {
+            "id": "name_es",
+            "ref": "name_es"
+          },
+          {
+            "id": "name_fa",
+            "ref": "name_fa"
+          },
+          {
+            "id": "name_fr",
+            "ref": "name_fr"
+          },
+          {
+            "id": "name_el",
+            "ref": "name_el"
+          },
+          {
+            "id": "name_he",
+            "ref": "name_he"
+          },
+          {
+            "id": "name_hi",
+            "ref": "name_hi"
+          },
+          {
+            "id": "name_hu",
+            "ref": "name_hu"
+          },
+          {
+            "id": "name_id",
+            "ref": "name_id"
+          },
+          {
+            "id": "name_it",
+            "ref": "name_it"
+          },
+          {
+            "id": "name_ja",
+            "ref": "name_ja"
+          },
+          {
+            "id": "name_ko",
+            "ref": "name_ko"
+          },
+          {
+            "id": "name_nl",
+            "ref": "name_nl"
+          },
+          {
+            "id": "name_pl",
+            "ref": "name_pl"
+          },
+          {
+            "id": "name_pt",
+            "ref": "name_pt"
+          },
+          {
+            "id": "name_sv",
+            "ref": "name_sv"
+          },
+          {
+            "id": "name_tr",
+            "ref": "name_tr"
+          },
+          {
+            "id": "name_uk",
+            "ref": "name_uk"
+          },
+          {
+            "id": "name_ur",
+            "ref": "name_ur"
+          },
+          {
+            "id": "name_vi",
+            "ref": "name_vi"
+          },
+          {
+            "id": "name_zh",
+            "ref": "name_zh"
+          },
+          {
+            "id": "name_zht",
+            "ref": "name_zht"
+          },
+          {
+            "id": "fclass_iso",
+            "ref": "fclass_iso"
+          },
+          {
+            "id": "tlc_diff",
+            "ref": "tlc_diff"
+          },
+          {
+            "id": "fclass_tlc",
+            "ref": "fclass_tlc"
+          },
+          {
+            "id": "fclass_us",
+            "ref": "fclass_us"
+          },
+          {
+            "id": "fclass_fr",
+            "ref": "fclass_fr"
+          },
+          {
+            "id": "fclass_ru",
+            "ref": "fclass_ru"
+          },
+          {
+            "id": "fclass_es",
+            "ref": "fclass_es"
+          },
+          {
+            "id": "fclass_cn",
+            "ref": "fclass_cn"
+          },
+          {
+            "id": "fclass_tw",
+            "ref": "fclass_tw"
+          },
+          {
+            "id": "fclass_in",
+            "ref": "fclass_in"
+          },
+          {
+            "id": "fclass_np",
+            "ref": "fclass_np"
+          },
+          {
+            "id": "fclass_pk",
+            "ref": "fclass_pk"
+          },
+          {
+            "id": "fclass_de",
+            "ref": "fclass_de"
+          },
+          {
+            "id": "fclass_gb",
+            "ref": "fclass_gb"
+          },
+          {
+            "id": "fclass_br",
+            "ref": "fclass_br"
+          },
+          {
+            "id": "fclass_il",
+            "ref": "fclass_il"
+          },
+          {
+            "id": "fclass_ps",
+            "ref": "fclass_ps"
+          },
+          {
+            "id": "fclass_sa",
+            "ref": "fclass_sa"
+          },
+          {
+            "id": "fclass_eg",
+            "ref": "fclass_eg"
+          },
+          {
+            "id": "fclass_ma",
+            "ref": "fclass_ma"
+          },
+          {
+            "id": "fclass_pt",
+            "ref": "fclass_pt"
+          },
+          {
+            "id": "fclass_ar",
+            "ref": "fclass_ar"
+          },
+          {
+            "id": "fclass_jp",
+            "ref": "fclass_jp"
+          },
+          {
+            "id": "fclass_ko",
+            "ref": "fclass_ko"
+          },
+          {
+            "id": "fclass_vn",
+            "ref": "fclass_vn"
+          },
+          {
+            "id": "fclass_id",
+            "ref": "fclass_id"
+          },
+          {
+            "id": "x",
+            "ref": "x"
+          },
+          {
+            "id": "column_level",
+            "ref": "column_level"
+          }
+        ],
+        "measures": [
+          {
+            "id": "matrix_value",
+            "ref": "matrix_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "df8407b47e2d5582871179ccb830134521c468620294927f72779835e62fd86f"
+}

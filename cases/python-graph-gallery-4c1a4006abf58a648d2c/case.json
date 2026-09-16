@@ -1,0 +1,43 @@
+{
+  "id": "python-graph-gallery-4c1a4006abf58a648d2c",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/570-custom-streamchart.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "member_decade_issues",
+      "path": "data/member_decade_issues.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "decade": {
+          "column": "decade"
+        },
+        "member": {
+          "column": "Member"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "member_decade_issues",
+      "input_id": "member_decade_issues",
+      "measures": {
+        "issues": {
+          "column": "issues"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

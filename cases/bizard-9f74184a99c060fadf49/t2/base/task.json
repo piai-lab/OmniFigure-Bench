@@ -1,0 +1,76 @@
+{
+  "id": "bizard-9f74184a99c060fadf49",
+  "question": "Use the supplied measurements to produce tumor-stage survival-time histogram ridges. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "f3330602e7ac2f1c0d6a2e6d5cd941412e56095876bed68d1872581190c86f32",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "T",
+            "id": "T",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "survival_time",
+            "id": "survival_time",
+            "kind": "measure",
+            "concept": "temporal.survival_time",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "1c2b29bfff38ce0d79d6",
+      "inputs": [
+        "1c2b29bfff38ce0d79d6/design.csv",
+        "1c2b29bfff38ce0d79d6/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "6261d6c6bcf4219b445a",
+      "inputs": [
+        "6261d6c6bcf4219b445a/design.csv",
+        "6261d6c6bcf4219b445a/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

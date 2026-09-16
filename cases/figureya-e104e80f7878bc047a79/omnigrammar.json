@@ -1,0 +1,70 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-e104e80f7878bc047a79",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "experimental_group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.log_fold_change",
+        "id": "log2_effect",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "author_simulated_log2_effect",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "experimental_group",
+            "ref": "experimental_group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "log2_effect",
+            "ref": "log2_effect"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "author_simulated_log2_effect",
+        "id": "author_simulated_log2_effect_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "author_simulated_log2_effect"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "3f55652c814b0247bcf653e14e36883015a89093c01383f79cfa4c9233473384"
+}

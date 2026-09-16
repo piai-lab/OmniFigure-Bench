@@ -1,0 +1,202 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-cf6a77bb8ee0cef9dfea",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.feature",
+        "id": "taxon",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "management",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "use",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "manure",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "factor",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "factor_group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.abundance",
+        "id": "abundance",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "a1",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "moisture",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "sample_taxon_abundance",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "taxon",
+            "ref": "taxon"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          }
+        ],
+        "measures": [
+          {
+            "id": "abundance",
+            "ref": "abundance"
+          }
+        ]
+      },
+      {
+        "id": "sample_environment",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "management",
+            "ref": "management"
+          },
+          {
+            "id": "use",
+            "ref": "use"
+          },
+          {
+            "id": "manure",
+            "ref": "manure"
+          }
+        ],
+        "measures": [
+          {
+            "id": "a1",
+            "ref": "a1"
+          },
+          {
+            "id": "moisture",
+            "ref": "moisture"
+          }
+        ]
+      },
+      {
+        "id": "factor_groups",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "factor",
+            "ref": "factor"
+          },
+          {
+            "id": "factor_group",
+            "ref": "factor_group"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation",
+          "sample"
+        ],
+        "fact": "sample_taxon_abundance",
+        "id": "sample_taxon_abundance_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "sample_environment",
+        "id": "sample_environment_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "factor_groups",
+        "id": "factor_groups_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "sample_taxon_abundance",
+      "sample_environment",
+      "factor_groups"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "296cd09f07e4f073f0d90c1ceedd4e2dd72331a4224526002ec858572ee48dc3"
+}

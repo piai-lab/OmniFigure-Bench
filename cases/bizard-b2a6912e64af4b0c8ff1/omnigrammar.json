@@ -1,0 +1,83 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-b2a6912e64af4b0c8ff1",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "structure.group",
+        "id": "category",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "term",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "genes",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "ordinal",
+        "id": "column_level",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "matrix_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "category",
+            "ref": "category"
+          },
+          {
+            "id": "term",
+            "ref": "term"
+          },
+          {
+            "id": "genes",
+            "ref": "genes"
+          },
+          {
+            "id": "column_level",
+            "ref": "column_level"
+          }
+        ],
+        "measures": [
+          {
+            "id": "matrix_value",
+            "ref": "matrix_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "49c1e45199aa9fc36040a1ba4c9ecc2bcc3bde78c48ed96b2df1211400f02d21"
+}

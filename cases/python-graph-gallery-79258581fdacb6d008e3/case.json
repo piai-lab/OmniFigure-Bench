@@ -1,0 +1,63 @@
+{
+  "id": "python-graph-gallery-79258581fdacb6d008e3",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/85-density-plot-with-matplotlib.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "normal_samples",
+      "path": "data/normal_samples.parquet"
+    },
+    {
+      "id": "multivariate_samples",
+      "path": "data/multivariate_samples.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "normal_samples",
+      "input_id": "normal_samples",
+      "measures": {
+        "x": {
+          "column": "x"
+        },
+        "y": {
+          "column": "y"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "multivariate_samples",
+      "input_id": "multivariate_samples",
+      "measures": {
+        "x": {
+          "column": "x"
+        },
+        "y": {
+          "column": "y"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

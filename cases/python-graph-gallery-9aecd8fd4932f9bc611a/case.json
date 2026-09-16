@@ -1,0 +1,60 @@
+{
+  "id": "python-graph-gallery-9aecd8fd4932f9bc611a",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/505-Introduction-to-swarm-plot-in-seaborn.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "normal_samples",
+      "path": "data/normal_samples.parquet"
+    },
+    {
+      "id": "grouped_samples",
+      "path": "data/grouped_samples.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "normal_samples",
+      "input_id": "normal_samples",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "grouped_samples",
+      "input_id": "grouped_samples",
+      "measures": {
+        "group_value": {
+          "column": "group_value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

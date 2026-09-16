@@ -1,0 +1,6 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import pandas as pd\n# library & dataset\nimport seaborn as sns\nimport matplotlib.pyplot as plt\nplt.rcParams["figure.dpi"] = 300\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\n# Use the \'hue\' argument to provide a factor variable\nsns.scatterplot(\n   x="sepal_length",\n   y="sepal_width",\n   data=df,\n   hue=\'species\',\n)\n\nplt.show()', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile('# library & dataset\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\n# Plot with specified markers for each species\nsns.scatterplot(\n    x="sepal_length",\n    y="sepal_width",\n    data=df,\n    hue=\'species\',\n    style=\'species\',\n)\n\nplt.show()', 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('# library & dataset\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\n# Provide a dictionary to the palette argument\nsns.scatterplot(\n   x="sepal_length",\n   y="sepal_width",\n   data=df,\n   hue=\'species\',\n   palette=dict(setosa="#9b59b6", virginica="#3498db", versicolor="#95a5a6"))\n\nplt.show()', 'cell-3', 'exec'), globals(), globals())

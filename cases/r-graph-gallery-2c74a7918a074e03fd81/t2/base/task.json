@@ -1,0 +1,65 @@
+{
+  "id": "r-graph-gallery-2c74a7918a074e03fd81",
+  "question": "Reproduce the source program's bivariate density surface using x_values, y_values measured on the same observational units. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "7b2d33fb66c9f9611b6a3705624d5ff6bae49cfc719844a874cad2c0dd13b984",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "x_values",
+            "id": "x_values",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "y_values",
+            "id": "y_values",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": []
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "3e012bde9eb296838b72",
+      "inputs": [
+        "3e012bde9eb296838b72/measurements.parquet",
+        "3e012bde9eb296838b72/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "4b85b9d531791d2328d9",
+      "inputs": [
+        "4b85b9d531791d2328d9/measurements.parquet",
+        "4b85b9d531791d2328d9/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

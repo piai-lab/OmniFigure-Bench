@@ -1,0 +1,70 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-f2d8fcb56f4293f1f502",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "step",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "series_samples",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "step",
+            "ref": "step"
+          }
+        ],
+        "measures": [
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "series_samples",
+        "id": "series_samples_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "series_samples"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "93e46803e470e794f5a0bd1e3e13e3c87cb9d65321d275f9ffe10b6f1aa1f2ce"
+}

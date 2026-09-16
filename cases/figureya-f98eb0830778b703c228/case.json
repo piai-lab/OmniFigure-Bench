@@ -1,0 +1,48 @@
+{
+  "id": "figureya-f98eb0830778b703c228",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa124AssociationHeatmap/FigureYa124AssociationHeatmap.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "clinical_observations",
+      "path": "data/clinical_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "abundance_group": {
+          "column": "Subtype"
+        },
+        "ajcc_stage_iii": {
+          "column": "AJCC_StageIII"
+        },
+        "f_nucleatum": {
+          "column": "F.nucleatum"
+        },
+        "observation": {
+          "row_index": true
+        },
+        "serosal_penetration": {
+          "column": "Penetration"
+        },
+        "tumor_size_over_15_cm3": {
+          "column": "Tumor_Size_greater_15"
+        }
+      },
+      "fact": "clinical_observations",
+      "input_id": "clinical_observations",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

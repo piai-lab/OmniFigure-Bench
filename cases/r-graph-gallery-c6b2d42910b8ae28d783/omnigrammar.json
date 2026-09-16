@@ -1,0 +1,125 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-c6b2d42910b8ae28d783",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.taxon",
+        "id": "taxon",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "nitrogen_treatment",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "gene_1",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "gene_2",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "gene_3",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "gene_4",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "gene_5",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "sample_features",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "taxon",
+            "ref": "taxon"
+          },
+          {
+            "id": "nitrogen_treatment",
+            "ref": "nitrogen_treatment"
+          }
+        ],
+        "measures": [
+          {
+            "id": "gene_1",
+            "ref": "gene_1"
+          },
+          {
+            "id": "gene_2",
+            "ref": "gene_2"
+          },
+          {
+            "id": "gene_3",
+            "ref": "gene_3"
+          },
+          {
+            "id": "gene_4",
+            "ref": "gene_4"
+          },
+          {
+            "id": "gene_5",
+            "ref": "gene_5"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "sample"
+        ],
+        "fact": "sample_features",
+        "id": "sample_features_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "sample_features"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "96556b23db8b82679f13934e9570b10b2ea11bcadbbf12604d4beaa1e54a4e4a"
+}

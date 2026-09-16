@@ -1,0 +1,100 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-18a690826da066f6f96b",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "day",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "total_bill",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "group_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "day",
+            "ref": "day"
+          }
+        ],
+        "measures": [
+          {
+            "id": "total_bill",
+            "ref": "total_bill"
+          }
+        ]
+      },
+      {
+        "id": "hardcoded_group_values",
+        "dimensions": [
+          {
+            "id": "group",
+            "ref": "group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "group_value",
+            "ref": "group_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "primary_observations",
+        "id": "primary_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations",
+      "hardcoded_group_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "cc6254d200debc3f46d20d53fdead65b7fc700f75113826a4312aefa234ea353"
+}

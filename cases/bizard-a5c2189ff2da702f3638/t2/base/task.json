@@ -1,0 +1,76 @@
+{
+  "id": "bizard-a5c2189ff2da702f3638",
+  "question": "Use the supplied measurements to produce setosa bivariate scatter with connected measurements. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "d7c5d244b3e371b95a52cd1d061dc140a945cf28e2eb88e89754c655dd3f9c09",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Width",
+            "id": "Sepal_Width",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Length",
+            "id": "Sepal_Length",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "07ed29efe128da2a3a65",
+      "inputs": [
+        "07ed29efe128da2a3a65/design.csv",
+        "07ed29efe128da2a3a65/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "a9e322f2bb9611046472",
+      "inputs": [
+        "a9e322f2bb9611046472/design.csv",
+        "a9e322f2bb9611046472/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

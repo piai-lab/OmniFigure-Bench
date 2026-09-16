@@ -1,0 +1,87 @@
+{
+  "id": "r-graph-gallery-9b8c0e3ac3cbd46b1df6",
+  "question": "Reproduce the source program's violin distributions of iris measurements for Sepal.Length, Sepal.Width, Petal.Length, Petal.Width. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "58bbcf789154aeeb2bbdf1324478e8c41a59ac6fac7411a9ea49206ec56dd6c0",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "Sepal.Length",
+            "id": "Sepal.Length",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Sepal.Width",
+            "id": "Sepal.Width",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Petal.Length",
+            "id": "Petal.Length",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Petal.Width",
+            "id": "Petal.Width",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "Species",
+            "id": "Species",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "9dc7e1e655efd6f8425a",
+      "inputs": [
+        "9dc7e1e655efd6f8425a/measurements.parquet",
+        "9dc7e1e655efd6f8425a/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "ec35fe91988e7fd088cc",
+      "inputs": [
+        "ec35fe91988e7fd088cc/measurements.parquet",
+        "ec35fe91988e7fd088cc/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

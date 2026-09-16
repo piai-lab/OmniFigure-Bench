@@ -1,0 +1,46 @@
+{
+  "id": "python-graph-gallery-bc92474882efe8baf144",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-overlapped-area-chart-with-zoom-outsets.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "lysimeter_precipitation",
+      "path": "data/lysimeter_precipitation.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "decimal_doy": {
+          "column": "Decimal DOY"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "year": {
+          "column": "Year"
+        }
+      },
+      "fact": "lysimeter_precipitation",
+      "input_id": "lysimeter_precipitation",
+      "measures": {
+        "nw_precip_in_mm": {
+          "column": "NW precip in mm"
+        },
+        "sw_precip_in_mm": {
+          "column": "SW precip in mm"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

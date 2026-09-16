@@ -1,0 +1,60 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-863a7dd90c98c64909ac",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "temporal.timepoint",
+        "id": "date",
+        "value": {
+          "kind": "datetime"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "value",
+        "unit": "$",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "series_observations",
+        "dimensions": [
+          {
+            "id": "date",
+            "ref": "date"
+          }
+        ],
+        "measures": [
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "date"
+        ],
+        "fact": "series_observations",
+        "id": "series_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "series_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "fe74d335841991baef2c44e024c026f63ad8f5976f54980e62ea6a6dafa16662"
+}

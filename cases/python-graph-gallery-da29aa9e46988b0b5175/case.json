@@ -1,0 +1,46 @@
+{
+  "id": "python-graph-gallery-da29aa9e46988b0b5175",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-scatterplot-with-categorical-zoom-facets.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "billionaire_observations",
+      "path": "data/billionaire_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "industry": {
+          "column": "Industry"
+        },
+        "name": {
+          "column": "Name"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "billionaire_observations",
+      "input_id": "billionaire_observations",
+      "measures": {
+        "age": {
+          "column": "Age"
+        },
+        "net_worth_billion_usd": {
+          "column": "net_worth_billion_usd"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-f77d54159260c6d09c78",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "row",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "column",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "height",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "row",
+            "ref": "row"
+          },
+          {
+            "id": "column",
+            "ref": "column"
+          }
+        ],
+        "measures": [
+          {
+            "id": "height",
+            "ref": "height"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "b4f8d0f052719402ecb3be0ae714de3dd759d1fce94464ec29ac237d69251384"
+}

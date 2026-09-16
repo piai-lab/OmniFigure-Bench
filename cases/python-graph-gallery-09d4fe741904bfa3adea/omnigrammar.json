@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-09d4fe741904bfa3adea",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "country",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "biocapacity",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "footprint",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "earthsrequired",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "country_footprints",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "country",
+            "ref": "country"
+          }
+        ],
+        "measures": [
+          {
+            "id": "biocapacity",
+            "ref": "biocapacity"
+          },
+          {
+            "id": "footprint",
+            "ref": "footprint"
+          },
+          {
+            "id": "earthsrequired",
+            "ref": "earthsrequired"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "country_footprints",
+        "id": "country_footprints_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "country_footprints"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "e81308b7b6e344b843a674de9adecd30a2d1dd810dc3e39247ac607b509a8602"
+}

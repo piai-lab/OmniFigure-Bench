@@ -1,0 +1,89 @@
+{
+  "id": "r-graph-gallery-13757dfdd3ea9ca58b5e",
+  "question": "Reproduce the source program's same-penguin flipper versus bill scatterplot using flipper_length_mm, bill_length_mm measured on the same observational units within species. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "f299b343217a92df819a77264f69e1d15a73db39adc903c1f7dedcbfe700b3ef",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "flipper_length_mm",
+            "id": "flipper_length_mm",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "bill_length_mm",
+            "id": "bill_length_mm",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "island",
+            "id": "island",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "sex",
+            "id": "sex",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "species",
+            "id": "species",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "species"
+    ]
+  },
+  "samples": [
+    {
+      "id": "259c0d7da720891bd9d9",
+      "inputs": [
+        "259c0d7da720891bd9d9/measurements.parquet",
+        "259c0d7da720891bd9d9/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "badeead8f1ece75a6c05",
+      "inputs": [
+        "badeead8f1ece75a6c05/measurements.parquet",
+        "badeead8f1ece75a6c05/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

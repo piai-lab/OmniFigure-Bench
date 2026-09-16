@@ -1,0 +1,75 @@
+{
+  "id": "python-graph-gallery-a7c399dcb83b1c6287e3",
+  "question": "Reproduce the source program's same-flower bivariate sepal observations using sepal_length, sepal_width measured on the same observational units within species. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "a806506ba346e8c05fcb17607472fc6ffdfd8e17392671e0c90d2572579062b3",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "sepal_length",
+            "id": "sepal_length",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "sepal_width",
+            "id": "sepal_width",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "species",
+            "id": "species",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "species"
+    ]
+  },
+  "samples": [
+    {
+      "id": "550c8207c85edcab328a",
+      "inputs": [
+        "550c8207c85edcab328a/measurements.parquet",
+        "550c8207c85edcab328a/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "e22c4a1919f891b5bb1a",
+      "inputs": [
+        "e22c4a1919f891b5bb1a/measurements.parquet",
+        "e22c4a1919f891b5bb1a/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

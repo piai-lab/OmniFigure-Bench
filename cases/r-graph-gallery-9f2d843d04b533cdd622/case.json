@@ -1,0 +1,43 @@
+{
+  "id": "r-graph-gallery-9f2d843d04b533cdd622",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-double-ridgeline-plot.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "selected_original_name_counts",
+      "path": "data/selected_original_name_counts.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "name": {
+          "column": "name"
+        },
+        "sex": {
+          "column": "sex"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "names",
+      "input_id": "selected_original_name_counts",
+      "measures": {
+        "n": {
+          "column": "n"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

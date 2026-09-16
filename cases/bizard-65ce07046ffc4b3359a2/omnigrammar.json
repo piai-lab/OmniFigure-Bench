@@ -1,0 +1,94 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-65ce07046ffc4b3359a2",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "patient",
+        "concept": "bio.patient",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "cell_type",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "count",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "count"
+      },
+      {
+        "id": "percentage",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "%"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "patient",
+            "ref": "patient"
+          },
+          {
+            "id": "cell_type",
+            "ref": "cell_type"
+          }
+        ],
+        "measures": [
+          {
+            "id": "count",
+            "ref": "count"
+          },
+          {
+            "id": "percentage",
+            "ref": "percentage"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "4f2fdf9a2d61bb7e5a6d08276f45cc290302bf529bf85b3d0e28a72da101fa5b"
+}

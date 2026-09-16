@@ -1,0 +1,137 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-04c8cc50bbbdd8a1d032",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "dlc_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.taxon",
+        "id": "taxon",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "sex",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.taxon",
+        "id": "latin_name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.taxon",
+        "id": "common_name",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.duration",
+        "id": "age_max_live_or_dead_y",
+        "unit": "year",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "animals",
+        "dimensions": [
+          {
+            "id": "dlc_id",
+            "ref": "dlc_id"
+          },
+          {
+            "id": "taxon",
+            "ref": "taxon"
+          },
+          {
+            "id": "sex",
+            "ref": "sex"
+          }
+        ],
+        "measures": [
+          {
+            "id": "age_max_live_or_dead_y",
+            "ref": "age_max_live_or_dead_y"
+          }
+        ]
+      },
+      {
+        "id": "taxonomy",
+        "dimensions": [
+          {
+            "id": "taxon",
+            "ref": "taxon"
+          },
+          {
+            "id": "latin_name",
+            "ref": "latin_name"
+          },
+          {
+            "id": "common_name",
+            "ref": "common_name"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "dlc_id"
+        ],
+        "fact": "animals",
+        "id": "animals_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "taxon"
+        ],
+        "fact": "taxonomy",
+        "id": "taxonomy_key",
+        "op": "key"
+      },
+      {
+        "id": "taxon_lookup",
+        "kind": "many-to-one",
+        "left_fact": "animals",
+        "op": "cardinality",
+        "pairs": [
+          {
+            "left": "taxon",
+            "right": "taxon"
+          }
+        ],
+        "right_fact": "taxonomy",
+        "unmatched": "keep"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "animals",
+      "taxonomy"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "bf0614c85837a0d7a6ae93befc2a52e47f33d82a490d8f7b597a0214e4aec83d"
+}

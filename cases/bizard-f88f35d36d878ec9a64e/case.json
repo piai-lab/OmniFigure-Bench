@@ -1,0 +1,45 @@
+{
+  "id": "bizard-f88f35d36d878ec9a64e",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Omics/TextEnrichmentBarPlot.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/001-DAVID.txt.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "column_level"
+      },
+      "column_selector": {},
+      "combine": "columns",
+      "dimensions": {
+        "category": {
+          "column": "Category"
+        },
+        "genes": {
+          "column": "Genes"
+        },
+        "term": {
+          "column": "Term"
+        }
+      },
+      "fact": "fact_input_001_001",
+      "input_id": "input_001_001",
+      "measure": "matrix_value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {}
+}

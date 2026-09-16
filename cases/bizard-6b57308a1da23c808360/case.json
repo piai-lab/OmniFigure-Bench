@@ -1,0 +1,54 @@
+{
+  "id": "bizard-6b57308a1da23c808360",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Ranking/UpsetPlot.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-df.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "Timepoint": {
+          "column": "Timepoint"
+        },
+        "KO": {
+          "column": "KO"
+        },
+        "DrugA": {
+          "column": "DrugA"
+        }
+      },
+      "measures": {
+        "response": {
+          "column": "response"
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

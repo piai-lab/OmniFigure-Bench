@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-999f52cd77e5a0e9ea03",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "comment",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "score",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "comment",
+            "ref": "comment"
+          }
+        ],
+        "measures": [
+          {
+            "id": "score",
+            "ref": "score"
+          },
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "primary_observations",
+        "id": "primary_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "1a591dee519fdab35d21fe48b9504e6c91449ba824f37154e8e2c2b386f0c155"
+}

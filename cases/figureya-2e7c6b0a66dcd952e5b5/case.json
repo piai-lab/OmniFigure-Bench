@@ -1,0 +1,55 @@
+{
+  "id": "figureya-2e7c6b0a66dcd952e5b5",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa77baseZoom/FigureYa77baseZoom.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_provided_subtype_alteration_counts",
+      "path": "data/primary_provided_subtype_alteration_counts.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "gene": {
+          "column": "Gene"
+        },
+        "gene_group": {
+          "column": "group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "provided_subtype_alteration_counts",
+      "input_id": "primary_provided_subtype_alteration_counts",
+      "measures": {
+        "n_idc": {
+          "column": "n_IDC"
+        },
+        "n_ilc": {
+          "column": "n_ILC"
+        },
+        "pvalue": {
+          "column": "pvalue"
+        },
+        "total_idc": {
+          "column": "total_IDC"
+        },
+        "total_ilc": {
+          "column": "total_ILC"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

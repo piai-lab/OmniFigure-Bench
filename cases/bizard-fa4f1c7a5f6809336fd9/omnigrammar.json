@@ -1,0 +1,123 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-fa4f1c7a5f6809336fd9",
+  "model": {
+    "dimensions": [
+      {
+        "id": "node",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "edge",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "association_value",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "nodes",
+        "dimensions": [
+          {
+            "id": "node",
+            "ref": "node"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "edges",
+        "dimensions": [
+          {
+            "id": "edge",
+            "ref": "edge"
+          },
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "source"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "target"
+          }
+        ],
+        "measures": [
+          {
+            "id": "association_value",
+            "ref": "association_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "node_key",
+        "op": "key",
+        "fact": "nodes",
+        "dimensions": [
+          "node"
+        ]
+      },
+      {
+        "id": "edge_key",
+        "op": "key",
+        "fact": "edges",
+        "dimensions": [
+          "edge"
+        ]
+      },
+      {
+        "id": "source_membership",
+        "op": "cardinality",
+        "left_fact": "edges",
+        "right_fact": "nodes",
+        "pairs": [
+          {
+            "left": "source",
+            "right": "node"
+          }
+        ],
+        "kind": "many-to-one",
+        "unmatched": "reject"
+      },
+      {
+        "id": "target_membership",
+        "op": "cardinality",
+        "left_fact": "edges",
+        "right_fact": "nodes",
+        "pairs": [
+          {
+            "left": "target",
+            "right": "node"
+          }
+        ],
+        "kind": "many-to-one",
+        "unmatched": "reject"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "nodes",
+      "edges"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "c86820a314ee0ce402dd0cbad8fd576be14169eb60fb47eb7b9b73dd71a56cb3"
+}

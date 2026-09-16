@@ -1,0 +1,131 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-cc2217783045a2af7391",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "country",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "time",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "temperature",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "pressure",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "humidity",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "country_temperature",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "time",
+            "ref": "time"
+          }
+        ],
+        "measures": [
+          {
+            "id": "temperature",
+            "ref": "temperature"
+          }
+        ]
+      },
+      {
+        "id": "multivariable_series",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "time",
+            "ref": "time"
+          }
+        ],
+        "measures": [
+          {
+            "id": "temperature",
+            "ref": "temperature"
+          },
+          {
+            "id": "pressure",
+            "ref": "pressure"
+          },
+          {
+            "id": "humidity",
+            "ref": "humidity"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "country_temperature",
+        "id": "country_temperature_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "multivariable_series",
+        "id": "multivariable_series_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "country_temperature",
+      "multivariable_series"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "a211ec85709f0d8e26511010e5d8fdb6e12a3682200b4de5b9f432f5933d3b99"
+}

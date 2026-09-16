@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-ca054b6afe3ae69bd37a",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "structure.order",
+        "id": "vertex",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "text",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "x",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "y",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "vertex",
+            "ref": "vertex"
+          },
+          {
+            "id": "text",
+            "ref": "text"
+          }
+        ],
+        "measures": [
+          {
+            "id": "x",
+            "ref": "x"
+          },
+          {
+            "id": "y",
+            "ref": "y"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "vertex"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "1f2d7c8bf1bb575e49d4bf358a32191b5a5da3c551b83cf39e8e0baa0baae021"
+}

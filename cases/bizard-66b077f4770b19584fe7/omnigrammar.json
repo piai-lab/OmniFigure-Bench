@@ -1,0 +1,82 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-66b077f4770b19584fe7",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "bio.patient",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "original_status",
+        "concept": "statistics.event_status",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "illustrative_group",
+        "concept": "structure.group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "survival_time",
+        "concept": "temporal.survival_time",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "days"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "original_status",
+            "ref": "original_status"
+          },
+          {
+            "id": "illustrative_group",
+            "ref": "illustrative_group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "survival_time",
+            "ref": "survival_time"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "3657b61b4fedd77cc545da08a9b87118861a3fc9d2df30ee4c4d3f35c31c899e"
+}

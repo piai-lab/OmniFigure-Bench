@@ -1,0 +1,84 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-8bbfd1c04d5f3556e428",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "flower",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "sepal_length",
+        "unit": "cm",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "sepal_width",
+        "unit": "cm",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "petal_width",
+        "unit": "cm",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "observations",
+        "dimensions": [
+          {
+            "id": "flower",
+            "ref": "flower"
+          }
+        ],
+        "measures": [
+          {
+            "id": "sepal_length",
+            "ref": "sepal_length"
+          },
+          {
+            "id": "sepal_width",
+            "ref": "sepal_width"
+          },
+          {
+            "id": "petal_width",
+            "ref": "petal_width"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "flower"
+        ],
+        "fact": "observations",
+        "id": "observation_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "08e7a8f31bfec4f0430f2c556c95a142a9de4cce60ac551fd9649ff436fe59a0"
+}

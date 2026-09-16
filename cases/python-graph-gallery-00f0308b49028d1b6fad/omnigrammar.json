@@ -1,0 +1,82 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-00f0308b49028d1b6fad",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "country",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "time",
+        "value": {
+          "kind": "datetime"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "value",
+        "unit": "index",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "consumer_confidence",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "time",
+            "ref": "time"
+          }
+        ],
+        "measures": [
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "consumer_confidence",
+        "id": "consumer_confidence_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "consumer_confidence"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "c4d9476dddd1f3eddcdfb7a8abdce8fee75abc8960f88b34ef4b34bac699157f"
+}

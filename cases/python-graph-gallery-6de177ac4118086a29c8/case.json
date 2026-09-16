@@ -1,0 +1,49 @@
+{
+  "id": "python-graph-gallery-6de177ac4118086a29c8",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/how-to-remove-axis-in-matplotlib.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/primary_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "species": {
+          "column": "species"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "primary_observations",
+      "measures": {
+        "bill_depth_mm": {
+          "column": "bill_depth_mm"
+        },
+        "bill_length_mm": {
+          "column": "bill_length_mm"
+        },
+        "body_mass_g": {
+          "column": "body_mass_g"
+        },
+        "flipper_length_mm": {
+          "column": "flipper_length_mm"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

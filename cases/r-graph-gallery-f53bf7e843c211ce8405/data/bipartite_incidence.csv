@@ -1,0 +1,16 @@
+source,target,multiplicity
+A,a,0
+A,b,1
+A,c,2
+A,d,2
+A,e,0
+B,a,2
+B,b,0
+B,c,1
+B,d,2
+B,e,0
+C,a,0
+C,b,2
+C,c,1
+C,d,0
+C,e,1

@@ -1,0 +1,90 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-2c1ece953e665c5ac136",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "state",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "geometry",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "salary",
+        "unit": "1000 USD",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "state_salaries",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "state",
+            "ref": "state"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": [
+          {
+            "id": "salary",
+            "ref": "salary"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "state_salaries",
+        "id": "state_salaries_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "state"
+        ],
+        "fact": "state_salaries",
+        "id": "state_identity_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "state_salaries"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "9b4e148c57ba82301726cf03d7587542de2c845dd8ce931a90467d300f735201"
+}

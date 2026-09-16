@@ -1,0 +1,125 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-b60312457222489ef30b",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "age",
+        "concept": "temporal.duration",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "height",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "weight",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "math",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "biology",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "english",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "chinese",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "age",
+            "ref": "age"
+          }
+        ],
+        "measures": [
+          {
+            "id": "height",
+            "ref": "height"
+          },
+          {
+            "id": "weight",
+            "ref": "weight"
+          },
+          {
+            "id": "math",
+            "ref": "math"
+          },
+          {
+            "id": "biology",
+            "ref": "biology"
+          },
+          {
+            "id": "english",
+            "ref": "english"
+          },
+          {
+            "id": "chinese",
+            "ref": "chinese"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "0a4c2047a1bf17d703451afdd7867d9e2dbbc5dd52afc9b8b8d7c8dd6b6b95d8"
+}

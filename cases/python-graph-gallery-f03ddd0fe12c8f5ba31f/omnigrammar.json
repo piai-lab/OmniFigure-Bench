@@ -1,0 +1,679 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-f03ddd0fe12c8f5ba31f",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "0",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "1",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "2",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "3",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "4",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "5",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "a",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "b",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "c",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "d",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "e",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_0",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_1",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_2",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_3",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_4",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_5",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_6",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_7",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_8",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_9",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_10",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_11",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_12",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_13",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_14",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_15",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_16",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_17",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_18",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_19",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_20",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_21",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_22",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_23",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_24",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_25",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_26",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_27",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_28",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_29",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "raw_six_by_six",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "0",
+            "ref": "0"
+          },
+          {
+            "id": "1",
+            "ref": "1"
+          },
+          {
+            "id": "2",
+            "ref": "2"
+          },
+          {
+            "id": "3",
+            "ref": "3"
+          },
+          {
+            "id": "4",
+            "ref": "4"
+          },
+          {
+            "id": "5",
+            "ref": "5"
+          }
+        ]
+      },
+      {
+        "id": "uniform_five_by_five",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "a",
+            "ref": "a"
+          },
+          {
+            "id": "b",
+            "ref": "b"
+          },
+          {
+            "id": "c",
+            "ref": "c"
+          },
+          {
+            "id": "d",
+            "ref": "d"
+          },
+          {
+            "id": "e",
+            "ref": "e"
+          }
+        ]
+      },
+      {
+        "id": "normal_matrix_0",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "feature_0",
+            "ref": "feature_0"
+          },
+          {
+            "id": "feature_1",
+            "ref": "feature_1"
+          },
+          {
+            "id": "feature_2",
+            "ref": "feature_2"
+          },
+          {
+            "id": "feature_3",
+            "ref": "feature_3"
+          },
+          {
+            "id": "feature_4",
+            "ref": "feature_4"
+          },
+          {
+            "id": "feature_5",
+            "ref": "feature_5"
+          },
+          {
+            "id": "feature_6",
+            "ref": "feature_6"
+          },
+          {
+            "id": "feature_7",
+            "ref": "feature_7"
+          },
+          {
+            "id": "feature_8",
+            "ref": "feature_8"
+          },
+          {
+            "id": "feature_9",
+            "ref": "feature_9"
+          },
+          {
+            "id": "feature_10",
+            "ref": "feature_10"
+          },
+          {
+            "id": "feature_11",
+            "ref": "feature_11"
+          },
+          {
+            "id": "feature_12",
+            "ref": "feature_12"
+          },
+          {
+            "id": "feature_13",
+            "ref": "feature_13"
+          },
+          {
+            "id": "feature_14",
+            "ref": "feature_14"
+          },
+          {
+            "id": "feature_15",
+            "ref": "feature_15"
+          },
+          {
+            "id": "feature_16",
+            "ref": "feature_16"
+          },
+          {
+            "id": "feature_17",
+            "ref": "feature_17"
+          },
+          {
+            "id": "feature_18",
+            "ref": "feature_18"
+          },
+          {
+            "id": "feature_19",
+            "ref": "feature_19"
+          },
+          {
+            "id": "feature_20",
+            "ref": "feature_20"
+          },
+          {
+            "id": "feature_21",
+            "ref": "feature_21"
+          },
+          {
+            "id": "feature_22",
+            "ref": "feature_22"
+          },
+          {
+            "id": "feature_23",
+            "ref": "feature_23"
+          },
+          {
+            "id": "feature_24",
+            "ref": "feature_24"
+          },
+          {
+            "id": "feature_25",
+            "ref": "feature_25"
+          },
+          {
+            "id": "feature_26",
+            "ref": "feature_26"
+          },
+          {
+            "id": "feature_27",
+            "ref": "feature_27"
+          },
+          {
+            "id": "feature_28",
+            "ref": "feature_28"
+          },
+          {
+            "id": "feature_29",
+            "ref": "feature_29"
+          }
+        ]
+      },
+      {
+        "id": "normal_matrix_1",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "feature_0",
+            "ref": "feature_0"
+          },
+          {
+            "id": "feature_1",
+            "ref": "feature_1"
+          },
+          {
+            "id": "feature_2",
+            "ref": "feature_2"
+          },
+          {
+            "id": "feature_3",
+            "ref": "feature_3"
+          },
+          {
+            "id": "feature_4",
+            "ref": "feature_4"
+          },
+          {
+            "id": "feature_5",
+            "ref": "feature_5"
+          },
+          {
+            "id": "feature_6",
+            "ref": "feature_6"
+          },
+          {
+            "id": "feature_7",
+            "ref": "feature_7"
+          },
+          {
+            "id": "feature_8",
+            "ref": "feature_8"
+          },
+          {
+            "id": "feature_9",
+            "ref": "feature_9"
+          },
+          {
+            "id": "feature_10",
+            "ref": "feature_10"
+          },
+          {
+            "id": "feature_11",
+            "ref": "feature_11"
+          },
+          {
+            "id": "feature_12",
+            "ref": "feature_12"
+          },
+          {
+            "id": "feature_13",
+            "ref": "feature_13"
+          },
+          {
+            "id": "feature_14",
+            "ref": "feature_14"
+          },
+          {
+            "id": "feature_15",
+            "ref": "feature_15"
+          },
+          {
+            "id": "feature_16",
+            "ref": "feature_16"
+          },
+          {
+            "id": "feature_17",
+            "ref": "feature_17"
+          },
+          {
+            "id": "feature_18",
+            "ref": "feature_18"
+          },
+          {
+            "id": "feature_19",
+            "ref": "feature_19"
+          },
+          {
+            "id": "feature_20",
+            "ref": "feature_20"
+          },
+          {
+            "id": "feature_21",
+            "ref": "feature_21"
+          },
+          {
+            "id": "feature_22",
+            "ref": "feature_22"
+          },
+          {
+            "id": "feature_23",
+            "ref": "feature_23"
+          },
+          {
+            "id": "feature_24",
+            "ref": "feature_24"
+          },
+          {
+            "id": "feature_25",
+            "ref": "feature_25"
+          },
+          {
+            "id": "feature_26",
+            "ref": "feature_26"
+          },
+          {
+            "id": "feature_27",
+            "ref": "feature_27"
+          },
+          {
+            "id": "feature_28",
+            "ref": "feature_28"
+          },
+          {
+            "id": "feature_29",
+            "ref": "feature_29"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "raw_six_by_six",
+        "id": "raw_six_by_six_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "uniform_five_by_five",
+        "id": "uniform_five_by_five_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "normal_matrix_0",
+        "id": "normal_matrix_0_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "normal_matrix_1",
+        "id": "normal_matrix_1_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "raw_six_by_six",
+      "uniform_five_by_five",
+      "normal_matrix_0",
+      "normal_matrix_1"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "32d1d9822a4b420c47be68da4e78cafb9d709a4b7f1a057d1c99987a5f9e8b08"
+}

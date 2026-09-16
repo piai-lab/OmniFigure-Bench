@@ -1,0 +1,140 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-b03de6b1e27f0c191819",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.taxon",
+        "id": "species",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "island",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "sex",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "bill_length_mm",
+        "unit": "mm",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "bill_depth_mm",
+        "unit": "mm",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "flipper_length_mm",
+        "unit": "mm",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "body_mass_g",
+        "unit": "g",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "penguins",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "species",
+            "ref": "species"
+          },
+          {
+            "id": "island",
+            "ref": "island"
+          },
+          {
+            "id": "sex",
+            "ref": "sex"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          }
+        ],
+        "measures": [
+          {
+            "id": "bill_length_mm",
+            "ref": "bill_length_mm"
+          },
+          {
+            "id": "bill_depth_mm",
+            "ref": "bill_depth_mm"
+          },
+          {
+            "id": "flipper_length_mm",
+            "ref": "flipper_length_mm"
+          },
+          {
+            "id": "body_mass_g",
+            "ref": "body_mass_g"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "sample"
+        ],
+        "fact": "penguins",
+        "id": "penguins_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "penguins"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "b42d4fb8967d43666714faf5ed6d50a4afbad3101e7709660b47a5d95fea2092"
+}

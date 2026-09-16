@@ -1,0 +1,6 @@
+{
+  "id": "t1-python-graph-gallery-ffafda3756aef80eefc6",
+  "inputs": [
+    "data.parquet"
+  ]
+}

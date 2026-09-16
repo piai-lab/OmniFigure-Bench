@@ -1,0 +1,109 @@
+{
+  "id": "python-graph-gallery-469ed0555eb15b8a946d",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/120-line-chart-with-matplotlib.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "walk_0",
+      "path": "data/walk_0.parquet"
+    },
+    {
+      "id": "walk_1",
+      "path": "data/walk_1.parquet"
+    },
+    {
+      "id": "iris_observations",
+      "path": "data/iris_observations.parquet"
+    },
+    {
+      "id": "indexed_series",
+      "path": "data/indexed_series.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "step": {
+          "column": "step"
+        }
+      },
+      "fact": "walk_0",
+      "input_id": "walk_0",
+      "measures": {
+        "walk_value": {
+          "column": "walk_value"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "step": {
+          "column": "step"
+        }
+      },
+      "fact": "walk_1",
+      "input_id": "walk_1",
+      "measures": {
+        "walk_value": {
+          "column": "walk_value"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "iris_observations",
+      "input_id": "iris_observations",
+      "measures": {
+        "sepal_length": {
+          "column": "sepal_length"
+        },
+        "sepal_width": {
+          "column": "sepal_width"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "step": {
+          "column": "step"
+        }
+      },
+      "fact": "indexed_series",
+      "input_id": "indexed_series",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

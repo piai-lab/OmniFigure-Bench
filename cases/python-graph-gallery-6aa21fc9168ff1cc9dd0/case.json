@@ -1,0 +1,48 @@
+{
+  "id": "python-graph-gallery-6aa21fc9168ff1cc9dd0",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/connected-scatterplot-for-evolution.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "name_year_counts",
+      "path": "data/name_year_counts.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "name": {
+          "column": "name"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "sex": {
+          "column": "sex"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "name_year_counts",
+      "input_id": "name_year_counts",
+      "measures": {
+        "n": {
+          "column": "n"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

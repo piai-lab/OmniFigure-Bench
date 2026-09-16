@@ -1,0 +1,89 @@
+{
+  "id": "figureya-8f87a524d7cdee989945",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa39bar/FigureYa39bar.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_tumor_change",
+      "path": "data/primary_tumor_change.parquet"
+    },
+    {
+      "id": "primary_provided_pathway_t",
+      "path": "data/primary_provided_pathway_t.parquet"
+    },
+    {
+      "id": "primary_provided_pathway_significance",
+      "path": "data/primary_provided_pathway_significance.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "tumor_type": {
+          "column": "ID"
+        }
+      },
+      "fact": "tumor_change",
+      "input_id": "primary_tumor_change",
+      "measures": {
+        "maximum_tumor_change": {
+          "column": "score"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "pathway": {
+          "column": "ID"
+        }
+      },
+      "fact": "provided_pathway_t",
+      "input_id": "primary_provided_pathway_t",
+      "measures": {
+        "provided_t_statistic": {
+          "column": "score"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "pathway": {
+          "column": "ID"
+        }
+      },
+      "fact": "provided_pathway_significance",
+      "input_id": "primary_provided_pathway_significance",
+      "measures": {
+        "provided_p_value": {
+          "column": "pval"
+        },
+        "provided_t_statistic": {
+          "column": "score"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,48 @@
+{
+  "id": "r-graph-gallery-ecc79c678b02cfccb6ce",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/a-smooth-transition-between-chloropleth-and-cartogram.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_africa_population_2005",
+      "path": "data/primary_africa_population_2005.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "geometry": {
+          "column": "geometry"
+        },
+        "iso3": {
+          "column": "ISO3"
+        },
+        "name": {
+          "column": "NAME"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "africa_population_2005",
+      "input_id": "primary_africa_population_2005",
+      "measures": {
+        "pop2005": {
+          "column": "POP2005"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

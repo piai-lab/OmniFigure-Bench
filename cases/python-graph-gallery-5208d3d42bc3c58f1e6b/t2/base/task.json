@@ -1,0 +1,65 @@
+{
+  "id": "python-graph-gallery-5208d3d42bc3c58f1e6b",
+  "question": "Reproduce the source program's joint point coordinates using x, y measured on the same observational units. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "8eff98c595f457ce6da2bebd8de786ff6439c5779923943fbef031cc6c3de69b",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "x",
+            "id": "x",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "y",
+            "id": "y",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": []
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "3f1b0e5557d2b3545178",
+      "inputs": [
+        "3f1b0e5557d2b3545178/measurements.parquet",
+        "3f1b0e5557d2b3545178/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "91d9d143bbc6fb01a56a",
+      "inputs": [
+        "91d9d143bbc6fb01a56a/measurements.parquet",
+        "91d9d143bbc6fb01a56a/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

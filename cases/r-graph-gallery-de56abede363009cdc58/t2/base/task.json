@@ -1,0 +1,65 @@
+{
+  "id": "r-graph-gallery-de56abede363009cdc58",
+  "question": "Reproduce the source program's mirrored density estimates for var1, var2. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "bb918c76e90fc4827d12802e1208ae8bc43b2241dfe1c8c15f67185a9ce352df",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "var1",
+            "id": "var1",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "var2",
+            "id": "var2",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": []
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "98969b11599e87a23d9a",
+      "inputs": [
+        "98969b11599e87a23d9a/measurements.parquet",
+        "98969b11599e87a23d9a/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "db1510e42e38ca11a0bb",
+      "inputs": [
+        "db1510e42e38ca11a0bb/measurements.parquet",
+        "db1510e42e38ca11a0bb/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

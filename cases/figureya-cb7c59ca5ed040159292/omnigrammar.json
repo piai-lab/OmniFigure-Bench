@@ -1,0 +1,107 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-cb7c59ca5ed040159292",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "group",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "timepoint",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "input_one_value",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "input_two_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "input_one",
+        "dimensions": [
+          {
+            "id": "group",
+            "ref": "group"
+          },
+          {
+            "id": "timepoint",
+            "ref": "timepoint"
+          }
+        ],
+        "measures": [
+          {
+            "id": "input_one_value",
+            "ref": "input_one_value"
+          }
+        ]
+      },
+      {
+        "id": "input_two",
+        "dimensions": [
+          {
+            "id": "group",
+            "ref": "group"
+          },
+          {
+            "id": "timepoint",
+            "ref": "timepoint"
+          }
+        ],
+        "measures": [
+          {
+            "id": "input_two_value",
+            "ref": "input_two_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "group",
+          "timepoint"
+        ],
+        "fact": "input_one",
+        "id": "input_one_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "group",
+          "timepoint"
+        ],
+        "fact": "input_two",
+        "id": "input_two_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "input_one",
+      "input_two"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "e9191cc7a43ae9b43ddfa6f7ebe94f6dd4996fc4168ab6f66feebaa0b0746b75"
+}

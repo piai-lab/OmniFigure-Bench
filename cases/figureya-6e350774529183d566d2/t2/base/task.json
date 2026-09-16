@@ -1,0 +1,84 @@
+{
+  "id": "figureya-6e350774529183d566d2/event_followup_separation",
+  "question": "Estimate the source PAM50-subtype Kaplan-Meier survival curves and pairwise log-rank comparisons from patient-linked follow-up time and event status. OS.time is in years; OS=1 denotes an event and OS=0 censoring.",
+  "relation": "event_followup_linkage",
+  "intervention": "cohort_split",
+  "family": "507ba780b7c7ce6cce24329a0eec0c49873333d6fb1905e3adfa907f89ea0494",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "followup.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "OS.time",
+            "id": "OS.time",
+            "kind": "measure",
+            "concept": "temporal.survival_time",
+            "value_kind": "number"
+          },
+          {
+            "column": "PAM50",
+            "id": "PAM50",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "events.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "OS",
+            "id": "OS",
+            "kind": "dimension",
+            "concept": "statistics.event_status",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "design": "time_to_event",
+  "samples": [
+    {
+      "id": "158f2cfa52aaaa0c5a7f",
+      "inputs": [
+        "158f2cfa52aaaa0c5a7f/followup.csv",
+        "158f2cfa52aaaa0c5a7f/events.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "6ce6e426f9ef161b83c0",
+      "inputs": [
+        "6ce6e426f9ef161b83c0/followup.csv",
+        "6ce6e426f9ef161b83c0/events.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

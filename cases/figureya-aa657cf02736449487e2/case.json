@@ -1,0 +1,47 @@
+{
+  "id": "figureya-aa657cf02736449487e2",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa4bestSeparation/FigureYa4bestSeparation.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_patient_survival_expression",
+      "path": "data/primary_patient_survival_expression.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "fustat": {
+          "column": "fustat"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "patient_survival_expression",
+      "input_id": "primary_patient_survival_expression",
+      "measures": {
+        "expression": {
+          "column": "expression"
+        },
+        "futime": {
+          "column": "futime"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

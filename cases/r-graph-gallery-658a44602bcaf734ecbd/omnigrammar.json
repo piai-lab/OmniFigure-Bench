@@ -1,0 +1,83 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-658a44602bcaf734ecbd",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "vehicle",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "gear",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "mpg",
+        "unit": "mile/US gallon",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "disp",
+        "unit": "cubic inch",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "vehicle",
+            "ref": "vehicle"
+          },
+          {
+            "id": "gear",
+            "ref": "gear"
+          }
+        ],
+        "measures": [
+          {
+            "id": "mpg",
+            "ref": "mpg"
+          },
+          {
+            "id": "disp",
+            "ref": "disp"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "vehicle"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "f46ce453bf9837e7dab188d650601cffec7fdd968f43efea1e71149dbda3a140"
+}

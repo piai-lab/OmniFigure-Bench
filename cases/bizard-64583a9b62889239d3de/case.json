@@ -1,0 +1,54 @@
+{
+  "id": "bizard-64583a9b62889239d3de",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Distribution/Density.qmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-TCGA-LIHC.htseq_counts.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "model": {
+          "column": "model"
+        },
+        "cyl": {
+          "column": "cyl"
+        }
+      },
+      "measures": {
+        "wt": {
+          "column": "wt"
+        },
+        "mpg": {
+          "column": "mpg"
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

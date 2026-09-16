@@ -1,0 +1,97 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-1f4578ede07e217d2c5c",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "draw_var1",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "draw_var2",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "var1",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "var2",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "sample_1",
+        "dimensions": [
+          {
+            "id": "draw_var1",
+            "ref": "draw_var1"
+          }
+        ],
+        "measures": [
+          {
+            "id": "var1",
+            "ref": "var1"
+          }
+        ]
+      },
+      {
+        "id": "sample_2",
+        "dimensions": [
+          {
+            "id": "draw_var2",
+            "ref": "draw_var2"
+          }
+        ],
+        "measures": [
+          {
+            "id": "var2",
+            "ref": "var2"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "draw_var1"
+        ],
+        "fact": "sample_1",
+        "id": "key_1",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "draw_var2"
+        ],
+        "fact": "sample_2",
+        "id": "key_2",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "sample_1",
+      "sample_2"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "4bdbd77b68078b8f16d71b6ed3d9bb3ee2ec67cec77127558c469e81935a9c7d"
+}

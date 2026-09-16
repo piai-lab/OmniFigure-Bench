@@ -1,0 +1,49 @@
+{
+  "id": "figureya-9fa4a81285d75f45317f",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa24ROC/FigureYa24ROC.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "primary_patient_roc_markers",
+      "path": "data/primary_patient_roc_markers.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "Group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "patient_roc_markers",
+      "input_id": "primary_patient_roc_markers",
+      "measures": {
+        "mirna1": {
+          "column": "miRNA1"
+        },
+        "mirna2": {
+          "column": "miRNA2"
+        },
+        "mirna3": {
+          "column": "miRNA3"
+        },
+        "mirna4": {
+          "column": "miRNA4"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

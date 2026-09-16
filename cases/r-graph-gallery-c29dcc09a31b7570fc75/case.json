@@ -1,0 +1,57 @@
+{
+  "id": "r-graph-gallery-c29dcc09a31b7570fc75",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/250-correlation-network-with-igraph.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "vehicle_observations",
+      "path": "data/vehicle_observations.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cyl": {
+          "column": "cyl"
+        },
+        "vehicle": {
+          "column": "vehicle"
+        }
+      },
+      "fact": "vehicle_observations",
+      "input_id": "vehicle_observations",
+      "measures": {
+        "disp": {
+          "column": "disp"
+        },
+        "drat": {
+          "column": "drat"
+        },
+        "hp": {
+          "column": "hp"
+        },
+        "mpg": {
+          "column": "mpg"
+        },
+        "wt": {
+          "column": "wt"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json",
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

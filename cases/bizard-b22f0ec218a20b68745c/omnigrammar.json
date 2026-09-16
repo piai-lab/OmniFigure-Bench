@@ -1,0 +1,104 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-b22f0ec218a20b68745c",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "variant",
+        "concept": "bio.variant",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "trait",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "chromosome",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "position",
+        "concept": "genomic.position",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "bp"
+      }
+    ],
+    "measures": [
+      {
+        "id": "p_value",
+        "concept": "statistics.p_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "variant",
+            "ref": "variant"
+          },
+          {
+            "id": "trait",
+            "ref": "trait"
+          },
+          {
+            "id": "chromosome",
+            "ref": "chromosome"
+          },
+          {
+            "id": "position",
+            "ref": "position"
+          }
+        ],
+        "measures": [
+          {
+            "id": "p_value",
+            "ref": "p_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "7c3d4982e54351c32cc37831b9039baa06aa555129c94daac28a9aec9945bb83"
+}

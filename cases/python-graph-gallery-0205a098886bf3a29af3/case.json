@@ -1,0 +1,89 @@
+{
+  "id": "python-graph-gallery-0205a098886bf3a29af3",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/508-connected-scatter-plot-seaborn.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "grouped_points",
+      "path": "data/grouped_points.parquet"
+    },
+    {
+      "id": "initial_points",
+      "path": "data/initial_points.parquet"
+    },
+    {
+      "id": "literal_series",
+      "path": "data/literal_series.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "z": {
+          "column": "z"
+        }
+      },
+      "fact": "grouped_points",
+      "input_id": "grouped_points",
+      "measures": {
+        "x": {
+          "column": "x"
+        },
+        "y": {
+          "column": "y"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "initial_points",
+      "input_id": "initial_points",
+      "measures": {
+        "x": {
+          "column": "x"
+        },
+        "y": {
+          "column": "y"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "step": {
+          "column": "step"
+        }
+      },
+      "fact": "literal_series",
+      "input_id": "literal_series",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

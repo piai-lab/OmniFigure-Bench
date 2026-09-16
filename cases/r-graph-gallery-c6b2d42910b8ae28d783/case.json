@@ -1,0 +1,60 @@
+{
+  "id": "r-graph-gallery-c6b2d42910b8ae28d783",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/31-custom-colors-in-dendrogram.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "sample_features",
+      "path": "data/sample_features.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "nitrogen_treatment": {
+          "column": "treatment"
+        },
+        "sample": {
+          "column": "sample"
+        },
+        "taxon": {
+          "column": "specie"
+        }
+      },
+      "fact": "sample_features",
+      "input_id": "sample_features",
+      "measures": {
+        "gene_1": {
+          "column": "gene_1"
+        },
+        "gene_2": {
+          "column": "gene_2"
+        },
+        "gene_3": {
+          "column": "gene_3"
+        },
+        "gene_4": {
+          "column": "gene_4"
+        },
+        "gene_5": {
+          "column": "gene_5"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json",
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

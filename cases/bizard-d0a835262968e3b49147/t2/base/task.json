@@ -1,0 +1,76 @@
+{
+  "id": "bizard-d0a835262968e3b49147",
+  "question": "Use the supplied measurements to produce gene-specific expression boxplots across samples. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "e9a1cc7a97c9cf5f2967d86fe4c221c6b03c4b75e0792656a4f7f149df181091",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "gene_name",
+            "id": "gene_name",
+            "kind": "dimension",
+            "concept": "bio.gene",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "gene_expression",
+            "id": "gene_expression",
+            "kind": "measure",
+            "concept": "measurement.expression",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "e40a2a392de396c6e79e",
+      "inputs": [
+        "e40a2a392de396c6e79e/design.csv",
+        "e40a2a392de396c6e79e/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "eb022d5bcbcbd1c23814",
+      "inputs": [
+        "eb022d5bcbcbd1c23814/design.csv",
+        "eb022d5bcbcbd1c23814/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "id": "bizard-faa2737b14fa75523954",
+  "question": "Use the supplied measurements to produce ordered lower-triangle vehicle-variable correlation matrix. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "a974f5c770f07356a0898dee2615e9a3860ab0151512686e866169f34f0a104b",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "variable_1.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "mpg",
+            "id": "mpg",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_2.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "cyl",
+            "id": "cyl",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_3.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "disp",
+            "id": "disp",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_4.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "hp",
+            "id": "hp",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_5.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "drat",
+            "id": "drat",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_6.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "wt",
+            "id": "wt",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_7.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "qsec",
+            "id": "qsec",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_8.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "vs",
+            "id": "vs",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_9.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "am",
+            "id": "am",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_10.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "gear",
+            "id": "gear",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_11.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "carb",
+            "id": "carb",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "88445335ddfa6880dcdf",
+      "inputs": [
+        "88445335ddfa6880dcdf/variable_1.csv",
+        "88445335ddfa6880dcdf/variable_2.csv",
+        "88445335ddfa6880dcdf/variable_3.csv",
+        "88445335ddfa6880dcdf/variable_4.csv",
+        "88445335ddfa6880dcdf/variable_5.csv",
+        "88445335ddfa6880dcdf/variable_6.csv",
+        "88445335ddfa6880dcdf/variable_7.csv",
+        "88445335ddfa6880dcdf/variable_8.csv",
+        "88445335ddfa6880dcdf/variable_9.csv",
+        "88445335ddfa6880dcdf/variable_10.csv",
+        "88445335ddfa6880dcdf/variable_11.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "f7132901369f2b23114c",
+      "inputs": [
+        "f7132901369f2b23114c/variable_1.csv",
+        "f7132901369f2b23114c/variable_2.csv",
+        "f7132901369f2b23114c/variable_3.csv",
+        "f7132901369f2b23114c/variable_4.csv",
+        "f7132901369f2b23114c/variable_5.csv",
+        "f7132901369f2b23114c/variable_6.csv",
+        "f7132901369f2b23114c/variable_7.csv",
+        "f7132901369f2b23114c/variable_8.csv",
+        "f7132901369f2b23114c/variable_9.csv",
+        "f7132901369f2b23114c/variable_10.csv",
+        "f7132901369f2b23114c/variable_11.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

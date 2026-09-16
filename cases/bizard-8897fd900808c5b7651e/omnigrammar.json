@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-8897fd900808c5b7651e",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "gene",
+        "concept": "bio.gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "sample",
+        "concept": "bio.sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "sample_group",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "expression",
+        "concept": "measurement.expression",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "sample_group",
+            "ref": "sample_group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "expression",
+            "ref": "expression"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "c9c1da5c20d94678ee4c756fb5d3e7e524e7ff9dd5b1cdefa1c5cd4e9d75c8ac"
+}

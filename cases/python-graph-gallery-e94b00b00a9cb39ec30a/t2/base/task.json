@@ -1,0 +1,75 @@
+{
+  "id": "python-graph-gallery-e94b00b00a9cb39ec30a",
+  "question": "Reproduce the source program's monthly temperature ridge densities for Mean_TemperatureC within month. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "b8908bffbe70ea3f08d95144bd9b312daeebbe3a966c33f527f5c56e21660772",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "Mean_TemperatureC",
+            "id": "Mean_TemperatureC",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "Date",
+            "id": "Date",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "month",
+            "id": "month",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "month"
+    ]
+  },
+  "samples": [
+    {
+      "id": "d5685388fe807ffbbf3a",
+      "inputs": [
+        "d5685388fe807ffbbf3a/measurements.parquet",
+        "d5685388fe807ffbbf3a/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "f43d4c0ab4d19915a73c",
+      "inputs": [
+        "f43d4c0ab4d19915a73c/measurements.parquet",
+        "f43d4c0ab4d19915a73c/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

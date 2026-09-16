@@ -1,0 +1,71 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-dc04b967d1fba6ce8089",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "alteration_category",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "percentage",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "%"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "alteration_category",
+            "ref": "alteration_category"
+          }
+        ],
+        "measures": [
+          {
+            "id": "percentage",
+            "ref": "percentage"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "83363b31cd94d39b250fd81855db8713a53d43c9dd233ebbf821e1368c2fe466"
+}

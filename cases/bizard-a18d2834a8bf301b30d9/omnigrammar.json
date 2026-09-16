@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-a18d2834a8bf301b30d9",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "variant",
+        "concept": "bio.variant",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "trait",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "p_value",
+        "concept": "statistics.p_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "variant",
+            "ref": "variant"
+          },
+          {
+            "id": "trait",
+            "ref": "trait"
+          }
+        ],
+        "measures": [
+          {
+            "id": "p_value",
+            "ref": "p_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "2a16fec15b87c7aade6da57df1fa58a731f0f989afa25f2f84f99f16b1962d37"
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-f1d872bc307c6c8b797a",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "gene",
+        "concept": "bio.gene",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "log2_fold_change",
+        "concept": "measurement.log_fold_change",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "p_value",
+        "concept": "statistics.p_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": [
+          {
+            "id": "log2_fold_change",
+            "ref": "log2_fold_change"
+          },
+          {
+            "id": "p_value",
+            "ref": "p_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "69248e62e91632cd91bcb95cd5ecb7da664907246e7975b3fc022df1e6b11e0a"
+}

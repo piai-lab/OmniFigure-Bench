@@ -1,0 +1,137 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-6dd31104cecc78c5c689",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.cell_type",
+        "id": "cell_type",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.sample",
+        "id": "specimen",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "patient_group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "cell_count",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "enrichment_residual",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "cell_counts",
+        "dimensions": [
+          {
+            "id": "cell_type",
+            "ref": "cell_type"
+          },
+          {
+            "id": "specimen",
+            "ref": "specimen"
+          }
+        ],
+        "measures": [
+          {
+            "id": "cell_count",
+            "ref": "cell_count"
+          }
+        ]
+      },
+      {
+        "id": "supplied_enrichment",
+        "dimensions": [
+          {
+            "id": "cell_type",
+            "ref": "cell_type"
+          },
+          {
+            "id": "specimen",
+            "ref": "specimen"
+          }
+        ],
+        "measures": [
+          {
+            "id": "enrichment_residual",
+            "ref": "enrichment_residual"
+          }
+        ]
+      },
+      {
+        "id": "specimen_groups",
+        "dimensions": [
+          {
+            "id": "specimen",
+            "ref": "specimen"
+          },
+          {
+            "id": "patient_group",
+            "ref": "patient_group"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "cell_type",
+          "specimen"
+        ],
+        "fact": "cell_counts",
+        "id": "cell_counts_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "cell_type",
+          "specimen"
+        ],
+        "fact": "supplied_enrichment",
+        "id": "supplied_enrichment_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "specimen"
+        ],
+        "fact": "specimen_groups",
+        "id": "specimen_groups_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "cell_counts",
+      "supplied_enrichment",
+      "specimen_groups"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "bfc06c536fe6dee855ec38b71b76fd150ee321994f24ed640b11d25171a12984"
+}

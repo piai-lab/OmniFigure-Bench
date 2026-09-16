@@ -1,0 +1,52 @@
+{
+  "id": "bizard-3caea7bb35208571b96a",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Omics/GeneStructurePlot.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "genes",
+      "path": "data/semantic/genes.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-example_genes.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "genes",
+      "fact": "genes",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "genome": {
+          "column": "genome"
+        },
+        "gene": {
+          "column": "gene"
+        },
+        "interval_start": {
+          "column": "interval_start"
+        },
+        "interval_end": {
+          "column": "interval_end"
+        },
+        "strand": {
+          "column": "strand"
+        },
+        "authored_direction_flag": {
+          "column": "authored_direction_flag"
+        }
+      },
+      "measures": {}
+    }
+  ],
+  "tasks": {}
+}

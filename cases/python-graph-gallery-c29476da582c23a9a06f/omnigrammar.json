@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-c29476da582c23a9a06f",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "day",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "sex",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "smoker",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "total_bill",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "day",
+            "ref": "day"
+          },
+          {
+            "id": "sex",
+            "ref": "sex"
+          },
+          {
+            "id": "smoker",
+            "ref": "smoker"
+          }
+        ],
+        "measures": [
+          {
+            "id": "total_bill",
+            "ref": "total_bill"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "primary_observations",
+        "id": "primary_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "c1d9671c4c4c3607c0aac1f307e35665169cced7ff9834cbaffc1d55d41f9763"
+}

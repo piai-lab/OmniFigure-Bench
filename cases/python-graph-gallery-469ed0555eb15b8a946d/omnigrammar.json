@@ -1,0 +1,175 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-469ed0555eb15b8a946d",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "step",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "walk_value",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "sepal_width",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "sepal_length",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "walk_0",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "step",
+            "ref": "step"
+          }
+        ],
+        "measures": [
+          {
+            "id": "walk_value",
+            "ref": "walk_value"
+          }
+        ]
+      },
+      {
+        "id": "walk_1",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "step",
+            "ref": "step"
+          }
+        ],
+        "measures": [
+          {
+            "id": "walk_value",
+            "ref": "walk_value"
+          }
+        ]
+      },
+      {
+        "id": "iris_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "sepal_width",
+            "ref": "sepal_width"
+          },
+          {
+            "id": "sepal_length",
+            "ref": "sepal_length"
+          }
+        ]
+      },
+      {
+        "id": "indexed_series",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "step",
+            "ref": "step"
+          }
+        ],
+        "measures": [
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "walk_0",
+        "id": "walk_0_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "walk_1",
+        "id": "walk_1_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "iris_observations",
+        "id": "iris_observations_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "indexed_series",
+        "id": "indexed_series_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "walk_0",
+      "walk_1",
+      "iris_observations",
+      "indexed_series"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "b7832a0362030abd5e53c2069a072ba5d7f12a4d479b833869b1935070f88ad3"
+}

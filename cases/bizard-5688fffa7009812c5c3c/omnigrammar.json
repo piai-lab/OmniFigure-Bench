@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-5688fffa7009812c5c3c",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "supp",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "dose",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "len",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "supp",
+            "ref": "supp"
+          },
+          {
+            "id": "dose",
+            "ref": "dose"
+          }
+        ],
+        "measures": [
+          {
+            "id": "len",
+            "ref": "len"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ed46934e19e28eb1f2d5eee2e64633ecc71709e4a2424fdf754b73729a21a32a"
+}

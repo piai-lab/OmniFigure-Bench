@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-c8ad2e335b6b062cff91",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "patient",
+        "concept": "bio.patient",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "before",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "after",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "patient",
+            "ref": "patient"
+          }
+        ],
+        "measures": [
+          {
+            "id": "before",
+            "ref": "before"
+          },
+          {
+            "id": "after",
+            "ref": "after"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "8dbe22e09a97a72ab868b66357912864d62a53cadb476633205544b726d8dbcb"
+}

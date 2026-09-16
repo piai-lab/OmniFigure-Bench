@@ -1,0 +1,151 @@
+{
+  "id": "figureya-669c1e8803b1286a5da0",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa132alteration/FigureYa132alteration.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "supplied_gene_alterations",
+      "path": "data/supplied_gene_alterations.parquet"
+    },
+    {
+      "id": "supplied_specific_alterations",
+      "path": "data/supplied_specific_alterations.parquet"
+    },
+    {
+      "id": "supplied_pathway_alterations",
+      "path": "data/supplied_pathway_alterations.parquet"
+    },
+    {
+      "id": "sample_disease_subtypes",
+      "path": "data/sample_disease_subtypes.parquet"
+    },
+    {
+      "id": "gene_roles",
+      "path": "data/gene_roles.parquet"
+    },
+    {
+      "id": "source_anatomic_groups",
+      "path": "data/source_anatomic_groups.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        },
+        "gene_altered": {
+          "column": "gene_altered"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "supplied_gene_alterations",
+      "input_id": "supplied_gene_alterations",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "alteration_type": {
+          "column": "alteration_type"
+        },
+        "altered": {
+          "column": "altered"
+        },
+        "gene": {
+          "column": "gene"
+        },
+        "sample": {
+          "column": "SAMPLE_BARCODE"
+        }
+      },
+      "fact": "supplied_specific_alterations",
+      "input_id": "supplied_specific_alterations",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "rtk_ras_altered": {
+          "column": "RTK RAS"
+        },
+        "sample": {
+          "column": "SAMPLE_BARCODE"
+        }
+      },
+      "fact": "supplied_pathway_alterations",
+      "input_id": "supplied_pathway_alterations",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "disease": {
+          "column": "DISEASE"
+        },
+        "patient": {
+          "column": "PATIENT_BARCODE"
+        },
+        "sample": {
+          "column": "SAMPLE_BARCODE"
+        },
+        "subtype": {
+          "column": "SUBTYPE"
+        }
+      },
+      "fact": "sample_disease_subtypes",
+      "input_id": "sample_disease_subtypes",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "Gene"
+        },
+        "oncogenic_role": {
+          "column": "OG/TSG"
+        }
+      },
+      "fact": "gene_roles",
+      "input_id": "gene_roles",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "anatomic_group": {
+          "column": "anatomic_group"
+        },
+        "disease": {
+          "column": "disease"
+        },
+        "subtype": {
+          "column": "subtype"
+        }
+      },
+      "fact": "source_anatomic_groups",
+      "input_id": "source_anatomic_groups",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

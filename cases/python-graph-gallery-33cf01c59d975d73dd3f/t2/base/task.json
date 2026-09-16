@@ -1,0 +1,68 @@
+{
+  "id": "python-graph-gallery-33cf01c59d975d73dd3f",
+  "question": "Reproduce the source program's violin distributions of distance for dist within name. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "19895d809ba8410527512a1a1dd6745dbb7fe70bb64bd096e058d7c5a6625828",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "dist",
+            "id": "dist",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "name",
+            "id": "name",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "name"
+    ]
+  },
+  "samples": [
+    {
+      "id": "2a9f5325e919b3ec2b48",
+      "inputs": [
+        "2a9f5325e919b3ec2b48/measurements.parquet",
+        "2a9f5325e919b3ec2b48/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "ab43b2f1a2c5958f7652",
+      "inputs": [
+        "ab43b2f1a2c5958f7652/measurements.parquet",
+        "ab43b2f1a2c5958f7652/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

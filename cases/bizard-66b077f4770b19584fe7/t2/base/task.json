@@ -1,0 +1,83 @@
+{
+  "id": "bizard-66b077f4770b19584fe7",
+  "question": "Use the supplied measurements to produce group-specific Kaplan-Meier curves and a log-rank comparison from joint follow-up times and event statuses. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "survival_outcome_joint_grain",
+  "intervention": "cohort_split",
+  "family": "3252acd228cfd82e0eb79ef2add18ef3282c9d39c773560e9a5f11b6eec23c8e",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "survival_time",
+            "id": "survival_time",
+            "kind": "measure",
+            "concept": "temporal.survival_time",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "original_status",
+            "id": "original_status",
+            "kind": "dimension",
+            "concept": "statistics.event_status",
+            "value_kind": "category"
+          },
+          {
+            "column": "illustrative_group",
+            "id": "illustrative_group",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "ed764c042673762092a2",
+      "inputs": [
+        "ed764c042673762092a2/design.csv",
+        "ed764c042673762092a2/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "f468639cc261820a452f",
+      "inputs": [
+        "f468639cc261820a452f/design.csv",
+        "f468639cc261820a452f/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "python-graph-gallery-cc2217783045a2af7391",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/532-linecharts-mutliple-groups-with-pandas.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "country_temperature",
+      "path": "data/country_temperature.parquet"
+    },
+    {
+      "id": "multivariable_series",
+      "path": "data/multivariable_series.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "country": {
+          "column": "Country"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "time": {
+          "column": "Time"
+        }
+      },
+      "fact": "country_temperature",
+      "input_id": "country_temperature",
+      "measures": {
+        "temperature": {
+          "column": "Temperature"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "time": {
+          "column": "Time"
+        }
+      },
+      "fact": "multivariable_series",
+      "input_id": "multivariable_series",
+      "measures": {
+        "humidity": {
+          "column": "Humidity"
+        },
+        "pressure": {
+          "column": "Pressure"
+        },
+        "temperature": {
+          "column": "Temperature"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,106 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-e0fe92c9c9285e2569a8",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "raster_row",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "raster_column",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "x",
+        "unit": "metre",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "y",
+        "unit": "metre",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "population_density",
+        "unit": "person per km^2",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "population_raster",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "raster_row",
+            "ref": "raster_row"
+          },
+          {
+            "id": "raster_column",
+            "ref": "raster_column"
+          },
+          {
+            "id": "x",
+            "ref": "x"
+          },
+          {
+            "id": "y",
+            "ref": "y"
+          }
+        ],
+        "measures": [
+          {
+            "id": "population_density",
+            "ref": "population_density"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "population_raster",
+        "id": "population_raster_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "population_raster"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "df3261378c7f460c83df92af31d93dc0ed86b1b93ce698e20c839d0af1ec6737"
+}

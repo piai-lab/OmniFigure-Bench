@@ -1,0 +1,168 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-1baf95e7204b6a1ba13f",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "structure.source",
+        "id": "from",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "ordinal",
+        "id": "column_level",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "interaction",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.source",
+        "id": "node1_string_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.target",
+        "id": "node2_string_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "boolean",
+        "id": "selected",
+        "value": {
+          "kind": "boolean"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "shared_interaction",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "shared_name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "ordinal",
+        "id": "column_level_2",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "matrix_value",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "matrix_value_2",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "from",
+            "ref": "from"
+          },
+          {
+            "id": "column_level",
+            "ref": "column_level"
+          }
+        ],
+        "measures": [
+          {
+            "id": "matrix_value",
+            "ref": "matrix_value"
+          }
+        ]
+      },
+      {
+        "id": "fact_input_002_002",
+        "dimensions": [
+          {
+            "id": "interaction",
+            "ref": "interaction"
+          },
+          {
+            "id": "name",
+            "ref": "name"
+          },
+          {
+            "id": "node1_string_id",
+            "ref": "node1_string_id"
+          },
+          {
+            "id": "node2_string_id",
+            "ref": "node2_string_id"
+          },
+          {
+            "id": "selected",
+            "ref": "selected"
+          },
+          {
+            "id": "shared_interaction",
+            "ref": "shared_interaction"
+          },
+          {
+            "id": "shared_name",
+            "ref": "shared_name"
+          },
+          {
+            "id": "column_level_2",
+            "ref": "column_level_2"
+          }
+        ],
+        "measures": [
+          {
+            "id": "matrix_value_2",
+            "ref": "matrix_value_2"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001",
+      "fact_input_002_002"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "af1935980e7d46291f79c5e11f9e2733a3f2e3fe35f573082794e75b229fb72f"
+}

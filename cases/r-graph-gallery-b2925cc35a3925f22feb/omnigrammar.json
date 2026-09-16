@@ -1,0 +1,116 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-b2925cc35a3925f22feb",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "barri",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "geometry",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "boundary",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "total",
+        "unit": "person",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "barcelona_neighborhood_population",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "barri",
+            "ref": "barri"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": [
+          {
+            "id": "total",
+            "ref": "total"
+          }
+        ]
+      },
+      {
+        "id": "barcelona_boundary",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "boundary",
+            "ref": "boundary"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "barcelona_neighborhood_population",
+        "id": "barcelona_neighborhood_population_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "barcelona_boundary",
+        "id": "barcelona_boundary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "barcelona_neighborhood_population",
+      "barcelona_boundary"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "40bfa008cb78ac9fcde47b9c175358137a037d810e4bd091a889330b6dd01b8e"
+}

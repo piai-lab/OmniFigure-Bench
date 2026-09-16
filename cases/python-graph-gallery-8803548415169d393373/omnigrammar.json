@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-8803548415169d393373",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "variable1",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "variable2",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "variable3",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "variable4",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "unscaled_primary_samples",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "variable1",
+            "ref": "variable1"
+          },
+          {
+            "id": "variable2",
+            "ref": "variable2"
+          },
+          {
+            "id": "variable3",
+            "ref": "variable3"
+          },
+          {
+            "id": "variable4",
+            "ref": "variable4"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "unscaled_primary_samples",
+        "id": "unscaled_primary_samples_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "unscaled_primary_samples"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "9dbe7ce4f82eebb88550c35947764c02ef8e6fa58450fb4671c10f5b94553fa2"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "python-graph-gallery-b1dbf31ec0bca3c62b5e",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/84-hexbin-plot-with-matplotlib.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/primary_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "primary_observations",
+      "measures": {
+        "x": {
+          "column": "x"
+        },
+        "y": {
+          "column": "y"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

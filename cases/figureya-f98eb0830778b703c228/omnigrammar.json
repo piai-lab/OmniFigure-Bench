@@ -1,0 +1,101 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-f98eb0830778b703c228",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "abundance_group",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "f_nucleatum",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "ajcc_stage_iii",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "tumor_size_over_15_cm3",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "serosal_penetration",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "clinical_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "abundance_group",
+            "ref": "abundance_group"
+          },
+          {
+            "id": "f_nucleatum",
+            "ref": "f_nucleatum"
+          },
+          {
+            "id": "ajcc_stage_iii",
+            "ref": "ajcc_stage_iii"
+          },
+          {
+            "id": "tumor_size_over_15_cm3",
+            "ref": "tumor_size_over_15_cm3"
+          },
+          {
+            "id": "serosal_penetration",
+            "ref": "serosal_penetration"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "clinical_observations",
+        "id": "clinical_observations_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "clinical_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "54291f8943948f8d2331aaef6befcd71a1549a77a60eb4cb5b8789bb7785e4fa"
+}

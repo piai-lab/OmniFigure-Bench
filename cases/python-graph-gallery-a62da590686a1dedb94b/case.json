@@ -1,0 +1,43 @@
+{
+  "id": "python-graph-gallery-a62da590686a1dedb94b",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-stacked-area-with-inflexion-arrows.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "disaster_type_year",
+      "path": "data/disaster_type_year.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "entity": {
+          "column": "Entity"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "year": {
+          "column": "Year"
+        }
+      },
+      "fact": "disaster_type_year",
+      "input_id": "disaster_type_year",
+      "measures": {
+        "disasters": {
+          "column": "Disasters"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

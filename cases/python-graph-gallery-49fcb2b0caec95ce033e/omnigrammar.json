@@ -1,0 +1,71 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-49fcb2b0caec95ce033e",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "feature",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "raw_observations_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "raw_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "feature",
+            "ref": "feature"
+          }
+        ],
+        "measures": [
+          {
+            "id": "raw_observations_value",
+            "ref": "raw_observations_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation",
+          "feature"
+        ],
+        "fact": "raw_observations",
+        "id": "raw_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "raw_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "0a58946c3f9097b3361271e43c34f6a7221a7b4c00c13d4edc465565aaab8e43"
+}

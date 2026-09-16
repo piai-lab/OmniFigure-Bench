@@ -1,0 +1,13 @@
+opaque_id,category,sub_category
+oid_a6ce64c5fd7c8d63,West,Home office
+oid_560fe9b5cb751b02,East,Consumer
+oid_bc61cf19edf8def9,East,Home office
+oid_c27d964b9e1106f0,West,Corporate
+oid_e57ce4f2ebc5ff76,Central,Corporate
+oid_2a353eb2e8d7a9d8,South,Corporate
+oid_85925c211e185404,West,Consumer
+oid_2c9f0f1f1e6bb5f3,East,Corporate
+oid_da8a3fc9259c5653,South,Home office
+oid_e9c85000cd2eca6a,Central,Consumer
+oid_e4b3b72ef1d507b0,South,Consumer
+oid_09829883f72d48eb,Central,Home office

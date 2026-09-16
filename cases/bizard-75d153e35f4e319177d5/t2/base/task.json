@@ -1,0 +1,76 @@
+{
+  "id": "bizard-75d153e35f4e319177d5",
+  "question": "Use the supplied measurements to produce before-treatment to after-treatment glucose-category transition counts from the paired clinical records. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "paired_patient_transition",
+  "intervention": "cohort_split",
+  "family": "2c6485442e0435d8c20e86d2e777d858d720fe966d48ef5ac4248e5328615326",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "before",
+            "id": "before",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "after",
+            "id": "after",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "6c6f4d784b8b4d38c010",
+      "inputs": [
+        "6c6f4d784b8b4d38c010/design.csv",
+        "6c6f4d784b8b4d38c010/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "e1e409b79fd7e549f503",
+      "inputs": [
+        "e1e409b79fd7e549f503/design.csv",
+        "e1e409b79fd7e549f503/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

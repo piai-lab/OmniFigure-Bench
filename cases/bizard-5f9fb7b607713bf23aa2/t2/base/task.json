@@ -1,0 +1,83 @@
+{
+  "id": "bizard-5f9fb7b607713bf23aa2",
+  "question": "Use the supplied measurements to produce country-specific life-expectancy changes from 1952 to 2007 using connected dumbbells. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "country_time_correspondence",
+  "intervention": "cohort_split",
+  "family": "b70b1858ba02047823fa2815371463ca7179832fa3ee2108bb5c42b0bc9fafae",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "life_expectancy_1952",
+            "id": "life_expectancy_1952",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "life_expectancy_2007",
+            "id": "life_expectancy_2007",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "group",
+            "id": "group",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "0b825b1738744e046063",
+      "inputs": [
+        "0b825b1738744e046063/design.csv",
+        "0b825b1738744e046063/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "e28abcc2914205bfc6c4",
+      "inputs": [
+        "e28abcc2914205bfc6c4/design.csv",
+        "e28abcc2914205bfc6c4/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

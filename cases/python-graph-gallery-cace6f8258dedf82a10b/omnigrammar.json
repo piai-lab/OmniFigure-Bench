@@ -1,0 +1,101 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-cace6f8258dedf82a10b",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "x",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "y",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "sample_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "category_values",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "x",
+            "ref": "x"
+          }
+        ],
+        "measures": [
+          {
+            "id": "y",
+            "ref": "y"
+          }
+        ]
+      },
+      {
+        "id": "inset_samples",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "sample_value",
+            "ref": "sample_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "category_values",
+        "id": "category_values_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "inset_samples",
+        "id": "inset_samples_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "category_values",
+      "inset_samples"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "d736f8a98110fd3819b8ce7ca5ab209c4462ee7e9998afc101213b28b7d13981"
+}

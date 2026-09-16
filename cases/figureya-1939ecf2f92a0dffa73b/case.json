@@ -1,0 +1,65 @@
+{
+  "id": "figureya-1939ecf2f92a0dffa73b",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa81immune_network/FigureYa81immune_network.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "immune_profiles",
+      "path": "data/immune_profiles.parquet"
+    },
+    {
+      "id": "supplied_survival_results",
+      "path": "data/supplied_survival_results.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cell_type": {
+          "column": "cell_type"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "immune_profiles",
+      "input_id": "immune_profiles",
+      "measures": {
+        "immune_score": {
+          "column": "immune_score"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cell_type": {
+          "column": "Cell types"
+        }
+      },
+      "fact": "supplied_survival_results",
+      "input_id": "supplied_survival_results",
+      "measures": {
+        "hazard_ratio": {
+          "column": "HR"
+        },
+        "logrank_p": {
+          "column": "log_rank_p"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

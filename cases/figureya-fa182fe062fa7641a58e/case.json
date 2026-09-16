@@ -1,0 +1,43 @@
+{
+  "id": "figureya-fa182fe062fa7641a58e",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa1survivalCurve_update/FigureYa1survivalCurve_update.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "primary_patient_survival_groups",
+      "path": "data/primary_patient_survival_groups.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "expression": {
+          "column": "Expression"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "status": {
+          "column": "Status"
+        }
+      },
+      "fact": "patient_survival_groups",
+      "input_id": "primary_patient_survival_groups",
+      "measures": {
+        "months": {
+          "column": "Months"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

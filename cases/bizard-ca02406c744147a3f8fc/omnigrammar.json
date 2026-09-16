@@ -1,0 +1,70 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-ca02406c744147a3f8fc",
+  "model": {
+    "dimensions": [
+      {
+        "id": "motif",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "sequence",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "motif_position",
+        "concept": "structure.order",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "base",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "sequence_bases",
+        "dimensions": [
+          {
+            "id": "motif",
+            "ref": "motif"
+          },
+          {
+            "id": "sequence",
+            "ref": "sequence"
+          },
+          {
+            "id": "motif_position",
+            "ref": "motif_position"
+          },
+          {
+            "id": "base",
+            "ref": "base"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "sequence_bases"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ce0bb560b6fd7e924ff8692ba84d8388f29b091dc1b0890bdd0d1294eea3d72c"
+}

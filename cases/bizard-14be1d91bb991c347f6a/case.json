@@ -1,0 +1,91 @@
+{
+  "id": "bizard-14be1d91bb991c347f6a",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Omics/MotifPlot.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "sequence_bases",
+      "path": "data/semantic/sequence_bases.parquet"
+    },
+    {
+      "id": "alignment",
+      "path": "data/semantic/alignment.parquet"
+    },
+    {
+      "id": "conservation",
+      "path": "data/semantic/conservation.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-ggseqlogo_sample.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "sequence_bases",
+      "fact": "sequence_bases",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "motif": {
+          "column": "motif"
+        },
+        "sequence": {
+          "column": "sequence"
+        },
+        "motif_position": {
+          "column": "motif_position"
+        },
+        "base": {
+          "column": "base"
+        }
+      },
+      "measures": {}
+    },
+    {
+      "input_id": "alignment",
+      "fact": "alignment",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "alignment_sequence": {
+          "column": "alignment_sequence"
+        },
+        "alignment_position": {
+          "column": "alignment_position"
+        },
+        "alignment_base": {
+          "column": "alignment_base"
+        },
+        "marked_mutation": {
+          "column": "marked_mutation"
+        }
+      },
+      "measures": {}
+    },
+    {
+      "input_id": "conservation",
+      "fact": "conservation",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "alignment_position": {
+          "column": "alignment_position"
+        }
+      },
+      "measures": {
+        "illustrative_conservation": {
+          "column": "illustrative_conservation"
+        }
+      }
+    }
+  ],
+  "tasks": {}
+}

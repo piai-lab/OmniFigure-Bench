@@ -1,0 +1,41 @@
+{
+  "id": "r-graph-gallery-fe5f622da238f9deed90",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/27-levelplot-with-lattice.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "column"
+      },
+      "column_selector": {},
+      "combine": "columns",
+      "dimensions": {
+        "row": {
+          "column": ".row"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "input_001_001",
+      "measure": "value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

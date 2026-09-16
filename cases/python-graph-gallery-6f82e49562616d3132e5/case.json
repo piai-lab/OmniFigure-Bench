@@ -1,0 +1,111 @@
+{
+  "id": "python-graph-gallery-6f82e49562616d3132e5",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/94-use-normalization-on-seaborn-heatmap.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "stored_raw_matrix",
+      "path": "data/stored_raw_matrix.parquet"
+    },
+    {
+      "id": "column_shifted_samples",
+      "path": "data/column_shifted_samples.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "stored_raw_matrix",
+      "input_id": "stored_raw_matrix",
+      "measures": {
+        "0": {
+          "column": "0"
+        },
+        "1": {
+          "column": "1"
+        },
+        "2": {
+          "column": "2"
+        },
+        "3": {
+          "column": "3"
+        },
+        "4": {
+          "column": "4"
+        },
+        "5": {
+          "column": "5"
+        },
+        "6": {
+          "column": "6"
+        },
+        "7": {
+          "column": "7"
+        },
+        "8": {
+          "column": "8"
+        },
+        "9": {
+          "column": "9"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "column_shifted_samples",
+      "input_id": "column_shifted_samples",
+      "measures": {
+        "feature_0": {
+          "column": "feature_0"
+        },
+        "feature_1": {
+          "column": "feature_1"
+        },
+        "feature_2": {
+          "column": "feature_2"
+        },
+        "feature_3": {
+          "column": "feature_3"
+        },
+        "feature_4": {
+          "column": "feature_4"
+        },
+        "feature_5": {
+          "column": "feature_5"
+        },
+        "feature_6": {
+          "column": "feature_6"
+        },
+        "feature_7": {
+          "column": "feature_7"
+        },
+        "feature_8": {
+          "column": "feature_8"
+        },
+        "feature_9": {
+          "column": "feature_9"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

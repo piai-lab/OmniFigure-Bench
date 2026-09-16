@@ -1,0 +1,7 @@
+{
+  "id": "t1-python-graph-gallery-298751eaf8db8ae42efb",
+  "inputs": [
+    "design.csv",
+    "values.csv"
+  ]
+}

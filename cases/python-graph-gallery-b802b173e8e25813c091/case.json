@@ -1,0 +1,52 @@
+{
+  "id": "python-graph-gallery-b802b173e8e25813c091",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/391-radar-chart-with-several-individuals.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "series_observations",
+      "path": "data/series_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "feature"
+      },
+      "column_selector": {
+        "include": [
+          "var1",
+          "var2",
+          "var3",
+          "var4",
+          "var5"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "series_observations",
+      "input_id": "series_observations",
+      "measure": "value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

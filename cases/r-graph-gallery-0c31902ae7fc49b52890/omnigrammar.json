@@ -1,0 +1,72 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-0c31902ae7fc49b52890",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "structure.order",
+        "id": "season",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.order",
+        "id": "episode",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "imdb_rating",
+        "unit": "rating points",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "season",
+            "ref": "season"
+          },
+          {
+            "id": "episode",
+            "ref": "episode"
+          }
+        ],
+        "measures": [
+          {
+            "id": "imdb_rating",
+            "ref": "imdb_rating"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "season",
+          "episode"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "9ccef6ec1ee3027acc91e613f6c3d1064d7a342193450757653cb6caa0a3a15b"
+}

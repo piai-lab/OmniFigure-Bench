@@ -1,0 +1,39 @@
+{
+  "id": "figureya-f3864bbb52139167221b",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa68friendsV2/FigureYa68friendsV2.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_gene_identifiers",
+      "path": "data/primary_gene_identifiers.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "entrezid": {
+          "column": "ENTREZID"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "symbol": {
+          "column": "SYMBOL"
+        }
+      },
+      "fact": "gene_identifiers",
+      "input_id": "primary_gene_identifiers",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

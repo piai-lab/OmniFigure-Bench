@@ -1,0 +1,50 @@
+{
+  "id": "python-graph-gallery-18ac42131c62b3abf664",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-text-repel-with-matplotlib.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "penguin_observations",
+      "path": "data/penguin_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "species": {
+          "column": "species"
+        },
+        "synthetic_name": {
+          "column": "synthetic_name"
+        }
+      },
+      "fact": "penguin_observations",
+      "input_id": "penguin_observations",
+      "measures": {
+        "bill_length_mm": {
+          "column": "bill_length_mm"
+        },
+        "flipper_length_mm": {
+          "column": "flipper_length_mm"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

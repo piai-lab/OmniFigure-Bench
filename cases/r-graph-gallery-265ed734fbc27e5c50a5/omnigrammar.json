@@ -1,0 +1,79 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-265ed734fbc27e5c50a5",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "artwork",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "artist_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "artist",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "gender",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "artwork",
+            "ref": "artwork"
+          },
+          {
+            "id": "artist_id",
+            "ref": "artist_id"
+          },
+          {
+            "id": "artist",
+            "ref": "artist"
+          },
+          {
+            "id": "gender",
+            "ref": "gender"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "artwork"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "3458d4ce065612c8ad3c209a2fd4bba3084fa61405a8f939052656e091cb5c13"
+}

@@ -1,0 +1,106 @@
+{
+  "id": "python-graph-gallery-e0e2a0d35a4dd6339fff",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/584-introduction-hatch-matplotlib.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "normal_samples",
+      "path": "data/normal_samples.parquet"
+    },
+    {
+      "id": "category_values",
+      "path": "data/category_values.parquet"
+    },
+    {
+      "id": "sine_function",
+      "path": "data/sine_function.parquet"
+    },
+    {
+      "id": "iris_specimens",
+      "path": "data/iris_specimens.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "normal_samples",
+      "input_id": "normal_samples",
+      "measures": {
+        "sample_value": {
+          "column": "sample_value"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "category_values",
+      "input_id": "category_values",
+      "measures": {
+        "height": {
+          "column": "height"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "x": {
+          "column": "x"
+        }
+      },
+      "fact": "sine_function",
+      "input_id": "sine_function",
+      "measures": {
+        "sine": {
+          "column": "sine"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "species": {
+          "column": "species"
+        }
+      },
+      "fact": "iris_specimens",
+      "input_id": "iris_specimens",
+      "measures": {
+        "sepal_length": {
+          "column": "sepal_length"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

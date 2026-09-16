@@ -1,0 +1,58 @@
+{
+  "id": "r-graph-gallery-69666b0908ec0dab1f3e",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-interactive-table-with-images-charts-and-more.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "tennis_primary_records",
+      "path": "data/tennis_primary_records.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "country_code": {
+          "column": "country_code"
+        },
+        "first_title_year": {
+          "column": "first_title_year"
+        },
+        "last_title_year": {
+          "column": "last_title_year"
+        },
+        "player": {
+          "column": "player"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "tennis_primary_records",
+      "measures": {
+        "australian_open": {
+          "column": "australian_open"
+        },
+        "french_open": {
+          "column": "french_open"
+        },
+        "titles": {
+          "column": "titles"
+        },
+        "us_open": {
+          "column": "us_open"
+        },
+        "wimbledon": {
+          "column": "wimbledon"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

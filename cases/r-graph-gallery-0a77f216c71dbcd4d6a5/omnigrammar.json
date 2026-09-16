@@ -1,0 +1,94 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-0a77f216c71dbcd4d6a5",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "temporal.timepoint",
+        "id": "date",
+        "value": {
+          "kind": "datetime"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "iso_a3",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "reference_year",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "dollar_price",
+        "unit": "USD",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "date",
+            "ref": "date"
+          },
+          {
+            "id": "iso_a3",
+            "ref": "iso_a3"
+          },
+          {
+            "id": "name",
+            "ref": "name"
+          },
+          {
+            "id": "reference_year",
+            "ref": "reference_year"
+          }
+        ],
+        "measures": [
+          {
+            "id": "dollar_price",
+            "ref": "dollar_price"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "date",
+          "iso_a3"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "e1f76bd8007e90a33fa5e1b22845fe24b3c79504dd39792e8131e3126a57373b"
+}

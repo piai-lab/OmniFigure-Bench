@@ -1,0 +1,103 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-2177582eb9a6938600a5",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "country",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "region",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "cpi",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "hdi",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "country_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          },
+          {
+            "id": "region",
+            "ref": "region"
+          }
+        ],
+        "measures": [
+          {
+            "id": "cpi",
+            "ref": "cpi"
+          },
+          {
+            "id": "hdi",
+            "ref": "hdi"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "country_observations",
+        "id": "country_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "country_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "25d668e938b8ef4bf293d34e4e6dcfddc25fff37f256601fe25306c55d60f879"
+}

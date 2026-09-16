@@ -1,0 +1,41 @@
+{
+  "id": "r-graph-gallery-32096c2beae382de0448",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/27-levelplot-with-lattice.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "native_volcano",
+      "path": "data/native_volcano.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "grid_column"
+      },
+      "column_selector": {},
+      "combine": "columns",
+      "dimensions": {
+        "grid_row": {
+          "column": "row"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "native_volcano",
+      "measure": "elevation",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

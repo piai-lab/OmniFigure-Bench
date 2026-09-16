@@ -1,0 +1,76 @@
+{
+  "id": "bizard-466e9cf61783680a24d1",
+  "question": "Use the supplied measurements to produce regional individual-sale barcode distributions. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "891825979bfeaacc239f3f5c8772a51cb5422964507199a71319c58f476308a4",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "region",
+            "id": "region",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "sales",
+            "id": "sales",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "29ce213c1468052a8a71",
+      "inputs": [
+        "29ce213c1468052a8a71/design.csv",
+        "29ce213c1468052a8a71/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "2f5604804fe5578413b8",
+      "inputs": [
+        "2f5604804fe5578413b8/design.csv",
+        "2f5604804fe5578413b8/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

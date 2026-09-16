@@ -1,0 +1,79 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-8a436f9ea07bf1171fa3",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "record",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "education",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "field",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "job",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "career_records",
+        "dimensions": [
+          {
+            "id": "record",
+            "ref": "record"
+          },
+          {
+            "id": "education",
+            "ref": "education"
+          },
+          {
+            "id": "field",
+            "ref": "field"
+          },
+          {
+            "id": "job",
+            "ref": "job"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "record"
+        ],
+        "fact": "career_records",
+        "id": "career_records_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "career_records"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "9de84cc875af26a6f92ce180fc2cf928a51bc87fcf0b5b9cfe803d6a0c46becf"
+}

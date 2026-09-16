@@ -1,0 +1,43 @@
+{
+  "id": "r-graph-gallery-c982c7d315b6aa0e2a21",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/9-ordered-boxplot.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "group": {
+          "column": "variety"
+        },
+        "observation": {
+          "row_index": true
+        },
+        "treatment": {
+          "column": "treatment"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "input_001_001",
+      "measures": {
+        "note": {
+          "column": "note"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

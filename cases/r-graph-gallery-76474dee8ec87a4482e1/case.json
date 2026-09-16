@@ -1,0 +1,55 @@
+{
+  "id": "r-graph-gallery-76474dee8ec87a4482e1",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/upset-plot.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "supplied_intersection_counts",
+      "path": "data/supplied_intersection_counts.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "a_thaliana": {
+          "column": "member_3"
+        },
+        "b_distachyon": {
+          "column": "member_6"
+        },
+        "intersection_record": {
+          "row_index": true
+        },
+        "m_acuminata": {
+          "column": "member_1"
+        },
+        "o_sativa": {
+          "column": "member_4"
+        },
+        "p_dactylifera": {
+          "column": "member_2"
+        },
+        "s_bicolor": {
+          "column": "member_5"
+        }
+      },
+      "fact": "supplied_intersection_counts",
+      "input_id": "supplied_intersection_counts",
+      "measures": {
+        "count": {
+          "column": "count"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,46 @@
+{
+  "id": "figureya-28545d82635e92e36b0a",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa147interaction/FigureYa147interaction.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "protein_localization_evidence",
+      "path": "data/protein_localization_evidence.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "canonical_name": {
+          "column": "Canonical Name"
+        },
+        "evidence_record": {
+          "row_index": true
+        },
+        "location": {
+          "column": "location"
+        },
+        "protein": {
+          "column": "Interactor"
+        }
+      },
+      "fact": "protein_localization_evidence",
+      "input_id": "protein_localization_evidence",
+      "measures": {
+        "localization_score": {
+          "column": "localization_score"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

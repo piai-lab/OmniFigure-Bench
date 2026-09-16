@@ -1,0 +1,84 @@
+{
+  "id": "figureya-aa657cf02736449487e2/event_followup_separation",
+  "question": "Reproduce the source expression-cutpoint scan of log-rank significance and hazard-ratio estimates. Unit links each patient's expression to follow-up duration futime and event indicator fustat; fustat=1 denotes an event and fustat=0 censoring.",
+  "relation": "event_followup_linkage",
+  "intervention": "cohort_split",
+  "family": "68806479c0f1e0fc8eba1012a0f1a7a6f54c62beeb4c596a90d7314e470c4d69",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "followup.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "futime",
+            "id": "futime",
+            "kind": "measure",
+            "concept": "temporal.survival_time",
+            "value_kind": "number"
+          },
+          {
+            "column": "expression",
+            "id": "expression",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "events.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "fustat",
+            "id": "fustat",
+            "kind": "dimension",
+            "concept": "statistics.event_status",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "design": "time_to_event",
+  "samples": [
+    {
+      "id": "2e52840869b1d4e29d63",
+      "inputs": [
+        "2e52840869b1d4e29d63/followup.csv",
+        "2e52840869b1d4e29d63/events.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "4c98165ea1a5d0d51025",
+      "inputs": [
+        "4c98165ea1a5d0d51025/followup.csv",
+        "4c98165ea1a5d0d51025/events.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

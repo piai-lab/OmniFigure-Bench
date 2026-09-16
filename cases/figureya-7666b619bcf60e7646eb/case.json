@@ -1,0 +1,62 @@
+{
+  "id": "figureya-7666b619bcf60e7646eb",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa16fitting/FigureYa16WGCNA_fitting.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "module_expression",
+      "path": "data/module_expression.parquet"
+    },
+    {
+      "id": "source_sample_blocks",
+      "path": "data/source_sample_blocks.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "module": {
+          "column": "module"
+        },
+        "sample": {
+          "column": "sample"
+        },
+        "transcript": {
+          "column": "transcript"
+        }
+      },
+      "fact": "module_expression",
+      "input_id": "module_expression",
+      "measures": {
+        "tpm": {
+          "column": "tpm"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "sample": {
+          "column": "sample"
+        },
+        "source_block": {
+          "column": "source_block"
+        }
+      },
+      "fact": "source_sample_blocks",
+      "input_id": "source_sample_blocks",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,7 @@
+column_id,display_label
+co_5393d714d4170a65,"{""glucose_category"":""high"",""occasion"":""before""}"
+co_85aac81d55749342,"{""glucose_category"":""normal"",""occasion"":""after""}"
+co_b7781f54b9afaa91,"{""glucose_category"":""low"",""occasion"":""after""}"
+co_f21350a4c2d6291d,"{""glucose_category"":""normal"",""occasion"":""before""}"
+co_7c3309a6cff51f71,"{""glucose_category"":""high"",""occasion"":""after""}"
+co_73a8b645e0afdb8c,"{""glucose_category"":""low"",""occasion"":""before""}"

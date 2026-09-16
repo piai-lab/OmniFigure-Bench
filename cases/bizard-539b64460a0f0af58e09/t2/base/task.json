@@ -1,0 +1,83 @@
+{
+  "id": "bizard-539b64460a0f0af58e09",
+  "question": "Use the supplied measurements to produce joint sepal scatter with species shape and color. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "1987d5078b9d4a732914b70802b70b43ffb92b6925bfcad83af9d35f66609ade",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Width",
+            "id": "Sepal_Width",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Length",
+            "id": "Sepal_Length",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "Species",
+            "id": "Species",
+            "kind": "dimension",
+            "concept": "bio.taxon",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "30ffd631cb3fc22027b1",
+      "inputs": [
+        "30ffd631cb3fc22027b1/design.csv",
+        "30ffd631cb3fc22027b1/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "b277b0115e7fb8da9e82",
+      "inputs": [
+        "b277b0115e7fb8da9e82/design.csv",
+        "b277b0115e7fb8da9e82/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

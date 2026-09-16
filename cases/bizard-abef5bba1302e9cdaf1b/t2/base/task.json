@@ -1,0 +1,90 @@
+{
+  "id": "bizard-abef5bba1302e9cdaf1b",
+  "question": "Use the supplied measurements to produce joint sepal scatter with petal-width bubble size and species color. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "d5153d69a5785492cab9d34a0b551c13c60e2f7b986c6807e8fef31424059511",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Length",
+            "id": "Sepal_Length",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Width",
+            "id": "Sepal_Width",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "Petal_Width",
+            "id": "Petal_Width",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "Species",
+            "id": "Species",
+            "kind": "dimension",
+            "concept": "bio.taxon",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "43fa9e24c75662377344",
+      "inputs": [
+        "43fa9e24c75662377344/design.csv",
+        "43fa9e24c75662377344/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "f2221a772e5abdfd89aa",
+      "inputs": [
+        "f2221a772e5abdfd89aa/design.csv",
+        "f2221a772e5abdfd89aa/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

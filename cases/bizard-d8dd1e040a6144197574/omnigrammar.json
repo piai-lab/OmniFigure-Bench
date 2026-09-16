@@ -1,0 +1,57 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-d8dd1e040a6144197574",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "cylinders",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "car_cylinders",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "cylinders",
+            "ref": "cylinders"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "car_cylinders",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "car_cylinders"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "bb0e0090fbe27d999f765eb0e5a880097f55ded4fe53fac78eb28296a8859440"
+}

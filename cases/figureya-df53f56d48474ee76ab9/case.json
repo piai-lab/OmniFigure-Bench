@@ -1,0 +1,46 @@
+{
+  "id": "figureya-df53f56d48474ee76ab9",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa147Plus_STRING/FigureYa147Plus_STRING.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "protein_interactions",
+      "path": "data/protein_interactions.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "interaction_record": {
+          "row_index": true
+        },
+        "location": {
+          "column": "location"
+        },
+        "partner": {
+          "column": "partner"
+        },
+        "protein": {
+          "column": "protein"
+        }
+      },
+      "fact": "protein_interactions",
+      "input_id": "protein_interactions",
+      "measures": {
+        "interaction_score": {
+          "column": "interaction_score"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

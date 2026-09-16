@@ -1,0 +1,48 @@
+{
+  "id": "bizard-70a848e450d282279417",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/DataOverTime/Streamgraph.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "chick_weights",
+      "path": "data/chickweight.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "chick_weights",
+      "fact": "chick_weights",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "chick": {
+          "column": "Chick"
+        },
+        "time": {
+          "column": "Time"
+        },
+        "diet": {
+          "column": "Diet"
+        }
+      },
+      "measures": {
+        "weight": {
+          "column": "weight"
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json",
+      "t2/follow-up-loss/task.json"
+    ]
+  }
+}

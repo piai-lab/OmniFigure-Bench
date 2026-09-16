@@ -1,0 +1,76 @@
+{
+  "id": "bizard-344d1549db91147832be",
+  "question": "Use the supplied measurements to produce group boxplots with mean markers. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "cdf38762848c2c4ac4011af7e53616ce3562e8389635295f462fe1125f71582d",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "group",
+            "id": "group",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "value",
+            "id": "value",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "172dd355a70d153ec3f3",
+      "inputs": [
+        "172dd355a70d153ec3f3/design.csv",
+        "172dd355a70d153ec3f3/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "e475f672643246542ecd",
+      "inputs": [
+        "e475f672643246542ecd/design.csv",
+        "e475f672643246542ecd/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

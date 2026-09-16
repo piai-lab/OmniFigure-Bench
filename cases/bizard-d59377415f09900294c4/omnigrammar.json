@@ -1,0 +1,83 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-d59377415f09900294c4",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "country",
+        "concept": "geo.country",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "year",
+        "concept": "temporal.timepoint",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "year"
+      }
+    ],
+    "measures": [
+      {
+        "id": "life_expectancy",
+        "concept": "temporal.duration",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "year"
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          }
+        ],
+        "measures": [
+          {
+            "id": "life_expectancy",
+            "ref": "life_expectancy"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "d4d67e5a5cfb0218d1df12bb358c7290969d942354406814e5845af5489789b6"
+}

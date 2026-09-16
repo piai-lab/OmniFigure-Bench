@@ -1,0 +1,59 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+sessioninfo::session_info("attached")
+
+# load built-in R datasets `mtcars`
+mtcars <- read.csv(gzfile("data/001-mtcars.gz"), check.names=FALSE)
+mtcars_matrix <- as.matrix(mtcars)
+
+# Load and process methylation data
+raw_methylation_data <- readr::read_tsv("data/002-TCGA-CHOL.methylation450.tsv.gz")
+
+# Convert to matrix and clean up row/column names
+methylation_matrix <- raw_methylation_data[, -1] %>%
+  as.data.frame() %>%
+  `rownames<-`(raw_methylation_data$Composite)
+
+# Tidy to long format
+methylation_long <- methylation_matrix %>%
+  rownames_to_column("Composite") %>%
+  pivot_longer(cols = -Composite, names_to = "Sample", values_to = "Methylation_Level") %>%
+  mutate(
+    Methylation_Level = as.numeric(Methylation_Level),
+    Composite = gsub("^cg0+", "cg", Composite),
+    Sample = substr(Sample, 9, 12)
+  )
+
+# Standardize methylation values
+methylation_long_standardized <- methylation_long %>%
+  group_by(Composite) %>%
+  mutate(Standardized_Level = scale(Methylation_Level)[,1]) %>%
+  ungroup()
+
+# Convert back to wide format matrix
+standardized_methylation_matrix <- methylation_long_standardized %>%
+  select(Composite, Sample, Standardized_Level) %>%
+  pivot_wider(names_from = Sample, values_from = Standardized_Level) %>%
+  column_to_rownames("Composite") %>%
+  as.matrix()
+
+
+# Clean up raw methylation matrix (numerical version for raw heatmap)
+methylation_matrix_num <- methylation_matrix %>%
+  mutate(across(everything(), ~ as.numeric(as.character(.)))) %>%
+  `rownames<-`(gsub("^cg0+", "cg", rownames(.))) %>%
+  { `colnames<-`(., substr(colnames(.), 9, 12)) } %>%
+  as.matrix()
+
+#| label: fig-BasicHeatBasicR
+#| fig-cap: "Basic Heatmap Basic R"
+#| out.width: "95%"
+#| warning: false
+
+heatmap(mtcars_matrix)
+
+#| label: fig-StandardizationBasicR
+#| fig-cap: "Standardization Basic R"
+#| out.width: "95%"
+#| warning: false
+
+heatmap(mtcars_matrix, scale="column")

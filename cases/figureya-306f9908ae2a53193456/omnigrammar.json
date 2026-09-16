@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-306f9908ae2a53193456",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.log_fold_change",
+        "id": "mrna_log2_ratio",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.log_fold_change",
+        "id": "protein_log2_ratio",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "paired_rna_protein_contrasts",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": [
+          {
+            "id": "mrna_log2_ratio",
+            "ref": "mrna_log2_ratio"
+          },
+          {
+            "id": "protein_log2_ratio",
+            "ref": "protein_log2_ratio"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "paired_rna_protein_contrasts",
+        "id": "paired_rna_protein_contrasts_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "paired_rna_protein_contrasts"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "73ef65f86cd8155588b210ce626e37cacb9488614a829f3e3a0b3d5bdc388eef"
+}

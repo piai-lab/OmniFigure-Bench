@@ -1,0 +1,104 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-9578a7216679489df73b",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Class",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Sex",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Age",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Survived",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "Freq",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "count"
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "Class",
+            "ref": "Class"
+          },
+          {
+            "id": "Sex",
+            "ref": "Sex"
+          },
+          {
+            "id": "Age",
+            "ref": "Age"
+          },
+          {
+            "id": "Survived",
+            "ref": "Survived"
+          }
+        ],
+        "measures": [
+          {
+            "id": "Freq",
+            "ref": "Freq"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ee809aa419ca126d80a5f2ae7536bd36f914f8a663f3404476b6005bd2210994"
+}

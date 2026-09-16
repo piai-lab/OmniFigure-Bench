@@ -1,0 +1,121 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+sessioninfo::session_info("attached")
+
+#| message: false
+
+# warpbreaks
+warpbreaks <- read.csv(gzfile("data/001-warpbreaks.gz"), check.names=FALSE)
+warpbreaks <- warpbreaks %>%
+  mutate(breaks = as.character(breaks))
+
+# Convert nested dataframe data to side list data and then draw a tree diagram.
+edges_level1_2 <- warpbreaks %>%
+  select(wool, tension) %>%
+  distinct() %>%
+  rename(from = wool, to = tension)
+
+edges_level2_3 <- warpbreaks %>%
+  select(tension, breaks) %>%
+  distinct() %>%
+  rename(from = tension, to = breaks)
+
+edge_list <- bind_rows(edges_level1_2, edges_level2_3) # merge
+edge_list_unique <- edge_list[edge_list$from != "B",]
+edge_list_unique$to <- make.unique(edge_list_unique$to)
+
+
+# Create a graph object
+mygraph_unique <- graph_from_data_frame(edge_list_unique)
+
+# Hierarchical grouping
+V(mygraph_unique)$group <- case_when(
+  V(mygraph_unique)$name %in% unique(warpbreaks$wool) ~ "Group 1", # root node wool
+  str_detect(V(mygraph_unique)$name, "^[LMH]") ~ "Group 2", # First layer of tension
+  str_detect(V(mygraph_unique)$name, "^[0-9]") ~ "Group 3", # Second layer breaks
+  TRUE ~ "Group 4" # Additional correction layer
+)
+V(mygraph_unique)$color <- case_when(
+  V(mygraph_unique)$group == "Group 1" ~ "red",
+  V(mygraph_unique)$group == "Group 2" ~ "yellow",
+  V(mygraph_unique)$group == "Group 3" ~ "green",
+  V(mygraph_unique)$group == "Group 4" ~ "blue"
+)
+
+# mtcars
+mtcars %>% 
+  select(mpg, cyl, disp) %>% 
+  dist() %>% 
+  hclust() %>% 
+  as.dendrogram() -> mtcars_dend # Clustering using 3 variables
+
+# TCGA-BRCA.star_counts.tsv
+data <- read.csv("data/002-TCGA-BRCA.star_counts.tsv.gz", header = TRUE, sep = "")
+expression_subset <- data[1:20,2:21]
+colnames(expression_subset) <- substr(colnames(data)[2:21], 6, nchar(colnames(data)[2:21]))
+
+distance_matrix <- dist(t(expression_subset), method = "euclidean") # Calculate Euclidean distance
+cluster_result <- hclust(distance_matrix, method = "complete") # Hierarchical clustering using hclust
+
+sample_type <- substr(colnames(expression_subset), nchar(colnames(expression_subset)), nchar(colnames(expression_subset)))
+colors <- ifelse(sample_type == "A", "red", "blue")
+brca_dend <- as.dendrogram(cluster_result)
+brca_dend <- brca_dend %>%
+  color_labels(col = colors)
+
+#| label: fig1dendrogram
+#| fig-cap: "Tree diagram of hierarchical data"
+#| out.width: "95%"
+#| warning: false
+#| message: false
+
+ggraph(mygraph_unique, layout = 'dendrogram', circular = FALSE) + 
+  geom_edge_diagonal() +
+  geom_node_point() +
+  theme_void()
+
+#| label: fig2circular
+#| fig-cap: "Custom tree diagram"
+#| out.width: "95%"
+#| warning: false
+#| message: false
+
+ggraph(mygraph_unique, layout = 'dendrogram', circular = TRUE) + 
+  geom_edge_diagonal() +
+  theme_void() 
+
+#| label: fig3edge_link
+#| fig-cap: "Choose different edge styles"
+#| out.width: "95%"
+#| warning: false
+#| message: false
+
+ggraph(mygraph_unique, layout = 'dendrogram', circular = FALSE) + 
+  geom_edge_link() + 
+  theme_void() 
+
+#| label: fig4node_text
+#| fig-cap: "Add labels and nodes"
+#| out.width: "95%"
+#| warning: false
+#| message: false
+
+ggraph(mygraph_unique, layout = 'dendrogram') + 
+  geom_edge_diagonal() + 
+  geom_node_text(aes(label = name, filter = leaf), angle = 90, hjust = 1, nudge_y = -0.04) + 
+  geom_node_point(aes(filter = leaf), alpha = 0.6) + 
+  ylim(-0.5, NA) + 
+  theme_void()
+
+#| label: fig5node_point
+#| fig-cap: "Add color or shape to the tree diagram"
+#| out.width: "95%"
+#| warning: false
+#| message: false
+
+ggraph(mygraph_unique, layout = 'dendrogram') + 
+  geom_edge_diagonal() +
+  geom_node_text(aes(label = name, color = color, filter = leaf), angle = 90, hjust = 1, nudge_y = -0.1) +
+  geom_node_point(aes(color = color), alpha = 0.6) + 
+  ylim(-0.6, NA) + 
+  theme_void() +
+  theme(legend.position = "none")

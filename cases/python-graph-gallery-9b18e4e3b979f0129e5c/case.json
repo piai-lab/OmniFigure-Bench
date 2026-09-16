@@ -1,0 +1,46 @@
+{
+  "id": "python-graph-gallery-9b18e4e3b979f0129e5c",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/563-graph-in-plottable.ipynb"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "source_scores",
+      "path": "data/source_scores.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "source_scores",
+      "input_id": "source_scores",
+      "measures": {
+        "kpi": {
+          "column": "KPI"
+        },
+        "metric": {
+          "column": "Metric"
+        },
+        "score": {
+          "column": "Score"
+        },
+        "value": {
+          "column": "Value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

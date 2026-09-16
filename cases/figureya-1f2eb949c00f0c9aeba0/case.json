@@ -1,0 +1,54 @@
+{
+  "id": "figureya-1f2eb949c00f0c9aeba0",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa189timeCindex/FigureYa189timeCindex.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_patient_cindex_predictors",
+      "path": "data/primary_patient_cindex_predictors.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "os": {
+          "column": "OS"
+        },
+        "patient": {
+          "column": "patient"
+        },
+        "stage": {
+          "column": "Stage"
+        }
+      },
+      "fact": "patient_cindex_predictors",
+      "input_id": "primary_patient_cindex_predictors",
+      "measures": {
+        "age": {
+          "column": "Age"
+        },
+        "os_time": {
+          "column": "OS.time"
+        },
+        "riskscore": {
+          "column": "Riskscore"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

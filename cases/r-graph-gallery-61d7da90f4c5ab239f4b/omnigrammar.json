@@ -1,0 +1,72 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-61d7da90f4c5ab239f4b",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "temporal.timepoint",
+        "id": "day",
+        "value": {
+          "kind": "datetime"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "temperature",
+        "unit": "degC",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "price",
+        "unit": "$",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "series_observations",
+        "dimensions": [
+          {
+            "id": "day",
+            "ref": "day"
+          }
+        ],
+        "measures": [
+          {
+            "id": "temperature",
+            "ref": "temperature"
+          },
+          {
+            "id": "price",
+            "ref": "price"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "day"
+        ],
+        "fact": "series_observations",
+        "id": "series_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "series_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "60d44eb284c43d3009d78fbd7efd34241666551e768f75451fffd89e642226c0"
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-6f60b46a7a47d721ce36",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "variant",
+        "concept": "bio.variant",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "chromosome",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "position",
+        "concept": "genomic.position",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "bp"
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "variant",
+            "ref": "variant"
+          },
+          {
+            "id": "chromosome",
+            "ref": "chromosome"
+          },
+          {
+            "id": "position",
+            "ref": "position"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "834af58211f9936c32bf61c549fbd4f4e456fdd96ba4e6a8d578d84790c4119d"
+}

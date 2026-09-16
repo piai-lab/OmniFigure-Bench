@@ -1,0 +1,40 @@
+{
+  "id": "python-graph-gallery-40138dae93e773c45255",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/86-avoid-overlapping-in-scatterplot-with-2d-density.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/primary_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "primary_observations",
+      "measures": {
+        "paired_y": {
+          "column": "1"
+        },
+        "value": {
+          "column": "0"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

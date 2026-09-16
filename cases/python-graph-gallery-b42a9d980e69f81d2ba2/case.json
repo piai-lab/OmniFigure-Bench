@@ -1,0 +1,47 @@
+{
+  "id": "python-graph-gallery-b42a9d980e69f81d2ba2",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/54-grouped-violinplot.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/primary_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "day": {
+          "column": "day"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "smoker": {
+          "column": "smoker"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "primary_observations",
+      "measures": {
+        "total_bill": {
+          "column": "total_bill"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

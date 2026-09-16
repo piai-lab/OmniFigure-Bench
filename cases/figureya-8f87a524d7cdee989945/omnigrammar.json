@@ -1,0 +1,152 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-8f87a524d7cdee989945",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "tumor_type",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.pathway",
+        "id": "pathway",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.proportion",
+        "id": "maximum_tumor_change",
+        "unit": "percent",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "provided_t_statistic",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.p_value",
+        "id": "provided_p_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "tumor_change",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "tumor_type",
+            "ref": "tumor_type"
+          }
+        ],
+        "measures": [
+          {
+            "id": "maximum_tumor_change",
+            "ref": "maximum_tumor_change"
+          }
+        ]
+      },
+      {
+        "id": "provided_pathway_t",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "pathway",
+            "ref": "pathway"
+          }
+        ],
+        "measures": [
+          {
+            "id": "provided_t_statistic",
+            "ref": "provided_t_statistic"
+          }
+        ]
+      },
+      {
+        "id": "provided_pathway_significance",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "pathway",
+            "ref": "pathway"
+          }
+        ],
+        "measures": [
+          {
+            "id": "provided_t_statistic",
+            "ref": "provided_t_statistic"
+          },
+          {
+            "id": "provided_p_value",
+            "ref": "provided_p_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "tumor_change",
+        "id": "tumor_change_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "provided_pathway_t",
+        "id": "provided_pathway_t_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "provided_pathway_significance",
+        "id": "provided_pathway_significance_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "tumor_change",
+      "provided_pathway_t",
+      "provided_pathway_significance"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "72d5d1fdb71debbe205515d5ead7c4d138eb4771a4214d50386138777dba2a1a"
+}

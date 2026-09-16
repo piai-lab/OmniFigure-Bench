@@ -1,0 +1,37 @@
+{
+  "id": "r-graph-gallery-eb5af9972b9d8462723f",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/128-ring-or-donut-plot.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "category": {
+          "column": "category"
+        }
+      },
+      "fact": "category_counts",
+      "input_id": "input_001_001",
+      "measures": {
+        "count": {
+          "column": "count"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

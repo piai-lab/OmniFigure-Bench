@@ -1,0 +1,80 @@
+{
+  "id": "r-graph-gallery-0f22ced04a0670837999",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/310-custom-hierarchical-edge-bundling.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "hierarchy",
+      "path": "data/hierarchy.csv"
+    },
+    {
+      "id": "leaf_connections",
+      "path": "data/leaf_connections.csv"
+    },
+    {
+      "id": "leaf_values",
+      "path": "data/leaf_values.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "fact": "hierarchy",
+      "input_id": "hierarchy",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "leaf_connections_record": {
+          "row_index": true
+        },
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "fact": "leaf_connections",
+      "input_id": "leaf_connections",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "node": {
+          "column": "name"
+        }
+      },
+      "fact": "leaf_values",
+      "input_id": "leaf_values",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

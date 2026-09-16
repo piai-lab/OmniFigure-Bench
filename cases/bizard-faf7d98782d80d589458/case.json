@@ -1,0 +1,60 @@
+{
+  "id": "bizard-faf7d98782d80d589458",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Proportion/Sankey.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-drugs.csv.gz"
+    },
+    {
+      "id": "input_002_002",
+      "path": "data/002-drug.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "subject": {
+          "column": "subject"
+        },
+        "occasion": {
+          "column": "occasion"
+        },
+        "glucose_category": {
+          "column": "glucose_category"
+        }
+      },
+      "measures": {
+        "glucose_value": {
+          "column": "glucose_value"
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json",
+    "t2": [
+      "t2/base/task.json",
+      "t2/paired-transition-loss/task.json"
+    ]
+  }
+}

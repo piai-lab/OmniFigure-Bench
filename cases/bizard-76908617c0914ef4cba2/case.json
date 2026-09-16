@@ -1,0 +1,59 @@
+{
+  "id": "bizard-76908617c0914ef4cba2",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Proportion/Network.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-data_mat.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "model": {
+          "column": "model"
+        },
+        "cyl": {
+          "column": "cyl"
+        }
+      },
+      "measures": {
+        "mpg": {
+          "column": "mpg"
+        },
+        "disp": {
+          "column": "disp"
+        },
+        "hp": {
+          "column": "hp"
+        },
+        "drat": {
+          "column": "drat"
+        },
+        "wt": {
+          "column": "wt"
+        }
+      }
+    }
+  ],
+  "tasks": {}
+}

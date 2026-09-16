@@ -1,0 +1,7 @@
+{
+  "id": "t1-python-graph-gallery-2324180af6b20913d0cb",
+  "inputs": [
+    "attributes.csv",
+    "geometry.csv"
+  ]
+}

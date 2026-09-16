@@ -1,0 +1,270 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+sessioninfo::session_info("attached")
+
+# Generate simulated data
+set.seed(2023)
+n_studies <- 15
+meta_data <- tibble(
+  `Study Name` = paste("Study", LETTERS[1:n_studies]),
+  `Odds Ratio` = exp(rnorm(n_studies, mean = 0.2, sd = 0.4)),
+  `Lower 95% CI` = exp(rnorm(n_studies, mean = 0.1, sd = 0.35)),
+  `Upper 95% CI` = exp(rnorm(n_studies, mean = 0.3, sd = 0.45)),
+  `Weight (%)` = runif(n_studies, 0.5, 3),
+  `Treatment Group` = sample(c("DrugA", "DrugB"), n_studies, replace = TRUE)
+) %>% 
+  mutate(
+    across(c(`Odds Ratio`, `Lower 95% CI`, `Upper 95% CI`), ~round(., 2)),
+    `Weight (%)` = round(`Weight (%)`/sum(`Weight (%)`)*100, 1),
+    `Study Name` = factor(`Study Name`, levels = rev(`Study Name`))
+  ) 
+
+# View the final merged dataset
+head(meta_data)
+
+#| label: fig-1.1BasicPlot
+#| fig-cap: "Basic Plot"
+#| out.width: "95%"
+#| warning: false
+#| message: false
+#| fig-width: 10
+#| fig-height: 5
+
+# Basic forest plot
+p <-
+
+dataset <- read.csv(gzfile("data/001-dataset.gz"), check.names=FALSE)
+
+  ggplot(meta_data, aes(x = `Odds Ratio`, y = `Study Name`)) +
+  geom_vline(xintercept = 1, linetype = "dashed", color = "grey50") +
+  geom_errorbarh(aes(xmin = `Lower 95% CI`, xmax = `Upper 95% CI`), 
+                 height = 0.15, color = "#2c7fb8", linewidth = 0.8) +
+  geom_point(aes(size = `Weight (%)`), shape = 18, color = "#d95f00") +
+  scale_x_continuous(trans = "log", 
+                     breaks = c(0.25, 0.5, 1, 2, 4),
+                     limits = c(0.2, 5)) +
+  labs(x = "Odds Ratio (95% CI)", 
+       y = "",
+       title = "Meta-Analysis Forest Plot",
+       subtitle = "Random Effects Model") +
+  theme_minimal(base_size = 12) +
+  theme(
+    panel.grid.major.y = element_blank(),
+    panel.grid.minor.x = element_blank(),
+    plot.title = element_text(face = "bold", hjust = 0.5),
+    plot.subtitle = element_text(hjust = 0.5, color = "grey50"),
+    legend.position = "bottom"
+  )
+p
+
+#| label: fig-1.2BasicPlot
+#| fig-cap: "Basic Plot"
+#| out.width: "95%"
+#| warning: false
+#| message: false
+#| fig-width: 20
+#| fig-height: 5
+
+# Data Preparation ---------------------------------------------------------------
+dataset <- data.frame(
+Study_Name = c("ART","WBC","CPR","DTA","EPC","FFT","GEO","HBC","PTT","JOK"),
+Odds_Ratio = c(0.9, 2, 0.3, 0.4, 0.5, 1.3, 2.5, 1.6, 1.9, 1.1),
+Lower_95_CI = c(0.75, 1.79, 0.18, 0.2, 0.38, 1.15, 2.41, 1.41, 1.66, 0.97),
+Upper_95_CI = c(1.05, 2.21, 0.42, 0.6, 0.62, 1.45, 2.59, 1.79, 2.14, 1.23),
+Effect_Type = factor(c('Not sig.', 'Risk', 'Protective', 'Protective', 'Protective', 
+                       'Risk', 'Risk', 'Risk', 'Risk', 'Not sig.'),
+                     levels = c("Risk", "Protective", "Not sig.")),
+Sample_Size = c(450, 420, 390, 400, 470, 390, 400, 388, 480, 460)
+) %>%  
+mutate(
+  log_OR = log(Odds_Ratio),
+  log_Lower = log(Lower_95_CI),
+  log_Upper = log(Upper_95_CI),
+  Study_Name = factor(Study_Name, levels = rev(Study_Name)))
+
+
+x_limits <- c(-3.9, 2)  # Data coordinate range (left boundary to log(5)≈1.6)
+get_npc <- function(x) {
+(x - x_limits[1]) / diff(x_limits)  # Standardized coordinate transformation
+}
+
+
+column_system <- list(
+study = list(
+  data_x = -3.8, 
+  npc_x = get_npc(-3.8),
+  label = "Study",
+  width = 1.2
+),
+events = list(
+  data_x = -3.5,
+  npc_x = get_npc(-3.5),
+  label = "Events\n(Case/Control)",
+  width = 1.8
+),
+or = list(
+  data_x = -3.1,
+  npc_x = get_npc(-3.1),
+  label = "Odds Ratio\n(95% CI)",
+  width = 2.2
+),
+p = list(
+  data_x = -2.7,
+  npc_x = get_npc(-2.7),
+  label = "P Value",
+  width = 1.2
+),
+sample = list(
+  data_x = -2.4,
+  npc_x = get_npc(-2.4),
+  label = "Sample\nSize",
+  width = 1.2
+)
+)
+
+
+ggplot(dataset, aes(y = Study_Name)) +
+
+annotation_custom(
+  grob = textGrob(
+    label = sapply(column_system, function(x) x$label),
+    x = unit(sapply(column_system, function(x) x$npc_x), "npc"),
+    y = unit(1.06, "npc"),
+    hjust = 0.5,
+    vjust = 0,
+    gp = gpar(
+      fontface = "bold", 
+      fontsize = 12, 
+      lineheight = 0.8,
+      col = "black"
+    )
+  )
+) +
+
+
+# Study Name (right aligned)
+geom_text(
+  aes(x = column_system$study$data_x, label = Study_Name),
+  size = 3.5, 
+  hjust = 1,
+  nudge_x = -0.05  # Fine-tune the position
+) +
+
+# Event rate (right aligned)
+geom_text(
+  aes(x = column_system$events$data_x,
+      label = c("17/13", "23/18", "30/25", "10/8", "31/25",
+                "17/13", "23/18", "24/20", "17/12", "2.00/1.90")),
+  size = 3.5, 
+  hjust = 1
+) +
+
+# OR value (right aligned)
+geom_text(
+  aes(x = column_system$or$data_x,
+      label = sprintf("%.2f (%.2f-%.2f)", Odds_Ratio, Lower_95_CI, Upper_95_CI)),
+  size = 3.5,
+  hjust = 1
+) +
+
+# P value (right aligned)
+geom_text(
+  aes(x = column_system$p$data_x,
+      label = c("<0.001", "<0.001", "0.075", "<0.001", "<0.001",
+                "<0.001", "<0.001", "<0.001", "<0.001", "0.650")),
+  size = 3.5, 
+  color = "#d95f02",
+  hjust = 1
+) +
+
+# Sample size (right aligned)
+geom_text(
+  aes(x = column_system$sample$data_x, label = Sample_Size),
+  size = 3.5,
+  fontface = "bold",
+  hjust = 1
+) +
+
+
+geom_vline(
+  xintercept = 0, 
+  linetype = "solid", 
+  color = "black", 
+  linewidth = 0.8
+) +
+geom_errorbarh(
+  aes(xmin = log_Lower, xmax = log_Upper),
+  height = 0.15, 
+  color = "grey40", 
+  linewidth = 0.8
+) +
+geom_point(
+  aes(x = log_OR, size = Sample_Size, fill = Effect_Type),
+  shape = 21, 
+  color = "white", 
+  stroke = 1
+) +
+
+
+scale_x_continuous(
+  name = "Odds Ratio (log scale)",
+  breaks = log(c(0.25, 0.5, 1, 2, 4)),
+  labels = c(0.25, 0.5, 1, 2, 4),
+  limits = x_limits,
+  expand = expansion(add = c(0.1, 0.2))
+) +
+scale_size_continuous(
+  range = c(4, 10),
+  breaks = c(300, 400, 500),
+  guide = guide_legend(
+    title.position = "top",
+    title = "Sample Size",
+    nrow = 1,
+    override.aes = list(shape = 21, fill = "grey50")
+  )
+) +
+scale_fill_manual(
+  values = c(
+    Risk = "#d95f02", 
+    Protective = "#1b9e77", 
+    "Not sig." = "#7570b3"
+  ),
+  guide = guide_legend(
+    title = NULL,
+    nrow = 1,
+    override.aes = list(size = 5)
+  )
+) +
+
+
+labs(title = "Multivariable Analysis of Clinical Factors") +
+theme_minimal(base_size = 12) +
+theme(
+  panel.grid.major.y = element_blank(),
+  panel.grid.minor.y = element_blank(),
+  axis.title.y = element_blank(),
+  axis.text.y = element_blank(),
+  axis.ticks.y = element_blank(),
+  axis.title.x = element_text(
+    color = "grey30",
+    margin = margin(t = 10)
+  ),
+  axis.text.x = element_text(color = "grey30"),
+  plot.title = element_text(
+    hjust = 0.5, 
+    face = "bold", 
+    size = 16, 
+    margin = margin(b = 20)
+  ),
+  legend.position = "bottom",
+  legend.box = "horizontal",
+  legend.spacing.x = unit(0.8, "cm"),
+  legend.title = element_text(size = 11),
+  legend.text = element_text(size = 10),
+  plot.margin = margin(t = 80, b = 20, l = 30, r = 30),
+  plot.background = element_rect(
+    fill = "#f0f8ff", 
+    color = NA,
+    linewidth = 0.5
+  )
+) +
+coord_cartesian(clip = "off")

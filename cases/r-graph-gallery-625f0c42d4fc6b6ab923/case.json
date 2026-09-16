@@ -1,0 +1,40 @@
+{
+  "id": "r-graph-gallery-625f0c42d4fc6b6ab923",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/354-highlight-specific-elements-in-line-chart.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "Date": {
+          "column": "Date"
+        },
+        "Type": {
+          "column": "Type"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "input_001_001",
+      "measures": {
+        "Value": {
+          "column": "Value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

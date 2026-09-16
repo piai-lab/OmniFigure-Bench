@@ -1,0 +1,76 @@
+{
+  "id": "bizard-59c5dc2d1684a6421d4f",
+  "question": "Use the supplied measurements to produce setosa sepal regression with labeled fitted line. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "d7c5d244b3e371b95a52cd1d061dc140a945cf28e2eb88e89754c655dd3f9c09",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Width",
+            "id": "Sepal_Width",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Length",
+            "id": "Sepal_Length",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "8d721c71628dd1d662ee",
+      "inputs": [
+        "8d721c71628dd1d662ee/design.csv",
+        "8d721c71628dd1d662ee/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "e240ddeeb6a8b34c7a21",
+      "inputs": [
+        "e240ddeeb6a8b34c7a21/design.csv",
+        "e240ddeeb6a8b34c7a21/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "r-graph-gallery-04c8cc50bbbdd8a1d032",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-lemurs-parallel-plot.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "input_002_002",
+      "path": "data/input_002_002.csv"
+    },
+    {
+      "id": "individual_lemurs",
+      "path": "data/individual_lemurs.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "dlc_id": {
+          "column": "dlc_id"
+        },
+        "sex": {
+          "column": "sex"
+        },
+        "taxon": {
+          "column": "taxon"
+        }
+      },
+      "fact": "animals",
+      "input_id": "individual_lemurs",
+      "measures": {
+        "age_max_live_or_dead_y": {
+          "column": "age_max_live_or_dead_y"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "common_name": {
+          "column": "common_name"
+        },
+        "latin_name": {
+          "column": "latin_name"
+        },
+        "taxon": {
+          "column": "taxon"
+        }
+      },
+      "fact": "taxonomy",
+      "input_id": "input_002_002",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

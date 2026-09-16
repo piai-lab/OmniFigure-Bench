@@ -1,0 +1,43 @@
+{
+  "id": "figureya-4439f6b89f910e882298",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa62twoAxis/FigureYa62twoAxis.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_paired_molecular_assays",
+      "path": "data/primary_paired_molecular_assays.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "paired_molecular_assays",
+      "input_id": "primary_paired_molecular_assays",
+      "measures": {
+        "cg10586317": {
+          "column": "Y2"
+        },
+        "mirna_expression": {
+          "column": "Y1"
+        },
+        "mrna_expression": {
+          "column": "X"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

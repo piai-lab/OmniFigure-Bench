@@ -1,0 +1,65 @@
+entity,role,value
+"{""car"":""Mazda RX4"",""gear"":4}",mpg,21.0
+"{""car"":""Volvo 142E"",""gear"":4}",disp,121.0
+"{""car"":""Ferrari Dino"",""gear"":5}",disp,145.0
+"{""car"":""Lincoln Continental"",""gear"":3}",disp,460.0
+"{""car"":""Merc 280C"",""gear"":4}",disp,167.6
+"{""car"":""Merc 450SLC"",""gear"":3}",disp,275.8
+"{""car"":""Ferrari Dino"",""gear"":5}",mpg,19.7
+"{""car"":""Merc 450SE"",""gear"":3}",mpg,16.4
+"{""car"":""Cadillac Fleetwood"",""gear"":3}",disp,472.0
+"{""car"":""Merc 450SL"",""gear"":3}",disp,275.8
+"{""car"":""Camaro Z28"",""gear"":3}",mpg,13.3
+"{""car"":""Merc 450SL"",""gear"":3}",mpg,17.3
+"{""car"":""Cadillac Fleetwood"",""gear"":3}",mpg,10.4
+"{""car"":""Camaro Z28"",""gear"":3}",disp,350.0
+"{""car"":""Mazda RX4 Wag"",""gear"":4}",disp,160.0
+"{""car"":""Hornet Sportabout"",""gear"":3}",mpg,18.7
+"{""car"":""Pontiac Firebird"",""gear"":3}",mpg,19.2
+"{""car"":""Volvo 142E"",""gear"":4}",mpg,21.4
+"{""car"":""Ford Pantera L"",""gear"":5}",disp,351.0
+"{""car"":""Merc 280C"",""gear"":4}",mpg,17.8
+"{""car"":""AMC Javelin"",""gear"":3}",disp,304.0
+"{""car"":""Merc 280"",""gear"":4}",mpg,19.2
+"{""car"":""Chrysler Imperial"",""gear"":3}",disp,440.0
+"{""car"":""Toyota Corolla"",""gear"":4}",mpg,33.9
+"{""car"":""Merc 280"",""gear"":4}",disp,167.6
+"{""car"":""Chrysler Imperial"",""gear"":3}",mpg,14.7
+"{""car"":""Hornet Sportabout"",""gear"":3}",disp,360.0
+"{""car"":""Maserati Bora"",""gear"":5}",mpg,15.0
+"{""car"":""Fiat X1-9"",""gear"":4}",disp,79.0
+"{""car"":""Merc 230"",""gear"":4}",mpg,22.8
+"{""car"":""Merc 450SLC"",""gear"":3}",mpg,15.2
+"{""car"":""Merc 240D"",""gear"":4}",disp,146.7
+"{""car"":""Merc 450SE"",""gear"":3}",disp,275.8
+"{""car"":""Lotus Europa"",""gear"":5}",disp,95.1
+"{""car"":""Datsun 710"",""gear"":4}",disp,108.0
+"{""car"":""Datsun 710"",""gear"":4}",mpg,22.8
+"{""car"":""Duster 360"",""gear"":3}",disp,360.0
+"{""car"":""Fiat X1-9"",""gear"":4}",mpg,27.3
+"{""car"":""Toyota Corona"",""gear"":3}",disp,120.1
+"{""car"":""Toyota Corolla"",""gear"":4}",disp,71.1
+"{""car"":""Hornet 4 Drive"",""gear"":3}",mpg,21.4
+"{""car"":""Toyota Corona"",""gear"":3}",mpg,21.5
+"{""car"":""AMC Javelin"",""gear"":3}",mpg,15.2
+"{""car"":""Lincoln Continental"",""gear"":3}",mpg,10.4
+"{""car"":""Mazda RX4 Wag"",""gear"":4}",mpg,21.0
+"{""car"":""Duster 360"",""gear"":3}",mpg,14.3
+"{""car"":""Merc 240D"",""gear"":4}",mpg,24.4
+"{""car"":""Hornet 4 Drive"",""gear"":3}",disp,258.0
+"{""car"":""Fiat 128"",""gear"":4}",mpg,32.4
+"{""car"":""Valiant"",""gear"":3}",mpg,18.1
+"{""car"":""Mazda RX4"",""gear"":4}",disp,160.0
+"{""car"":""Ford Pantera L"",""gear"":5}",mpg,15.8
+"{""car"":""Porsche 914-2"",""gear"":5}",disp,120.3
+"{""car"":""Dodge Challenger"",""gear"":3}",mpg,15.5
+"{""car"":""Honda Civic"",""gear"":4}",disp,75.7
+"{""car"":""Pontiac Firebird"",""gear"":3}",disp,400.0
+"{""car"":""Honda Civic"",""gear"":4}",mpg,30.4
+"{""car"":""Porsche 914-2"",""gear"":5}",mpg,26.0
+"{""car"":""Valiant"",""gear"":3}",disp,225.0
+"{""car"":""Dodge Challenger"",""gear"":3}",disp,318.0
+"{""car"":""Lotus Europa"",""gear"":5}",mpg,30.4
+"{""car"":""Merc 230"",""gear"":4}",disp,140.8
+"{""car"":""Maserati Bora"",""gear"":5}",disp,301.0
+"{""car"":""Fiat 128"",""gear"":4}",disp,78.7

@@ -1,0 +1,159 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-96d1a874489cf82885dd",
+  "model": {
+    "dimensions": [
+      {
+        "id": "graph",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "node",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "edge",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "node_group",
+        "concept": "structure.group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "importance",
+        "concept": "structure.edge_weight",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "nodes",
+        "dimensions": [
+          {
+            "id": "graph",
+            "ref": "graph"
+          },
+          {
+            "id": "node",
+            "ref": "node"
+          },
+          {
+            "id": "node_group",
+            "ref": "node_group"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "edges",
+        "dimensions": [
+          {
+            "id": "graph",
+            "ref": "graph"
+          },
+          {
+            "id": "edge",
+            "ref": "edge"
+          },
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "source"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "target"
+          }
+        ],
+        "measures": [
+          {
+            "id": "importance",
+            "ref": "importance"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "node_key",
+        "op": "key",
+        "fact": "nodes",
+        "dimensions": [
+          "graph",
+          "node"
+        ]
+      },
+      {
+        "id": "edge_key",
+        "op": "key",
+        "fact": "edges",
+        "dimensions": [
+          "graph",
+          "edge"
+        ]
+      },
+      {
+        "id": "source_node_fk",
+        "op": "cardinality",
+        "left_fact": "edges",
+        "right_fact": "nodes",
+        "pairs": [
+          {
+            "left": "graph",
+            "right": "graph"
+          },
+          {
+            "left": "source",
+            "right": "node"
+          }
+        ],
+        "kind": "many-to-one",
+        "unmatched": "reject"
+      },
+      {
+        "id": "target_node_fk",
+        "op": "cardinality",
+        "left_fact": "edges",
+        "right_fact": "nodes",
+        "pairs": [
+          {
+            "left": "graph",
+            "right": "graph"
+          },
+          {
+            "left": "target",
+            "right": "node"
+          }
+        ],
+        "kind": "many-to-one",
+        "unmatched": "reject"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "nodes",
+      "edges"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "eaf3bb6894384314e0e824c29af353bdc227ba551e5a0ac2e39c03845a7806d0"
+}

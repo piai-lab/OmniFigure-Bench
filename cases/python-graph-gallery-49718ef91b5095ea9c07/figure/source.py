@@ -1,0 +1,2 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import pandas as pd\n# libraries\nimport pandas\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nfrom pandas.plotting import parallel_coordinates\n\n# Take the iris dataset\ndata = pd.read_csv("data/001-iris.gz", compression="gzip")\n\n# Make the plot\nparallel_coordinates(data, \'species\', colormap=plt.get_cmap("Set2"))\nplt.show()', 'cell-1', 'exec'), globals(), globals())

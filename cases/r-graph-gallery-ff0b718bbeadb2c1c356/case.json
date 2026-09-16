@@ -1,0 +1,39 @@
+{
+  "id": "r-graph-gallery-ff0b718bbeadb2c1c356",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/102-text-mining-and-wordcloud.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "original_documents",
+      "path": "data/original_documents.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "class": {
+          "column": "class"
+        },
+        "document": {
+          "column": "document"
+        },
+        "text": {
+          "column": "text"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "original_documents",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-7eb59e39069b49cd9aba",
+  "model": {
+    "dimensions": [
+      {
+        "id": "group",
+        "concept": "structure.group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "value",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "group_values",
+        "dimensions": [
+          {
+            "id": "group",
+            "ref": "group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "group_key",
+        "op": "key",
+        "fact": "group_values",
+        "dimensions": [
+          "group"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "group_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "6227e011acf85d4eef997a9be85386101c79b5d865ca13450b7658d712bd1189"
+}

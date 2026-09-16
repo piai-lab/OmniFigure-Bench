@@ -1,0 +1,76 @@
+{
+  "id": "bizard-f86992d0e150fdbcf913",
+  "question": "Use the supplied measurements to produce cylinder-stratified fuel-economy notched boxplots. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "2cb7a882adc06210abe6396b051a2d50c00323a8c2b6ed4247d79d5719ebd6b4",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "cyl",
+            "id": "cyl",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "mpg",
+            "id": "mpg",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "3063df26971e1d56b8de",
+      "inputs": [
+        "3063df26971e1d56b8de/design.csv",
+        "3063df26971e1d56b8de/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "fb213c479337fe0eabf0",
+      "inputs": [
+        "fb213c479337fe0eabf0/design.csv",
+        "fb213c479337fe0eabf0/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

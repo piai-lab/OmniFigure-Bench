@@ -1,0 +1,123 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-766a1d5a1b89f6ac411c",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.patient",
+        "id": "patient",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "risk",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "status",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "stage",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "m",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "n",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "t",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "patient_clinical_categories",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "patient",
+            "ref": "patient"
+          },
+          {
+            "id": "risk",
+            "ref": "risk"
+          },
+          {
+            "id": "status",
+            "ref": "status"
+          },
+          {
+            "id": "stage",
+            "ref": "stage"
+          },
+          {
+            "id": "m",
+            "ref": "m"
+          },
+          {
+            "id": "n",
+            "ref": "n"
+          },
+          {
+            "id": "t",
+            "ref": "t"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "patient_clinical_categories",
+        "id": "patient_clinical_categories_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "patient_clinical_categories"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "5642ebe76797e438eca8a3f9b558eb75e21123accfc71e0960440c3ef52db20f"
+}

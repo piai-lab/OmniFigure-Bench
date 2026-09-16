@@ -1,0 +1,84 @@
+{
+  "id": "figureya-de0aef061947046b9fc0",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa149rankHeatmap/FigureYa149rankHeatmap.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "supplied_logfc",
+      "path": "data/supplied_logfc.parquet"
+    },
+    {
+      "id": "supplied_pvalues",
+      "path": "data/supplied_pvalues.parquet"
+    },
+    {
+      "id": "gene_types",
+      "path": "data/gene_types.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cancer": {
+          "column": "cancer"
+        },
+        "gene": {
+          "column": "gene"
+        }
+      },
+      "fact": "supplied_logfc",
+      "input_id": "supplied_logfc",
+      "measures": {
+        "log_fold_change": {
+          "column": "log_fold_change"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cancer": {
+          "column": "cancer"
+        },
+        "gene": {
+          "column": "gene"
+        }
+      },
+      "fact": "supplied_pvalues",
+      "input_id": "supplied_pvalues",
+      "measures": {
+        "supplied_p_value": {
+          "column": "supplied_p_value"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        },
+        "mmp_subtype": {
+          "column": "type"
+        }
+      },
+      "fact": "gene_types",
+      "input_id": "gene_types",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

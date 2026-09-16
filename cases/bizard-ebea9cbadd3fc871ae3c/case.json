@@ -1,0 +1,71 @@
+{
+  "id": "bizard-ebea9cbadd3fc871ae3c",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Hiplot/044-diy-gsea.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "gene_scores",
+      "path": "data/semantic/gene_scores.parquet"
+    },
+    {
+      "id": "membership",
+      "path": "data/semantic/membership.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-data.json"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "gene_scores",
+      "fact": "gene_scores",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "score_row": {
+          "column": "score_row"
+        },
+        "gene": {
+          "column": "gene"
+        }
+      },
+      "measures": {
+        "score": {
+          "column": "score"
+        }
+      }
+    },
+    {
+      "input_id": "membership",
+      "fact": "membership",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "membership_row": {
+          "column": "membership_row"
+        },
+        "term": {
+          "column": "term"
+        },
+        "gene": {
+          "column": "gene"
+        }
+      },
+      "measures": {}
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json",
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

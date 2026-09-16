@@ -1,0 +1,72 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-e6f76396e4808b66223e",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "temporal.timepoint",
+        "id": "Year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "gender",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "enrollment",
+        "unit": "students",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "Year",
+            "ref": "Year"
+          },
+          {
+            "id": "gender",
+            "ref": "gender"
+          }
+        ],
+        "measures": [
+          {
+            "id": "enrollment",
+            "ref": "enrollment"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "Year",
+          "gender"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ec2881334be7cf470413a16b319669e7cdfbdf78ca27b68b09b134f1935df095"
+}

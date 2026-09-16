@@ -1,0 +1,37 @@
+{
+  "id": "r-graph-gallery-f89f3ccedd4486e8e5fb",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/357-area-chart-with-gradient.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "xValue": {
+          "column": "xValue"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "input_001_001",
+      "measures": {
+        "yValue": {
+          "column": "yValue"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

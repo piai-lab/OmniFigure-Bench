@@ -1,0 +1,47 @@
+{
+  "id": "r-graph-gallery-5905678a9f7ec0e6f802",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/package/geomtextpath.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "Species": {
+          "column": "Species"
+        },
+        "flower": {
+          "row_index": true
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "input_001_001",
+      "measures": {
+        "Petal.Length": {
+          "column": "Petal.Length"
+        },
+        "Sepal.Length": {
+          "column": "Sepal.Length"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

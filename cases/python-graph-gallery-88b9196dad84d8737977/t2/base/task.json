@@ -1,0 +1,68 @@
+{
+  "id": "python-graph-gallery-88b9196dad84d8737977",
+  "question": "Reproduce the source program's penguin bill-length raincloud distributions for bill_length_mm within species. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "02bf270c53eb0845ab861b568295cf72b0ccacb308757bd032d085218b492770",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "bill_length_mm",
+            "id": "bill_length_mm",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "species",
+            "id": "species",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "species"
+    ]
+  },
+  "samples": [
+    {
+      "id": "7e64e27a54139ed25f57",
+      "inputs": [
+        "7e64e27a54139ed25f57/measurements.parquet",
+        "7e64e27a54139ed25f57/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "e5314ff293a90de60a87",
+      "inputs": [
+        "e5314ff293a90de60a87/measurements.parquet",
+        "e5314ff293a90de60a87/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

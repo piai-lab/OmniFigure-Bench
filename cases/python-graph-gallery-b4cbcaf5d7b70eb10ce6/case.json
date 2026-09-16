@@ -1,0 +1,69 @@
+{
+  "id": "python-graph-gallery-b4cbcaf5d7b70eb10ce6",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-lineplots-and-area-chart-the-economist.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "regional_child_labour_shares",
+      "path": "data/regional_child_labour_shares.parquet"
+    },
+    {
+      "id": "regional_child_labour_counts",
+      "path": "data/regional_child_labour_counts.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "region": {
+          "column": "region"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "regional_child_labour_shares",
+      "input_id": "regional_child_labour_shares",
+      "measures": {
+        "child_population_share": {
+          "column": "child_population_share"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "region": {
+          "column": "region"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "regional_child_labour_counts",
+      "input_id": "regional_child_labour_counts",
+      "measures": {
+        "children": {
+          "column": "children"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

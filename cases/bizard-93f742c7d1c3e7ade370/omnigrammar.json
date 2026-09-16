@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-93f742c7d1c3e7ade370",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "group",
+        "concept": "structure.group",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "x",
+        "concept": "coordinate",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "lower",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "upper",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "group",
+            "ref": "group"
+          },
+          {
+            "id": "x",
+            "ref": "x"
+          }
+        ],
+        "measures": [
+          {
+            "id": "lower",
+            "ref": "lower"
+          },
+          {
+            "id": "upper",
+            "ref": "upper"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "5a1a7c5339baad55a6651d8be64d25afff68c50458081ef4d72a393d21f0575c"
+}

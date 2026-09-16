@@ -1,0 +1,40 @@
+{
+  "id": "r-graph-gallery-87576a3985cd5411a6e7",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-lineplots-and-area-chart-the-economist.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "literal_line_values",
+      "path": "data/literal_line_values.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "region": {
+          "column": "region"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "literal_line_values",
+      "measures": {
+        "percent": {
+          "column": "percent"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

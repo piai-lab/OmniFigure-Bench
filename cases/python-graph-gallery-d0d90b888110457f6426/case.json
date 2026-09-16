@@ -1,0 +1,43 @@
+{
+  "id": "python-graph-gallery-d0d90b888110457f6426",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-barplot-with-annotations-and-arrows.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/primary_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "name": {
+          "column": "name"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "project_types": {
+          "column": "project_types"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "primary_observations",
+      "measures": {
+        "n_sponsored": {
+          "column": "n_sponsored"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,96 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-31e68136f2d39f399a91",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "geo.country",
+        "id": "country",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.duration",
+        "id": "lifeExp",
+        "unit": "year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "pop",
+        "unit": "people",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "gdpPercap",
+        "unit": "inflation-adjusted USD/person",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          }
+        ],
+        "measures": [
+          {
+            "id": "lifeExp",
+            "ref": "lifeExp"
+          },
+          {
+            "id": "pop",
+            "ref": "pop"
+          },
+          {
+            "id": "gdpPercap",
+            "ref": "gdpPercap"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "country",
+          "year"
+        ],
+        "fact": "primary_observations",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "f021b699e027ee6cdc12322a5789b4bc8d151d018c6f3c5c3c89bd0dd9fe5e55"
+}

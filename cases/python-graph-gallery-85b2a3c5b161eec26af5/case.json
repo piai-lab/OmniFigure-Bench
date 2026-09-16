@@ -1,0 +1,84 @@
+{
+  "id": "python-graph-gallery-85b2a3c5b161eec26af5",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/529-multi-group-histogram-pandas.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "distribution_samples",
+      "path": "data/distribution_samples.parquet"
+    },
+    {
+      "id": "initial_groups",
+      "path": "data/initial_groups.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "distribution_samples",
+      "input_id": "distribution_samples",
+      "measures": {
+        "beta": {
+          "column": "Beta"
+        },
+        "bimodal": {
+          "column": "Bimodal"
+        },
+        "exponential": {
+          "column": "Exponential"
+        },
+        "gamma": {
+          "column": "Gamma"
+        },
+        "lognormal": {
+          "column": "LogNormal"
+        },
+        "normal": {
+          "column": "Normal"
+        },
+        "poisson": {
+          "column": "Poisson"
+        },
+        "triangular": {
+          "column": "Triangular"
+        },
+        "uniform": {
+          "column": "Uniform"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "initial_groups",
+      "input_id": "initial_groups",
+      "measures": {
+        "group_value": {
+          "column": "group_value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

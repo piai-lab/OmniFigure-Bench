@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-4439f6b89f910e882298",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.expression",
+        "id": "mrna_expression",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.expression",
+        "id": "mirna_expression",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "cg10586317",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "paired_molecular_assays",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "mrna_expression",
+            "ref": "mrna_expression"
+          },
+          {
+            "id": "mirna_expression",
+            "ref": "mirna_expression"
+          },
+          {
+            "id": "cg10586317",
+            "ref": "cg10586317"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "paired_molecular_assays",
+        "id": "paired_molecular_assays_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "paired_molecular_assays"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "7161094d8a4da87dbde4a9393a2c7e3e05585a9bac4088e441b8c8eba03c940f"
+}

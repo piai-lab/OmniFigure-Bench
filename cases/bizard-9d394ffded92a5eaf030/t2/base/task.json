@@ -1,0 +1,83 @@
+{
+  "id": "bizard-9d394ffded92a5eaf030",
+  "question": "Use the supplied measurements to produce cylinder-specific regressions and horizontal marginal density. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "71ea933ce9e3d9990ec32143f714c0c7775481e716ce8441daeaf13b5ea8b569",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "wt",
+            "id": "wt",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "mpg",
+            "id": "mpg",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "cyl",
+            "id": "cyl",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "79afbf7846ddbd4cc39a",
+      "inputs": [
+        "79afbf7846ddbd4cc39a/design.csv",
+        "79afbf7846ddbd4cc39a/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "d709fd8947633ee03f15",
+      "inputs": [
+        "d709fd8947633ee03f15/design.csv",
+        "d709fd8947633ee03f15/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

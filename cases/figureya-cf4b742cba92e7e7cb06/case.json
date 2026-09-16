@@ -1,0 +1,54 @@
+{
+  "id": "figureya-cf4b742cba92e7e7cb06",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa196Plus_PanPie/FigureYa196Plus_PanPie.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_patient_clinical_categories",
+      "path": "data/primary_patient_clinical_categories.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "m": {
+          "column": "M"
+        },
+        "n": {
+          "column": "N"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "patient": {
+          "column": "patient"
+        },
+        "risk": {
+          "column": "Risk"
+        },
+        "stage": {
+          "column": "Stage"
+        },
+        "status": {
+          "column": "Status"
+        },
+        "t": {
+          "column": "T"
+        }
+      },
+      "fact": "patient_clinical_categories",
+      "input_id": "primary_patient_clinical_categories",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

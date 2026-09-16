@@ -1,0 +1,154 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-1dd5d44d9d309a8dfef8",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "x",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "matrix_column",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "geometry",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "y",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "normal_matrix_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "analytic_sine",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "x",
+            "ref": "x"
+          }
+        ],
+        "measures": [
+          {
+            "id": "y",
+            "ref": "y"
+          }
+        ]
+      },
+      {
+        "id": "normal_matrix",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "matrix_column",
+            "ref": "matrix_column"
+          }
+        ],
+        "measures": [
+          {
+            "id": "normal_matrix_value",
+            "ref": "normal_matrix_value"
+          }
+        ]
+      },
+      {
+        "id": "world_boundaries",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "name",
+            "ref": "name"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "analytic_sine",
+        "id": "analytic_sine_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation",
+          "matrix_column"
+        ],
+        "fact": "normal_matrix",
+        "id": "normal_matrix_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "world_boundaries",
+        "id": "world_boundaries_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "analytic_sine",
+      "normal_matrix",
+      "world_boundaries"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "a2ca7f64bb4f05386f83f272424f50d029f665f6e06097f0081b82d1a2eb5f7c"
+}

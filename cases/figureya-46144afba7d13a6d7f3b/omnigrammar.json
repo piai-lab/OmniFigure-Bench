@@ -1,0 +1,207 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-46144afba7d13a6d7f3b",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "chromosome",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "assay",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "stage",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "genomic.position",
+        "id": "interval_start",
+        "unit": "bp",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "genomic.position",
+        "id": "interval_end",
+        "unit": "bp",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "feature_type",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "strand",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "signal",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "signal_tracks",
+        "dimensions": [
+          {
+            "id": "chromosome",
+            "ref": "chromosome"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "assay",
+            "ref": "assay"
+          },
+          {
+            "id": "stage",
+            "ref": "stage"
+          },
+          {
+            "id": "interval_start",
+            "ref": "interval_start"
+          },
+          {
+            "id": "interval_end",
+            "ref": "interval_end"
+          }
+        ],
+        "measures": [
+          {
+            "id": "signal",
+            "ref": "signal"
+          }
+        ]
+      },
+      {
+        "id": "exons",
+        "dimensions": [
+          {
+            "id": "chromosome",
+            "ref": "chromosome"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "interval_start",
+            "ref": "interval_start"
+          },
+          {
+            "id": "interval_end",
+            "ref": "interval_end"
+          },
+          {
+            "id": "feature_type",
+            "ref": "feature_type"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "transcript",
+        "dimensions": [
+          {
+            "id": "chromosome",
+            "ref": "chromosome"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "interval_start",
+            "ref": "interval_start"
+          },
+          {
+            "id": "interval_end",
+            "ref": "interval_end"
+          },
+          {
+            "id": "strand",
+            "ref": "strand"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "chromosome",
+          "assay",
+          "stage",
+          "interval_start",
+          "interval_end"
+        ],
+        "fact": "signal_tracks",
+        "id": "track_interval_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "chromosome",
+          "gene",
+          "interval_start",
+          "interval_end"
+        ],
+        "fact": "exons",
+        "id": "exon_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "gene"
+        ],
+        "fact": "transcript",
+        "id": "transcript_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "signal_tracks",
+      "exons",
+      "transcript"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "b8a0fba57eefec587603f10c6870a2a0b184a244f7e9991f973f561a5322bb99"
+}

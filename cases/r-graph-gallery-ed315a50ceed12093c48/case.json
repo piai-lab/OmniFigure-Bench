@@ -1,0 +1,40 @@
+{
+  "id": "r-graph-gallery-ed315a50ceed12093c48",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/2-two-histograms-with-melt-colors.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "complete_primary_samples",
+      "path": "data/complete_primary_samples.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "series": {
+          "column": "series"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "complete_primary_samples",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

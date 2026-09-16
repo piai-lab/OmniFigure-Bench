@@ -1,0 +1,122 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-b4cbcaf5d7b70eb10ce6",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "region",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "child_population_share",
+        "unit": "percent",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "children",
+        "unit": "million person",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "regional_child_labour_shares",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          },
+          {
+            "id": "region",
+            "ref": "region"
+          }
+        ],
+        "measures": [
+          {
+            "id": "child_population_share",
+            "ref": "child_population_share"
+          }
+        ]
+      },
+      {
+        "id": "regional_child_labour_counts",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          },
+          {
+            "id": "region",
+            "ref": "region"
+          }
+        ],
+        "measures": [
+          {
+            "id": "children",
+            "ref": "children"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "regional_child_labour_shares",
+        "id": "regional_child_labour_shares_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "regional_child_labour_counts",
+        "id": "regional_child_labour_counts_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "regional_child_labour_shares",
+      "regional_child_labour_counts"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "844759b5136e5c9850b92697fa18a910c95a2aae1cce98cdc01ee13377d3e21a"
+}

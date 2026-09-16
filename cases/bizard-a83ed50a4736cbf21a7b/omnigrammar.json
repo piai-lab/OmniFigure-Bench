@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-a83ed50a4736cbf21a7b",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "sample",
+        "concept": "bio.sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "T",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "survival_time",
+        "concept": "temporal.survival_time",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "T",
+            "ref": "T"
+          }
+        ],
+        "measures": [
+          {
+            "id": "survival_time",
+            "ref": "survival_time"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "a391a8fbafb62f0e00d076556dd36969f1d862aff980666c671817ce374a7a8f"
+}

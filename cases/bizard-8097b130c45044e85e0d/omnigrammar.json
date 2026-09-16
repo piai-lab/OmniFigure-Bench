@@ -1,0 +1,169 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-8097b130c45044e85e0d",
+  "model": {
+    "dimensions": [
+      {
+        "id": "genome",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "gene",
+        "concept": "bio.gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "interval_start",
+        "concept": "genomic.position",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "bp"
+      },
+      {
+        "id": "interval_end",
+        "concept": "genomic.position",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "bp"
+      },
+      {
+        "id": "strand",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "authored_direction_flag",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "feature",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "feature_type",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "feature_position",
+        "concept": "genomic.position",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "bp"
+      },
+      {
+        "id": "feature_direction_flag",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "genes",
+        "dimensions": [
+          {
+            "id": "genome",
+            "ref": "genome"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "interval_start",
+            "ref": "interval_start"
+          },
+          {
+            "id": "interval_end",
+            "ref": "interval_end"
+          },
+          {
+            "id": "strand",
+            "ref": "strand"
+          },
+          {
+            "id": "authored_direction_flag",
+            "ref": "authored_direction_flag"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "features",
+        "dimensions": [
+          {
+            "id": "genome",
+            "ref": "genome"
+          },
+          {
+            "id": "feature",
+            "ref": "feature"
+          },
+          {
+            "id": "feature_type",
+            "ref": "feature_type"
+          },
+          {
+            "id": "feature_position",
+            "ref": "feature_position"
+          },
+          {
+            "id": "feature_direction_flag",
+            "ref": "feature_direction_flag"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "id": "gene_key",
+        "op": "key",
+        "fact": "genes",
+        "dimensions": [
+          "genome",
+          "gene"
+        ]
+      },
+      {
+        "id": "features_key",
+        "op": "key",
+        "fact": "features",
+        "dimensions": [
+          "genome",
+          "feature"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "genes",
+      "features"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "deb81c755d8e58b470598c4f72acb8a8c24ffd6f140751f3235a682c8d6f44bd"
+}

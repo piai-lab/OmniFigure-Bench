@@ -1,0 +1,7 @@
+{
+  "id": "t1-figureya-04d689c0c628e8404e27",
+  "inputs": [
+    "patient-expression-long.csv",
+    "patient-survival.csv"
+  ]
+}

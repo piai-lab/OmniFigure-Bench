@@ -1,0 +1,63 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-8b7016ee1e1d6ad46a78",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "friendship_record",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "node",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "friendship",
+        "dimensions": [
+          {
+            "id": "friendship_record",
+            "ref": "friendship_record"
+          },
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "source"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "target"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "friendship_record"
+        ],
+        "fact": "friendship",
+        "id": "friendship_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "friendship"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "f5c75fb4d1b99eb09144bec3cc129afa3857bd73563efd866407a1b8c8446efc"
+}

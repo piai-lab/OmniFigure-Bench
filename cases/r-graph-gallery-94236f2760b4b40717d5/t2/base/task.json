@@ -1,0 +1,80 @@
+{
+  "id": "r-graph-gallery-94236f2760b4b40717d5",
+  "question": "Reproduce the source program's Euclidean-distance hierarchical clustering of vehicle feature vectors using mpg, cyl, disp measured on the same observational units. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "92f5c0ed15fd9a125a57bec7d9ef7d336897cbbee2354da58090f91e15c10f1d",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "mpg",
+            "id": "mpg",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "cyl",
+            "id": "cyl",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "disp",
+            "id": "disp",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "vehicle",
+            "id": "vehicle",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "06f5091f6ecafd0b00c8",
+      "inputs": [
+        "06f5091f6ecafd0b00c8/measurements.parquet",
+        "06f5091f6ecafd0b00c8/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "70ac951af96ecdd3b1c8",
+      "inputs": [
+        "70ac951af96ecdd3b1c8/measurements.parquet",
+        "70ac951af96ecdd3b1c8/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

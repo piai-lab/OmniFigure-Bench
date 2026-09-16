@@ -1,0 +1,112 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-e9adc8668c54f5708d16",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "dnam_age_group",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "tgfb_cluster",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "estimated_ic50",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "enrichment_score",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_drug_sensitivity",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "dnam_age_group",
+            "ref": "dnam_age_group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "estimated_ic50",
+            "ref": "estimated_ic50"
+          }
+        ]
+      },
+      {
+        "id": "provided_tgfb_enrichment",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "tgfb_cluster",
+            "ref": "tgfb_cluster"
+          }
+        ],
+        "measures": [
+          {
+            "id": "enrichment_score",
+            "ref": "enrichment_score"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "provided_drug_sensitivity",
+        "id": "provided_drug_sensitivity_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "provided_tgfb_enrichment",
+        "id": "provided_tgfb_enrichment_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_drug_sensitivity",
+      "provided_tgfb_enrichment"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "4e43cb54ffdbecaab4da9c1a4001e13b1616b53c85b4afed34fddff951cc5cc2"
+}

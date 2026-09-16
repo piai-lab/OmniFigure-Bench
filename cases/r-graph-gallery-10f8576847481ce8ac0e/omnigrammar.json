@@ -1,0 +1,57 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-10f8576847481ce8ac0e",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "vehicle",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "cylinders",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "vehicle",
+            "ref": "vehicle"
+          },
+          {
+            "id": "cylinders",
+            "ref": "cylinders"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "vehicle"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "d174527187114ced8219f6a52a05cf5233005165a08ee63cd02963f135766b1e"
+}

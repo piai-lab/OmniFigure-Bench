@@ -1,0 +1,65 @@
+{
+  "id": "python-graph-gallery-ccaae7967aa33a3fa76b",
+  "question": "Reproduce the source program's same-flower bivariate sepal observations using sepal_length, sepal_width measured on the same observational units. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "dac9242a285fa3b1f5c4421bec649e7d3663df1b17b915fb936d03c16de0be7a",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "sepal_length",
+            "id": "sepal_length",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "sepal_width",
+            "id": "sepal_width",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": []
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "238960eac29e4d53fd26",
+      "inputs": [
+        "238960eac29e4d53fd26/measurements.parquet",
+        "238960eac29e4d53fd26/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "635c90966644a062ca7e",
+      "inputs": [
+        "635c90966644a062ca7e/measurements.parquet",
+        "635c90966644a062ca7e/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

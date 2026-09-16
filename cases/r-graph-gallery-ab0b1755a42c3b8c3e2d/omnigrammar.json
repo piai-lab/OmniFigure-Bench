@@ -1,0 +1,103 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-ab0b1755a42c3b8c3e2d",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "variable4",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "variable5",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "variable6",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "variable7",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "variable8",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "sample_features",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          }
+        ],
+        "measures": [
+          {
+            "id": "variable4",
+            "ref": "variable4"
+          },
+          {
+            "id": "variable5",
+            "ref": "variable5"
+          },
+          {
+            "id": "variable6",
+            "ref": "variable6"
+          },
+          {
+            "id": "variable7",
+            "ref": "variable7"
+          },
+          {
+            "id": "variable8",
+            "ref": "variable8"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "sample"
+        ],
+        "fact": "sample_features",
+        "id": "sample_features_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "sample_features"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "7029a7a113192b6c916cdadee02e48aebd0a1d608bbac222882875e0ab3d1944"
+}

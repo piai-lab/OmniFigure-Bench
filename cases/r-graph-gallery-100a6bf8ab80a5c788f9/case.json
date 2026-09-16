@@ -1,0 +1,44 @@
+{
+  "id": "r-graph-gallery-100a6bf8ab80a5c788f9",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/76_split_screen_function.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "complete_primary_vectors",
+      "path": "data/complete_primary_vectors.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "row_index": true
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "complete_primary_vectors",
+      "measures": {
+        "a": {
+          "column": "a"
+        },
+        "b": {
+          "column": "b"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

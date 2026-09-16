@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-4c1a4006abf58a648d2c",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "member",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "decade",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "issues",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "member_decade_issues",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "member",
+            "ref": "member"
+          },
+          {
+            "id": "decade",
+            "ref": "decade"
+          }
+        ],
+        "measures": [
+          {
+            "id": "issues",
+            "ref": "issues"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "member_decade_issues",
+        "id": "member_decade_issues_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "member_decade_issues"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "cb401fb61e06f817916f1e86021da405ce8d97a552bae87b60f132cda52eeddf"
+}

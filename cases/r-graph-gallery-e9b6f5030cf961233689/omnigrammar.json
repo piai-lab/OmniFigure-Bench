@@ -1,0 +1,58 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-e9b6f5030cf961233689",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "categorical",
+        "id": "set",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "word",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "set_membership",
+        "dimensions": [
+          {
+            "id": "set",
+            "ref": "set"
+          },
+          {
+            "id": "word",
+            "ref": "word"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "set",
+          "word"
+        ],
+        "fact": "set_membership",
+        "id": "set_membership_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "set_membership"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "79200b529607fcda9b3cd92247ce1e5b5bc04e9cafee66ee317fe69c22377c98"
+}

@@ -1,0 +1,102 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-ed9c46254b0dc9192fd6",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "categorical",
+        "id": "wool",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "tension",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "ensembl_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "ordinal",
+        "id": "column_level",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "breaks",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "matrix_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "wool",
+            "ref": "wool"
+          },
+          {
+            "id": "tension",
+            "ref": "tension"
+          }
+        ],
+        "measures": [
+          {
+            "id": "breaks",
+            "ref": "breaks"
+          }
+        ]
+      },
+      {
+        "id": "fact_input_002_002",
+        "dimensions": [
+          {
+            "id": "ensembl_id",
+            "ref": "ensembl_id"
+          },
+          {
+            "id": "column_level",
+            "ref": "column_level"
+          }
+        ],
+        "measures": [
+          {
+            "id": "matrix_value",
+            "ref": "matrix_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001",
+      "fact_input_002_002"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "35f183bb037c4cfd120ff5d575a0418b03fc1c4b9433446cc6d93cd637981713"
+}

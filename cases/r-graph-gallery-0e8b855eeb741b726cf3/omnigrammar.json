@@ -1,0 +1,96 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-0e8b855eeb741b726cf3",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "node",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "short_name",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "size",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "hierarchy",
+        "dimensions": [
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "parent"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "child"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "node_attributes",
+        "dimensions": [
+          {
+            "id": "node",
+            "ref": "node"
+          },
+          {
+            "id": "short_name",
+            "ref": "short_name"
+          }
+        ],
+        "measures": [
+          {
+            "id": "size",
+            "ref": "size"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "source",
+          "target"
+        ],
+        "fact": "hierarchy",
+        "id": "hierarchy_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "node"
+        ],
+        "fact": "node_attributes",
+        "id": "node_attributes_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "hierarchy",
+      "node_attributes"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "7f05a302d317ddabdb4521b3a0fedf59852f0b33c47655260d65e968479f58b8"
+}

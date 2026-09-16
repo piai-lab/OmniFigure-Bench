@@ -1,0 +1,76 @@
+{
+  "id": "r-graph-gallery-54509395723928524f9d",
+  "question": "Reproduce the source program's treatment-by-variety boxplots for note within variety, treatment. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "9d825dbc4722e09abb1ab6753cc9ee5c68b4dd1394645a08e1f0d4ec4a62e3e2",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "note",
+            "id": "note",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "variety",
+            "id": "variety",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "treatment",
+            "id": "treatment",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "variety",
+      "treatment"
+    ]
+  },
+  "samples": [
+    {
+      "id": "829f53bb79e96b360673",
+      "inputs": [
+        "829f53bb79e96b360673/measurements.parquet",
+        "829f53bb79e96b360673/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "da292047626586f45c8f",
+      "inputs": [
+        "da292047626586f45c8f/measurements.parquet",
+        "da292047626586f45c8f/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

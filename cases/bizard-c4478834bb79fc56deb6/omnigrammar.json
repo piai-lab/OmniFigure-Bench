@@ -1,0 +1,102 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-c4478834bb79fc56deb6",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "ordinal",
+        "id": "column_level",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "identifier",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "ordinal",
+        "id": "column_level_2",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "matrix_value",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "matrix_value_2",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "name",
+            "ref": "name"
+          },
+          {
+            "id": "column_level",
+            "ref": "column_level"
+          }
+        ],
+        "measures": [
+          {
+            "id": "matrix_value",
+            "ref": "matrix_value"
+          }
+        ]
+      },
+      {
+        "id": "fact_input_002_002",
+        "dimensions": [
+          {
+            "id": "identifier",
+            "ref": "identifier"
+          },
+          {
+            "id": "column_level_2",
+            "ref": "column_level_2"
+          }
+        ],
+        "measures": [
+          {
+            "id": "matrix_value_2",
+            "ref": "matrix_value_2"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001",
+      "fact_input_002_002"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "20a709fa59fa5af3bea5f4cf02a1f942686090a62aadc2b9e12353a2d6261aa5"
+}

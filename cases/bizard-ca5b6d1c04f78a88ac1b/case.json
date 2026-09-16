@@ -1,0 +1,51 @@
+{
+  "id": "bizard-ca5b6d1c04f78a88ac1b",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Hiplot/015-boxplot.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "source_subject",
+      "path": "data/semantic/source_subject.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-data.json"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "source_subject",
+      "fact": "source_subject",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "Group1": {
+          "column": "Group1"
+        },
+        "Group2": {
+          "column": "Group2"
+        }
+      },
+      "measures": {
+        "Value": {
+          "column": "Value"
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

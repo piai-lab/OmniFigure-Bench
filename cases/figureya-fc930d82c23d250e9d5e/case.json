@@ -1,0 +1,69 @@
+{
+  "id": "figureya-fc930d82c23d250e9d5e",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa288MutualExclusivity/FigureYa288MutualExclusivity.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "multiple_gene_mutations",
+      "path": "data/multiple_gene_mutations.parquet"
+    },
+    {
+      "id": "two_gene_mutation_records",
+      "path": "data/two_gene_mutation_records.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        },
+        "mutation_state": {
+          "column": "mutation_state"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "multiple_gene_mutations",
+      "input_id": "multiple_gene_mutations",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "Hugo_Symbol"
+        },
+        "mutation_record": {
+          "row_index": true
+        },
+        "sample": {
+          "column": "Tumor_Sample_Barcode"
+        },
+        "variant_class": {
+          "column": "Variant_Classification"
+        }
+      },
+      "fact": "two_gene_mutation_records",
+      "input_id": "two_gene_mutation_records",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json",
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

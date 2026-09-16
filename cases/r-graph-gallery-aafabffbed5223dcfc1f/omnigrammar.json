@@ -1,0 +1,72 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-aafabffbed5223dcfc1f",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "vehicle",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "mpg",
+        "unit": "mile/US gallon",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "wt",
+        "unit": "1000 lb",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "vehicle",
+            "ref": "vehicle"
+          }
+        ],
+        "measures": [
+          {
+            "id": "mpg",
+            "ref": "mpg"
+          },
+          {
+            "id": "wt",
+            "ref": "wt"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "vehicle"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "d847010adef288a10e76dbb09688f00b06248a6fb3e7d6b51cae5f88f9e51a5d"
+}

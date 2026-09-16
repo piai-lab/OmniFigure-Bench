@@ -1,0 +1,94 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-f8145c97aea46abb8f97",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "country",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "geometry",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "total_population",
+        "unit": "person",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "surface_area_sq_km",
+        "unit": "km^2",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "country_population_area",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": [
+          {
+            "id": "total_population",
+            "ref": "total_population"
+          },
+          {
+            "id": "surface_area_sq_km",
+            "ref": "surface_area_sq_km"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "country_population_area",
+        "id": "country_population_area_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "country_population_area"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "86649757fb994ae932d160955d30ab6afb12c580f287da49ac319cb198aa3503"
+}

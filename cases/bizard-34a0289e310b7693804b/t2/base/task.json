@@ -1,0 +1,83 @@
+{
+  "id": "bizard-34a0289e310b7693804b",
+  "question": "Use the supplied measurements to produce species-specific sepal regressions and fitted equations. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "1987d5078b9d4a732914b70802b70b43ffb92b6925bfcad83af9d35f66609ade",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Width",
+            "id": "Sepal_Width",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Length",
+            "id": "Sepal_Length",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "Species",
+            "id": "Species",
+            "kind": "dimension",
+            "concept": "bio.taxon",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "6a53061e2a308ec9c75e",
+      "inputs": [
+        "6a53061e2a308ec9c75e/design.csv",
+        "6a53061e2a308ec9c75e/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "f18879190d0796816e30",
+      "inputs": [
+        "f18879190d0796816e30/design.csv",
+        "f18879190d0796816e30/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

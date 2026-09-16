@@ -1,0 +1,178 @@
+{
+  "id": "figureya-a5663fff6ebac7c17703",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa95pairwise/FigureYa95pairwise.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "luad_expression",
+      "path": "data/luad_expression.parquet"
+    },
+    {
+      "id": "luad_mutations",
+      "path": "data/luad_mutations.parquet"
+    },
+    {
+      "id": "luad_samples",
+      "path": "data/luad_samples.parquet"
+    },
+    {
+      "id": "lusc_expression",
+      "path": "data/lusc_expression.parquet"
+    },
+    {
+      "id": "lusc_mutations",
+      "path": "data/lusc_mutations.parquet"
+    },
+    {
+      "id": "lusc_samples",
+      "path": "data/lusc_samples.parquet"
+    },
+    {
+      "id": "immune_signature_members",
+      "path": "data/immune_signature_members.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "sample"
+      },
+      "column_selector": {
+        "exclude": [
+          "gene"
+        ]
+      },
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        }
+      },
+      "fact": "luad_expression",
+      "input_id": "luad_expression",
+      "measure": "expression",
+      "measures": {},
+      "mode": "matrix"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "Hugo_Symbol"
+        },
+        "luad_mutation_record": {
+          "row_index": true
+        },
+        "sample": {
+          "column": "Tumor_Sample_Barcode"
+        },
+        "variant_class": {
+          "column": "Variant_Classification"
+        }
+      },
+      "fact": "luad_mutations",
+      "input_id": "luad_mutations",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cohort": {
+          "column": "cohort"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "luad_samples",
+      "input_id": "luad_samples",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "sample"
+      },
+      "column_selector": {
+        "exclude": [
+          "gene"
+        ]
+      },
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        }
+      },
+      "fact": "lusc_expression",
+      "input_id": "lusc_expression",
+      "measure": "expression",
+      "measures": {},
+      "mode": "matrix"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "Hugo_Symbol"
+        },
+        "lusc_mutation_record": {
+          "row_index": true
+        },
+        "sample": {
+          "column": "Tumor_Sample_Barcode"
+        },
+        "variant_class": {
+          "column": "Variant_Classification"
+        }
+      },
+      "fact": "lusc_mutations",
+      "input_id": "lusc_mutations",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cohort": {
+          "column": "cohort"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "lusc_samples",
+      "input_id": "lusc_samples",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cell_type": {
+          "column": "CellType"
+        },
+        "gene": {
+          "column": "Symbol"
+        }
+      },
+      "fact": "immune_signature_members",
+      "input_id": "immune_signature_members",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

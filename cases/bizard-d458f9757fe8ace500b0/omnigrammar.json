@@ -1,0 +1,171 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-d458f9757fe8ace500b0",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "categorical",
+        "id": "timestamp_yyyy_mm_ddthh_mm_ss",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "event_type",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "event_subtype",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.patient",
+        "id": "patient_info",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "device_info",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.source",
+        "id": "source_device_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "duration_hh_mm_ss",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "index",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "glucose_value_mg_dl",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "insulin_value_u",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "carb_value_grams",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "glucose_rate_of_change_mg_dl_min",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.longitude",
+        "id": "transmitter_time_long_integer",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "timestamp_yyyy_mm_ddthh_mm_ss",
+            "ref": "timestamp_yyyy_mm_ddthh_mm_ss"
+          },
+          {
+            "id": "event_type",
+            "ref": "event_type"
+          },
+          {
+            "id": "event_subtype",
+            "ref": "event_subtype"
+          },
+          {
+            "id": "patient_info",
+            "ref": "patient_info"
+          },
+          {
+            "id": "device_info",
+            "ref": "device_info"
+          },
+          {
+            "id": "source_device_id",
+            "ref": "source_device_id"
+          },
+          {
+            "id": "duration_hh_mm_ss",
+            "ref": "duration_hh_mm_ss"
+          }
+        ],
+        "measures": [
+          {
+            "id": "index",
+            "ref": "index"
+          },
+          {
+            "id": "glucose_value_mg_dl",
+            "ref": "glucose_value_mg_dl"
+          },
+          {
+            "id": "insulin_value_u",
+            "ref": "insulin_value_u"
+          },
+          {
+            "id": "carb_value_grams",
+            "ref": "carb_value_grams"
+          },
+          {
+            "id": "glucose_rate_of_change_mg_dl_min",
+            "ref": "glucose_rate_of_change_mg_dl_min"
+          },
+          {
+            "id": "transmitter_time_long_integer",
+            "ref": "transmitter_time_long_integer"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "0ab1f4f1e03d310c6c0a927526a84e13d67bc873740e64ab20de09f8493429d2"
+}

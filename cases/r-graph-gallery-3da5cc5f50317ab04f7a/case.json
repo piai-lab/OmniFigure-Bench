@@ -1,0 +1,50 @@
+{
+  "id": "r-graph-gallery-3da5cc5f50317ab04f7a",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-scatterplot-and-ggrepel.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "observed_penguins",
+      "path": "data/observed_penguins.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "original_row": {
+          "column": "original_row"
+        },
+        "source_name": {
+          "column": "source_name"
+        },
+        "species": {
+          "column": "species"
+        }
+      },
+      "fact": "penguins",
+      "input_id": "observed_penguins",
+      "measures": {
+        "bill_length_mm": {
+          "column": "bill_length_mm"
+        },
+        "flipper_length_mm": {
+          "column": "flipper_length_mm"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "figureya-f3763786537fe68034b1",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa20mortality/FigureYa20mortalityV2.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_patient_tumor_survival",
+      "path": "data/primary_patient_tumor_survival.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "survival": {
+          "column": "Survival"
+        }
+      },
+      "fact": "patient_tumor_survival",
+      "input_id": "primary_patient_tumor_survival",
+      "measures": {
+        "time": {
+          "column": "Time"
+        },
+        "tumor_size": {
+          "column": "Tumor size"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

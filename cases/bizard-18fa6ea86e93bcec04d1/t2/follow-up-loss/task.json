@@ -1,0 +1,65 @@
+{
+  "id": "bizard-18fa6ea86e93bcec04d1/follow-up-loss",
+  "question": "Plot each person's total-body-water trajectory across the running intervals, retaining the within-person sequence of repeated measurements.",
+  "relation": "longitudinal_follow_up",
+  "intervention": "occasion_specific_identity",
+  "family": "25a082ab2790f710caaa70d534c42d36c5db25c36ac89e97ce13a7a48237525f",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "dataframe.csv",
+        "layout": "design",
+        "key": [
+          "subject",
+          "visit"
+        ],
+        "fields": [
+          {
+            "column": "subject",
+            "id": "subject",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "visit",
+            "id": "visit",
+            "kind": "dimension",
+            "concept": "temporal",
+            "value_kind": "number"
+          },
+          {
+            "column": "value",
+            "id": "value",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "repetitions": [
+      {
+        "entity": "subject",
+        "over": "visit"
+      }
+    ]
+  },
+  "design": "longitudinal_follow_up",
+  "samples": [
+    {
+      "id": "28a3e233f2066a0c4d8b",
+      "inputs": [
+        "28a3e233f2066a0c4d8b/dataframe.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "9d3ef99486e98ba73757",
+      "inputs": [
+        "9d3ef99486e98ba73757/dataframe.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

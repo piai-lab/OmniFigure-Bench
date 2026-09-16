@@ -1,0 +1,40 @@
+{
+  "id": "figureya-5fdf7ae49ae330263ea1",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa39bar/FigureYa39bar.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "primary_tumor_change",
+      "path": "data/primary_tumor_change.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "tumor_type": {
+          "column": "ID"
+        }
+      },
+      "fact": "tumor_change",
+      "input_id": "primary_tumor_change",
+      "measures": {
+        "maximum_tumor_change": {
+          "column": "score"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

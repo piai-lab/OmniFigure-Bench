@@ -1,0 +1,151 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-03469d45f966b8e5ae03",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "variant_class",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.pathway",
+        "id": "pathway",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "type_A",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "type_B",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "type_C",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "mutation_classes",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "variant_class",
+            "ref": "variant_class"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "gene_pathways",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "pathway",
+            "ref": "pathway"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "clinical_types",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "type_A",
+            "ref": "type_A"
+          },
+          {
+            "id": "type_B",
+            "ref": "type_B"
+          },
+          {
+            "id": "type_C",
+            "ref": "type_C"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "gene",
+          "sample"
+        ],
+        "fact": "mutation_classes",
+        "id": "mutation_classes_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "gene"
+        ],
+        "fact": "gene_pathways",
+        "id": "gene_pathways_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "sample"
+        ],
+        "fact": "clinical_types",
+        "id": "clinical_types_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "mutation_classes",
+      "gene_pathways",
+      "clinical_types"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "aac0a05cd94e3d2f20a41789d6068a87550cbfaba28370dd13fcac68af22f9bb"
+}

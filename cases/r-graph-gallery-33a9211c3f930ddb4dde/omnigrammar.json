@@ -1,0 +1,107 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-33a9211c3f930ddb4dde",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "geo.country",
+        "id": "country",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "continent",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "lifeExp",
+        "unit": "year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "pop",
+        "unit": "people",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "gdpPercap",
+        "unit": "inflation-adjusted USD per person",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "continent",
+            "ref": "continent"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          }
+        ],
+        "measures": [
+          {
+            "id": "lifeExp",
+            "ref": "lifeExp"
+          },
+          {
+            "id": "pop",
+            "ref": "pop"
+          },
+          {
+            "id": "gdpPercap",
+            "ref": "gdpPercap"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "country",
+          "year"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "473cb02593f6452b6ef92ce194ee8ec4f5fc208f3793177cc2f644ecb161fcd5"
+}

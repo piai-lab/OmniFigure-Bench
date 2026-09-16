@@ -1,0 +1,114 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-fc930d82c23d250e9d5e",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "mutation_state",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "mutation_record",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "variant_class",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "multiple_gene_mutations",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "mutation_state",
+            "ref": "mutation_state"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "two_gene_mutation_records",
+        "dimensions": [
+          {
+            "id": "mutation_record",
+            "ref": "mutation_record"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "variant_class",
+            "ref": "variant_class"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "sample",
+          "gene"
+        ],
+        "fact": "multiple_gene_mutations",
+        "id": "multiple_gene_mutations_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "mutation_record"
+        ],
+        "fact": "two_gene_mutation_records",
+        "id": "two_gene_mutation_records_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "multiple_gene_mutations",
+      "two_gene_mutation_records"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "88b9cea8e93c975426fc2eb867abd34ddafa993c42e68292266bbd7d98efa087"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "python-graph-gallery-a47c9c404840b1badfdb",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/323-directed-or-undirected-network.ipynb"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "connections",
+      "path": "data/connections.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "from": {
+          "column": "from"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "to": {
+          "column": "to"
+        }
+      },
+      "fact": "connections",
+      "input_id": "connections",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

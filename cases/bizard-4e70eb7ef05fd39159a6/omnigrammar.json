@@ -1,0 +1,147 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-4e70eb7ef05fd39159a6",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "status",
+        "concept": "statistics.event_status",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "sex",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "ph_ecog",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "time",
+        "concept": "temporal.survival_time",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "age",
+        "concept": "temporal.duration",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "ph_karno",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "pat_karno",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "meal_cal",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "wt_loss",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "status",
+            "ref": "status"
+          },
+          {
+            "id": "sex",
+            "ref": "sex"
+          },
+          {
+            "id": "ph_ecog",
+            "ref": "ph_ecog"
+          }
+        ],
+        "measures": [
+          {
+            "id": "time",
+            "ref": "time"
+          },
+          {
+            "id": "age",
+            "ref": "age"
+          },
+          {
+            "id": "ph_karno",
+            "ref": "ph_karno"
+          },
+          {
+            "id": "pat_karno",
+            "ref": "pat_karno"
+          },
+          {
+            "id": "meal_cal",
+            "ref": "meal_cal"
+          },
+          {
+            "id": "wt_loss",
+            "ref": "wt_loss"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "57646522222614ed834b28d3bf8d1908669e6c17928ee7fb43e95e7b9acdb046"
+}

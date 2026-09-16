@@ -1,0 +1,83 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-13757dfdd3ea9ca58b5e",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "original_row",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.taxon",
+        "id": "species",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "bill_length_mm",
+        "unit": "mm",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "flipper_length_mm",
+        "unit": "mm",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "penguins",
+        "dimensions": [
+          {
+            "id": "original_row",
+            "ref": "original_row"
+          },
+          {
+            "id": "species",
+            "ref": "species"
+          }
+        ],
+        "measures": [
+          {
+            "id": "bill_length_mm",
+            "ref": "bill_length_mm"
+          },
+          {
+            "id": "flipper_length_mm",
+            "ref": "flipper_length_mm"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "original_row"
+        ],
+        "fact": "penguins",
+        "id": "penguins_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "penguins"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "d5bc555d1923b651b524b23caa83dd8b51cecd7b0fdcd5f64cf51d8b80405bb0"
+}

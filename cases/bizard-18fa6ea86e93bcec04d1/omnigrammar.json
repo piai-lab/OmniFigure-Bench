@@ -1,0 +1,82 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-18fa6ea86e93bcec04d1",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "subject",
+        "concept": "bio.subject",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "running_interval",
+        "concept": "structure.order",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "total_body_water",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "L"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "subject",
+            "ref": "subject"
+          },
+          {
+            "id": "running_interval",
+            "ref": "running_interval"
+          }
+        ],
+        "measures": [
+          {
+            "id": "total_body_water",
+            "ref": "total_body_water"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "9857d83bf7ddef2838d68141d1b922ce23207aa85d1b098a4e8005eec0a842b2"
+}

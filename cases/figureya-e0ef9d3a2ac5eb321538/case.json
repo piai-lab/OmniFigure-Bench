@@ -1,0 +1,49 @@
+{
+  "id": "figureya-e0ef9d3a2ac5eb321538",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa12box/FigureYa12box.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_sample_gene_expression",
+      "path": "data/primary_sample_gene_expression.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "sample": {
+          "column": "sample"
+        },
+        "selection": {
+          "column": "selection"
+        },
+        "stage": {
+          "column": "stage"
+        }
+      },
+      "fact": "sample_gene_expression",
+      "input_id": "primary_sample_gene_expression",
+      "measures": {
+        "expression": {
+          "column": "expression"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

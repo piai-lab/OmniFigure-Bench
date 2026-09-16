@@ -1,0 +1,74 @@
+{
+  "id": "python-graph-gallery-300cfea4a06c9163f00a",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/400-basic-dendrogram.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "car_observations",
+      "path": "data/car_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "model": {
+          "column": "model"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "car_observations",
+      "input_id": "car_observations",
+      "measures": {
+        "am": {
+          "column": "am"
+        },
+        "carb": {
+          "column": "carb"
+        },
+        "cyl": {
+          "column": "cyl"
+        },
+        "disp": {
+          "column": "disp"
+        },
+        "drat": {
+          "column": "drat"
+        },
+        "gear": {
+          "column": "gear"
+        },
+        "hp": {
+          "column": "hp"
+        },
+        "mpg": {
+          "column": "mpg"
+        },
+        "qsec": {
+          "column": "qsec"
+        },
+        "vs": {
+          "column": "vs"
+        },
+        "wt": {
+          "column": "wt"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

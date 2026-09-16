@@ -1,0 +1,39 @@
+{
+  "id": "r-graph-gallery-9289d916b5c5dc184896",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/123-circular-plot-circlize-package-2.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "edge_occurrences",
+      "path": "data/edge_occurrences.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "edge_occurrences_record": {
+          "row_index": true
+        },
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "fact": "edge_occurrences",
+      "input_id": "edge_occurrences",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

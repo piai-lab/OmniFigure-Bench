@@ -1,0 +1,56 @@
+{
+  "id": "r-graph-gallery-779d8e68238eb560b48d",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/314-custom-circle-packing-with-several-levels.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "hierarchy",
+      "path": "data/hierarchy.csv"
+    },
+    {
+      "id": "node_attributes",
+      "path": "data/node_attributes.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "fact": "hierarchy",
+      "input_id": "hierarchy",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "node": {
+          "column": "name"
+        }
+      },
+      "fact": "node_attributes",
+      "input_id": "node_attributes",
+      "measures": {
+        "size": {
+          "column": "size"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

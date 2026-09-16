@@ -1,0 +1,110 @@
+{
+  "id": "r-graph-gallery-1bfb3edc6efd978beffd",
+  "question": "Reproduce the source program's boxplot for hwy within class. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "e28254180d9a909ef14fc80419b7d44bfd23c063f1aa35369d32cefaeda33d4f",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "hwy",
+            "id": "hwy",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "manufacturer",
+            "id": "manufacturer",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "model",
+            "id": "model",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "cyl",
+            "id": "cyl",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "trans",
+            "id": "trans",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "drv",
+            "id": "drv",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "fl",
+            "id": "fl",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "class",
+            "id": "class",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "class"
+    ]
+  },
+  "samples": [
+    {
+      "id": "2cc530de59bd22688788",
+      "inputs": [
+        "2cc530de59bd22688788/measurements.parquet",
+        "2cc530de59bd22688788/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "82ab2140e12c18f95d65",
+      "inputs": [
+        "82ab2140e12c18f95d65/measurements.parquet",
+        "82ab2140e12c18f95d65/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

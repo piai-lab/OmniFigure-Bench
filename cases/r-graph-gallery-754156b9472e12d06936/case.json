@@ -1,0 +1,54 @@
+{
+  "id": "r-graph-gallery-754156b9472e12d06936",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/294-basic-ridgeline-plot.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "phrase"
+      },
+      "column_selector": {
+        "include": [
+          "Almost Certainly",
+          "Very Good Chance",
+          "We Believe",
+          "Likely",
+          "About Even",
+          "Little Chance",
+          "Chances Are Slight",
+          "Almost No Chance"
+        ]
+      },
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "row_index": true
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "input_001_001",
+      "measure": "assigned_probability",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "r-graph-gallery-525c83c642fc17a4f4a3",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/341-stacked-barplot-with-negative-values.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "group"
+      },
+      "column_selector": {
+        "include": [
+          "groupA",
+          "groupB",
+          "groupC",
+          "groupD"
+        ]
+      },
+      "combine": "columns",
+      "dimensions": {
+        "month": {
+          "column": "x"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "input_001_001",
+      "measure": "value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {}
+}

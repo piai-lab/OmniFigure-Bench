@@ -1,0 +1,46 @@
+{
+  "id": "python-graph-gallery-09d4fe741904bfa3adea",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-scatter-with-customized-annotations.ipynb"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "country_footprints",
+      "path": "data/country_footprints.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "country": {
+          "column": "country"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "country_footprints",
+      "input_id": "country_footprints",
+      "measures": {
+        "biocapacity": {
+          "column": "biocapacity"
+        },
+        "earthsrequired": {
+          "column": "earthsRequired"
+        },
+        "footprint": {
+          "column": "footprint"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

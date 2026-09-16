@@ -1,0 +1,72 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-170d72bf796dae0a2840",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "store",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "products_sold",
+        "unit": "products",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "year",
+            "ref": "year"
+          },
+          {
+            "id": "store",
+            "ref": "store"
+          }
+        ],
+        "measures": [
+          {
+            "id": "products_sold",
+            "ref": "products_sold"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "year",
+          "store"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "4022e3527fa148111cc30d808aca1bb9c50473801c2f906688e20e79c3ded8bc"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "bizard-d59377415f09900294c4",
+  "question": "Use the supplied measurements to produce country-specific life-expectancy changes from 1952 to 2007 using connected dumbbells. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "country_time_correspondence",
+  "intervention": "cohort_split",
+  "family": "ffa0c60c9d6f0c7a598277f2f1affc6d4fcb0eff1cf0ebc47b6f54a5b079e7a9",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "life_expectancy_1952",
+            "id": "life_expectancy_1952",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "life_expectancy_2007",
+            "id": "life_expectancy_2007",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "348b8887dabd66b17bb9",
+      "inputs": [
+        "348b8887dabd66b17bb9/design.csv",
+        "348b8887dabd66b17bb9/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "f09af80f3e85a37c3161",
+      "inputs": [
+        "f09af80f3e85a37c3161/design.csv",
+        "f09af80f3e85a37c3161/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

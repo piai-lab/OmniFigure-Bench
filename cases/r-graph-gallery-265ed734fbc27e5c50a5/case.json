@@ -1,0 +1,44 @@
+{
+  "id": "r-graph-gallery-265ed734fbc27e5c50a5",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-treemap-with-annotations-labels-and-colors.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "artwork_artist_observations",
+      "path": "data/artwork_artist_observations.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "artist": {
+          "column": "artist"
+        },
+        "artist_id": {
+          "column": "artistId"
+        },
+        "artwork": {
+          "column": "id"
+        },
+        "gender": {
+          "column": "gender"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "artwork_artist_observations",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

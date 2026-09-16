@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-25e7331c7a23513661de",
+  "model": {
+    "dimensions": [
+      {
+        "id": "term_id",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "term",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "pvalue",
+        "concept": "statistics.p_value",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "NES",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_enrichment",
+        "dimensions": [
+          {
+            "id": "term_id",
+            "ref": "term_id"
+          },
+          {
+            "id": "term",
+            "ref": "term"
+          }
+        ],
+        "measures": [
+          {
+            "id": "pvalue",
+            "ref": "pvalue"
+          },
+          {
+            "id": "NES",
+            "ref": "NES"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "term_key",
+        "op": "key",
+        "fact": "provided_enrichment",
+        "dimensions": [
+          "term_id"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_enrichment"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "c80a255067782ea5439f5de1c8d432f6b3383b42a0544f4b2e192b10f7961ea8"
+}

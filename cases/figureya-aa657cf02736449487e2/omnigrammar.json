@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-aa657cf02736449487e2",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "fustat",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.survival_time",
+        "id": "futime",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.expression",
+        "id": "expression",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "patient_survival_expression",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "fustat",
+            "ref": "fustat"
+          }
+        ],
+        "measures": [
+          {
+            "id": "futime",
+            "ref": "futime"
+          },
+          {
+            "id": "expression",
+            "ref": "expression"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "patient_survival_expression",
+        "id": "patient_survival_expression_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "patient_survival_expression"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "f036313e917146b3c4601a958435477e8d818bfb5e24ec1b49c6a46c45b358b8"
+}

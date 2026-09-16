@@ -1,0 +1,60 @@
+{
+  "id": "python-graph-gallery-f7d697a62903e75ab2fb",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/180-basic-lollipop-plot.ipynb"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "stem_samples",
+      "path": "data/stem_samples.parquet"
+    },
+    {
+      "id": "labeled_samples",
+      "path": "data/labeled_samples.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "stem_samples",
+      "input_id": "stem_samples",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "labeled_samples",
+      "input_id": "labeled_samples",
+      "measures": {
+        "group_value": {
+          "column": "group_value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,129 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-d24e2d8d9c75caae2780",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.cell_type",
+        "id": "immune_cell",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "enrichment_score",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.expression",
+        "id": "expression",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_immune_enrichment",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "immune_cell",
+            "ref": "immune_cell"
+          }
+        ],
+        "measures": [
+          {
+            "id": "enrichment_score",
+            "ref": "enrichment_score"
+          }
+        ]
+      },
+      {
+        "id": "paired_gene_expression",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          }
+        ],
+        "measures": [
+          {
+            "id": "expression",
+            "ref": "expression"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation",
+          "immune_cell"
+        ],
+        "fact": "provided_immune_enrichment",
+        "id": "provided_immune_enrichment_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation",
+          "sample"
+        ],
+        "fact": "paired_gene_expression",
+        "id": "paired_gene_expression_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_immune_enrichment",
+      "paired_gene_expression"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "124c3d7b118d491ee7595bb527c90a5b5b6a93396131c3ae69ed0a4ac0d07936"
+}

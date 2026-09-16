@@ -1,0 +1,43 @@
+{
+  "id": "python-graph-gallery-8004dc504641fef4e8ec",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/558-waffle-bar-chart.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "vehicle_production",
+      "path": "data/vehicle_production.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "vehicle": {
+          "column": "vehicle"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "vehicle_production",
+      "input_id": "vehicle_production",
+      "measures": {
+        "vehicles": {
+          "column": "vehicles"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

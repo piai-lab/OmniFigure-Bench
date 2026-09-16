@@ -1,0 +1,10 @@
+opaque_id,table,entity,time,role,value
+f0131a45c63daaed,observation,Company A,2020,revenue,200
+446e2dbadda64f49,observation,Company B,2019,revenue,150
+ce1ec8b6c2cadf95,observation,Company C,2020,revenue,300
+9ce3e76a278196ab,observation,Company A,2019,revenue,100
+80700a7eb4f6aaef,observation,Company A,2021,revenue,300
+8a7bb3d1814beb3b,observation,Company C,2021,revenue,400
+a644d1fe83c2cc56,observation,Company C,2019,revenue,200
+49a325d23a279eed,observation,Company B,2021,revenue,100
+6eff1c6e634c920f,observation,Company B,2020,revenue,250

@@ -1,0 +1,145 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-14be1d91bb991c347f6a",
+  "model": {
+    "dimensions": [
+      {
+        "id": "motif",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "sequence",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "motif_position",
+        "concept": "structure.order",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "base",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "alignment_sequence",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "alignment_position",
+        "concept": "structure.order",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "alignment_base",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "marked_mutation",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "illustrative_conservation",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "sequence_bases",
+        "dimensions": [
+          {
+            "id": "motif",
+            "ref": "motif"
+          },
+          {
+            "id": "sequence",
+            "ref": "sequence"
+          },
+          {
+            "id": "motif_position",
+            "ref": "motif_position"
+          },
+          {
+            "id": "base",
+            "ref": "base"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "alignment",
+        "dimensions": [
+          {
+            "id": "alignment_sequence",
+            "ref": "alignment_sequence"
+          },
+          {
+            "id": "alignment_position",
+            "ref": "alignment_position"
+          },
+          {
+            "id": "alignment_base",
+            "ref": "alignment_base"
+          },
+          {
+            "id": "marked_mutation",
+            "ref": "marked_mutation"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "conservation",
+        "dimensions": [
+          {
+            "id": "alignment_position",
+            "ref": "alignment_position"
+          }
+        ],
+        "measures": [
+          {
+            "id": "illustrative_conservation",
+            "ref": "illustrative_conservation"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "sequence_bases",
+      "alignment",
+      "conservation"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "6658b11e6f2695ee1a3e5ec85c7db229f97cd306ba5365955b0e9d4b07ef5ca5"
+}

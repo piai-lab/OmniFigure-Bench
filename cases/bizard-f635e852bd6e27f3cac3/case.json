@@ -1,0 +1,89 @@
+{
+  "id": "bizard-f635e852bd6e27f3cac3",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Correlation/ComplexHeatmap.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "sample_annotations",
+      "path": "data/semantic/sample_annotations.parquet"
+    },
+    {
+      "id": "probe_annotations",
+      "path": "data/semantic/probe_annotations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-TCGA.BRCA.sampleMap_HumanMethylation27_ch.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "methylation_probe": {
+          "column": "methylation_probe"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "measures": {
+        "methylation_value": {
+          "column": "methylation_value"
+        }
+      }
+    },
+    {
+      "input_id": "sample_annotations",
+      "fact": "sample_annotations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "measures": {
+        "illustrative_sample_value": {
+          "column": "illustrative_sample_value"
+        }
+      }
+    },
+    {
+      "input_id": "probe_annotations",
+      "fact": "probe_annotations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "methylation_probe": {
+          "column": "methylation_probe"
+        }
+      },
+      "measures": {
+        "illustrative_probe_value": {
+          "column": "illustrative_probe_value"
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

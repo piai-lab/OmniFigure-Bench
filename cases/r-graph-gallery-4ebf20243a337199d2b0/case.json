@@ -1,0 +1,43 @@
+{
+  "id": "r-graph-gallery-4ebf20243a337199d2b0",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/201-levelplot-with-latticeextra.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "row_index": true
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "input_001_001",
+      "measures": {
+        "x": {
+          "column": "x"
+        },
+        "y": {
+          "column": "y"
+        },
+        "z": {
+          "column": "z"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

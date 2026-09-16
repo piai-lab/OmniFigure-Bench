@@ -1,0 +1,43 @@
+{
+  "id": "r-graph-gallery-f4d5412cd2c17243a0a7",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/package/geomtextpath.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "authored_spiral",
+      "path": "data/authored_spiral.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "text": {
+          "column": "text"
+        },
+        "vertex": {
+          "column": "vertex"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "authored_spiral",
+      "measures": {
+        "x": {
+          "column": "x"
+        },
+        "y": {
+          "column": "y"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

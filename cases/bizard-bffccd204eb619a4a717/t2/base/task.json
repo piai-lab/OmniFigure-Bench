@@ -1,0 +1,76 @@
+{
+  "id": "bizard-bffccd204eb619a4a717",
+  "question": "Use the supplied measurements to produce vehicle-class fuel-economy boxplots. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "44fd22c4a02e46a496faf80f4f8aaccad089f9d1adbce7c84e2a3d6f6e04fa7b",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "class",
+            "id": "class",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "hwy",
+            "id": "hwy",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "1567f8a5bb45a87edc58",
+      "inputs": [
+        "1567f8a5bb45a87edc58/design.csv",
+        "1567f8a5bb45a87edc58/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "35d5417d69fe02ecac8e",
+      "inputs": [
+        "35d5417d69fe02ecac8e/design.csv",
+        "35d5417d69fe02ecac8e/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

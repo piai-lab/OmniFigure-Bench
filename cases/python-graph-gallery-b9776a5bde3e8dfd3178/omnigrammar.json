@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-b9776a5bde3e8dfd3178",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.taxon",
+        "id": "species",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "demonstration_group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "sepal_length",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "sepal_width",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "iris_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "species",
+            "ref": "species"
+          },
+          {
+            "id": "demonstration_group",
+            "ref": "demonstration_group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "sepal_length",
+            "ref": "sepal_length"
+          },
+          {
+            "id": "sepal_width",
+            "ref": "sepal_width"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "iris_observations",
+        "id": "iris_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "iris_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "76ec3844ead2f9f083ec681835cb7d6ae87383e1ce786c58292b850fff7d4ec0"
+}

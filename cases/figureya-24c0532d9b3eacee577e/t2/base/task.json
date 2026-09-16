@@ -1,0 +1,84 @@
+{
+  "id": "figureya-24c0532d9b3eacee577e/event_followup_separation",
+  "question": "Estimate the source gender-stratified disease-free survival and smoothed hazards with administrative censoring at 72 months. DFI.time is in days and DFI=1 is a disease-free-interval event; each unit links its follow-up duration to its event indicator and gender.",
+  "relation": "event_followup_linkage",
+  "intervention": "cohort_split",
+  "family": "02ec22a5e8d1483d8e0fe6ceb04d2a004687c1278d5b8e8bcc109d8a35512b9f",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "followup.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "DFI.time",
+            "id": "DFI.time",
+            "kind": "measure",
+            "concept": "temporal.survival_time",
+            "value_kind": "number"
+          },
+          {
+            "column": "gender",
+            "id": "gender",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "events.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "DFI",
+            "id": "DFI",
+            "kind": "dimension",
+            "concept": "statistics.event_status",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "design": "time_to_event",
+  "samples": [
+    {
+      "id": "ce0c89232b831065c63e",
+      "inputs": [
+        "ce0c89232b831065c63e/followup.csv",
+        "ce0c89232b831065c63e/events.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "d59d8051dfd27de84404",
+      "inputs": [
+        "d59d8051dfd27de84404/followup.csv",
+        "d59d8051dfd27de84404/events.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

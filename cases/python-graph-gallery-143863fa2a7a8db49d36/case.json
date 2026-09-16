@@ -1,0 +1,49 @@
+{
+  "id": "python-graph-gallery-143863fa2a7a8db49d36",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-two-maps-with-different-granulaties.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "county_unemployment",
+      "path": "data/county_unemployment.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "adm2_code": {
+          "column": "ADM2_CODE"
+        },
+        "county": {
+          "column": "county"
+        },
+        "geometry": {
+          "column": "geometry"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "state": {
+          "column": "state"
+        }
+      },
+      "fact": "county_unemployment",
+      "input_id": "county_unemployment",
+      "measures": {
+        "rate": {
+          "column": "rate"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

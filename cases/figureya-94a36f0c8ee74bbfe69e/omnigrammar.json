@@ -1,0 +1,120 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-94a36f0c8ee74bbfe69e",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.feature",
+        "id": "glycan",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "glycan_class",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.protein",
+        "id": "protein",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "glycan_count",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "glycans",
+        "dimensions": [
+          {
+            "id": "glycan",
+            "ref": "glycan"
+          },
+          {
+            "id": "glycan_class",
+            "ref": "glycan_class"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "proteins",
+        "dimensions": [
+          {
+            "id": "protein",
+            "ref": "protein"
+          }
+        ],
+        "measures": [
+          {
+            "id": "glycan_count",
+            "ref": "glycan_count"
+          }
+        ]
+      },
+      {
+        "id": "glycan_protein_links",
+        "dimensions": [
+          {
+            "id": "protein",
+            "ref": "protein"
+          },
+          {
+            "id": "glycan",
+            "ref": "glycan"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "glycan"
+        ],
+        "fact": "glycans",
+        "id": "glycans_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "protein"
+        ],
+        "fact": "proteins",
+        "id": "proteins_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "protein",
+          "glycan"
+        ],
+        "fact": "glycan_protein_links",
+        "id": "glycan_protein_links_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "glycans",
+      "proteins",
+      "glycan_protein_links"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "5c91a429edcdca320446dce94aa2bd8ab0f4dfabe5e586ea1219ee4d62ac19b8"
+}

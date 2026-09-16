@@ -1,0 +1,137 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-f840a905527799141b7e",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.patient",
+        "id": "id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "fustat",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "risk",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "age",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "gleason",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "psa",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "stage",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.survival_time",
+        "id": "futime",
+        "unit": "day",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "patient_subgroup_survival",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "id",
+            "ref": "id"
+          },
+          {
+            "id": "fustat",
+            "ref": "fustat"
+          },
+          {
+            "id": "risk",
+            "ref": "risk"
+          },
+          {
+            "id": "age",
+            "ref": "age"
+          },
+          {
+            "id": "gleason",
+            "ref": "gleason"
+          },
+          {
+            "id": "psa",
+            "ref": "psa"
+          },
+          {
+            "id": "stage",
+            "ref": "stage"
+          }
+        ],
+        "measures": [
+          {
+            "id": "futime",
+            "ref": "futime"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "patient_subgroup_survival",
+        "id": "patient_subgroup_survival_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "patient_subgroup_survival"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "48791e423c0d4299464f6eecc6ed47af4daee238ea152ead060156d4decdf103"
+}

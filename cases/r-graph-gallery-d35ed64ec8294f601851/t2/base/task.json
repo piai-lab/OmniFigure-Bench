@@ -1,0 +1,68 @@
+{
+  "id": "r-graph-gallery-d35ed64ec8294f601851",
+  "question": "Reproduce the source program's one-way ANOVA residual variance, Tukey HSD confidence intervals and treatment boxplots for value within treatment. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "acb137ea5c77455fa049ff6b5f3d1e34f8d130992bf8102109d07a5df1b3069c",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "value",
+            "id": "value",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "treatment",
+            "id": "treatment",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "treatment"
+    ]
+  },
+  "samples": [
+    {
+      "id": "769daa94671f364f83f4",
+      "inputs": [
+        "769daa94671f364f83f4/measurements.parquet",
+        "769daa94671f364f83f4/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "e3ffff6344e8ab4fff25",
+      "inputs": [
+        "e3ffff6344e8ab4fff25/measurements.parquet",
+        "e3ffff6344e8ab4fff25/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "bizard-38e9508a7d3dabc7259c/treatment_confounding",
+  "question": "Compare high-versus-low response distributions within each variety using the source Wilcoxon comparisons and boxplots. Variety is the identity of the tested variety (A-D); treatment is the high/low condition assigned to each observation.",
+  "relation": "within_variety_contrast_support",
+  "intervention": "treatment_confounding",
+  "family": "78eb3a0373808831cc0430f3b500333b47f76edcbd15cbe744dc7a0378b46968",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "observations.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "variety",
+            "id": "variety",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "treatment",
+            "id": "treatment",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "note",
+            "id": "note",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "design"
+      }
+    ],
+    "repetitions": [
+      {
+        "entity": "variety",
+        "over": "treatment"
+      },
+      {
+        "entity": "treatment",
+        "over": "variety"
+      }
+    ]
+  },
+  "design": "stratified_treatment_comparison",
+  "samples": [
+    {
+      "id": "01151320ede81e5d1a85",
+      "inputs": [
+        "01151320ede81e5d1a85/observations.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "46426e99451d475a8890",
+      "inputs": [
+        "46426e99451d475a8890/observations.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

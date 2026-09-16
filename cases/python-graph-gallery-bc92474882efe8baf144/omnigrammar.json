@@ -1,0 +1,94 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-bc92474882efe8baf144",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "decimal_doy",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "nw_precip_in_mm",
+        "unit": "mm",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "sw_precip_in_mm",
+        "unit": "mm",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "lysimeter_precipitation",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          },
+          {
+            "id": "decimal_doy",
+            "ref": "decimal_doy"
+          }
+        ],
+        "measures": [
+          {
+            "id": "nw_precip_in_mm",
+            "ref": "nw_precip_in_mm"
+          },
+          {
+            "id": "sw_precip_in_mm",
+            "ref": "sw_precip_in_mm"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "lysimeter_precipitation",
+        "id": "lysimeter_precipitation_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "lysimeter_precipitation"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "d89f470a1e25c6b6ea4d1d90c2f2e10a24ab431052d93532085ce2d19d23fe3f"
+}

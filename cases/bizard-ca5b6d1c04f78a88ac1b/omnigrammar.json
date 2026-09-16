@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-ca5b6d1c04f78a88ac1b",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Group1",
+        "concept": "structure.group",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Group2",
+        "concept": "structure.group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "Value",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "Group1",
+            "ref": "Group1"
+          },
+          {
+            "id": "Group2",
+            "ref": "Group2"
+          }
+        ],
+        "measures": [
+          {
+            "id": "Value",
+            "ref": "Value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "6ef933ddafc0775fc4e3bd4f77e26c4d6cb993e31016109893ed5cf5e2cc0939"
+}

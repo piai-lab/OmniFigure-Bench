@@ -1,0 +1,13 @@
+source,target,importance
+A,B,1
+A,B,4
+A,C,3
+A,D,1
+A,J,2
+J,A,1
+B,E,3
+B,F,3
+C,G,2
+C,H,2
+D,I,3
+I,I,3

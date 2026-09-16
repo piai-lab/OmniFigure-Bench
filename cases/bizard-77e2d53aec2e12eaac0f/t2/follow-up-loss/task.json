@@ -1,0 +1,65 @@
+{
+  "id": "bizard-77e2d53aec2e12eaac0f/follow-up-loss",
+  "question": "Plot chick-specific weight trajectories across follow-up time, with the same chick represented by a continuous series across its observed visits.",
+  "relation": "longitudinal_follow_up",
+  "intervention": "occasion_specific_identity",
+  "family": "2eef06a138c0870eb5bfa591fe2e39b5bbcceb1baabc80a362b12941c7e5bf91",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "dataframe.csv",
+        "layout": "design",
+        "key": [
+          "subject",
+          "visit"
+        ],
+        "fields": [
+          {
+            "column": "subject",
+            "id": "subject",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "visit",
+            "id": "visit",
+            "kind": "dimension",
+            "concept": "temporal",
+            "value_kind": "number"
+          },
+          {
+            "column": "value",
+            "id": "value",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "repetitions": [
+      {
+        "entity": "subject",
+        "over": "visit"
+      }
+    ]
+  },
+  "design": "longitudinal_follow_up",
+  "samples": [
+    {
+      "id": "22fd606a04396d2ed48a",
+      "inputs": [
+        "22fd606a04396d2ed48a/dataframe.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "d815ac841ac080277f47",
+      "inputs": [
+        "d815ac841ac080277f47/dataframe.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

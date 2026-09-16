@@ -1,0 +1,46 @@
+{
+  "id": "r-graph-gallery-9f37bd0b53979080c9a1",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-extended-dumbbell-plot-ggplot2.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "annual_enrollment",
+      "path": "data/annual_enrollment.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "gender"
+      },
+      "column_selector": {
+        "include": [
+          "Males",
+          "Females"
+        ]
+      },
+      "combine": "columns",
+      "dimensions": {
+        "Year": {
+          "column": "Year"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "annual_enrollment",
+      "measure": "enrollment",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

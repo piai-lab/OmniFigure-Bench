@@ -1,0 +1,76 @@
+{
+  "id": "python-graph-gallery-b42a9d980e69f81d2ba2",
+  "question": "Reproduce the source program's day-by-smoking-status bill distributions for total_bill within day, smoker. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "5b66e4a7668c235eca3fe0c3c92644a0d2a98a33d51c758b1f2580ddf5645403",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "total_bill",
+            "id": "total_bill",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "day",
+            "id": "day",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "smoker",
+            "id": "smoker",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "day",
+      "smoker"
+    ]
+  },
+  "samples": [
+    {
+      "id": "2f0d5e0631757a5df00c",
+      "inputs": [
+        "2f0d5e0631757a5df00c/measurements.parquet",
+        "2f0d5e0631757a5df00c/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "cb8dc94def53f5c356d3",
+      "inputs": [
+        "cb8dc94def53f5c356d3/measurements.parquet",
+        "cb8dc94def53f5c356d3/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

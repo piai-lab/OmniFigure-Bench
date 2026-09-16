@@ -1,0 +1,76 @@
+{
+  "id": "bizard-70124528a364f37899a7",
+  "question": "Use the supplied measurements to produce species-specific sepal-length density ridges. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "9a9541e64a4986386eec3c7df13297d06c6d395e57f26a86244d5134303f960b",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Species",
+            "id": "Species",
+            "kind": "dimension",
+            "concept": "bio.taxon",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Length",
+            "id": "Sepal_Length",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "a9090d415db62bd093d0",
+      "inputs": [
+        "a9090d415db62bd093d0/design.csv",
+        "a9090d415db62bd093d0/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "d4dfd31ce3971266d750",
+      "inputs": [
+        "d4dfd31ce3971266d750/design.csv",
+        "d4dfd31ce3971266d750/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

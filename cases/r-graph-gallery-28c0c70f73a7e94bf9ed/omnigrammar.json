@@ -1,0 +1,106 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-28c0c70f73a7e94bf9ed",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "geo.country",
+        "id": "M49",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "Area",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "continent",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "Item",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "Year",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "Value",
+        "unit": "hg/ha",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "M49",
+            "ref": "M49"
+          },
+          {
+            "id": "Area",
+            "ref": "Area"
+          },
+          {
+            "id": "continent",
+            "ref": "continent"
+          },
+          {
+            "id": "Item",
+            "ref": "Item"
+          },
+          {
+            "id": "Year",
+            "ref": "Year"
+          }
+        ],
+        "measures": [
+          {
+            "id": "Value",
+            "ref": "Value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "M49",
+          "Item",
+          "Year"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ed0a18d93e8cffae3271dffb632a2789f28157a223e4b461acb9a30f3a2ff25d"
+}

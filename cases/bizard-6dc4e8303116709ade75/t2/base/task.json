@@ -1,0 +1,76 @@
+{
+  "id": "bizard-6dc4e8303116709ade75",
+  "question": "Use the supplied measurements to produce the joint distribution of the two gene-expression measurements from the same biological samples. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "same_sample_gene_covariation",
+  "intervention": "cohort_split",
+  "family": "481583da743df965683881d5321a93656a4f3870737711b841b4f4ba3c97d9d1",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "expression_NM_000016",
+            "id": "expression_NM_000016",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "expression_NM_000017",
+            "id": "expression_NM_000017",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "62ae4e50fadc3a74b0e3",
+      "inputs": [
+        "62ae4e50fadc3a74b0e3/design.csv",
+        "62ae4e50fadc3a74b0e3/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "909fd17a65bd8f9a6d05",
+      "inputs": [
+        "909fd17a65bd8f9a6d05/design.csv",
+        "909fd17a65bd8f9a6d05/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

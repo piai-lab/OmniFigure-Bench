@@ -1,0 +1,83 @@
+{
+  "id": "bizard-0b8de58d8f4dbb82664d",
+  "question": "Use the supplied measurements to produce gene-specific tumor-versus-normal mean expression stacked bars. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_summary",
+  "intervention": "cohort_split",
+  "family": "870323471a55ba8fc1511cdf6a9a0dc461bf32acca74cd255dd2754d679134e4",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "gene",
+            "id": "gene",
+            "kind": "dimension",
+            "concept": "bio.gene",
+            "value_kind": "category"
+          },
+          {
+            "column": "sample_type",
+            "id": "sample_type",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "expression",
+            "id": "expression",
+            "kind": "measure",
+            "concept": "measurement.expression",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "005c2b4360127923aadf",
+      "inputs": [
+        "005c2b4360127923aadf/design.csv",
+        "005c2b4360127923aadf/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "774914512252a4e8941b",
+      "inputs": [
+        "774914512252a4e8941b/design.csv",
+        "774914512252a4e8941b/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

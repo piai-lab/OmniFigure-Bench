@@ -1,0 +1,82 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-6eb2e9985c5f157de99b",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "species",
+        "concept": "bio.taxon",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "sex",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "flipper_length_mm",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "mm"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "species",
+            "ref": "species"
+          },
+          {
+            "id": "sex",
+            "ref": "sex"
+          }
+        ],
+        "measures": [
+          {
+            "id": "flipper_length_mm",
+            "ref": "flipper_length_mm"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "5ae6e6348240e9573a46f6ae43a518fdf4a51cfa807e629d3567c9a6adcc796d"
+}

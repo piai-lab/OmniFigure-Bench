@@ -1,0 +1,68 @@
+{
+  "id": "python-graph-gallery-b5f36282c3277a45fb1a",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/231-chord-diagram-with-bokeh.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "links",
+      "path": "data/links.parquet"
+    },
+    {
+      "id": "nodes",
+      "path": "data/nodes.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "fact": "links",
+      "input_id": "links",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "name": {
+          "column": "name"
+        },
+        "node": {
+          "column": "node"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "nodes",
+      "input_id": "nodes",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

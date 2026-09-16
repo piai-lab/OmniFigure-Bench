@@ -1,0 +1,113 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-9192935bae2776cb843f",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "tumor_type",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.pathway",
+        "id": "pathway",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.proportion",
+        "id": "maximum_tumor_change",
+        "unit": "percent",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "provided_t_statistic",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "tumor_change",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "tumor_type",
+            "ref": "tumor_type"
+          }
+        ],
+        "measures": [
+          {
+            "id": "maximum_tumor_change",
+            "ref": "maximum_tumor_change"
+          }
+        ]
+      },
+      {
+        "id": "provided_pathway_t",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "pathway",
+            "ref": "pathway"
+          }
+        ],
+        "measures": [
+          {
+            "id": "provided_t_statistic",
+            "ref": "provided_t_statistic"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "tumor_change",
+        "id": "tumor_change_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "provided_pathway_t",
+        "id": "provided_pathway_t_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "tumor_change",
+      "provided_pathway_t"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "e8e0572cfc47457419ca48c5be32aadf1c1a805321ace51db4339d509f22303d"
+}

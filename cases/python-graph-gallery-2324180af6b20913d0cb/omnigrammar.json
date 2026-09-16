@@ -1,0 +1,112 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-2324180af6b20913d0cb",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "gemeente",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "name_fr",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "name_nl",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "geometry",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "werkloosheidsgraad",
+        "unit": "percent",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "municipality_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "gemeente",
+            "ref": "gemeente"
+          },
+          {
+            "id": "name_fr",
+            "ref": "name_fr"
+          },
+          {
+            "id": "name_nl",
+            "ref": "name_nl"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": [
+          {
+            "id": "werkloosheidsgraad",
+            "ref": "werkloosheidsgraad"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "municipality_observations",
+        "id": "municipality_observations_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "name_nl"
+        ],
+        "fact": "municipality_observations",
+        "id": "municipality_geometry_name_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "municipality_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "420293e42da28f69b4e5ecd65e30f3f1012fd8e6ce9f2166c82d37771821a9fb"
+}

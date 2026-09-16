@@ -1,0 +1,83 @@
+{
+  "id": "bizard-38e9508a7d3dabc7259c",
+  "question": "Use the supplied measurements to produce within-variety high-versus-low treatment response boxplots and Wilcoxon comparisons. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "within_variety_contrast_support",
+  "intervention": "cohort_split",
+  "family": "78eb3a0373808831cc0430f3b500333b47f76edcbd15cbe744dc7a0378b46968",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "variety",
+            "id": "variety",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "treatment",
+            "id": "treatment",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "note",
+            "id": "note",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "2a6951d59c8a548c870d",
+      "inputs": [
+        "2a6951d59c8a548c870d/design.csv",
+        "2a6951d59c8a548c870d/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "bdc25d13e06536a06672",
+      "inputs": [
+        "bdc25d13e06536a06672/design.csv",
+        "bdc25d13e06536a06672/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

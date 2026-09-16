@@ -1,0 +1,55 @@
+{
+  "id": "bizard-ecb0e1c84aadf654a0b9",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Correlation/Bubble.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-raponi2006_public_raponi2006_public_clinicalMatrix.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "sample": {
+          "column": "sample"
+        },
+        "T": {
+          "column": "T"
+        }
+      },
+      "measures": {
+        "survival_time": {
+          "column": "survival_time"
+        },
+        "Age": {
+          "column": "Age"
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json",
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

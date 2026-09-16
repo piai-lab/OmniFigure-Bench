@@ -1,0 +1,69 @@
+{
+  "id": "python-graph-gallery-2f79d4750926354d4fb6",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/density-chart-multiple-groups-seaborn.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "probability_responses",
+      "path": "data/probability_responses.parquet"
+    },
+    {
+      "id": "diamond_observations",
+      "path": "data/diamond_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "probability_phrase"
+      },
+      "column_selector": {
+        "include": [
+          "Almost No Chance",
+          "About Even",
+          "Probable",
+          "Almost Certainly"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "probability_responses",
+      "input_id": "probability_responses",
+      "measure": "probability_responses_value",
+      "measures": {},
+      "mode": "matrix"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "cut": {
+          "column": "cut"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "diamond_observations",
+      "input_id": "diamond_observations",
+      "measures": {
+        "price": {
+          "column": "price"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

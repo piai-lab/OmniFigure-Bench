@@ -1,0 +1,42 @@
+{
+  "id": "vegalite-layer_ranged_dot",
+  "source": {
+    "name": "vega-lite",
+    "url": "https://github.com/vega/vega-lite/blob/f4bb2188709204860329aff2aeaf678c0280c315/examples/specs/layer_ranged_dot.vl.json"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "query_001_001",
+      "path": "data/query_001_001.json"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.json",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "country": {
+          "column": "country"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "observations",
+      "input_id": "query_001_001",
+      "measures": {
+        "life_expect": {
+          "column": "life_expect"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

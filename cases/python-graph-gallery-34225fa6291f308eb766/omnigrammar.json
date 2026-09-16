@@ -1,0 +1,71 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-34225fa6291f308eb766",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "date",
+        "value": {
+          "kind": "datetime"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "temperature",
+        "unit": "degree Celsius",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "daily_temperature",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "date",
+            "ref": "date"
+          }
+        ],
+        "measures": [
+          {
+            "id": "temperature",
+            "ref": "temperature"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "daily_temperature",
+        "id": "daily_temperature_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "daily_temperature"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "42853bbe0bb454e4c68fcd829420c00ea002b032a79b6e6811db80f3b0b9333f"
+}

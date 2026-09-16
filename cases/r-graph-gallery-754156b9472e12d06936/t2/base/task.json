@@ -1,0 +1,170 @@
+{
+  "id": "r-graph-gallery-754156b9472e12d06936",
+  "question": "Reproduce the source program's distribution of reported probabilities for Almost Certainly, Very Good Chance, We Believe, Likely, About Even, Little Chance, Chances Are Slight, Almost No Chance. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "267f474f1c6d9c69b4b20ed9d75da27e944f3a9c85c5d332413d2501720a0fa4",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "Almost Certainly",
+            "id": "Almost Certainly",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Highly Likely",
+            "id": "Highly Likely",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Very Good Chance",
+            "id": "Very Good Chance",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Probable",
+            "id": "Probable",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Likely",
+            "id": "Likely",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Probably",
+            "id": "Probably",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "We Believe",
+            "id": "We Believe",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Better Than Even",
+            "id": "Better Than Even",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "About Even",
+            "id": "About Even",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "We Doubt",
+            "id": "We Doubt",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Improbable",
+            "id": "Improbable",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Unlikely",
+            "id": "Unlikely",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Probably Not",
+            "id": "Probably Not",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Little Chance",
+            "id": "Little Chance",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Almost No Chance",
+            "id": "Almost No Chance",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Highly Unlikely",
+            "id": "Highly Unlikely",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Chances Are Slight",
+            "id": "Chances Are Slight",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": []
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "8cffb538a1272dcf4113",
+      "inputs": [
+        "8cffb538a1272dcf4113/measurements.parquet",
+        "8cffb538a1272dcf4113/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "9f507cba2bed12f7b8ce",
+      "inputs": [
+        "9f507cba2bed12f7b8ce/measurements.parquet",
+        "9f507cba2bed12f7b8ce/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

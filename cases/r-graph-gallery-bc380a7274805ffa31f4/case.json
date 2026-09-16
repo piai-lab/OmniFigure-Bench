@@ -1,0 +1,37 @@
+{
+  "id": "r-graph-gallery-bc380a7274805ffa31f4",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/218-basic-barplots-with-ggplot2.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "category": {
+          "column": "name"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "input_001_001",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,48 @@
+{
+  "id": "r-graph-gallery-4eb1abfc660f96bcaea5",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-circular-lollipop-plot-with-ggplot2.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "password_durations",
+      "path": "data/password_durations.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "category": {
+          "column": "category"
+        },
+        "password": {
+          "column": "password"
+        },
+        "rank": {
+          "column": "rank"
+        },
+        "time_unit": {
+          "column": "time_unit"
+        }
+      },
+      "fact": "passwords",
+      "input_id": "password_durations",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

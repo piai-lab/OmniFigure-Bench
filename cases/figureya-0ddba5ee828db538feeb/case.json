@@ -1,0 +1,100 @@
+{
+  "id": "figureya-0ddba5ee828db538feeb",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa316RF_XGBoost_Boruta/FigureYa316RF_XGBoost_Boruta.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_patient_probe_predictors",
+      "path": "data/primary_patient_probe_predictors.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "probe"
+      },
+      "column_selector": {
+        "include": [
+          "cg00008544",
+          "cg00013006",
+          "cg00013618",
+          "cg00014561",
+          "cg00017475",
+          "cg00031105",
+          "cg00032686",
+          "cg00032959",
+          "cg00033304",
+          "cg00036263",
+          "cg00039564",
+          "cg00040419",
+          "cg00053135",
+          "cg00058009",
+          "cg00060627",
+          "cg00099976",
+          "cg00102512",
+          "cg00109776",
+          "cg00113020",
+          "cg00113623",
+          "cg00114618",
+          "cg00115040",
+          "cg00121876",
+          "cg00124045",
+          "cg00127150",
+          "cg00128425",
+          "cg00133811",
+          "cg00134728",
+          "cg00139242",
+          "cg00139683",
+          "cg00142925",
+          "cg00145438",
+          "cg00145969",
+          "cg00148867",
+          "cg00151250",
+          "cg00155846",
+          "cg00156669",
+          "cg00157016",
+          "cg00160981",
+          "cg00162862",
+          "cg00164217",
+          "cg00164500",
+          "cg00168009",
+          "cg00168942",
+          "cg00171565",
+          "cg00176672",
+          "cg00186529",
+          "cg00188032",
+          "cg00192750",
+          "cg00197191"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "patient": {
+          "column": "patient"
+        }
+      },
+      "fact": "patient_probe_predictors",
+      "input_id": "primary_patient_probe_predictors",
+      "measure": "probe_value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

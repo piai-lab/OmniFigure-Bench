@@ -1,0 +1,65 @@
+{
+  "id": "python-graph-gallery-f3e4b061fda6a4ec6fa4",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/324-map-a-color-to-network-nodes.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "connections",
+      "path": "data/connections.parquet"
+    },
+    {
+      "id": "node_attributes",
+      "path": "data/node_attributes.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "from": {
+          "column": "from"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "to": {
+          "column": "to"
+        }
+      },
+      "fact": "connections",
+      "input_id": "connections",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "node": {
+          "column": "node"
+        },
+        "node_group": {
+          "column": "node_group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "node_attributes",
+      "input_id": "node_attributes",
+      "measures": {
+        "node_value": {
+          "column": "node_value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

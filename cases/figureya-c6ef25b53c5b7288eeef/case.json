@@ -1,0 +1,45 @@
+{
+  "id": "figureya-c6ef25b53c5b7288eeef",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa25Sankey_update/FigureYa25Sankey_update.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_joint_categorical_records",
+      "path": "data/primary_joint_categorical_records.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        },
+        "mutation": {
+          "column": "mutation"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "source_row_name": {
+          "column": "source_row_name"
+        },
+        "subtype": {
+          "column": "subtype"
+        }
+      },
+      "fact": "joint_categorical_records",
+      "input_id": "primary_joint_categorical_records",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,91 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-13300efefeb250259c47",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "names",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "parents",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "names",
+            "ref": "names",
+            "role": "child"
+          },
+          {
+            "id": "parents",
+            "ref": "parents",
+            "role": "parent"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "primary_observations",
+        "id": "primary_observations_row_key",
+        "op": "key"
+      },
+      {
+        "fact": "primary_observations",
+        "from": [
+          "names"
+        ],
+        "id": "child_has_one_parent",
+        "op": "functional_dependency",
+        "to": [
+          "parents"
+        ]
+      },
+      {
+        "fact": "primary_observations",
+        "id": "hierarchy_is_directed",
+        "op": "directed"
+      },
+      {
+        "fact": "primary_observations",
+        "id": "hierarchy_is_acyclic",
+        "op": "acyclic"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "bdbac7ad01fbf3b8eb8cf6cfbb44ee87aae94178a45327f4ca210a259fed6697"
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-b3b6c243756b069b2c9e",
+  "model": {
+    "dimensions": [
+      {
+        "id": "miRNA",
+        "concept": "bio.gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "compound",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "organ",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "direction",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "regulation",
+        "dimensions": [
+          {
+            "id": "miRNA",
+            "ref": "miRNA"
+          },
+          {
+            "id": "compound",
+            "ref": "compound"
+          },
+          {
+            "id": "organ",
+            "ref": "organ"
+          },
+          {
+            "id": "direction",
+            "ref": "direction"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "id": "regulation_key",
+        "op": "key",
+        "fact": "regulation",
+        "dimensions": [
+          "miRNA",
+          "compound",
+          "organ"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "regulation"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "003b1ebdba920e0cd7368b3d18223ee0b110c3c97bda2d84234bb08d73819c7a"
+}

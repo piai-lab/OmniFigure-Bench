@@ -1,0 +1,83 @@
+{
+  "id": "bizard-9e5aae78612478832a3e",
+  "question": "Use the supplied measurements to produce weight-fuel-economy regressions with multiple marginal histogram views. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "71ea933ce9e3d9990ec32143f714c0c7775481e716ce8441daeaf13b5ea8b569",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "wt",
+            "id": "wt",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "mpg",
+            "id": "mpg",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "cyl",
+            "id": "cyl",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "57058eadf366a16aebc0",
+      "inputs": [
+        "57058eadf366a16aebc0/design.csv",
+        "57058eadf366a16aebc0/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "74df80cbb13750190044",
+      "inputs": [
+        "74df80cbb13750190044/design.csv",
+        "74df80cbb13750190044/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bizard-3c0d2f2c84c048f3b077",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Correlation/ComplexHeatmap.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-TCGA.BRCA.sampleMap_HumanMethylation27_ch.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "methylation_probe": {
+          "column": "methylation_probe"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "measures": {
+        "methylation_value": {
+          "column": "methylation_value"
+        }
+      }
+    }
+  ],
+  "tasks": {}
+}

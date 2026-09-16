@@ -1,0 +1,50 @@
+{
+  "id": "python-graph-gallery-1496cf7b9a0be8066acc",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-waffle-with-small-multiples.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "series_observations",
+      "path": "data/series_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "waste_type"
+      },
+      "column_selector": {
+        "include": [
+          "household_waste_recycled_dry_perc",
+          "household_waste_recycled_green_perc",
+          "household_waste_not_recycled_perc_est"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "display_name": {
+          "column": "Display_name"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "series_observations",
+      "input_id": "series_observations",
+      "measure": "value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

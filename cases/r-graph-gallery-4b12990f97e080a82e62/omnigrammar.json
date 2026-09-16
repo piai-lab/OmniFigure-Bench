@@ -1,0 +1,93 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-4b12990f97e080a82e62",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "network_edges_record",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "node",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "age_class",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "network_edges",
+        "dimensions": [
+          {
+            "id": "network_edges_record",
+            "ref": "network_edges_record"
+          },
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "source"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "target"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "node_classes",
+        "dimensions": [
+          {
+            "id": "node",
+            "ref": "node"
+          },
+          {
+            "id": "age_class",
+            "ref": "age_class"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "network_edges_record"
+        ],
+        "fact": "network_edges",
+        "id": "network_edges_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "node"
+        ],
+        "fact": "node_classes",
+        "id": "node_classes_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "network_edges",
+      "node_classes"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "c6e8b1c3f8630ce52672cf602cf517192b708e3f671d5b3aa861d948f784fe11"
+}

@@ -1,0 +1,48 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+sessioninfo::session_info("attached")
+
+# Load iris dataset
+iris <- read.csv(gzfile("data/001-iris.gz"), check.names=FALSE)
+
+# Load Lung Cancer (Raponi 2006) clinical data
+TCGA_clinic <- readr::read_tsv("data/002-raponi2006_public-2Fraponi2006_public_clinicalMatrix.gz") %>%
+  mutate(T = as.factor(T))
+head(TCGA_clinic)
+
+#| label: fig-BasicRidgeline
+#| fig-cap: "Basic Ridgeline Plot Using the `iris` Dataset"
+#| out.width: "95%"
+#| warning: false
+
+# Basic Ridgeline plot
+p1_1 <- ggplot(iris, aes(x = Sepal.Length, y = Species, fill = Species)) +
+  geom_density_ridges(alpha = 0.5) +
+  theme_ridges(font_size = 16, grid = TRUE) +
+  theme(legend.position = "right")
+
+p1_1
+
+#| label: fig-BasicRidgeline2
+#| fig-cap: "Basic Ridgeline Plot Using the `Lung Cancer (Raponi 2006)` Dataset"
+#| out.width: "95%"
+#| warning: false
+
+# Basic Ridgeline plot
+p1_2 <- ggplot(TCGA_clinic, aes(x = OS.time, y = T, fill = T)) +
+  geom_density_ridges(alpha = 0.5, scale = 2) +
+  theme_ridges(font_size = 16, grid = TRUE) +
+  theme(legend.position = "right")
+
+p1_2
+
+#| label: fig-ChangingShapes
+#| fig-cap: "Histogram Ridgeline Plots Using the `iris` Dataset"
+#| out.width: "95%"
+#| warning: false
+
+p2_1 <- ggplot(iris, aes(x = Sepal.Length, y = Species, fill = Species)) +
+  geom_density_ridges(alpha = 0.5, stat = "binline", bins = 10) +
+  theme_ridges(font_size = 16, grid = TRUE) +
+  theme(legend.position = "none")
+
+p2_1

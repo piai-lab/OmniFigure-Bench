@@ -1,0 +1,42 @@
+{
+  "id": "figureya-db3f917e13a1aca35135",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa15WGCNA/FigureYa15WGCNA.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "transcript_expression",
+      "path": "data/transcript_expression.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "sample": {
+          "column": "sample"
+        },
+        "transcript": {
+          "column": "transcript"
+        }
+      },
+      "fact": "transcript_expression",
+      "input_id": "transcript_expression",
+      "measures": {
+        "tpm": {
+          "column": "tpm"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

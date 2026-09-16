@@ -1,0 +1,8 @@
+{
+  "id": "t1-figureya-03469d45f966b8e5ae03",
+  "inputs": [
+    "clinical-types.csv",
+    "gene-pathways.csv",
+    "mutation-cells-long.csv"
+  ]
+}

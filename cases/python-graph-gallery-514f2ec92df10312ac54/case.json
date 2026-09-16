@@ -1,0 +1,63 @@
+{
+  "id": "python-graph-gallery-514f2ec92df10312ac54",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/200-basic-treemap-with-python.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "people_counts",
+      "path": "data/people_counts.parquet"
+    },
+    {
+      "id": "inline_sizes",
+      "path": "data/inline_sizes.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "people_counts",
+      "input_id": "people_counts",
+      "measures": {
+        "nb_people": {
+          "column": "nb_people"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "inline_sizes",
+      "input_id": "inline_sizes",
+      "measures": {
+        "size": {
+          "column": "size"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

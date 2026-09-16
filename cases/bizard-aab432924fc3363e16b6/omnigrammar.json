@@ -1,0 +1,90 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-aab432924fc3363e16b6",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "sample",
+        "concept": "bio.patient",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "item",
+        "concept": "structure.group",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "start",
+        "concept": "temporal.timepoint",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "end",
+        "concept": "temporal.timepoint",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "item",
+            "ref": "item"
+          },
+          {
+            "id": "start",
+            "ref": "start"
+          },
+          {
+            "id": "end",
+            "ref": "end"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "3db0ecd742e475f41891ef6fa1e38152286bcb3697d34274559df044fdbf9e93"
+}

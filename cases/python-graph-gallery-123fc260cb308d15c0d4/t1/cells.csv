@@ -1,0 +1,2442 @@
+observation,year,state,party
+obs_000001,1976,AK,democrat
+obs_000002,1976,AK,did not vote
+obs_000003,1976,AK,other
+obs_000004,1976,AK,republican
+obs_000005,1976,AL,democrat
+obs_000006,1976,AL,did not vote
+obs_000007,1976,AL,other
+obs_000008,1976,AL,republican
+obs_000009,1976,AR,democrat
+obs_000010,1976,AR,did not vote
+obs_000011,1976,AR,other
+obs_000012,1976,AR,republican
+obs_000013,1976,AZ,democrat
+obs_000014,1976,AZ,did not vote
+obs_000015,1976,AZ,other
+obs_000016,1976,AZ,republican
+obs_000017,1976,CA,democrat
+obs_000018,1976,CA,did not vote
+obs_000019,1976,CA,other
+obs_000020,1976,CA,republican
+obs_000021,1976,CO,democrat
+obs_000022,1976,CO,did not vote
+obs_000023,1976,CO,other
+obs_000024,1976,CO,republican
+obs_000025,1976,CT,democrat
+obs_000026,1976,CT,did not vote
+obs_000027,1976,CT,other
+obs_000028,1976,CT,republican
+obs_000029,1976,DC,democrat
+obs_000030,1976,DC,did not vote
+obs_000031,1976,DC,other
+obs_000032,1976,DC,republican
+obs_000033,1976,DE,democrat
+obs_000034,1976,DE,did not vote
+obs_000035,1976,DE,other
+obs_000036,1976,DE,republican
+obs_000037,1976,FL,democrat
+obs_000038,1976,FL,did not vote
+obs_000039,1976,FL,other
+obs_000040,1976,FL,republican
+obs_000041,1976,GA,democrat
+obs_000042,1976,GA,did not vote
+obs_000043,1976,GA,republican
+obs_000044,1976,HI,democrat
+obs_000045,1976,HI,did not vote
+obs_000046,1976,HI,other
+obs_000047,1976,HI,republican
+obs_000048,1976,IA,democrat
+obs_000049,1976,IA,did not vote
+obs_000050,1976,IA,other
+obs_000051,1976,IA,republican
+obs_000052,1976,ID,democrat
+obs_000053,1976,ID,did not vote
+obs_000054,1976,ID,other
+obs_000055,1976,ID,republican
+obs_000056,1976,IL,democrat
+obs_000057,1976,IL,did not vote
+obs_000058,1976,IL,other
+obs_000059,1976,IL,republican
+obs_000060,1976,IN,democrat
+obs_000061,1976,IN,did not vote
+obs_000062,1976,IN,other
+obs_000063,1976,IN,republican
+obs_000064,1976,KS,democrat
+obs_000065,1976,KS,did not vote
+obs_000066,1976,KS,other
+obs_000067,1976,KS,republican
+obs_000068,1976,KY,democrat
+obs_000069,1976,KY,did not vote
+obs_000070,1976,KY,other
+obs_000071,1976,KY,republican
+obs_000072,1976,LA,democrat
+obs_000073,1976,LA,did not vote
+obs_000074,1976,LA,other
+obs_000075,1976,LA,republican
+obs_000076,1976,MA,democrat
+obs_000077,1976,MA,did not vote
+obs_000078,1976,MA,other
+obs_000079,1976,MA,republican
+obs_000080,1976,MD,democrat
+obs_000081,1976,MD,did not vote
+obs_000082,1976,MD,republican
+obs_000083,1976,ME,democrat
+obs_000084,1976,ME,did not vote
+obs_000085,1976,ME,other
+obs_000086,1976,ME,republican
+obs_000087,1976,MI,democrat
+obs_000088,1976,MI,did not vote
+obs_000089,1976,MI,other
+obs_000090,1976,MI,republican
+obs_000091,1976,MN,democrat
+obs_000092,1976,MN,did not vote
+obs_000093,1976,MN,other
+obs_000094,1976,MN,republican
+obs_000095,1976,MO,democrat
+obs_000096,1976,MO,did not vote
+obs_000097,1976,MO,other
+obs_000098,1976,MO,republican
+obs_000099,1976,MS,democrat
+obs_000100,1976,MS,did not vote
+obs_000101,1976,MS,other
+obs_000102,1976,MS,republican
+obs_000103,1976,MT,democrat
+obs_000104,1976,MT,did not vote
+obs_000105,1976,MT,other
+obs_000106,1976,MT,republican
+obs_000107,1976,NC,democrat
+obs_000108,1976,NC,did not vote
+obs_000109,1976,NC,other
+obs_000110,1976,NC,republican
+obs_000111,1976,ND,democrat
+obs_000112,1976,ND,did not vote
+obs_000113,1976,ND,other
+obs_000114,1976,ND,republican
+obs_000115,1976,NE,democrat
+obs_000116,1976,NE,did not vote
+obs_000117,1976,NE,other
+obs_000118,1976,NE,republican
+obs_000119,1976,NH,democrat
+obs_000120,1976,NH,did not vote
+obs_000121,1976,NH,other
+obs_000122,1976,NH,republican
+obs_000123,1976,NJ,democrat
+obs_000124,1976,NJ,did not vote
+obs_000125,1976,NJ,other
+obs_000126,1976,NJ,republican
+obs_000127,1976,NM,democrat
+obs_000128,1976,NM,did not vote
+obs_000129,1976,NM,other
+obs_000130,1976,NM,republican
+obs_000131,1976,NV,democrat
+obs_000132,1976,NV,did not vote
+obs_000133,1976,NV,other
+obs_000134,1976,NV,republican
+obs_000135,1976,NY,democrat
+obs_000136,1976,NY,did not vote
+obs_000137,1976,NY,other
+obs_000138,1976,NY,republican
+obs_000139,1976,OH,democrat
+obs_000140,1976,OH,did not vote
+obs_000141,1976,OH,other
+obs_000142,1976,OH,republican
+obs_000143,1976,OK,democrat
+obs_000144,1976,OK,did not vote
+obs_000145,1976,OK,other
+obs_000146,1976,OK,republican
+obs_000147,1976,OR,democrat
+obs_000148,1976,OR,did not vote
+obs_000149,1976,OR,other
+obs_000150,1976,OR,republican
+obs_000151,1976,PA,democrat
+obs_000152,1976,PA,did not vote
+obs_000153,1976,PA,other
+obs_000154,1976,PA,republican
+obs_000155,1976,RI,democrat
+obs_000156,1976,RI,did not vote
+obs_000157,1976,RI,other
+obs_000158,1976,RI,republican
+obs_000159,1976,SC,democrat
+obs_000160,1976,SC,did not vote
+obs_000161,1976,SC,other
+obs_000162,1976,SC,republican
+obs_000163,1976,SD,democrat
+obs_000164,1976,SD,did not vote
+obs_000165,1976,SD,other
+obs_000166,1976,SD,republican
+obs_000167,1976,TN,democrat
+obs_000168,1976,TN,did not vote
+obs_000169,1976,TN,other
+obs_000170,1976,TN,republican
+obs_000171,1976,TX,democrat
+obs_000172,1976,TX,did not vote
+obs_000173,1976,TX,other
+obs_000174,1976,TX,republican
+obs_000175,1976,UT,democrat
+obs_000176,1976,UT,did not vote
+obs_000177,1976,UT,other
+obs_000178,1976,UT,republican
+obs_000179,1976,VA,democrat
+obs_000180,1976,VA,did not vote
+obs_000181,1976,VA,other
+obs_000182,1976,VA,republican
+obs_000183,1976,VT,democrat
+obs_000184,1976,VT,did not vote
+obs_000185,1976,VT,other
+obs_000186,1976,VT,republican
+obs_000187,1976,WA,democrat
+obs_000188,1976,WA,did not vote
+obs_000189,1976,WA,other
+obs_000190,1976,WA,republican
+obs_000191,1976,WI,democrat
+obs_000192,1976,WI,did not vote
+obs_000193,1976,WI,other
+obs_000194,1976,WI,republican
+obs_000195,1976,WV,democrat
+obs_000196,1976,WV,did not vote
+obs_000197,1976,WV,republican
+obs_000198,1976,WY,democrat
+obs_000199,1976,WY,did not vote
+obs_000200,1976,WY,other
+obs_000201,1976,WY,republican
+obs_000202,1980,AK,democrat
+obs_000203,1980,AK,did not vote
+obs_000204,1980,AK,other
+obs_000205,1980,AK,republican
+obs_000206,1980,AL,democrat
+obs_000207,1980,AL,did not vote
+obs_000208,1980,AL,other
+obs_000209,1980,AL,republican
+obs_000210,1980,AR,democrat
+obs_000211,1980,AR,did not vote
+obs_000212,1980,AR,other
+obs_000213,1980,AR,republican
+obs_000214,1980,AZ,democrat
+obs_000215,1980,AZ,did not vote
+obs_000216,1980,AZ,other
+obs_000217,1980,AZ,republican
+obs_000218,1980,CA,democrat
+obs_000219,1980,CA,did not vote
+obs_000220,1980,CA,other
+obs_000221,1980,CA,republican
+obs_000222,1980,CO,democrat
+obs_000223,1980,CO,did not vote
+obs_000224,1980,CO,other
+obs_000225,1980,CO,republican
+obs_000226,1980,CT,democrat
+obs_000227,1980,CT,did not vote
+obs_000228,1980,CT,other
+obs_000229,1980,CT,republican
+obs_000230,1980,DC,democrat
+obs_000231,1980,DC,did not vote
+obs_000232,1980,DC,other
+obs_000233,1980,DC,republican
+obs_000234,1980,DE,democrat
+obs_000235,1980,DE,did not vote
+obs_000236,1980,DE,other
+obs_000237,1980,DE,republican
+obs_000238,1980,FL,democrat
+obs_000239,1980,FL,did not vote
+obs_000240,1980,FL,other
+obs_000241,1980,FL,republican
+obs_000242,1980,GA,democrat
+obs_000243,1980,GA,did not vote
+obs_000244,1980,GA,other
+obs_000245,1980,GA,republican
+obs_000246,1980,HI,democrat
+obs_000247,1980,HI,did not vote
+obs_000248,1980,HI,other
+obs_000249,1980,HI,republican
+obs_000250,1980,IA,democrat
+obs_000251,1980,IA,did not vote
+obs_000252,1980,IA,other
+obs_000253,1980,IA,republican
+obs_000254,1980,ID,democrat
+obs_000255,1980,ID,did not vote
+obs_000256,1980,ID,other
+obs_000257,1980,ID,republican
+obs_000258,1980,IL,democrat
+obs_000259,1980,IL,did not vote
+obs_000260,1980,IL,other
+obs_000261,1980,IL,republican
+obs_000262,1980,IN,democrat
+obs_000263,1980,IN,did not vote
+obs_000264,1980,IN,other
+obs_000265,1980,IN,republican
+obs_000266,1980,KS,democrat
+obs_000267,1980,KS,did not vote
+obs_000268,1980,KS,other
+obs_000269,1980,KS,republican
+obs_000270,1980,KY,democrat
+obs_000271,1980,KY,did not vote
+obs_000272,1980,KY,other
+obs_000273,1980,KY,republican
+obs_000274,1980,LA,democrat
+obs_000275,1980,LA,did not vote
+obs_000276,1980,LA,other
+obs_000277,1980,LA,republican
+obs_000278,1980,MA,democrat
+obs_000279,1980,MA,did not vote
+obs_000280,1980,MA,other
+obs_000281,1980,MA,republican
+obs_000282,1980,MD,democrat
+obs_000283,1980,MD,did not vote
+obs_000284,1980,MD,other
+obs_000285,1980,MD,republican
+obs_000286,1980,ME,democrat
+obs_000287,1980,ME,did not vote
+obs_000288,1980,ME,other
+obs_000289,1980,ME,republican
+obs_000290,1980,MI,democrat
+obs_000291,1980,MI,did not vote
+obs_000292,1980,MI,other
+obs_000293,1980,MI,republican
+obs_000294,1980,MN,democrat
+obs_000295,1980,MN,did not vote
+obs_000296,1980,MN,other
+obs_000297,1980,MN,republican
+obs_000298,1980,MO,democrat
+obs_000299,1980,MO,did not vote
+obs_000300,1980,MO,other
+obs_000301,1980,MO,republican
+obs_000302,1980,MS,democrat
+obs_000303,1980,MS,did not vote
+obs_000304,1980,MS,other
+obs_000305,1980,MS,republican
+obs_000306,1980,MT,democrat
+obs_000307,1980,MT,did not vote
+obs_000308,1980,MT,other
+obs_000309,1980,MT,republican
+obs_000310,1980,NC,democrat
+obs_000311,1980,NC,did not vote
+obs_000312,1980,NC,other
+obs_000313,1980,NC,republican
+obs_000314,1980,ND,democrat
+obs_000315,1980,ND,did not vote
+obs_000316,1980,ND,other
+obs_000317,1980,ND,republican
+obs_000318,1980,NE,democrat
+obs_000319,1980,NE,did not vote
+obs_000320,1980,NE,other
+obs_000321,1980,NE,republican
+obs_000322,1980,NH,democrat
+obs_000323,1980,NH,did not vote
+obs_000324,1980,NH,other
+obs_000325,1980,NH,republican
+obs_000326,1980,NJ,democrat
+obs_000327,1980,NJ,did not vote
+obs_000328,1980,NJ,other
+obs_000329,1980,NJ,republican
+obs_000330,1980,NM,democrat
+obs_000331,1980,NM,did not vote
+obs_000332,1980,NM,other
+obs_000333,1980,NM,republican
+obs_000334,1980,NV,democrat
+obs_000335,1980,NV,did not vote
+obs_000336,1980,NV,other
+obs_000337,1980,NV,republican
+obs_000338,1980,NY,democrat
+obs_000339,1980,NY,did not vote
+obs_000340,1980,NY,other
+obs_000341,1980,NY,republican
+obs_000342,1980,OH,democrat
+obs_000343,1980,OH,did not vote
+obs_000344,1980,OH,other
+obs_000345,1980,OH,republican
+obs_000346,1980,OK,democrat
+obs_000347,1980,OK,did not vote
+obs_000348,1980,OK,other
+obs_000349,1980,OK,republican
+obs_000350,1980,OR,democrat
+obs_000351,1980,OR,did not vote
+obs_000352,1980,OR,other
+obs_000353,1980,OR,republican
+obs_000354,1980,PA,democrat
+obs_000355,1980,PA,did not vote
+obs_000356,1980,PA,other
+obs_000357,1980,PA,republican
+obs_000358,1980,RI,democrat
+obs_000359,1980,RI,did not vote
+obs_000360,1980,RI,other
+obs_000361,1980,RI,republican
+obs_000362,1980,SC,democrat
+obs_000363,1980,SC,did not vote
+obs_000364,1980,SC,other
+obs_000365,1980,SC,republican
+obs_000366,1980,SD,democrat
+obs_000367,1980,SD,did not vote
+obs_000368,1980,SD,other
+obs_000369,1980,SD,republican
+obs_000370,1980,TN,democrat
+obs_000371,1980,TN,did not vote
+obs_000372,1980,TN,other
+obs_000373,1980,TN,republican
+obs_000374,1980,TX,democrat
+obs_000375,1980,TX,did not vote
+obs_000376,1980,TX,other
+obs_000377,1980,TX,republican
+obs_000378,1980,UT,democrat
+obs_000379,1980,UT,did not vote
+obs_000380,1980,UT,other
+obs_000381,1980,UT,republican
+obs_000382,1980,VA,democrat
+obs_000383,1980,VA,did not vote
+obs_000384,1980,VA,other
+obs_000385,1980,VA,republican
+obs_000386,1980,VT,democrat
+obs_000387,1980,VT,did not vote
+obs_000388,1980,VT,other
+obs_000389,1980,VT,republican
+obs_000390,1980,WA,democrat
+obs_000391,1980,WA,did not vote
+obs_000392,1980,WA,other
+obs_000393,1980,WA,republican
+obs_000394,1980,WI,democrat
+obs_000395,1980,WI,did not vote
+obs_000396,1980,WI,other
+obs_000397,1980,WI,republican
+obs_000398,1980,WV,democrat
+obs_000399,1980,WV,did not vote
+obs_000400,1980,WV,other
+obs_000401,1980,WV,republican
+obs_000402,1980,WY,democrat
+obs_000403,1980,WY,did not vote
+obs_000404,1980,WY,other
+obs_000405,1980,WY,republican
+obs_000406,1984,AK,democrat
+obs_000407,1984,AK,did not vote
+obs_000408,1984,AK,other
+obs_000409,1984,AK,republican
+obs_000410,1984,AL,democrat
+obs_000411,1984,AL,did not vote
+obs_000412,1984,AL,other
+obs_000413,1984,AL,republican
+obs_000414,1984,AR,democrat
+obs_000415,1984,AR,did not vote
+obs_000416,1984,AR,other
+obs_000417,1984,AR,republican
+obs_000418,1984,AZ,democrat
+obs_000419,1984,AZ,did not vote
+obs_000420,1984,AZ,other
+obs_000421,1984,AZ,republican
+obs_000422,1984,CA,democrat
+obs_000423,1984,CA,did not vote
+obs_000424,1984,CA,other
+obs_000425,1984,CA,republican
+obs_000426,1984,CO,democrat
+obs_000427,1984,CO,did not vote
+obs_000428,1984,CO,other
+obs_000429,1984,CO,republican
+obs_000430,1984,CT,democrat
+obs_000431,1984,CT,did not vote
+obs_000432,1984,CT,other
+obs_000433,1984,CT,republican
+obs_000434,1984,DC,democrat
+obs_000435,1984,DC,did not vote
+obs_000436,1984,DC,other
+obs_000437,1984,DC,republican
+obs_000438,1984,DE,democrat
+obs_000439,1984,DE,did not vote
+obs_000440,1984,DE,other
+obs_000441,1984,DE,republican
+obs_000442,1984,FL,democrat
+obs_000443,1984,FL,did not vote
+obs_000444,1984,FL,other
+obs_000445,1984,FL,republican
+obs_000446,1984,GA,democrat
+obs_000447,1984,GA,did not vote
+obs_000448,1984,GA,other
+obs_000449,1984,GA,republican
+obs_000450,1984,HI,democrat
+obs_000451,1984,HI,did not vote
+obs_000452,1984,HI,other
+obs_000453,1984,HI,republican
+obs_000454,1984,IA,democrat
+obs_000455,1984,IA,did not vote
+obs_000456,1984,IA,other
+obs_000457,1984,IA,republican
+obs_000458,1984,ID,democrat
+obs_000459,1984,ID,did not vote
+obs_000460,1984,ID,other
+obs_000461,1984,ID,republican
+obs_000462,1984,IL,democrat
+obs_000463,1984,IL,did not vote
+obs_000464,1984,IL,other
+obs_000465,1984,IL,republican
+obs_000466,1984,IN,democrat
+obs_000467,1984,IN,did not vote
+obs_000468,1984,IN,other
+obs_000469,1984,IN,republican
+obs_000470,1984,KS,democrat
+obs_000471,1984,KS,did not vote
+obs_000472,1984,KS,other
+obs_000473,1984,KS,republican
+obs_000474,1984,KY,democrat
+obs_000475,1984,KY,did not vote
+obs_000476,1984,KY,other
+obs_000477,1984,KY,republican
+obs_000478,1984,LA,democrat
+obs_000479,1984,LA,did not vote
+obs_000480,1984,LA,other
+obs_000481,1984,LA,republican
+obs_000482,1984,MA,democrat
+obs_000483,1984,MA,did not vote
+obs_000484,1984,MA,other
+obs_000485,1984,MA,republican
+obs_000486,1984,MD,democrat
+obs_000487,1984,MD,did not vote
+obs_000488,1984,MD,other
+obs_000489,1984,MD,republican
+obs_000490,1984,ME,democrat
+obs_000491,1984,ME,did not vote
+obs_000492,1984,ME,other
+obs_000493,1984,ME,republican
+obs_000494,1984,MI,democrat
+obs_000495,1984,MI,did not vote
+obs_000496,1984,MI,other
+obs_000497,1984,MI,republican
+obs_000498,1984,MN,democrat
+obs_000499,1984,MN,did not vote
+obs_000500,1984,MN,other
+obs_000501,1984,MN,republican
+obs_000502,1984,MO,democrat
+obs_000503,1984,MO,did not vote
+obs_000504,1984,MO,republican
+obs_000505,1984,MS,democrat
+obs_000506,1984,MS,did not vote
+obs_000507,1984,MS,other
+obs_000508,1984,MS,republican
+obs_000509,1984,MT,democrat
+obs_000510,1984,MT,did not vote
+obs_000511,1984,MT,other
+obs_000512,1984,MT,republican
+obs_000513,1984,NC,democrat
+obs_000514,1984,NC,did not vote
+obs_000515,1984,NC,other
+obs_000516,1984,NC,republican
+obs_000517,1984,ND,democrat
+obs_000518,1984,ND,did not vote
+obs_000519,1984,ND,other
+obs_000520,1984,ND,republican
+obs_000521,1984,NE,democrat
+obs_000522,1984,NE,did not vote
+obs_000523,1984,NE,other
+obs_000524,1984,NE,republican
+obs_000525,1984,NH,democrat
+obs_000526,1984,NH,did not vote
+obs_000527,1984,NH,other
+obs_000528,1984,NH,republican
+obs_000529,1984,NJ,democrat
+obs_000530,1984,NJ,did not vote
+obs_000531,1984,NJ,other
+obs_000532,1984,NJ,republican
+obs_000533,1984,NM,democrat
+obs_000534,1984,NM,did not vote
+obs_000535,1984,NM,other
+obs_000536,1984,NM,republican
+obs_000537,1984,NV,democrat
+obs_000538,1984,NV,did not vote
+obs_000539,1984,NV,other
+obs_000540,1984,NV,republican
+obs_000541,1984,NY,democrat
+obs_000542,1984,NY,did not vote
+obs_000543,1984,NY,other
+obs_000544,1984,NY,republican
+obs_000545,1984,OH,democrat
+obs_000546,1984,OH,did not vote
+obs_000547,1984,OH,other
+obs_000548,1984,OH,republican
+obs_000549,1984,OK,democrat
+obs_000550,1984,OK,did not vote
+obs_000551,1984,OK,other
+obs_000552,1984,OK,republican
+obs_000553,1984,OR,democrat
+obs_000554,1984,OR,did not vote
+obs_000555,1984,OR,other
+obs_000556,1984,OR,republican
+obs_000557,1984,PA,democrat
+obs_000558,1984,PA,did not vote
+obs_000559,1984,PA,other
+obs_000560,1984,PA,republican
+obs_000561,1984,RI,democrat
+obs_000562,1984,RI,did not vote
+obs_000563,1984,RI,other
+obs_000564,1984,RI,republican
+obs_000565,1984,SC,democrat
+obs_000566,1984,SC,did not vote
+obs_000567,1984,SC,other
+obs_000568,1984,SC,republican
+obs_000569,1984,SD,democrat
+obs_000570,1984,SD,did not vote
+obs_000571,1984,SD,other
+obs_000572,1984,SD,republican
+obs_000573,1984,TN,democrat
+obs_000574,1984,TN,did not vote
+obs_000575,1984,TN,other
+obs_000576,1984,TN,republican
+obs_000577,1984,TX,democrat
+obs_000578,1984,TX,did not vote
+obs_000579,1984,TX,other
+obs_000580,1984,TX,republican
+obs_000581,1984,UT,democrat
+obs_000582,1984,UT,did not vote
+obs_000583,1984,UT,other
+obs_000584,1984,UT,republican
+obs_000585,1984,VA,democrat
+obs_000586,1984,VA,did not vote
+obs_000587,1984,VA,other
+obs_000588,1984,VA,republican
+obs_000589,1984,VT,democrat
+obs_000590,1984,VT,did not vote
+obs_000591,1984,VT,other
+obs_000592,1984,VT,republican
+obs_000593,1984,WA,democrat
+obs_000594,1984,WA,did not vote
+obs_000595,1984,WA,other
+obs_000596,1984,WA,republican
+obs_000597,1984,WI,democrat
+obs_000598,1984,WI,did not vote
+obs_000599,1984,WI,other
+obs_000600,1984,WI,republican
+obs_000601,1984,WV,democrat
+obs_000602,1984,WV,did not vote
+obs_000603,1984,WV,other
+obs_000604,1984,WV,republican
+obs_000605,1984,WY,democrat
+obs_000606,1984,WY,did not vote
+obs_000607,1984,WY,other
+obs_000608,1984,WY,republican
+obs_000609,1988,AK,democrat
+obs_000610,1988,AK,did not vote
+obs_000611,1988,AK,other
+obs_000612,1988,AK,republican
+obs_000613,1988,AL,democrat
+obs_000614,1988,AL,did not vote
+obs_000615,1988,AL,other
+obs_000616,1988,AL,republican
+obs_000617,1988,AR,democrat
+obs_000618,1988,AR,did not vote
+obs_000619,1988,AR,other
+obs_000620,1988,AR,republican
+obs_000621,1988,AZ,democrat
+obs_000622,1988,AZ,did not vote
+obs_000623,1988,AZ,other
+obs_000624,1988,AZ,republican
+obs_000625,1988,CA,democrat
+obs_000626,1988,CA,did not vote
+obs_000627,1988,CA,other
+obs_000628,1988,CA,republican
+obs_000629,1988,CO,democrat
+obs_000630,1988,CO,did not vote
+obs_000631,1988,CO,other
+obs_000632,1988,CO,republican
+obs_000633,1988,CT,democrat
+obs_000634,1988,CT,did not vote
+obs_000635,1988,CT,other
+obs_000636,1988,CT,republican
+obs_000637,1988,DC,democrat
+obs_000638,1988,DC,did not vote
+obs_000639,1988,DC,other
+obs_000640,1988,DC,republican
+obs_000641,1988,DE,democrat
+obs_000642,1988,DE,did not vote
+obs_000643,1988,DE,other
+obs_000644,1988,DE,republican
+obs_000645,1988,FL,democrat
+obs_000646,1988,FL,did not vote
+obs_000647,1988,FL,other
+obs_000648,1988,FL,republican
+obs_000649,1988,GA,democrat
+obs_000650,1988,GA,did not vote
+obs_000651,1988,GA,other
+obs_000652,1988,GA,republican
+obs_000653,1988,HI,democrat
+obs_000654,1988,HI,did not vote
+obs_000655,1988,HI,other
+obs_000656,1988,HI,republican
+obs_000657,1988,IA,democrat
+obs_000658,1988,IA,did not vote
+obs_000659,1988,IA,other
+obs_000660,1988,IA,republican
+obs_000661,1988,ID,democrat
+obs_000662,1988,ID,did not vote
+obs_000663,1988,ID,other
+obs_000664,1988,ID,republican
+obs_000665,1988,IL,democrat
+obs_000666,1988,IL,did not vote
+obs_000667,1988,IL,other
+obs_000668,1988,IL,republican
+obs_000669,1988,IN,democrat
+obs_000670,1988,IN,did not vote
+obs_000671,1988,IN,other
+obs_000672,1988,IN,republican
+obs_000673,1988,KS,democrat
+obs_000674,1988,KS,did not vote
+obs_000675,1988,KS,other
+obs_000676,1988,KS,republican
+obs_000677,1988,KY,democrat
+obs_000678,1988,KY,did not vote
+obs_000679,1988,KY,other
+obs_000680,1988,KY,republican
+obs_000681,1988,LA,democrat
+obs_000682,1988,LA,did not vote
+obs_000683,1988,LA,other
+obs_000684,1988,LA,republican
+obs_000685,1988,MA,democrat
+obs_000686,1988,MA,did not vote
+obs_000687,1988,MA,other
+obs_000688,1988,MA,republican
+obs_000689,1988,MD,democrat
+obs_000690,1988,MD,did not vote
+obs_000691,1988,MD,other
+obs_000692,1988,MD,republican
+obs_000693,1988,ME,democrat
+obs_000694,1988,ME,did not vote
+obs_000695,1988,ME,other
+obs_000696,1988,ME,republican
+obs_000697,1988,MI,democrat
+obs_000698,1988,MI,did not vote
+obs_000699,1988,MI,other
+obs_000700,1988,MI,republican
+obs_000701,1988,MN,democrat
+obs_000702,1988,MN,did not vote
+obs_000703,1988,MN,other
+obs_000704,1988,MN,republican
+obs_000705,1988,MO,democrat
+obs_000706,1988,MO,did not vote
+obs_000707,1988,MO,other
+obs_000708,1988,MO,republican
+obs_000709,1988,MS,democrat
+obs_000710,1988,MS,did not vote
+obs_000711,1988,MS,other
+obs_000712,1988,MS,republican
+obs_000713,1988,MT,democrat
+obs_000714,1988,MT,did not vote
+obs_000715,1988,MT,other
+obs_000716,1988,MT,republican
+obs_000717,1988,NC,democrat
+obs_000718,1988,NC,did not vote
+obs_000719,1988,NC,other
+obs_000720,1988,NC,republican
+obs_000721,1988,ND,democrat
+obs_000722,1988,ND,did not vote
+obs_000723,1988,ND,other
+obs_000724,1988,ND,republican
+obs_000725,1988,NE,democrat
+obs_000726,1988,NE,did not vote
+obs_000727,1988,NE,other
+obs_000728,1988,NE,republican
+obs_000729,1988,NH,democrat
+obs_000730,1988,NH,did not vote
+obs_000731,1988,NH,other
+obs_000732,1988,NH,republican
+obs_000733,1988,NJ,democrat
+obs_000734,1988,NJ,did not vote
+obs_000735,1988,NJ,other
+obs_000736,1988,NJ,republican
+obs_000737,1988,NM,democrat
+obs_000738,1988,NM,did not vote
+obs_000739,1988,NM,other
+obs_000740,1988,NM,republican
+obs_000741,1988,NV,democrat
+obs_000742,1988,NV,did not vote
+obs_000743,1988,NV,other
+obs_000744,1988,NV,republican
+obs_000745,1988,NY,democrat
+obs_000746,1988,NY,did not vote
+obs_000747,1988,NY,other
+obs_000748,1988,NY,republican
+obs_000749,1988,OH,democrat
+obs_000750,1988,OH,did not vote
+obs_000751,1988,OH,other
+obs_000752,1988,OH,republican
+obs_000753,1988,OK,democrat
+obs_000754,1988,OK,did not vote
+obs_000755,1988,OK,other
+obs_000756,1988,OK,republican
+obs_000757,1988,OR,democrat
+obs_000758,1988,OR,did not vote
+obs_000759,1988,OR,other
+obs_000760,1988,OR,republican
+obs_000761,1988,PA,democrat
+obs_000762,1988,PA,did not vote
+obs_000763,1988,PA,other
+obs_000764,1988,PA,republican
+obs_000765,1988,RI,democrat
+obs_000766,1988,RI,did not vote
+obs_000767,1988,RI,other
+obs_000768,1988,RI,republican
+obs_000769,1988,SC,democrat
+obs_000770,1988,SC,did not vote
+obs_000771,1988,SC,other
+obs_000772,1988,SC,republican
+obs_000773,1988,SD,democrat
+obs_000774,1988,SD,did not vote
+obs_000775,1988,SD,other
+obs_000776,1988,SD,republican
+obs_000777,1988,TN,democrat
+obs_000778,1988,TN,did not vote
+obs_000779,1988,TN,other
+obs_000780,1988,TN,republican
+obs_000781,1988,TX,democrat
+obs_000782,1988,TX,did not vote
+obs_000783,1988,TX,other
+obs_000784,1988,TX,republican
+obs_000785,1988,UT,democrat
+obs_000786,1988,UT,did not vote
+obs_000787,1988,UT,other
+obs_000788,1988,UT,republican
+obs_000789,1988,VA,democrat
+obs_000790,1988,VA,did not vote
+obs_000791,1988,VA,other
+obs_000792,1988,VA,republican
+obs_000793,1988,VT,democrat
+obs_000794,1988,VT,did not vote
+obs_000795,1988,VT,other
+obs_000796,1988,VT,republican
+obs_000797,1988,WA,democrat
+obs_000798,1988,WA,did not vote
+obs_000799,1988,WA,other
+obs_000800,1988,WA,republican
+obs_000801,1988,WI,democrat
+obs_000802,1988,WI,did not vote
+obs_000803,1988,WI,other
+obs_000804,1988,WI,republican
+obs_000805,1988,WV,democrat
+obs_000806,1988,WV,did not vote
+obs_000807,1988,WV,other
+obs_000808,1988,WV,republican
+obs_000809,1988,WY,democrat
+obs_000810,1988,WY,did not vote
+obs_000811,1988,WY,other
+obs_000812,1988,WY,republican
+obs_000813,1992,AK,democrat
+obs_000814,1992,AK,did not vote
+obs_000815,1992,AK,other
+obs_000816,1992,AK,republican
+obs_000817,1992,AL,democrat
+obs_000818,1992,AL,did not vote
+obs_000819,1992,AL,other
+obs_000820,1992,AL,republican
+obs_000821,1992,AR,democrat
+obs_000822,1992,AR,did not vote
+obs_000823,1992,AR,other
+obs_000824,1992,AR,republican
+obs_000825,1992,AZ,democrat
+obs_000826,1992,AZ,did not vote
+obs_000827,1992,AZ,other
+obs_000828,1992,AZ,republican
+obs_000829,1992,CA,democrat
+obs_000830,1992,CA,did not vote
+obs_000831,1992,CA,other
+obs_000832,1992,CA,republican
+obs_000833,1992,CO,democrat
+obs_000834,1992,CO,did not vote
+obs_000835,1992,CO,other
+obs_000836,1992,CO,republican
+obs_000837,1992,CT,democrat
+obs_000838,1992,CT,did not vote
+obs_000839,1992,CT,other
+obs_000840,1992,CT,republican
+obs_000841,1992,DC,democrat
+obs_000842,1992,DC,did not vote
+obs_000843,1992,DC,other
+obs_000844,1992,DC,republican
+obs_000845,1992,DE,democrat
+obs_000846,1992,DE,did not vote
+obs_000847,1992,DE,other
+obs_000848,1992,DE,republican
+obs_000849,1992,FL,democrat
+obs_000850,1992,FL,did not vote
+obs_000851,1992,FL,other
+obs_000852,1992,FL,republican
+obs_000853,1992,GA,democrat
+obs_000854,1992,GA,did not vote
+obs_000855,1992,GA,other
+obs_000856,1992,GA,republican
+obs_000857,1992,HI,democrat
+obs_000858,1992,HI,did not vote
+obs_000859,1992,HI,other
+obs_000860,1992,HI,republican
+obs_000861,1992,IA,democrat
+obs_000862,1992,IA,did not vote
+obs_000863,1992,IA,other
+obs_000864,1992,IA,republican
+obs_000865,1992,ID,democrat
+obs_000866,1992,ID,did not vote
+obs_000867,1992,ID,other
+obs_000868,1992,ID,republican
+obs_000869,1992,IL,democrat
+obs_000870,1992,IL,did not vote
+obs_000871,1992,IL,other
+obs_000872,1992,IL,republican
+obs_000873,1992,IN,democrat
+obs_000874,1992,IN,did not vote
+obs_000875,1992,IN,other
+obs_000876,1992,IN,republican
+obs_000877,1992,KS,democrat
+obs_000878,1992,KS,did not vote
+obs_000879,1992,KS,other
+obs_000880,1992,KS,republican
+obs_000881,1992,KY,democrat
+obs_000882,1992,KY,did not vote
+obs_000883,1992,KY,other
+obs_000884,1992,KY,republican
+obs_000885,1992,LA,democrat
+obs_000886,1992,LA,did not vote
+obs_000887,1992,LA,other
+obs_000888,1992,LA,republican
+obs_000889,1992,MA,democrat
+obs_000890,1992,MA,did not vote
+obs_000891,1992,MA,other
+obs_000892,1992,MA,republican
+obs_000893,1992,MD,democrat
+obs_000894,1992,MD,did not vote
+obs_000895,1992,MD,other
+obs_000896,1992,MD,republican
+obs_000897,1992,ME,democrat
+obs_000898,1992,ME,did not vote
+obs_000899,1992,ME,other
+obs_000900,1992,ME,republican
+obs_000901,1992,MI,democrat
+obs_000902,1992,MI,did not vote
+obs_000903,1992,MI,other
+obs_000904,1992,MI,republican
+obs_000905,1992,MN,democrat
+obs_000906,1992,MN,did not vote
+obs_000907,1992,MN,other
+obs_000908,1992,MN,republican
+obs_000909,1992,MO,democrat
+obs_000910,1992,MO,did not vote
+obs_000911,1992,MO,other
+obs_000912,1992,MO,republican
+obs_000913,1992,MS,democrat
+obs_000914,1992,MS,did not vote
+obs_000915,1992,MS,other
+obs_000916,1992,MS,republican
+obs_000917,1992,MT,democrat
+obs_000918,1992,MT,did not vote
+obs_000919,1992,MT,other
+obs_000920,1992,MT,republican
+obs_000921,1992,NC,democrat
+obs_000922,1992,NC,did not vote
+obs_000923,1992,NC,other
+obs_000924,1992,NC,republican
+obs_000925,1992,ND,democrat
+obs_000926,1992,ND,did not vote
+obs_000927,1992,ND,other
+obs_000928,1992,ND,republican
+obs_000929,1992,NE,democrat
+obs_000930,1992,NE,did not vote
+obs_000931,1992,NE,other
+obs_000932,1992,NE,republican
+obs_000933,1992,NH,democrat
+obs_000934,1992,NH,did not vote
+obs_000935,1992,NH,other
+obs_000936,1992,NH,republican
+obs_000937,1992,NJ,democrat
+obs_000938,1992,NJ,did not vote
+obs_000939,1992,NJ,other
+obs_000940,1992,NJ,republican
+obs_000941,1992,NM,democrat
+obs_000942,1992,NM,did not vote
+obs_000943,1992,NM,other
+obs_000944,1992,NM,republican
+obs_000945,1992,NV,democrat
+obs_000946,1992,NV,did not vote
+obs_000947,1992,NV,other
+obs_000948,1992,NV,republican
+obs_000949,1992,NY,democrat
+obs_000950,1992,NY,did not vote
+obs_000951,1992,NY,other
+obs_000952,1992,NY,republican
+obs_000953,1992,OH,democrat
+obs_000954,1992,OH,did not vote
+obs_000955,1992,OH,other
+obs_000956,1992,OH,republican
+obs_000957,1992,OK,democrat
+obs_000958,1992,OK,did not vote
+obs_000959,1992,OK,other
+obs_000960,1992,OK,republican
+obs_000961,1992,OR,democrat
+obs_000962,1992,OR,did not vote
+obs_000963,1992,OR,other
+obs_000964,1992,OR,republican
+obs_000965,1992,PA,democrat
+obs_000966,1992,PA,did not vote
+obs_000967,1992,PA,other
+obs_000968,1992,PA,republican
+obs_000969,1992,RI,democrat
+obs_000970,1992,RI,did not vote
+obs_000971,1992,RI,other
+obs_000972,1992,RI,republican
+obs_000973,1992,SC,democrat
+obs_000974,1992,SC,did not vote
+obs_000975,1992,SC,other
+obs_000976,1992,SC,republican
+obs_000977,1992,SD,democrat
+obs_000978,1992,SD,did not vote
+obs_000979,1992,SD,other
+obs_000980,1992,SD,republican
+obs_000981,1992,TN,democrat
+obs_000982,1992,TN,did not vote
+obs_000983,1992,TN,other
+obs_000984,1992,TN,republican
+obs_000985,1992,TX,democrat
+obs_000986,1992,TX,did not vote
+obs_000987,1992,TX,other
+obs_000988,1992,TX,republican
+obs_000989,1992,UT,democrat
+obs_000990,1992,UT,did not vote
+obs_000991,1992,UT,other
+obs_000992,1992,UT,republican
+obs_000993,1992,VA,democrat
+obs_000994,1992,VA,did not vote
+obs_000995,1992,VA,other
+obs_000996,1992,VA,republican
+obs_000997,1992,VT,democrat
+obs_000998,1992,VT,did not vote
+obs_000999,1992,VT,other
+obs_001000,1992,VT,republican
+obs_001001,1992,WA,democrat
+obs_001002,1992,WA,did not vote
+obs_001003,1992,WA,other
+obs_001004,1992,WA,republican
+obs_001005,1992,WI,democrat
+obs_001006,1992,WI,did not vote
+obs_001007,1992,WI,other
+obs_001008,1992,WI,republican
+obs_001009,1992,WV,democrat
+obs_001010,1992,WV,did not vote
+obs_001011,1992,WV,other
+obs_001012,1992,WV,republican
+obs_001013,1992,WY,democrat
+obs_001014,1992,WY,did not vote
+obs_001015,1992,WY,other
+obs_001016,1992,WY,republican
+obs_001017,1996,AK,democrat
+obs_001018,1996,AK,did not vote
+obs_001019,1996,AK,other
+obs_001020,1996,AK,republican
+obs_001021,1996,AL,democrat
+obs_001022,1996,AL,did not vote
+obs_001023,1996,AL,other
+obs_001024,1996,AL,republican
+obs_001025,1996,AR,democrat
+obs_001026,1996,AR,did not vote
+obs_001027,1996,AR,other
+obs_001028,1996,AR,republican
+obs_001029,1996,AZ,democrat
+obs_001030,1996,AZ,did not vote
+obs_001031,1996,AZ,other
+obs_001032,1996,AZ,republican
+obs_001033,1996,CA,democrat
+obs_001034,1996,CA,did not vote
+obs_001035,1996,CA,other
+obs_001036,1996,CA,republican
+obs_001037,1996,CO,democrat
+obs_001038,1996,CO,did not vote
+obs_001039,1996,CO,other
+obs_001040,1996,CO,republican
+obs_001041,1996,CT,democrat
+obs_001042,1996,CT,did not vote
+obs_001043,1996,CT,other
+obs_001044,1996,CT,republican
+obs_001045,1996,DC,democrat
+obs_001046,1996,DC,did not vote
+obs_001047,1996,DC,other
+obs_001048,1996,DC,republican
+obs_001049,1996,DE,democrat
+obs_001050,1996,DE,did not vote
+obs_001051,1996,DE,other
+obs_001052,1996,DE,republican
+obs_001053,1996,FL,democrat
+obs_001054,1996,FL,did not vote
+obs_001055,1996,FL,other
+obs_001056,1996,FL,republican
+obs_001057,1996,GA,democrat
+obs_001058,1996,GA,did not vote
+obs_001059,1996,GA,other
+obs_001060,1996,GA,republican
+obs_001061,1996,HI,democrat
+obs_001062,1996,HI,did not vote
+obs_001063,1996,HI,other
+obs_001064,1996,HI,republican
+obs_001065,1996,IA,democrat
+obs_001066,1996,IA,did not vote
+obs_001067,1996,IA,other
+obs_001068,1996,IA,republican
+obs_001069,1996,ID,democrat
+obs_001070,1996,ID,did not vote
+obs_001071,1996,ID,other
+obs_001072,1996,ID,republican
+obs_001073,1996,IL,democrat
+obs_001074,1996,IL,did not vote
+obs_001075,1996,IL,other
+obs_001076,1996,IL,republican
+obs_001077,1996,IN,democrat
+obs_001078,1996,IN,did not vote
+obs_001079,1996,IN,other
+obs_001080,1996,IN,republican
+obs_001081,1996,KS,democrat
+obs_001082,1996,KS,did not vote
+obs_001083,1996,KS,other
+obs_001084,1996,KS,republican
+obs_001085,1996,KY,democrat
+obs_001086,1996,KY,did not vote
+obs_001087,1996,KY,other
+obs_001088,1996,KY,republican
+obs_001089,1996,LA,democrat
+obs_001090,1996,LA,did not vote
+obs_001091,1996,LA,other
+obs_001092,1996,LA,republican
+obs_001093,1996,MA,democrat
+obs_001094,1996,MA,did not vote
+obs_001095,1996,MA,other
+obs_001096,1996,MA,republican
+obs_001097,1996,MD,democrat
+obs_001098,1996,MD,did not vote
+obs_001099,1996,MD,other
+obs_001100,1996,MD,republican
+obs_001101,1996,ME,democrat
+obs_001102,1996,ME,did not vote
+obs_001103,1996,ME,other
+obs_001104,1996,ME,republican
+obs_001105,1996,MI,democrat
+obs_001106,1996,MI,did not vote
+obs_001107,1996,MI,other
+obs_001108,1996,MI,republican
+obs_001109,1996,MN,democrat
+obs_001110,1996,MN,did not vote
+obs_001111,1996,MN,other
+obs_001112,1996,MN,republican
+obs_001113,1996,MO,democrat
+obs_001114,1996,MO,did not vote
+obs_001115,1996,MO,other
+obs_001116,1996,MO,republican
+obs_001117,1996,MS,democrat
+obs_001118,1996,MS,did not vote
+obs_001119,1996,MS,other
+obs_001120,1996,MS,republican
+obs_001121,1996,MT,democrat
+obs_001122,1996,MT,did not vote
+obs_001123,1996,MT,other
+obs_001124,1996,MT,republican
+obs_001125,1996,NC,democrat
+obs_001126,1996,NC,did not vote
+obs_001127,1996,NC,other
+obs_001128,1996,NC,republican
+obs_001129,1996,ND,democrat
+obs_001130,1996,ND,did not vote
+obs_001131,1996,ND,other
+obs_001132,1996,ND,republican
+obs_001133,1996,NE,democrat
+obs_001134,1996,NE,did not vote
+obs_001135,1996,NE,other
+obs_001136,1996,NE,republican
+obs_001137,1996,NH,democrat
+obs_001138,1996,NH,did not vote
+obs_001139,1996,NH,other
+obs_001140,1996,NH,republican
+obs_001141,1996,NJ,democrat
+obs_001142,1996,NJ,did not vote
+obs_001143,1996,NJ,other
+obs_001144,1996,NJ,republican
+obs_001145,1996,NM,democrat
+obs_001146,1996,NM,did not vote
+obs_001147,1996,NM,other
+obs_001148,1996,NM,republican
+obs_001149,1996,NV,democrat
+obs_001150,1996,NV,did not vote
+obs_001151,1996,NV,other
+obs_001152,1996,NV,republican
+obs_001153,1996,NY,democrat
+obs_001154,1996,NY,did not vote
+obs_001155,1996,NY,other
+obs_001156,1996,NY,republican
+obs_001157,1996,OH,democrat
+obs_001158,1996,OH,did not vote
+obs_001159,1996,OH,other
+obs_001160,1996,OH,republican
+obs_001161,1996,OK,democrat
+obs_001162,1996,OK,did not vote
+obs_001163,1996,OK,other
+obs_001164,1996,OK,republican
+obs_001165,1996,OR,democrat
+obs_001166,1996,OR,did not vote
+obs_001167,1996,OR,other
+obs_001168,1996,OR,republican
+obs_001169,1996,PA,democrat
+obs_001170,1996,PA,did not vote
+obs_001171,1996,PA,other
+obs_001172,1996,PA,republican
+obs_001173,1996,RI,democrat
+obs_001174,1996,RI,did not vote
+obs_001175,1996,RI,other
+obs_001176,1996,RI,republican
+obs_001177,1996,SC,democrat
+obs_001178,1996,SC,did not vote
+obs_001179,1996,SC,other
+obs_001180,1996,SC,republican
+obs_001181,1996,SD,democrat
+obs_001182,1996,SD,did not vote
+obs_001183,1996,SD,other
+obs_001184,1996,SD,republican
+obs_001185,1996,TN,democrat
+obs_001186,1996,TN,did not vote
+obs_001187,1996,TN,other
+obs_001188,1996,TN,republican
+obs_001189,1996,TX,democrat
+obs_001190,1996,TX,did not vote
+obs_001191,1996,TX,other
+obs_001192,1996,TX,republican
+obs_001193,1996,UT,democrat
+obs_001194,1996,UT,did not vote
+obs_001195,1996,UT,other
+obs_001196,1996,UT,republican
+obs_001197,1996,VA,democrat
+obs_001198,1996,VA,did not vote
+obs_001199,1996,VA,other
+obs_001200,1996,VA,republican
+obs_001201,1996,VT,democrat
+obs_001202,1996,VT,did not vote
+obs_001203,1996,VT,other
+obs_001204,1996,VT,republican
+obs_001205,1996,WA,democrat
+obs_001206,1996,WA,did not vote
+obs_001207,1996,WA,other
+obs_001208,1996,WA,republican
+obs_001209,1996,WI,democrat
+obs_001210,1996,WI,did not vote
+obs_001211,1996,WI,other
+obs_001212,1996,WI,republican
+obs_001213,1996,WV,democrat
+obs_001214,1996,WV,did not vote
+obs_001215,1996,WV,other
+obs_001216,1996,WV,republican
+obs_001217,1996,WY,democrat
+obs_001218,1996,WY,did not vote
+obs_001219,1996,WY,other
+obs_001220,1996,WY,republican
+obs_001221,2000,AK,democrat
+obs_001222,2000,AK,did not vote
+obs_001223,2000,AK,other
+obs_001224,2000,AK,republican
+obs_001225,2000,AL,democrat
+obs_001226,2000,AL,did not vote
+obs_001227,2000,AL,other
+obs_001228,2000,AL,republican
+obs_001229,2000,AR,democrat
+obs_001230,2000,AR,did not vote
+obs_001231,2000,AR,other
+obs_001232,2000,AR,republican
+obs_001233,2000,AZ,democrat
+obs_001234,2000,AZ,did not vote
+obs_001235,2000,AZ,other
+obs_001236,2000,AZ,republican
+obs_001237,2000,CA,democrat
+obs_001238,2000,CA,did not vote
+obs_001239,2000,CA,other
+obs_001240,2000,CA,republican
+obs_001241,2000,CO,democrat
+obs_001242,2000,CO,did not vote
+obs_001243,2000,CO,other
+obs_001244,2000,CO,republican
+obs_001245,2000,CT,democrat
+obs_001246,2000,CT,did not vote
+obs_001247,2000,CT,other
+obs_001248,2000,CT,republican
+obs_001249,2000,DC,democrat
+obs_001250,2000,DC,did not vote
+obs_001251,2000,DC,other
+obs_001252,2000,DC,republican
+obs_001253,2000,DE,democrat
+obs_001254,2000,DE,did not vote
+obs_001255,2000,DE,other
+obs_001256,2000,DE,republican
+obs_001257,2000,FL,democrat
+obs_001258,2000,FL,did not vote
+obs_001259,2000,FL,other
+obs_001260,2000,FL,republican
+obs_001261,2000,GA,democrat
+obs_001262,2000,GA,did not vote
+obs_001263,2000,GA,other
+obs_001264,2000,GA,republican
+obs_001265,2000,HI,democrat
+obs_001266,2000,HI,did not vote
+obs_001267,2000,HI,other
+obs_001268,2000,HI,republican
+obs_001269,2000,IA,democrat
+obs_001270,2000,IA,did not vote
+obs_001271,2000,IA,other
+obs_001272,2000,IA,republican
+obs_001273,2000,ID,democrat
+obs_001274,2000,ID,did not vote
+obs_001275,2000,ID,other
+obs_001276,2000,ID,republican
+obs_001277,2000,IL,democrat
+obs_001278,2000,IL,did not vote
+obs_001279,2000,IL,other
+obs_001280,2000,IL,republican
+obs_001281,2000,IN,democrat
+obs_001282,2000,IN,did not vote
+obs_001283,2000,IN,other
+obs_001284,2000,IN,republican
+obs_001285,2000,KS,democrat
+obs_001286,2000,KS,did not vote
+obs_001287,2000,KS,other
+obs_001288,2000,KS,republican
+obs_001289,2000,KY,democrat
+obs_001290,2000,KY,did not vote
+obs_001291,2000,KY,other
+obs_001292,2000,KY,republican
+obs_001293,2000,LA,democrat
+obs_001294,2000,LA,did not vote
+obs_001295,2000,LA,other
+obs_001296,2000,LA,republican
+obs_001297,2000,MA,democrat
+obs_001298,2000,MA,did not vote
+obs_001299,2000,MA,other
+obs_001300,2000,MA,republican
+obs_001301,2000,MD,democrat
+obs_001302,2000,MD,did not vote
+obs_001303,2000,MD,other
+obs_001304,2000,MD,republican
+obs_001305,2000,ME,democrat
+obs_001306,2000,ME,did not vote
+obs_001307,2000,ME,other
+obs_001308,2000,ME,republican
+obs_001309,2000,MI,democrat
+obs_001310,2000,MI,did not vote
+obs_001311,2000,MI,other
+obs_001312,2000,MI,republican
+obs_001313,2000,MN,democrat
+obs_001314,2000,MN,did not vote
+obs_001315,2000,MN,other
+obs_001316,2000,MN,republican
+obs_001317,2000,MO,democrat
+obs_001318,2000,MO,did not vote
+obs_001319,2000,MO,other
+obs_001320,2000,MO,republican
+obs_001321,2000,MS,democrat
+obs_001322,2000,MS,did not vote
+obs_001323,2000,MS,other
+obs_001324,2000,MS,republican
+obs_001325,2000,MT,democrat
+obs_001326,2000,MT,did not vote
+obs_001327,2000,MT,other
+obs_001328,2000,MT,republican
+obs_001329,2000,NC,democrat
+obs_001330,2000,NC,did not vote
+obs_001331,2000,NC,other
+obs_001332,2000,NC,republican
+obs_001333,2000,ND,democrat
+obs_001334,2000,ND,did not vote
+obs_001335,2000,ND,other
+obs_001336,2000,ND,republican
+obs_001337,2000,NE,democrat
+obs_001338,2000,NE,did not vote
+obs_001339,2000,NE,other
+obs_001340,2000,NE,republican
+obs_001341,2000,NH,democrat
+obs_001342,2000,NH,did not vote
+obs_001343,2000,NH,other
+obs_001344,2000,NH,republican
+obs_001345,2000,NJ,democrat
+obs_001346,2000,NJ,did not vote
+obs_001347,2000,NJ,other
+obs_001348,2000,NJ,republican
+obs_001349,2000,NM,democrat
+obs_001350,2000,NM,did not vote
+obs_001351,2000,NM,other
+obs_001352,2000,NM,republican
+obs_001353,2000,NV,democrat
+obs_001354,2000,NV,did not vote
+obs_001355,2000,NV,other
+obs_001356,2000,NV,republican
+obs_001357,2000,NY,democrat
+obs_001358,2000,NY,did not vote
+obs_001359,2000,NY,other
+obs_001360,2000,NY,republican
+obs_001361,2000,OH,democrat
+obs_001362,2000,OH,did not vote
+obs_001363,2000,OH,other
+obs_001364,2000,OH,republican
+obs_001365,2000,OK,democrat
+obs_001366,2000,OK,did not vote
+obs_001367,2000,OK,other
+obs_001368,2000,OK,republican
+obs_001369,2000,OR,democrat
+obs_001370,2000,OR,did not vote
+obs_001371,2000,OR,other
+obs_001372,2000,OR,republican
+obs_001373,2000,PA,democrat
+obs_001374,2000,PA,did not vote
+obs_001375,2000,PA,other
+obs_001376,2000,PA,republican
+obs_001377,2000,RI,democrat
+obs_001378,2000,RI,did not vote
+obs_001379,2000,RI,other
+obs_001380,2000,RI,republican
+obs_001381,2000,SC,democrat
+obs_001382,2000,SC,did not vote
+obs_001383,2000,SC,other
+obs_001384,2000,SC,republican
+obs_001385,2000,SD,democrat
+obs_001386,2000,SD,did not vote
+obs_001387,2000,SD,other
+obs_001388,2000,SD,republican
+obs_001389,2000,TN,democrat
+obs_001390,2000,TN,did not vote
+obs_001391,2000,TN,other
+obs_001392,2000,TN,republican
+obs_001393,2000,TX,democrat
+obs_001394,2000,TX,did not vote
+obs_001395,2000,TX,other
+obs_001396,2000,TX,republican
+obs_001397,2000,UT,democrat
+obs_001398,2000,UT,did not vote
+obs_001399,2000,UT,other
+obs_001400,2000,UT,republican
+obs_001401,2000,VA,democrat
+obs_001402,2000,VA,did not vote
+obs_001403,2000,VA,other
+obs_001404,2000,VA,republican
+obs_001405,2000,VT,democrat
+obs_001406,2000,VT,did not vote
+obs_001407,2000,VT,other
+obs_001408,2000,VT,republican
+obs_001409,2000,WA,democrat
+obs_001410,2000,WA,did not vote
+obs_001411,2000,WA,other
+obs_001412,2000,WA,republican
+obs_001413,2000,WI,democrat
+obs_001414,2000,WI,did not vote
+obs_001415,2000,WI,other
+obs_001416,2000,WI,republican
+obs_001417,2000,WV,democrat
+obs_001418,2000,WV,did not vote
+obs_001419,2000,WV,other
+obs_001420,2000,WV,republican
+obs_001421,2000,WY,democrat
+obs_001422,2000,WY,did not vote
+obs_001423,2000,WY,other
+obs_001424,2000,WY,republican
+obs_001425,2004,AK,democrat
+obs_001426,2004,AK,did not vote
+obs_001427,2004,AK,other
+obs_001428,2004,AK,republican
+obs_001429,2004,AL,democrat
+obs_001430,2004,AL,did not vote
+obs_001431,2004,AL,other
+obs_001432,2004,AL,republican
+obs_001433,2004,AR,democrat
+obs_001434,2004,AR,did not vote
+obs_001435,2004,AR,other
+obs_001436,2004,AR,republican
+obs_001437,2004,AZ,democrat
+obs_001438,2004,AZ,did not vote
+obs_001439,2004,AZ,other
+obs_001440,2004,AZ,republican
+obs_001441,2004,CA,democrat
+obs_001442,2004,CA,did not vote
+obs_001443,2004,CA,other
+obs_001444,2004,CA,republican
+obs_001445,2004,CO,democrat
+obs_001446,2004,CO,did not vote
+obs_001447,2004,CO,other
+obs_001448,2004,CO,republican
+obs_001449,2004,CT,democrat
+obs_001450,2004,CT,did not vote
+obs_001451,2004,CT,other
+obs_001452,2004,CT,republican
+obs_001453,2004,DC,democrat
+obs_001454,2004,DC,did not vote
+obs_001455,2004,DC,other
+obs_001456,2004,DC,republican
+obs_001457,2004,DE,democrat
+obs_001458,2004,DE,did not vote
+obs_001459,2004,DE,other
+obs_001460,2004,DE,republican
+obs_001461,2004,FL,democrat
+obs_001462,2004,FL,did not vote
+obs_001463,2004,FL,other
+obs_001464,2004,FL,republican
+obs_001465,2004,GA,democrat
+obs_001466,2004,GA,did not vote
+obs_001467,2004,GA,other
+obs_001468,2004,GA,republican
+obs_001469,2004,HI,democrat
+obs_001470,2004,HI,did not vote
+obs_001471,2004,HI,other
+obs_001472,2004,HI,republican
+obs_001473,2004,IA,democrat
+obs_001474,2004,IA,did not vote
+obs_001475,2004,IA,other
+obs_001476,2004,IA,republican
+obs_001477,2004,ID,democrat
+obs_001478,2004,ID,did not vote
+obs_001479,2004,ID,other
+obs_001480,2004,ID,republican
+obs_001481,2004,IL,democrat
+obs_001482,2004,IL,did not vote
+obs_001483,2004,IL,other
+obs_001484,2004,IL,republican
+obs_001485,2004,IN,democrat
+obs_001486,2004,IN,did not vote
+obs_001487,2004,IN,other
+obs_001488,2004,IN,republican
+obs_001489,2004,KS,democrat
+obs_001490,2004,KS,did not vote
+obs_001491,2004,KS,other
+obs_001492,2004,KS,republican
+obs_001493,2004,KY,democrat
+obs_001494,2004,KY,did not vote
+obs_001495,2004,KY,other
+obs_001496,2004,KY,republican
+obs_001497,2004,LA,democrat
+obs_001498,2004,LA,did not vote
+obs_001499,2004,LA,other
+obs_001500,2004,LA,republican
+obs_001501,2004,MA,democrat
+obs_001502,2004,MA,did not vote
+obs_001503,2004,MA,other
+obs_001504,2004,MA,republican
+obs_001505,2004,MD,democrat
+obs_001506,2004,MD,did not vote
+obs_001507,2004,MD,other
+obs_001508,2004,MD,republican
+obs_001509,2004,ME,democrat
+obs_001510,2004,ME,did not vote
+obs_001511,2004,ME,other
+obs_001512,2004,ME,republican
+obs_001513,2004,MI,democrat
+obs_001514,2004,MI,did not vote
+obs_001515,2004,MI,other
+obs_001516,2004,MI,republican
+obs_001517,2004,MN,democrat
+obs_001518,2004,MN,did not vote
+obs_001519,2004,MN,other
+obs_001520,2004,MN,republican
+obs_001521,2004,MO,democrat
+obs_001522,2004,MO,did not vote
+obs_001523,2004,MO,other
+obs_001524,2004,MO,republican
+obs_001525,2004,MS,democrat
+obs_001526,2004,MS,did not vote
+obs_001527,2004,MS,other
+obs_001528,2004,MS,republican
+obs_001529,2004,MT,democrat
+obs_001530,2004,MT,did not vote
+obs_001531,2004,MT,other
+obs_001532,2004,MT,republican
+obs_001533,2004,NC,democrat
+obs_001534,2004,NC,did not vote
+obs_001535,2004,NC,other
+obs_001536,2004,NC,republican
+obs_001537,2004,ND,democrat
+obs_001538,2004,ND,did not vote
+obs_001539,2004,ND,other
+obs_001540,2004,ND,republican
+obs_001541,2004,NE,democrat
+obs_001542,2004,NE,did not vote
+obs_001543,2004,NE,other
+obs_001544,2004,NE,republican
+obs_001545,2004,NH,democrat
+obs_001546,2004,NH,did not vote
+obs_001547,2004,NH,other
+obs_001548,2004,NH,republican
+obs_001549,2004,NJ,democrat
+obs_001550,2004,NJ,did not vote
+obs_001551,2004,NJ,other
+obs_001552,2004,NJ,republican
+obs_001553,2004,NM,democrat
+obs_001554,2004,NM,did not vote
+obs_001555,2004,NM,other
+obs_001556,2004,NM,republican
+obs_001557,2004,NV,democrat
+obs_001558,2004,NV,did not vote
+obs_001559,2004,NV,other
+obs_001560,2004,NV,republican
+obs_001561,2004,NY,democrat
+obs_001562,2004,NY,did not vote
+obs_001563,2004,NY,other
+obs_001564,2004,NY,republican
+obs_001565,2004,OH,democrat
+obs_001566,2004,OH,did not vote
+obs_001567,2004,OH,other
+obs_001568,2004,OH,republican
+obs_001569,2004,OK,democrat
+obs_001570,2004,OK,did not vote
+obs_001571,2004,OK,republican
+obs_001572,2004,OR,democrat
+obs_001573,2004,OR,did not vote
+obs_001574,2004,OR,other
+obs_001575,2004,OR,republican
+obs_001576,2004,PA,democrat
+obs_001577,2004,PA,did not vote
+obs_001578,2004,PA,other
+obs_001579,2004,PA,republican
+obs_001580,2004,RI,democrat
+obs_001581,2004,RI,did not vote
+obs_001582,2004,RI,other
+obs_001583,2004,RI,republican
+obs_001584,2004,SC,democrat
+obs_001585,2004,SC,did not vote
+obs_001586,2004,SC,other
+obs_001587,2004,SC,republican
+obs_001588,2004,SD,democrat
+obs_001589,2004,SD,did not vote
+obs_001590,2004,SD,other
+obs_001591,2004,SD,republican
+obs_001592,2004,TN,democrat
+obs_001593,2004,TN,did not vote
+obs_001594,2004,TN,other
+obs_001595,2004,TN,republican
+obs_001596,2004,TX,democrat
+obs_001597,2004,TX,did not vote
+obs_001598,2004,TX,other
+obs_001599,2004,TX,republican
+obs_001600,2004,UT,democrat
+obs_001601,2004,UT,did not vote
+obs_001602,2004,UT,other
+obs_001603,2004,UT,republican
+obs_001604,2004,VA,democrat
+obs_001605,2004,VA,did not vote
+obs_001606,2004,VA,other
+obs_001607,2004,VA,republican
+obs_001608,2004,VT,democrat
+obs_001609,2004,VT,did not vote
+obs_001610,2004,VT,other
+obs_001611,2004,VT,republican
+obs_001612,2004,WA,democrat
+obs_001613,2004,WA,did not vote
+obs_001614,2004,WA,other
+obs_001615,2004,WA,republican
+obs_001616,2004,WI,democrat
+obs_001617,2004,WI,did not vote
+obs_001618,2004,WI,other
+obs_001619,2004,WI,republican
+obs_001620,2004,WV,democrat
+obs_001621,2004,WV,did not vote
+obs_001622,2004,WV,other
+obs_001623,2004,WV,republican
+obs_001624,2004,WY,democrat
+obs_001625,2004,WY,did not vote
+obs_001626,2004,WY,other
+obs_001627,2004,WY,republican
+obs_001628,2008,AK,democrat
+obs_001629,2008,AK,did not vote
+obs_001630,2008,AK,other
+obs_001631,2008,AK,republican
+obs_001632,2008,AL,democrat
+obs_001633,2008,AL,did not vote
+obs_001634,2008,AL,other
+obs_001635,2008,AL,republican
+obs_001636,2008,AR,democrat
+obs_001637,2008,AR,did not vote
+obs_001638,2008,AR,other
+obs_001639,2008,AR,republican
+obs_001640,2008,AZ,democrat
+obs_001641,2008,AZ,did not vote
+obs_001642,2008,AZ,other
+obs_001643,2008,AZ,republican
+obs_001644,2008,CA,democrat
+obs_001645,2008,CA,did not vote
+obs_001646,2008,CA,other
+obs_001647,2008,CA,republican
+obs_001648,2008,CO,democrat
+obs_001649,2008,CO,did not vote
+obs_001650,2008,CO,other
+obs_001651,2008,CO,republican
+obs_001652,2008,CT,democrat
+obs_001653,2008,CT,did not vote
+obs_001654,2008,CT,other
+obs_001655,2008,CT,republican
+obs_001656,2008,DC,democrat
+obs_001657,2008,DC,did not vote
+obs_001658,2008,DC,other
+obs_001659,2008,DC,republican
+obs_001660,2008,DE,democrat
+obs_001661,2008,DE,did not vote
+obs_001662,2008,DE,other
+obs_001663,2008,DE,republican
+obs_001664,2008,FL,democrat
+obs_001665,2008,FL,did not vote
+obs_001666,2008,FL,other
+obs_001667,2008,FL,republican
+obs_001668,2008,GA,democrat
+obs_001669,2008,GA,did not vote
+obs_001670,2008,GA,other
+obs_001671,2008,GA,republican
+obs_001672,2008,HI,democrat
+obs_001673,2008,HI,did not vote
+obs_001674,2008,HI,other
+obs_001675,2008,HI,republican
+obs_001676,2008,IA,democrat
+obs_001677,2008,IA,did not vote
+obs_001678,2008,IA,other
+obs_001679,2008,IA,republican
+obs_001680,2008,ID,democrat
+obs_001681,2008,ID,did not vote
+obs_001682,2008,ID,other
+obs_001683,2008,ID,republican
+obs_001684,2008,IL,democrat
+obs_001685,2008,IL,did not vote
+obs_001686,2008,IL,other
+obs_001687,2008,IL,republican
+obs_001688,2008,IN,democrat
+obs_001689,2008,IN,did not vote
+obs_001690,2008,IN,other
+obs_001691,2008,IN,republican
+obs_001692,2008,KS,democrat
+obs_001693,2008,KS,did not vote
+obs_001694,2008,KS,other
+obs_001695,2008,KS,republican
+obs_001696,2008,KY,democrat
+obs_001697,2008,KY,did not vote
+obs_001698,2008,KY,other
+obs_001699,2008,KY,republican
+obs_001700,2008,LA,democrat
+obs_001701,2008,LA,did not vote
+obs_001702,2008,LA,other
+obs_001703,2008,LA,republican
+obs_001704,2008,MA,democrat
+obs_001705,2008,MA,did not vote
+obs_001706,2008,MA,other
+obs_001707,2008,MA,republican
+obs_001708,2008,MD,democrat
+obs_001709,2008,MD,did not vote
+obs_001710,2008,MD,other
+obs_001711,2008,MD,republican
+obs_001712,2008,ME,democrat
+obs_001713,2008,ME,did not vote
+obs_001714,2008,ME,other
+obs_001715,2008,ME,republican
+obs_001716,2008,MI,democrat
+obs_001717,2008,MI,did not vote
+obs_001718,2008,MI,other
+obs_001719,2008,MI,republican
+obs_001720,2008,MN,democrat
+obs_001721,2008,MN,did not vote
+obs_001722,2008,MN,other
+obs_001723,2008,MN,republican
+obs_001724,2008,MO,democrat
+obs_001725,2008,MO,did not vote
+obs_001726,2008,MO,other
+obs_001727,2008,MO,republican
+obs_001728,2008,MS,democrat
+obs_001729,2008,MS,did not vote
+obs_001730,2008,MS,other
+obs_001731,2008,MS,republican
+obs_001732,2008,MT,democrat
+obs_001733,2008,MT,did not vote
+obs_001734,2008,MT,other
+obs_001735,2008,MT,republican
+obs_001736,2008,NC,democrat
+obs_001737,2008,NC,did not vote
+obs_001738,2008,NC,other
+obs_001739,2008,NC,republican
+obs_001740,2008,ND,democrat
+obs_001741,2008,ND,did not vote
+obs_001742,2008,ND,other
+obs_001743,2008,ND,republican
+obs_001744,2008,NE,democrat
+obs_001745,2008,NE,did not vote
+obs_001746,2008,NE,other
+obs_001747,2008,NE,republican
+obs_001748,2008,NH,democrat
+obs_001749,2008,NH,did not vote
+obs_001750,2008,NH,other
+obs_001751,2008,NH,republican
+obs_001752,2008,NJ,democrat
+obs_001753,2008,NJ,did not vote
+obs_001754,2008,NJ,other
+obs_001755,2008,NJ,republican
+obs_001756,2008,NM,democrat
+obs_001757,2008,NM,did not vote
+obs_001758,2008,NM,other
+obs_001759,2008,NM,republican
+obs_001760,2008,NV,democrat
+obs_001761,2008,NV,did not vote
+obs_001762,2008,NV,other
+obs_001763,2008,NV,republican
+obs_001764,2008,NY,democrat
+obs_001765,2008,NY,did not vote
+obs_001766,2008,NY,other
+obs_001767,2008,NY,republican
+obs_001768,2008,OH,democrat
+obs_001769,2008,OH,did not vote
+obs_001770,2008,OH,other
+obs_001771,2008,OH,republican
+obs_001772,2008,OK,democrat
+obs_001773,2008,OK,did not vote
+obs_001774,2008,OK,republican
+obs_001775,2008,OR,democrat
+obs_001776,2008,OR,did not vote
+obs_001777,2008,OR,other
+obs_001778,2008,OR,republican
+obs_001779,2008,PA,democrat
+obs_001780,2008,PA,did not vote
+obs_001781,2008,PA,other
+obs_001782,2008,PA,republican
+obs_001783,2008,RI,democrat
+obs_001784,2008,RI,did not vote
+obs_001785,2008,RI,other
+obs_001786,2008,RI,republican
+obs_001787,2008,SC,democrat
+obs_001788,2008,SC,did not vote
+obs_001789,2008,SC,other
+obs_001790,2008,SC,republican
+obs_001791,2008,SD,democrat
+obs_001792,2008,SD,did not vote
+obs_001793,2008,SD,other
+obs_001794,2008,SD,republican
+obs_001795,2008,TN,democrat
+obs_001796,2008,TN,did not vote
+obs_001797,2008,TN,other
+obs_001798,2008,TN,republican
+obs_001799,2008,TX,democrat
+obs_001800,2008,TX,did not vote
+obs_001801,2008,TX,other
+obs_001802,2008,TX,republican
+obs_001803,2008,UT,democrat
+obs_001804,2008,UT,did not vote
+obs_001805,2008,UT,other
+obs_001806,2008,UT,republican
+obs_001807,2008,VA,democrat
+obs_001808,2008,VA,did not vote
+obs_001809,2008,VA,other
+obs_001810,2008,VA,republican
+obs_001811,2008,VT,democrat
+obs_001812,2008,VT,did not vote
+obs_001813,2008,VT,other
+obs_001814,2008,VT,republican
+obs_001815,2008,WA,democrat
+obs_001816,2008,WA,did not vote
+obs_001817,2008,WA,other
+obs_001818,2008,WA,republican
+obs_001819,2008,WI,democrat
+obs_001820,2008,WI,did not vote
+obs_001821,2008,WI,other
+obs_001822,2008,WI,republican
+obs_001823,2008,WV,democrat
+obs_001824,2008,WV,did not vote
+obs_001825,2008,WV,other
+obs_001826,2008,WV,republican
+obs_001827,2008,WY,democrat
+obs_001828,2008,WY,did not vote
+obs_001829,2008,WY,other
+obs_001830,2008,WY,republican
+obs_001831,2012,AK,democrat
+obs_001832,2012,AK,did not vote
+obs_001833,2012,AK,other
+obs_001834,2012,AK,republican
+obs_001835,2012,AL,democrat
+obs_001836,2012,AL,did not vote
+obs_001837,2012,AL,other
+obs_001838,2012,AL,republican
+obs_001839,2012,AR,democrat
+obs_001840,2012,AR,did not vote
+obs_001841,2012,AR,other
+obs_001842,2012,AR,republican
+obs_001843,2012,AZ,democrat
+obs_001844,2012,AZ,did not vote
+obs_001845,2012,AZ,other
+obs_001846,2012,AZ,republican
+obs_001847,2012,CA,democrat
+obs_001848,2012,CA,did not vote
+obs_001849,2012,CA,other
+obs_001850,2012,CA,republican
+obs_001851,2012,CO,democrat
+obs_001852,2012,CO,did not vote
+obs_001853,2012,CO,other
+obs_001854,2012,CO,republican
+obs_001855,2012,CT,democrat
+obs_001856,2012,CT,did not vote
+obs_001857,2012,CT,other
+obs_001858,2012,CT,republican
+obs_001859,2012,DC,democrat
+obs_001860,2012,DC,did not vote
+obs_001861,2012,DC,other
+obs_001862,2012,DC,republican
+obs_001863,2012,DE,democrat
+obs_001864,2012,DE,did not vote
+obs_001865,2012,DE,other
+obs_001866,2012,DE,republican
+obs_001867,2012,FL,democrat
+obs_001868,2012,FL,did not vote
+obs_001869,2012,FL,other
+obs_001870,2012,FL,republican
+obs_001871,2012,GA,democrat
+obs_001872,2012,GA,did not vote
+obs_001873,2012,GA,other
+obs_001874,2012,GA,republican
+obs_001875,2012,HI,democrat
+obs_001876,2012,HI,did not vote
+obs_001877,2012,HI,other
+obs_001878,2012,HI,republican
+obs_001879,2012,IA,democrat
+obs_001880,2012,IA,did not vote
+obs_001881,2012,IA,other
+obs_001882,2012,IA,republican
+obs_001883,2012,ID,democrat
+obs_001884,2012,ID,did not vote
+obs_001885,2012,ID,other
+obs_001886,2012,ID,republican
+obs_001887,2012,IL,democrat
+obs_001888,2012,IL,did not vote
+obs_001889,2012,IL,other
+obs_001890,2012,IL,republican
+obs_001891,2012,IN,democrat
+obs_001892,2012,IN,did not vote
+obs_001893,2012,IN,other
+obs_001894,2012,IN,republican
+obs_001895,2012,KS,democrat
+obs_001896,2012,KS,did not vote
+obs_001897,2012,KS,other
+obs_001898,2012,KS,republican
+obs_001899,2012,KY,democrat
+obs_001900,2012,KY,did not vote
+obs_001901,2012,KY,other
+obs_001902,2012,KY,republican
+obs_001903,2012,LA,democrat
+obs_001904,2012,LA,did not vote
+obs_001905,2012,LA,other
+obs_001906,2012,LA,republican
+obs_001907,2012,MA,democrat
+obs_001908,2012,MA,did not vote
+obs_001909,2012,MA,other
+obs_001910,2012,MA,republican
+obs_001911,2012,MD,democrat
+obs_001912,2012,MD,did not vote
+obs_001913,2012,MD,other
+obs_001914,2012,MD,republican
+obs_001915,2012,ME,democrat
+obs_001916,2012,ME,did not vote
+obs_001917,2012,ME,other
+obs_001918,2012,ME,republican
+obs_001919,2012,MI,democrat
+obs_001920,2012,MI,did not vote
+obs_001921,2012,MI,other
+obs_001922,2012,MI,republican
+obs_001923,2012,MN,democrat
+obs_001924,2012,MN,did not vote
+obs_001925,2012,MN,other
+obs_001926,2012,MN,republican
+obs_001927,2012,MO,democrat
+obs_001928,2012,MO,did not vote
+obs_001929,2012,MO,other
+obs_001930,2012,MO,republican
+obs_001931,2012,MS,democrat
+obs_001932,2012,MS,did not vote
+obs_001933,2012,MS,other
+obs_001934,2012,MS,republican
+obs_001935,2012,MT,democrat
+obs_001936,2012,MT,did not vote
+obs_001937,2012,MT,other
+obs_001938,2012,MT,republican
+obs_001939,2012,NC,democrat
+obs_001940,2012,NC,did not vote
+obs_001941,2012,NC,other
+obs_001942,2012,NC,republican
+obs_001943,2012,ND,democrat
+obs_001944,2012,ND,did not vote
+obs_001945,2012,ND,other
+obs_001946,2012,ND,republican
+obs_001947,2012,NE,democrat
+obs_001948,2012,NE,did not vote
+obs_001949,2012,NE,other
+obs_001950,2012,NE,republican
+obs_001951,2012,NH,democrat
+obs_001952,2012,NH,did not vote
+obs_001953,2012,NH,other
+obs_001954,2012,NH,republican
+obs_001955,2012,NJ,democrat
+obs_001956,2012,NJ,did not vote
+obs_001957,2012,NJ,other
+obs_001958,2012,NJ,republican
+obs_001959,2012,NM,democrat
+obs_001960,2012,NM,did not vote
+obs_001961,2012,NM,other
+obs_001962,2012,NM,republican
+obs_001963,2012,NV,democrat
+obs_001964,2012,NV,did not vote
+obs_001965,2012,NV,other
+obs_001966,2012,NV,republican
+obs_001967,2012,NY,democrat
+obs_001968,2012,NY,did not vote
+obs_001969,2012,NY,other
+obs_001970,2012,NY,republican
+obs_001971,2012,OH,democrat
+obs_001972,2012,OH,did not vote
+obs_001973,2012,OH,other
+obs_001974,2012,OH,republican
+obs_001975,2012,OK,democrat
+obs_001976,2012,OK,did not vote
+obs_001977,2012,OK,republican
+obs_001978,2012,OR,democrat
+obs_001979,2012,OR,did not vote
+obs_001980,2012,OR,other
+obs_001981,2012,OR,republican
+obs_001982,2012,PA,democrat
+obs_001983,2012,PA,did not vote
+obs_001984,2012,PA,other
+obs_001985,2012,PA,republican
+obs_001986,2012,RI,democrat
+obs_001987,2012,RI,did not vote
+obs_001988,2012,RI,other
+obs_001989,2012,RI,republican
+obs_001990,2012,SC,democrat
+obs_001991,2012,SC,did not vote
+obs_001992,2012,SC,other
+obs_001993,2012,SC,republican
+obs_001994,2012,SD,democrat
+obs_001995,2012,SD,did not vote
+obs_001996,2012,SD,other
+obs_001997,2012,SD,republican
+obs_001998,2012,TN,democrat
+obs_001999,2012,TN,did not vote
+obs_002000,2012,TN,other
+obs_002001,2012,TN,republican
+obs_002002,2012,TX,democrat
+obs_002003,2012,TX,did not vote
+obs_002004,2012,TX,other
+obs_002005,2012,TX,republican
+obs_002006,2012,UT,democrat
+obs_002007,2012,UT,did not vote
+obs_002008,2012,UT,other
+obs_002009,2012,UT,republican
+obs_002010,2012,VA,democrat
+obs_002011,2012,VA,did not vote
+obs_002012,2012,VA,other
+obs_002013,2012,VA,republican
+obs_002014,2012,VT,democrat
+obs_002015,2012,VT,did not vote
+obs_002016,2012,VT,other
+obs_002017,2012,VT,republican
+obs_002018,2012,WA,democrat
+obs_002019,2012,WA,did not vote
+obs_002020,2012,WA,other
+obs_002021,2012,WA,republican
+obs_002022,2012,WI,democrat
+obs_002023,2012,WI,did not vote
+obs_002024,2012,WI,other
+obs_002025,2012,WI,republican
+obs_002026,2012,WV,democrat
+obs_002027,2012,WV,did not vote
+obs_002028,2012,WV,other
+obs_002029,2012,WV,republican
+obs_002030,2012,WY,democrat
+obs_002031,2012,WY,did not vote
+obs_002032,2012,WY,other
+obs_002033,2012,WY,republican
+obs_002034,2016,AK,democrat
+obs_002035,2016,AK,did not vote
+obs_002036,2016,AK,other
+obs_002037,2016,AK,republican
+obs_002038,2016,AL,democrat
+obs_002039,2016,AL,did not vote
+obs_002040,2016,AL,other
+obs_002041,2016,AL,republican
+obs_002042,2016,AR,democrat
+obs_002043,2016,AR,did not vote
+obs_002044,2016,AR,other
+obs_002045,2016,AR,republican
+obs_002046,2016,AZ,democrat
+obs_002047,2016,AZ,did not vote
+obs_002048,2016,AZ,other
+obs_002049,2016,AZ,republican
+obs_002050,2016,CA,democrat
+obs_002051,2016,CA,did not vote
+obs_002052,2016,CA,other
+obs_002053,2016,CA,republican
+obs_002054,2016,CO,democrat
+obs_002055,2016,CO,did not vote
+obs_002056,2016,CO,other
+obs_002057,2016,CO,republican
+obs_002058,2016,CT,democrat
+obs_002059,2016,CT,did not vote
+obs_002060,2016,CT,other
+obs_002061,2016,CT,republican
+obs_002062,2016,DC,democrat
+obs_002063,2016,DC,did not vote
+obs_002064,2016,DC,other
+obs_002065,2016,DC,republican
+obs_002066,2016,DE,democrat
+obs_002067,2016,DE,did not vote
+obs_002068,2016,DE,other
+obs_002069,2016,DE,republican
+obs_002070,2016,FL,democrat
+obs_002071,2016,FL,did not vote
+obs_002072,2016,FL,other
+obs_002073,2016,FL,republican
+obs_002074,2016,GA,democrat
+obs_002075,2016,GA,did not vote
+obs_002076,2016,GA,other
+obs_002077,2016,GA,republican
+obs_002078,2016,HI,democrat
+obs_002079,2016,HI,did not vote
+obs_002080,2016,HI,other
+obs_002081,2016,HI,republican
+obs_002082,2016,IA,democrat
+obs_002083,2016,IA,did not vote
+obs_002084,2016,IA,other
+obs_002085,2016,IA,republican
+obs_002086,2016,ID,democrat
+obs_002087,2016,ID,did not vote
+obs_002088,2016,ID,other
+obs_002089,2016,ID,republican
+obs_002090,2016,IL,democrat
+obs_002091,2016,IL,did not vote
+obs_002092,2016,IL,other
+obs_002093,2016,IL,republican
+obs_002094,2016,IN,democrat
+obs_002095,2016,IN,did not vote
+obs_002096,2016,IN,other
+obs_002097,2016,IN,republican
+obs_002098,2016,KS,democrat
+obs_002099,2016,KS,did not vote
+obs_002100,2016,KS,other
+obs_002101,2016,KS,republican
+obs_002102,2016,KY,democrat
+obs_002103,2016,KY,did not vote
+obs_002104,2016,KY,other
+obs_002105,2016,KY,republican
+obs_002106,2016,LA,democrat
+obs_002107,2016,LA,did not vote
+obs_002108,2016,LA,other
+obs_002109,2016,LA,republican
+obs_002110,2016,MA,democrat
+obs_002111,2016,MA,did not vote
+obs_002112,2016,MA,other
+obs_002113,2016,MA,republican
+obs_002114,2016,MD,democrat
+obs_002115,2016,MD,did not vote
+obs_002116,2016,MD,other
+obs_002117,2016,MD,republican
+obs_002118,2016,ME,democrat
+obs_002119,2016,ME,did not vote
+obs_002120,2016,ME,other
+obs_002121,2016,ME,republican
+obs_002122,2016,MI,democrat
+obs_002123,2016,MI,did not vote
+obs_002124,2016,MI,other
+obs_002125,2016,MI,republican
+obs_002126,2016,MN,democrat
+obs_002127,2016,MN,did not vote
+obs_002128,2016,MN,other
+obs_002129,2016,MN,republican
+obs_002130,2016,MO,democrat
+obs_002131,2016,MO,did not vote
+obs_002132,2016,MO,other
+obs_002133,2016,MO,republican
+obs_002134,2016,MS,democrat
+obs_002135,2016,MS,did not vote
+obs_002136,2016,MS,other
+obs_002137,2016,MS,republican
+obs_002138,2016,MT,democrat
+obs_002139,2016,MT,did not vote
+obs_002140,2016,MT,other
+obs_002141,2016,MT,republican
+obs_002142,2016,NC,democrat
+obs_002143,2016,NC,did not vote
+obs_002144,2016,NC,other
+obs_002145,2016,NC,republican
+obs_002146,2016,ND,democrat
+obs_002147,2016,ND,did not vote
+obs_002148,2016,ND,other
+obs_002149,2016,ND,republican
+obs_002150,2016,NE,democrat
+obs_002151,2016,NE,did not vote
+obs_002152,2016,NE,other
+obs_002153,2016,NE,republican
+obs_002154,2016,NH,democrat
+obs_002155,2016,NH,did not vote
+obs_002156,2016,NH,other
+obs_002157,2016,NH,republican
+obs_002158,2016,NJ,democrat
+obs_002159,2016,NJ,did not vote
+obs_002160,2016,NJ,other
+obs_002161,2016,NJ,republican
+obs_002162,2016,NM,democrat
+obs_002163,2016,NM,did not vote
+obs_002164,2016,NM,other
+obs_002165,2016,NM,republican
+obs_002166,2016,NV,democrat
+obs_002167,2016,NV,did not vote
+obs_002168,2016,NV,other
+obs_002169,2016,NV,republican
+obs_002170,2016,NY,democrat
+obs_002171,2016,NY,did not vote
+obs_002172,2016,NY,other
+obs_002173,2016,NY,republican
+obs_002174,2016,OH,democrat
+obs_002175,2016,OH,did not vote
+obs_002176,2016,OH,other
+obs_002177,2016,OH,republican
+obs_002178,2016,OK,democrat
+obs_002179,2016,OK,did not vote
+obs_002180,2016,OK,other
+obs_002181,2016,OK,republican
+obs_002182,2016,OR,democrat
+obs_002183,2016,OR,did not vote
+obs_002184,2016,OR,other
+obs_002185,2016,OR,republican
+obs_002186,2016,PA,democrat
+obs_002187,2016,PA,did not vote
+obs_002188,2016,PA,other
+obs_002189,2016,PA,republican
+obs_002190,2016,RI,democrat
+obs_002191,2016,RI,did not vote
+obs_002192,2016,RI,other
+obs_002193,2016,RI,republican
+obs_002194,2016,SC,democrat
+obs_002195,2016,SC,did not vote
+obs_002196,2016,SC,other
+obs_002197,2016,SC,republican
+obs_002198,2016,SD,democrat
+obs_002199,2016,SD,did not vote
+obs_002200,2016,SD,other
+obs_002201,2016,SD,republican
+obs_002202,2016,TN,democrat
+obs_002203,2016,TN,did not vote
+obs_002204,2016,TN,other
+obs_002205,2016,TN,republican
+obs_002206,2016,TX,democrat
+obs_002207,2016,TX,did not vote
+obs_002208,2016,TX,other
+obs_002209,2016,TX,republican
+obs_002210,2016,UT,democrat
+obs_002211,2016,UT,did not vote
+obs_002212,2016,UT,other
+obs_002213,2016,UT,republican
+obs_002214,2016,VA,democrat
+obs_002215,2016,VA,did not vote
+obs_002216,2016,VA,other
+obs_002217,2016,VA,republican
+obs_002218,2016,VT,democrat
+obs_002219,2016,VT,did not vote
+obs_002220,2016,VT,other
+obs_002221,2016,VT,republican
+obs_002222,2016,WA,democrat
+obs_002223,2016,WA,did not vote
+obs_002224,2016,WA,other
+obs_002225,2016,WA,republican
+obs_002226,2016,WI,democrat
+obs_002227,2016,WI,did not vote
+obs_002228,2016,WI,other
+obs_002229,2016,WI,republican
+obs_002230,2016,WV,democrat
+obs_002231,2016,WV,did not vote
+obs_002232,2016,WV,other
+obs_002233,2016,WV,republican
+obs_002234,2016,WY,democrat
+obs_002235,2016,WY,did not vote
+obs_002236,2016,WY,other
+obs_002237,2016,WY,republican
+obs_002238,2020,AK,democrat
+obs_002239,2020,AK,did not vote
+obs_002240,2020,AK,other
+obs_002241,2020,AK,republican
+obs_002242,2020,AL,democrat
+obs_002243,2020,AL,did not vote
+obs_002244,2020,AL,other
+obs_002245,2020,AL,republican
+obs_002246,2020,AR,democrat
+obs_002247,2020,AR,did not vote
+obs_002248,2020,AR,other
+obs_002249,2020,AR,republican
+obs_002250,2020,AZ,democrat
+obs_002251,2020,AZ,did not vote
+obs_002252,2020,AZ,other
+obs_002253,2020,AZ,republican
+obs_002254,2020,CA,democrat
+obs_002255,2020,CA,did not vote
+obs_002256,2020,CA,other
+obs_002257,2020,CA,republican
+obs_002258,2020,CO,democrat
+obs_002259,2020,CO,did not vote
+obs_002260,2020,CO,other
+obs_002261,2020,CO,republican
+obs_002262,2020,CT,democrat
+obs_002263,2020,CT,did not vote
+obs_002264,2020,CT,other
+obs_002265,2020,CT,republican
+obs_002266,2020,DC,democrat
+obs_002267,2020,DC,did not vote
+obs_002268,2020,DC,other
+obs_002269,2020,DC,republican
+obs_002270,2020,DE,democrat
+obs_002271,2020,DE,did not vote
+obs_002272,2020,DE,other
+obs_002273,2020,DE,republican
+obs_002274,2020,FL,democrat
+obs_002275,2020,FL,did not vote
+obs_002276,2020,FL,other
+obs_002277,2020,FL,republican
+obs_002278,2020,GA,democrat
+obs_002279,2020,GA,did not vote
+obs_002280,2020,GA,other
+obs_002281,2020,GA,republican
+obs_002282,2020,HI,democrat
+obs_002283,2020,HI,did not vote
+obs_002284,2020,HI,other
+obs_002285,2020,HI,republican
+obs_002286,2020,IA,democrat
+obs_002287,2020,IA,did not vote
+obs_002288,2020,IA,other
+obs_002289,2020,IA,republican
+obs_002290,2020,ID,democrat
+obs_002291,2020,ID,did not vote
+obs_002292,2020,ID,other
+obs_002293,2020,ID,republican
+obs_002294,2020,IL,democrat
+obs_002295,2020,IL,did not vote
+obs_002296,2020,IL,other
+obs_002297,2020,IL,republican
+obs_002298,2020,IN,democrat
+obs_002299,2020,IN,did not vote
+obs_002300,2020,IN,other
+obs_002301,2020,IN,republican
+obs_002302,2020,KS,democrat
+obs_002303,2020,KS,did not vote
+obs_002304,2020,KS,other
+obs_002305,2020,KS,republican
+obs_002306,2020,KY,democrat
+obs_002307,2020,KY,did not vote
+obs_002308,2020,KY,other
+obs_002309,2020,KY,republican
+obs_002310,2020,LA,democrat
+obs_002311,2020,LA,did not vote
+obs_002312,2020,LA,other
+obs_002313,2020,LA,republican
+obs_002314,2020,MA,democrat
+obs_002315,2020,MA,did not vote
+obs_002316,2020,MA,other
+obs_002317,2020,MA,republican
+obs_002318,2020,MD,democrat
+obs_002319,2020,MD,did not vote
+obs_002320,2020,MD,other
+obs_002321,2020,MD,republican
+obs_002322,2020,ME,democrat
+obs_002323,2020,ME,did not vote
+obs_002324,2020,ME,other
+obs_002325,2020,ME,republican
+obs_002326,2020,MI,democrat
+obs_002327,2020,MI,did not vote
+obs_002328,2020,MI,other
+obs_002329,2020,MI,republican
+obs_002330,2020,MN,democrat
+obs_002331,2020,MN,did not vote
+obs_002332,2020,MN,other
+obs_002333,2020,MN,republican
+obs_002334,2020,MO,democrat
+obs_002335,2020,MO,did not vote
+obs_002336,2020,MO,other
+obs_002337,2020,MO,republican
+obs_002338,2020,MS,democrat
+obs_002339,2020,MS,did not vote
+obs_002340,2020,MS,other
+obs_002341,2020,MS,republican
+obs_002342,2020,MT,democrat
+obs_002343,2020,MT,did not vote
+obs_002344,2020,MT,other
+obs_002345,2020,MT,republican
+obs_002346,2020,NC,democrat
+obs_002347,2020,NC,did not vote
+obs_002348,2020,NC,other
+obs_002349,2020,NC,republican
+obs_002350,2020,ND,democrat
+obs_002351,2020,ND,did not vote
+obs_002352,2020,ND,other
+obs_002353,2020,ND,republican
+obs_002354,2020,NE,democrat
+obs_002355,2020,NE,did not vote
+obs_002356,2020,NE,other
+obs_002357,2020,NE,republican
+obs_002358,2020,NH,democrat
+obs_002359,2020,NH,did not vote
+obs_002360,2020,NH,other
+obs_002361,2020,NH,republican
+obs_002362,2020,NJ,democrat
+obs_002363,2020,NJ,did not vote
+obs_002364,2020,NJ,other
+obs_002365,2020,NJ,republican
+obs_002366,2020,NM,democrat
+obs_002367,2020,NM,did not vote
+obs_002368,2020,NM,other
+obs_002369,2020,NM,republican
+obs_002370,2020,NV,democrat
+obs_002371,2020,NV,did not vote
+obs_002372,2020,NV,other
+obs_002373,2020,NV,republican
+obs_002374,2020,NY,democrat
+obs_002375,2020,NY,did not vote
+obs_002376,2020,NY,other
+obs_002377,2020,NY,republican
+obs_002378,2020,OH,democrat
+obs_002379,2020,OH,did not vote
+obs_002380,2020,OH,other
+obs_002381,2020,OH,republican
+obs_002382,2020,OK,democrat
+obs_002383,2020,OK,did not vote
+obs_002384,2020,OK,other
+obs_002385,2020,OK,republican
+obs_002386,2020,OR,democrat
+obs_002387,2020,OR,did not vote
+obs_002388,2020,OR,other
+obs_002389,2020,OR,republican
+obs_002390,2020,PA,democrat
+obs_002391,2020,PA,did not vote
+obs_002392,2020,PA,other
+obs_002393,2020,PA,republican
+obs_002394,2020,RI,democrat
+obs_002395,2020,RI,did not vote
+obs_002396,2020,RI,other
+obs_002397,2020,RI,republican
+obs_002398,2020,SC,democrat
+obs_002399,2020,SC,did not vote
+obs_002400,2020,SC,other
+obs_002401,2020,SC,republican
+obs_002402,2020,SD,democrat
+obs_002403,2020,SD,did not vote
+obs_002404,2020,SD,other
+obs_002405,2020,SD,republican
+obs_002406,2020,TN,democrat
+obs_002407,2020,TN,did not vote
+obs_002408,2020,TN,other
+obs_002409,2020,TN,republican
+obs_002410,2020,TX,democrat
+obs_002411,2020,TX,did not vote
+obs_002412,2020,TX,other
+obs_002413,2020,TX,republican
+obs_002414,2020,UT,democrat
+obs_002415,2020,UT,did not vote
+obs_002416,2020,UT,other
+obs_002417,2020,UT,republican
+obs_002418,2020,VA,democrat
+obs_002419,2020,VA,did not vote
+obs_002420,2020,VA,other
+obs_002421,2020,VA,republican
+obs_002422,2020,VT,democrat
+obs_002423,2020,VT,did not vote
+obs_002424,2020,VT,other
+obs_002425,2020,VT,republican
+obs_002426,2020,WA,democrat
+obs_002427,2020,WA,did not vote
+obs_002428,2020,WA,other
+obs_002429,2020,WA,republican
+obs_002430,2020,WI,democrat
+obs_002431,2020,WI,did not vote
+obs_002432,2020,WI,other
+obs_002433,2020,WI,republican
+obs_002434,2020,WV,democrat
+obs_002435,2020,WV,did not vote
+obs_002436,2020,WV,other
+obs_002437,2020,WV,republican
+obs_002438,2020,WY,democrat
+obs_002439,2020,WY,did not vote
+obs_002440,2020,WY,other
+obs_002441,2020,WY,republican

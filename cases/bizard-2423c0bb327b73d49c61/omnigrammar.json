@@ -1,0 +1,82 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-2423c0bb327b73d49c61",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "patient",
+        "concept": "bio.patient",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "cell_type",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "count",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "count"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "patient",
+            "ref": "patient"
+          },
+          {
+            "id": "cell_type",
+            "ref": "cell_type"
+          }
+        ],
+        "measures": [
+          {
+            "id": "count",
+            "ref": "count"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "e154daa2b286cec5c970f9137a9965b70c074535ccb692b0e52e1b75cf648efa"
+}

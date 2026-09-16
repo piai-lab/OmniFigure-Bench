@@ -1,0 +1,68 @@
+{
+  "id": "python-graph-gallery-f8a9f1acf4de701f783c",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/choropleth-map-geopandas-python.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "county_rates",
+      "path": "data/county_rates.parquet"
+    },
+    {
+      "id": "county_boundaries",
+      "path": "data/county_boundaries.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "county": {
+          "column": "county"
+        },
+        "id": {
+          "column": "id"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "state": {
+          "column": "state"
+        }
+      },
+      "fact": "county_rates",
+      "input_id": "county_rates",
+      "measures": {
+        "rate": {
+          "column": "rate"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "geometry": {
+          "column": "geometry"
+        },
+        "id": {
+          "column": "id"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "county_boundaries",
+      "input_id": "county_boundaries",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

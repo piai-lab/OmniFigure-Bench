@@ -1,0 +1,103 @@
+{
+  "id": "r-graph-gallery-75638aa1fd924919b770",
+  "question": "Reproduce the source program's combined qsec density, drat-versus-qsec scatterplot, cylinder-specific qsec boxplots and cylinder counts for qsec, drat within cyl. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "e12b0a6378fbff2c5003e693fa47012ddfbf4b741f716cebaa571cf34b1d41be",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "qsec",
+            "id": "qsec",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "drat",
+            "id": "drat",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": ".row",
+            "id": ".row",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "vs",
+            "id": "vs",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "am",
+            "id": "am",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "gear",
+            "id": "gear",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "cyl",
+            "id": "cyl",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "cyl"
+    ]
+  },
+  "samples": [
+    {
+      "id": "24243459e88d80023d1e",
+      "inputs": [
+        "24243459e88d80023d1e/measurements.parquet",
+        "24243459e88d80023d1e/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "f03b69098015998cdc06",
+      "inputs": [
+        "f03b69098015998cdc06/measurements.parquet",
+        "f03b69098015998cdc06/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

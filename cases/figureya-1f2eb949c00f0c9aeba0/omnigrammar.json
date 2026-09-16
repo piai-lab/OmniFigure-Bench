@@ -1,0 +1,115 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-1f2eb949c00f0c9aeba0",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.patient",
+        "id": "patient",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "stage",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "os",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "riskscore",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "age",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "temporal.survival_time",
+        "id": "os_time",
+        "unit": "day",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "patient_cindex_predictors",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "patient",
+            "ref": "patient"
+          },
+          {
+            "id": "stage",
+            "ref": "stage"
+          },
+          {
+            "id": "os",
+            "ref": "os"
+          }
+        ],
+        "measures": [
+          {
+            "id": "riskscore",
+            "ref": "riskscore"
+          },
+          {
+            "id": "age",
+            "ref": "age"
+          },
+          {
+            "id": "os_time",
+            "ref": "os_time"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "patient_cindex_predictors",
+        "id": "patient_cindex_predictors_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "patient_cindex_predictors"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "034e64f54892e610b69012551178be018fa926287229c1dcf759850afce96c31"
+}

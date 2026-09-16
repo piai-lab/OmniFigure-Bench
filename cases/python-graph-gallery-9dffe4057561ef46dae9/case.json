@@ -1,0 +1,40 @@
+{
+  "id": "python-graph-gallery-9dffe4057561ef46dae9",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/6-change-bars-texture.ipynb"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/primary_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "bars": {
+          "column": "bars"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "primary_observations",
+      "measures": {
+        "height": {
+          "column": "height"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

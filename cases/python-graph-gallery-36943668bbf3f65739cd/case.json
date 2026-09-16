@@ -1,0 +1,63 @@
+{
+  "id": "python-graph-gallery-36943668bbf3f65739cd",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/199-matplotlib-style-sheets.ipynb"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "paired_samples",
+      "path": "data/paired_samples.parquet"
+    },
+    {
+      "id": "category_values",
+      "path": "data/category_values.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "x": {
+          "column": "x"
+        }
+      },
+      "fact": "paired_samples",
+      "input_id": "paired_samples",
+      "measures": {
+        "y": {
+          "column": "y"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "category_values",
+      "input_id": "category_values",
+      "measures": {
+        "height": {
+          "column": "height"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

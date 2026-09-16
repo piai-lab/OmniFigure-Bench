@@ -1,0 +1,57 @@
+{
+  "id": "r-graph-gallery-de56abede363009cdc58",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/density_mirror_ggplot2.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "draw_var1": {
+          "row_index": true
+        }
+      },
+      "fact": "sample_1",
+      "input_id": "input_001_001",
+      "measures": {
+        "var1": {
+          "column": "var1"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "draw_var2": {
+          "row_index": true
+        }
+      },
+      "fact": "sample_2",
+      "input_id": "input_001_001",
+      "measures": {
+        "var2": {
+          "column": "var2"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

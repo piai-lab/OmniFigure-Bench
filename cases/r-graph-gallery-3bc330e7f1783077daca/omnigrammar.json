@@ -1,0 +1,136 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-3bc330e7f1783077daca",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.latitude",
+        "id": "lat",
+        "unit": "degree",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.longitude",
+        "id": "long",
+        "unit": "degree",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "cntr_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "geometry",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "pop",
+        "unit": "person",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "uk_cities",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "name",
+            "ref": "name"
+          },
+          {
+            "id": "lat",
+            "ref": "lat"
+          },
+          {
+            "id": "long",
+            "ref": "long"
+          }
+        ],
+        "measures": [
+          {
+            "id": "pop",
+            "ref": "pop"
+          }
+        ]
+      },
+      {
+        "id": "uk_boundary",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "cntr_id",
+            "ref": "cntr_id"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "uk_cities",
+        "id": "uk_cities_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "uk_boundary",
+        "id": "uk_boundary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "uk_cities",
+      "uk_boundary"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "6a6d13a953df479795d1aad23c9948a15071e89451e1ce7cc248a402333c7db3"
+}

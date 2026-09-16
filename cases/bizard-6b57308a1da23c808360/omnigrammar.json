@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-6b57308a1da23c808360",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Timepoint",
+        "concept": "temporal.timepoint",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "KO",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "DrugA",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "response",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "Timepoint",
+            "ref": "Timepoint"
+          },
+          {
+            "id": "KO",
+            "ref": "KO"
+          },
+          {
+            "id": "DrugA",
+            "ref": "DrugA"
+          }
+        ],
+        "measures": [
+          {
+            "id": "response",
+            "ref": "response"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "492fc3c80b0ff05cc9de34260dddc3ec84e56341470a25a0e1a37ab820850245"
+}

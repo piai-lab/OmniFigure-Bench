@@ -1,0 +1,72 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-02bbf7926a113d8d0296",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "vehicle",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "disp",
+        "unit": "cubic inch",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "qsec",
+        "unit": "second",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "vehicle",
+            "ref": "vehicle"
+          }
+        ],
+        "measures": [
+          {
+            "id": "disp",
+            "ref": "disp"
+          },
+          {
+            "id": "qsec",
+            "ref": "qsec"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "vehicle"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "28ac28de530b2b82dd26706521aebd4db1b389a9c87482c7c38442d3908797db"
+}

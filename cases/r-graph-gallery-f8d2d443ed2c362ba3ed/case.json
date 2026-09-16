@@ -1,0 +1,45 @@
+{
+  "id": "r-graph-gallery-f8d2d443ed2c362ba3ed",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-waffle-chart-share.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "cereal_use_percentages",
+      "path": "data/cereal_use_percentages.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "region": {
+          "column": "region"
+        },
+        "type": {
+          "column": "type"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "cereal_use_percentages",
+      "measures": {
+        "percent": {
+          "column": "percent"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

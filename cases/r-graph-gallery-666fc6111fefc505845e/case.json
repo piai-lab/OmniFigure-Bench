@@ -1,0 +1,50 @@
+{
+  "id": "r-graph-gallery-666fc6111fefc505845e",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/135-stacked-density-graph.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "phrase"
+      },
+      "column_selector": {
+        "include": [
+          "Almost No Chance",
+          "About Even",
+          "Probable",
+          "Almost Certainly"
+        ]
+      },
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "row_index": true
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "input_001_001",
+      "measure": "assigned_probability",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

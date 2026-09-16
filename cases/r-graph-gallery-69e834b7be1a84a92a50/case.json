@@ -1,0 +1,54 @@
+{
+  "id": "r-graph-gallery-69e834b7be1a84a92a50",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/29-basic-dendrogram.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "sample_features",
+      "path": "data/sample_features.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "sample_features",
+      "input_id": "sample_features",
+      "measures": {
+        "variable4": {
+          "column": "variable4"
+        },
+        "variable5": {
+          "column": "variable5"
+        },
+        "variable6": {
+          "column": "variable6"
+        },
+        "variable7": {
+          "column": "variable7"
+        },
+        "variable8": {
+          "column": "variable8"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json",
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

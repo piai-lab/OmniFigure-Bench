@@ -1,0 +1,95 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-2777d55c025f4d0debc1",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "geo.country",
+        "id": "geo",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "country_name_de",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "GFCF_p",
+        "unit": "billion ECU/EUR",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "GDP",
+        "unit": "billion ECU/EUR",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "geo",
+            "ref": "geo"
+          },
+          {
+            "id": "country_name_de",
+            "ref": "country_name_de"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          }
+        ],
+        "measures": [
+          {
+            "id": "GFCF_p",
+            "ref": "GFCF_p"
+          },
+          {
+            "id": "GDP",
+            "ref": "GDP"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "geo",
+          "year"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "29690af5d0fa2f5661435cf807255c290f0a6fe88fd4f38390c77e946caae552"
+}

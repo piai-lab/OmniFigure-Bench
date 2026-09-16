@@ -1,0 +1,94 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-9d394ffded92a5eaf030",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "model",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "cyl",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "wt",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "1000_lb"
+      },
+      {
+        "id": "mpg",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "mi/US_gal"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "model",
+            "ref": "model"
+          },
+          {
+            "id": "cyl",
+            "ref": "cyl"
+          }
+        ],
+        "measures": [
+          {
+            "id": "wt",
+            "ref": "wt"
+          },
+          {
+            "id": "mpg",
+            "ref": "mpg"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ed7b39d1eb0d8e1874238a580757f2a2852cdccab70f44c472bcc0d0951e7074"
+}

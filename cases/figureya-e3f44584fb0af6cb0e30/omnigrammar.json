@@ -1,0 +1,82 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-e3f44584fb0af6cb0e30",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.cell_type",
+        "id": "celltype",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.cell_type",
+        "id": "profile_component",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "profile_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "cell_profile",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "celltype",
+            "ref": "celltype"
+          },
+          {
+            "id": "profile_component",
+            "ref": "profile_component"
+          }
+        ],
+        "measures": [
+          {
+            "id": "profile_value",
+            "ref": "profile_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation",
+          "profile_component"
+        ],
+        "fact": "cell_profile",
+        "id": "cell_profile_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "cell_profile"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "02b5d1f1b9eb9a0705c8ef911fa29710da85c4a60f40f8cc7238315f6bac153a"
+}

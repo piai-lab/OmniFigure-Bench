@@ -1,0 +1,76 @@
+{
+  "id": "bizard-0ab505a18cb7d4580cd4",
+  "question": "Use the supplied measurements to produce group boxplots with individual jitter observations. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "d7d596483c48b2056bb695f09d381206088722cf42e832c4680b10a47c5e51bc",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "group",
+            "id": "group",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "value",
+            "id": "value",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "4e92579fd7206c299330",
+      "inputs": [
+        "4e92579fd7206c299330/design.csv",
+        "4e92579fd7206c299330/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "e14ad4023a9c5b6ae053",
+      "inputs": [
+        "e14ad4023a9c5b6ae053/design.csv",
+        "e14ad4023a9c5b6ae053/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

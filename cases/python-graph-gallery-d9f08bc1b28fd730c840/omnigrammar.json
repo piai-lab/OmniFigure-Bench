@@ -1,0 +1,70 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-d9f08bc1b28fd730c840",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.taxon",
+        "id": "species",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "sepal_length",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "iris_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "species",
+            "ref": "species"
+          }
+        ],
+        "measures": [
+          {
+            "id": "sepal_length",
+            "ref": "sepal_length"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "iris_observations",
+        "id": "iris_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "iris_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "d9f76f21fff77edef91c53c88c86e23a0708533f04ca998f59ac31eb94bc5417"
+}

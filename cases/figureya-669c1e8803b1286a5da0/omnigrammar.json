@@ -1,0 +1,263 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-669c1e8803b1286a5da0",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "gene_altered",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "alteration_type",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "altered",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "rtk_ras_altered",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.patient",
+        "id": "patient",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "disease",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "subtype",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "oncogenic_role",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.tissue",
+        "id": "anatomic_group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "supplied_gene_alterations",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "gene_altered",
+            "ref": "gene_altered"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "supplied_specific_alterations",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "alteration_type",
+            "ref": "alteration_type"
+          },
+          {
+            "id": "altered",
+            "ref": "altered"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "supplied_pathway_alterations",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "rtk_ras_altered",
+            "ref": "rtk_ras_altered"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "sample_disease_subtypes",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "patient",
+            "ref": "patient"
+          },
+          {
+            "id": "disease",
+            "ref": "disease"
+          },
+          {
+            "id": "subtype",
+            "ref": "subtype"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "gene_roles",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "oncogenic_role",
+            "ref": "oncogenic_role"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "source_anatomic_groups",
+        "dimensions": [
+          {
+            "id": "disease",
+            "ref": "disease"
+          },
+          {
+            "id": "subtype",
+            "ref": "subtype"
+          },
+          {
+            "id": "anatomic_group",
+            "ref": "anatomic_group"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "sample",
+          "gene"
+        ],
+        "fact": "supplied_gene_alterations",
+        "id": "supplied_gene_alterations_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "sample",
+          "gene",
+          "alteration_type"
+        ],
+        "fact": "supplied_specific_alterations",
+        "id": "supplied_specific_alterations_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "sample"
+        ],
+        "fact": "supplied_pathway_alterations",
+        "id": "supplied_pathway_alterations_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "sample"
+        ],
+        "fact": "sample_disease_subtypes",
+        "id": "sample_disease_subtypes_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "gene"
+        ],
+        "fact": "gene_roles",
+        "id": "gene_roles_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "disease",
+          "subtype"
+        ],
+        "fact": "source_anatomic_groups",
+        "id": "source_anatomic_groups_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "supplied_gene_alterations",
+      "supplied_specific_alterations",
+      "supplied_pathway_alterations",
+      "sample_disease_subtypes",
+      "gene_roles",
+      "source_anatomic_groups"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "cf6285916a7e4965b28f276540afb9be57505844ec7532debf3364c7721d213e"
+}

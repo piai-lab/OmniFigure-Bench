@@ -1,0 +1,71 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-5fdf7ae49ae330263ea1",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "tumor_type",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.proportion",
+        "id": "maximum_tumor_change",
+        "unit": "percent",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "tumor_change",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "tumor_type",
+            "ref": "tumor_type"
+          }
+        ],
+        "measures": [
+          {
+            "id": "maximum_tumor_change",
+            "ref": "maximum_tumor_change"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "tumor_change",
+        "id": "tumor_change_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "tumor_change"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "77bb70ab0652bb385c85411b3d748cb188973474a8e82b1c42b2a5b167b335f5"
+}

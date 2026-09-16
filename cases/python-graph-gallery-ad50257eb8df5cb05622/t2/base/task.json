@@ -1,0 +1,68 @@
+{
+  "id": "python-graph-gallery-ad50257eb8df5cb05622",
+  "question": "Reproduce the source program's species-specific sepal-length boxplot or violin distribution for sepal_length within species. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "5cdb61695c47a3b3cfbb157edc8726a007073267deec8f8efb13ece188a971f5",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "sepal_length",
+            "id": "sepal_length",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "species",
+            "id": "species",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "species"
+    ]
+  },
+  "samples": [
+    {
+      "id": "1415bd18f32494d96e4a",
+      "inputs": [
+        "1415bd18f32494d96e4a/measurements.parquet",
+        "1415bd18f32494d96e4a/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "c163037c577de018eac2",
+      "inputs": [
+        "c163037c577de018eac2/measurements.parquet",
+        "c163037c577de018eac2/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

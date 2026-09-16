@@ -1,0 +1,76 @@
+{
+  "id": "bizard-9e2271e731b09a7877d2",
+  "question": "Use the supplied measurements to produce the joint distribution of the two gene-expression measurements from the same biological samples. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "same_sample_gene_covariation",
+  "intervention": "cohort_split",
+  "family": "5532ed1bc736794b0b9a249f0e9da78b3bb25d1eff48af062419851fbe71381c",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "expression_ENSG00000131747_15",
+            "id": "expression_ENSG00000131747_15",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "expression_ENSG00000141510_18",
+            "id": "expression_ENSG00000141510_18",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "955c41045c0c08e9a16d",
+      "inputs": [
+        "955c41045c0c08e9a16d/design.csv",
+        "955c41045c0c08e9a16d/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "fd6508d1bec284b02846",
+      "inputs": [
+        "fd6508d1bec284b02846/design.csv",
+        "fd6508d1bec284b02846/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-8df6a2c99fecde21b8b8",
+  "model": {
+    "dimensions": [
+      {
+        "id": "node",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "edge",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "nodes",
+        "dimensions": [
+          {
+            "id": "node",
+            "ref": "node"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "edges",
+        "dimensions": [
+          {
+            "id": "edge",
+            "ref": "edge"
+          },
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "source"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "target"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "id": "node_key",
+        "op": "key",
+        "fact": "nodes",
+        "dimensions": [
+          "node"
+        ]
+      },
+      {
+        "id": "edge_key",
+        "op": "key",
+        "fact": "edges",
+        "dimensions": [
+          "edge"
+        ]
+      },
+      {
+        "id": "source_membership",
+        "op": "cardinality",
+        "left_fact": "edges",
+        "right_fact": "nodes",
+        "pairs": [
+          {
+            "left": "source",
+            "right": "node"
+          }
+        ],
+        "kind": "many-to-one",
+        "unmatched": "reject"
+      },
+      {
+        "id": "target_membership",
+        "op": "cardinality",
+        "left_fact": "edges",
+        "right_fact": "nodes",
+        "pairs": [
+          {
+            "left": "target",
+            "right": "node"
+          }
+        ],
+        "kind": "many-to-one",
+        "unmatched": "reject"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "nodes",
+      "edges"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "77a3845f2c18c223bc830de8e1148a1b635504595597bef8beea7327bd0235bb"
+}

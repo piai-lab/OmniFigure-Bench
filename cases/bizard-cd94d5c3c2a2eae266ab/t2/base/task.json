@@ -1,0 +1,148 @@
+{
+  "id": "bizard-cd94d5c3c2a2eae266ab",
+  "question": "Use the supplied measurements to produce PCA of four joint flower measurements with species ellipses. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "5d73826a4dd77a7efe9b8987c7f7f95f3d745d6091c44a857e15440044fd0969",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "variable_1.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Length",
+            "id": "Sepal_Length",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_2.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Width",
+            "id": "Sepal_Width",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_3.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Petal_Length",
+            "id": "Petal_Length",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_4.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Petal_Width",
+            "id": "Petal_Width",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "variable_5.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Species",
+            "id": "Species",
+            "kind": "dimension",
+            "concept": "bio.taxon",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "4eefdce03582d378ec8d",
+      "inputs": [
+        "4eefdce03582d378ec8d/variable_1.csv",
+        "4eefdce03582d378ec8d/variable_2.csv",
+        "4eefdce03582d378ec8d/variable_3.csv",
+        "4eefdce03582d378ec8d/variable_4.csv",
+        "4eefdce03582d378ec8d/variable_5.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "6d5284714871691e7c6c",
+      "inputs": [
+        "6d5284714871691e7c6c/variable_1.csv",
+        "6d5284714871691e7c6c/variable_2.csv",
+        "6d5284714871691e7c6c/variable_3.csv",
+        "6d5284714871691e7c6c/variable_4.csv",
+        "6d5284714871691e7c6c/variable_5.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

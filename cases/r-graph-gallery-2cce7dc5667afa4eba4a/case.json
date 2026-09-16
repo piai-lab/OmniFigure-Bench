@@ -1,0 +1,37 @@
+{
+  "id": "r-graph-gallery-2cce7dc5667afa4eba4a",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/296-add-labels-to-circular-barplot.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "named_magnitudes",
+      "path": "data/named_magnitudes.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "individual": {
+          "column": "individual"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "named_magnitudes",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

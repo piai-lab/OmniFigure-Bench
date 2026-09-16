@@ -1,0 +1,48 @@
+{
+  "id": "figureya-2af03407acf6285224e5",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa135multiVolcano/FigureYa135multiVolcano.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_provided_methylation_contrasts",
+      "path": "data/primary_provided_methylation_contrasts.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "genomic_feature": {
+          "column": "feature"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "probe": {
+          "column": "probe"
+        }
+      },
+      "fact": "provided_methylation_contrasts",
+      "input_id": "primary_provided_methylation_contrasts",
+      "measures": {
+        "beta_difference": {
+          "column": "deltaBeta"
+        },
+        "provided_p_value": {
+          "column": "P.Value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "python-graph-gallery-ca93728030073aa7641b",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/255-percentage-stacked-area-chart.ipynb"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "series_observations",
+      "path": "data/series_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "group"
+      },
+      "column_selector": {
+        "include": [
+          "group_A",
+          "group_B",
+          "group_C"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "step": {
+          "column": "step"
+        }
+      },
+      "fact": "series_observations",
+      "input_id": "series_observations",
+      "measure": "value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {}
+}

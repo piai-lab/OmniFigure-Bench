@@ -1,0 +1,46 @@
+{
+  "id": "python-graph-gallery-c3d1fc4458c2b2e24f22",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-circular-barplot-with-matplotlib.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "hiking_tracks",
+      "path": "data/hiking_tracks.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "location": {
+          "column": "location"
+        },
+        "name": {
+          "column": "name"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "hiking_tracks",
+      "input_id": "hiking_tracks",
+      "measures": {
+        "gain": {
+          "column": "gain"
+        },
+        "length_num": {
+          "column": "length_num"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

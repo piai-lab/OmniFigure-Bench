@@ -1,0 +1,9 @@
+entity,role,value
+"{""group"":""B ""}",number_of_obs,500
+"{""group"":""A ""}",number_of_obs,100
+"{""group"":""D ""}",number_of_obs,342
+"{""group"":""A ""}",value,33
+"{""group"":""D ""}",value,67
+"{""group"":""C ""}",value,56
+"{""group"":""B ""}",value,62
+"{""group"":""C ""}",number_of_obs,459

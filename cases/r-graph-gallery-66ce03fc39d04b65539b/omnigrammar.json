@@ -1,0 +1,126 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-66ce03fc39d04b65539b",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "record",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "track",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "type",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical.coded",
+        "id": "shortcut",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "player",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "system_played",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "date",
+        "value": {
+          "kind": "datetime"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.duration",
+        "id": "time",
+        "unit": "second",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "record",
+            "ref": "record"
+          },
+          {
+            "id": "track",
+            "ref": "track"
+          },
+          {
+            "id": "type",
+            "ref": "type"
+          },
+          {
+            "id": "shortcut",
+            "ref": "shortcut"
+          },
+          {
+            "id": "player",
+            "ref": "player"
+          },
+          {
+            "id": "system_played",
+            "ref": "system_played"
+          },
+          {
+            "id": "date",
+            "ref": "date"
+          }
+        ],
+        "measures": [
+          {
+            "id": "time",
+            "ref": "time"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "record"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "244977d495ec950aa45722c5251f636e25aa666770a58d6abcd220462634b217"
+}

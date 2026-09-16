@@ -1,0 +1,62 @@
+{
+  "id": "bizard-5e2e3fdc1ac7178529b3",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Hiplot/018-calibration-curve.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "source_subject",
+      "path": "data/semantic/source_subject.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-data.json"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "source_subject",
+      "fact": "source_subject",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "status": {
+          "column": "status"
+        },
+        "sex": {
+          "column": "sex"
+        },
+        "ph_ecog": {
+          "column": "ph_ecog"
+        }
+      },
+      "measures": {
+        "age": {
+          "column": "age"
+        },
+        "ph_karno": {
+          "column": "ph_karno"
+        },
+        "pat_karno": {
+          "column": "pat_karno"
+        },
+        "meal_cal": {
+          "column": "meal_cal"
+        },
+        "wt_loss": {
+          "column": "wt_loss"
+        }
+      }
+    }
+  ],
+  "tasks": {}
+}

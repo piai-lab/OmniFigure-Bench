@@ -1,0 +1,72 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-d0170edabc5cec371c11",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.feature",
+        "id": "transcript",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.expression",
+        "id": "tpm",
+        "unit": "TPM",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "transcript_expression",
+        "dimensions": [
+          {
+            "id": "transcript",
+            "ref": "transcript"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          }
+        ],
+        "measures": [
+          {
+            "id": "tpm",
+            "ref": "tpm"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "transcript",
+          "sample"
+        ],
+        "fact": "transcript_expression",
+        "id": "transcript_expression_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "transcript_expression"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "104e12806f7e19abdaec95b36170aa4062c24eb911384bbc8b2721f63190316c"
+}

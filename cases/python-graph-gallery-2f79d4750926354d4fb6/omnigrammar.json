@@ -1,0 +1,113 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-2f79d4750926354d4fb6",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "probability_phrase",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "cut",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "probability_responses_value",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "price",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "probability_responses",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "probability_phrase",
+            "ref": "probability_phrase"
+          }
+        ],
+        "measures": [
+          {
+            "id": "probability_responses_value",
+            "ref": "probability_responses_value"
+          }
+        ]
+      },
+      {
+        "id": "diamond_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "cut",
+            "ref": "cut"
+          }
+        ],
+        "measures": [
+          {
+            "id": "price",
+            "ref": "price"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation",
+          "probability_phrase"
+        ],
+        "fact": "probability_responses",
+        "id": "probability_responses_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "diamond_observations",
+        "id": "diamond_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "probability_responses",
+      "diamond_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "73b1fd7f03764d322fb0f4d1ca0619d783fcbf71669086edb232d19d70968787"
+}

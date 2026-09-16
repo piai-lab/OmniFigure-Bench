@@ -1,0 +1,127 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-d28057795530758d2959",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "record",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.order",
+        "id": "issue",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "character",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "character_group",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "costume",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.order",
+        "id": "authored_popularity_rank",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "appearance_type",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "occurrences",
+        "unit": "occurrences",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "record",
+            "ref": "record"
+          },
+          {
+            "id": "issue",
+            "ref": "issue"
+          },
+          {
+            "id": "character",
+            "ref": "character"
+          },
+          {
+            "id": "character_group",
+            "ref": "character_group"
+          },
+          {
+            "id": "costume",
+            "ref": "costume"
+          },
+          {
+            "id": "authored_popularity_rank",
+            "ref": "authored_popularity_rank"
+          },
+          {
+            "id": "appearance_type",
+            "ref": "appearance_type"
+          }
+        ],
+        "measures": [
+          {
+            "id": "occurrences",
+            "ref": "occurrences"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "record",
+          "appearance_type"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "3299467632c6b3f743f4909d8377b5517ef72a9cc98890a9a56c460c00cf6640"
+}

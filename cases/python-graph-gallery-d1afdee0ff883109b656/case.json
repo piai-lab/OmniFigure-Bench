@@ -1,0 +1,48 @@
+{
+  "id": "python-graph-gallery-d1afdee0ff883109b656",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-dumbell-chart.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "team_match_counts",
+      "path": "data/team_match_counts.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "team": {
+          "column": "team"
+        }
+      },
+      "fact": "team_match_counts",
+      "input_id": "team_match_counts",
+      "measures": {
+        "lost": {
+          "column": "lost"
+        },
+        "matches": {
+          "column": "matches"
+        },
+        "won": {
+          "column": "won"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

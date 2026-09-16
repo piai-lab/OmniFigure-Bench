@@ -1,0 +1,49 @@
+{
+  "id": "python-graph-gallery-2177582eb9a6938600a5",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-scatterplot-text-annotation-and-regression-matplotlib.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "country_observations",
+      "path": "data/country_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "country": {
+          "column": "country"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "region": {
+          "column": "region"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "country_observations",
+      "input_id": "country_observations",
+      "measures": {
+        "cpi": {
+          "column": "cpi"
+        },
+        "hdi": {
+          "column": "hdi"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

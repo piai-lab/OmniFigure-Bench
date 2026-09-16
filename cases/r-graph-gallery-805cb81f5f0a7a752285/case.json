@@ -1,0 +1,52 @@
+{
+  "id": "r-graph-gallery-805cb81f5f0a7a752285",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-area-chart-with-small-multiple.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "mes": {
+          "column": "mes"
+        },
+        "name": {
+          "column": "name"
+        },
+        "setmana": {
+          "column": "setmana"
+        },
+        "tendencia": {
+          "column": "tendencia"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "input_001_001",
+      "measures": {
+        "casos": {
+          "column": "casos"
+        },
+        "poblacio": {
+          "column": "poblacio"
+        },
+        "positius_x": {
+          "column": "positius_x"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

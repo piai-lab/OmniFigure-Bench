@@ -1,0 +1,46 @@
+{
+  "id": "figureya-f23be1e786e9135466da",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa152DouleCorPlot/FigureYa152DouleCorPlot.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "supplied_correlations",
+      "path": "data/supplied_correlations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cell_type": {
+          "column": "cell_type"
+        },
+        "cohort": {
+          "column": "cohort"
+        },
+        "other_cell_type": {
+          "column": "other_cell_type"
+        }
+      },
+      "fact": "supplied_correlations",
+      "input_id": "supplied_correlations",
+      "measures": {
+        "correlation": {
+          "column": "correlation"
+        },
+        "p_value": {
+          "column": "p_value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

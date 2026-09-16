@@ -1,0 +1,129 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-04d689c0c628e8404e27",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.patient",
+        "id": "patient",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "fustat",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.survival_time",
+        "id": "futime",
+        "unit": "month",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.expression",
+        "id": "expression",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "patient_survival",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "patient",
+            "ref": "patient"
+          },
+          {
+            "id": "fustat",
+            "ref": "fustat"
+          }
+        ],
+        "measures": [
+          {
+            "id": "futime",
+            "ref": "futime"
+          }
+        ]
+      },
+      {
+        "id": "patient_gene_expression",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "patient",
+            "ref": "patient"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": [
+          {
+            "id": "expression",
+            "ref": "expression"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "patient_survival",
+        "id": "patient_survival_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation",
+          "gene"
+        ],
+        "fact": "patient_gene_expression",
+        "id": "patient_gene_expression_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "patient_survival",
+      "patient_gene_expression"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "1f26f62647669adfe88c1eb8cecbd150468adb5535d0e3322a881c422ec3079f"
+}

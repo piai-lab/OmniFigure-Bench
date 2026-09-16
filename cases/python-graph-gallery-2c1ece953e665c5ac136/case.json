@@ -1,0 +1,45 @@
+{
+  "id": "python-graph-gallery-2c1ece953e665c5ac136",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-choropleth-map-with-histogram.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "state_salaries",
+      "path": "data/state_salaries.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "geometry": {
+          "column": "geometry"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "state": {
+          "column": "state"
+        }
+      },
+      "fact": "state_salaries",
+      "input_id": "state_salaries",
+      "measures": {
+        "salary": {
+          "column": "salary"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-ebea9cbadd3fc871ae3c",
+  "model": {
+    "dimensions": [
+      {
+        "id": "gene",
+        "concept": "bio.gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "term",
+        "concept": "bio.pathway",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "score_row",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "membership_row",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "score",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "gene_scores",
+        "dimensions": [
+          {
+            "id": "score_row",
+            "ref": "score_row"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": [
+          {
+            "id": "score",
+            "ref": "score"
+          }
+        ]
+      },
+      {
+        "id": "membership",
+        "dimensions": [
+          {
+            "id": "membership_row",
+            "ref": "membership_row"
+          },
+          {
+            "id": "term",
+            "ref": "term"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "gene_scores",
+      "membership"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "2cb78d3b94b216954f25656da30823b4ec6ce5ac852f94156b97bd7c6fcfb6b0"
+}

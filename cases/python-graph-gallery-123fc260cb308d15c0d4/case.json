@@ -1,0 +1,48 @@
+{
+  "id": "python-graph-gallery-123fc260cb308d15c0d4",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-stacked-area-charts-on-a-map.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "election_shares",
+      "path": "data/election_shares.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "party": {
+          "column": "party"
+        },
+        "state": {
+          "column": "state"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "election_shares",
+      "input_id": "election_shares",
+      "measures": {
+        "pct": {
+          "column": "pct"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

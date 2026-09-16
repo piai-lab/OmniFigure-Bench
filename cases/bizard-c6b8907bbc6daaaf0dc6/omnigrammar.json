@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-c6b8907bbc6daaaf0dc6",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "grid_row",
+        "concept": "structure.order",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "grid_column",
+        "concept": "structure.order",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "topographic_value",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "grid_row",
+            "ref": "grid_row"
+          },
+          {
+            "id": "grid_column",
+            "ref": "grid_column"
+          }
+        ],
+        "measures": [
+          {
+            "id": "topographic_value",
+            "ref": "topographic_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "8f8c1a08141b71fc9418923da448289d07dd1ee6510903ed06300aecb533b55c"
+}

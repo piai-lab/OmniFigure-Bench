@@ -1,0 +1,54 @@
+{
+  "id": "r-graph-gallery-9d686130320c5a8c6d90",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/bubble_chart_interactive_ggplotly.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "gapminder_2007",
+      "path": "data/gapminder_2007.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "continent": {
+          "column": "continent"
+        },
+        "country": {
+          "column": "country"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "gapminder_2007",
+      "measures": {
+        "gdpPercap": {
+          "column": "gdpPercap"
+        },
+        "lifeExp": {
+          "column": "lifeExp"
+        },
+        "pop": {
+          "column": "pop"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json",
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

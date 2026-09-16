@@ -1,0 +1,48 @@
+{
+  "id": "r-graph-gallery-b98a81823a4a34e1b1ae",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-bump-plot-with-highlights.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "ameco_raw",
+      "path": "data/ameco_raw.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "country_name_de": {
+          "column": "country_name_de"
+        },
+        "geo": {
+          "column": "geo"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "ameco_raw",
+      "measures": {
+        "GDP": {
+          "column": "GDP"
+        },
+        "GFCF_p": {
+          "column": "GFCF_p"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

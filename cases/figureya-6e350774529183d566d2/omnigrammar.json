@@ -1,0 +1,93 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-6e350774529183d566d2",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.patient",
+        "id": "patient",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "os",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "pam50",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.survival_time",
+        "id": "os_time",
+        "unit": "year",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "patient_pam50_survival",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "patient",
+            "ref": "patient"
+          },
+          {
+            "id": "os",
+            "ref": "os"
+          },
+          {
+            "id": "pam50",
+            "ref": "pam50"
+          }
+        ],
+        "measures": [
+          {
+            "id": "os_time",
+            "ref": "os_time"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "patient_pam50_survival",
+        "id": "patient_pam50_survival_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "patient_pam50_survival"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "2b31b34e6007afb6c8797fa56271a23d41d3052af36dff823b7574d0f43527f2"
+}

@@ -1,0 +1,6 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import pandas as pd\nimport matplotlib.pyplot as plt\n\nfrom bumplot import bumplot', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile('from bumplot import bumplot\n\ndata = pd.DataFrame(\n    {\n        "x": [2020, 2021, 2022, 2023],\n        "A": [10, 50, 20, 80],\n        "B": [40, 30, 60, 10],\n        "C": [90, 20, 70, 40],\n    }\n)\n\nbumplot(x="x", y_columns=["A", "B", "C"], data=data)', 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('import pandas as pd\nimport matplotlib.pyplot as plt\nfrom bumplot import bumplot\n\ndata = pd.DataFrame(\n    {\n        "x": [2020, 2021, 2022, 2023],\n        "A": [10, 50, 20, 80],\n        "B": [40, 30, 60, 10],\n        "C": [90, 20, 70, 40],\n    }\n)\n\n\ndata = pd.read_csv("data/001-python-graph-gallery-7b21c8e59313ef88ab44.gz", compression="gzip")\n\nfig, ax = plt.subplots(figsize=(8, 4))\nbumplot(\n    x="x",\n    y_columns=["A", "B", "C"],\n    data=data,\n    curve_force=0.5,\n    plot_kwargs={"lw": 4},\n    scatter_kwargs={"s": 150, "ec": "black", "lw": 2},\n    colors=["#ffbe0b", "#ff006e", "#3a86ff"],\n)\nax.legend()\nax.spines[["top", "right", "left", "bottom"]].set_visible(False)\nax.grid(alpha=0.4)', 'cell-3', 'exec'), globals(), globals())

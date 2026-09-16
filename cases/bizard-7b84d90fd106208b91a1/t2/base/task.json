@@ -1,0 +1,76 @@
+{
+  "id": "bizard-7b84d90fd106208b91a1",
+  "question": "Use the supplied measurements to produce setosa sepal scatter and ordered connecting line. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "d7c5d244b3e371b95a52cd1d061dc140a945cf28e2eb88e89754c655dd3f9c09",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Width",
+            "id": "Sepal_Width",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Length",
+            "id": "Sepal_Length",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "71a21be1d503fe64cf33",
+      "inputs": [
+        "71a21be1d503fe64cf33/design.csv",
+        "71a21be1d503fe64cf33/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "9465e6a5bd89292da7ac",
+      "inputs": [
+        "9465e6a5bd89292da7ac/design.csv",
+        "9465e6a5bd89292da7ac/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

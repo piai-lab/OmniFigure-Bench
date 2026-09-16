@@ -1,0 +1,44 @@
+{
+  "id": "r-graph-gallery-a9cd9ed9fa4cb4073a57",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/2-two-histograms-with-melt-colors.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "wheat_observations",
+      "path": "data/wheat_observations.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "variety": {
+          "column": "variety"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "wheat_observations",
+      "measures": {
+        "height": {
+          "column": "height"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t1-bizard-b22f0ec218a20b68745c",
+  "inputs": [
+    "matrix.csv",
+    "row-registry.csv",
+    "column-registry.csv"
+  ]
+}

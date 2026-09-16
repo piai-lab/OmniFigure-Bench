@@ -1,0 +1,83 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-77e2d53aec2e12eaac0f",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Chick",
+        "concept": "bio.subject",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Time",
+        "concept": "temporal.duration",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "days"
+      }
+    ],
+    "measures": [
+      {
+        "id": "weight",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "g"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "Chick",
+            "ref": "Chick"
+          },
+          {
+            "id": "Time",
+            "ref": "Time"
+          }
+        ],
+        "measures": [
+          {
+            "id": "weight",
+            "ref": "weight"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "be98c452eca94929f85b2db2594de445eabe5f259cc9b650d58bc9f9585df2ae"
+}

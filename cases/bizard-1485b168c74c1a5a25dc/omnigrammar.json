@@ -1,0 +1,117 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-1485b168c74c1a5a25dc",
+  "model": {
+    "dimensions": [
+      {
+        "id": "study",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "effect_type",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "event_pair_label",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "p_comparator",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "effect_estimate",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "sample_size",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "count"
+      },
+      {
+        "id": "reported_p_value",
+        "concept": "statistics.p_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "study",
+            "ref": "study"
+          },
+          {
+            "id": "effect_type",
+            "ref": "effect_type"
+          },
+          {
+            "id": "event_pair_label",
+            "ref": "event_pair_label"
+          },
+          {
+            "id": "p_comparator",
+            "ref": "p_comparator"
+          }
+        ],
+        "measures": [
+          {
+            "id": "estimate",
+            "ref": "effect_estimate",
+            "role": "estimate"
+          },
+          {
+            "id": "lower",
+            "ref": "effect_estimate",
+            "role": "lower"
+          },
+          {
+            "id": "upper",
+            "ref": "effect_estimate",
+            "role": "upper"
+          },
+          {
+            "id": "sample_size",
+            "ref": "sample_size"
+          },
+          {
+            "id": "reported_p_value",
+            "ref": "reported_p_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "7feaa6756e6738de6918e9ff2b688bd0cbd578e895f1d76f294b96f6163f207e"
+}

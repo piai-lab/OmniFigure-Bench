@@ -1,0 +1,44 @@
+{
+  "id": "python-graph-gallery-e94b00b00a9cb39ec30a",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/ridgeline-graph-seaborn.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "temperature_observations",
+      "path": "data/temperature_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "date": {
+          "column": "Date"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "temperature_observations",
+      "input_id": "temperature_observations",
+      "measures": {
+        "mean_temperaturec": {
+          "column": "Mean_TemperatureC"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "r-graph-gallery-a3d7b9e477e8c4bc4b56",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/44-polynomial-curve-fitting.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "primary_xy_with_new_y",
+      "path": "data/primary_xy_with_new_y.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "row_index": true
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "primary_xy_with_new_y",
+      "measures": {
+        "x": {
+          "column": "x"
+        },
+        "y": {
+          "column": "y"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

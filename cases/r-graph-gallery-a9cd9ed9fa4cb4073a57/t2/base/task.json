@@ -1,0 +1,68 @@
+{
+  "id": "r-graph-gallery-a9cd9ed9fa4cb4073a57",
+  "question": "Reproduce the source program's histogram bin frequencies for height within variety. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "012dd16cd4f30ad61b4fa01adb5506a98e9e73afa13143e3e7ba197a5d3c75f7",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "height",
+            "id": "height",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "variety",
+            "id": "variety",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "variety"
+    ]
+  },
+  "samples": [
+    {
+      "id": "2779cf5571e28f6aab64",
+      "inputs": [
+        "2779cf5571e28f6aab64/measurements.parquet",
+        "2779cf5571e28f6aab64/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "c6c4214bb5122f775ad3",
+      "inputs": [
+        "c6c4214bb5122f775ad3/measurements.parquet",
+        "c6c4214bb5122f775ad3/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

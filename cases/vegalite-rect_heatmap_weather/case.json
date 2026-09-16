@@ -1,0 +1,37 @@
+{
+  "id": "vegalite-rect_heatmap_weather",
+  "source": {
+    "name": "vega-lite",
+    "url": "https://github.com/vega/vega-lite/blob/f4bb2188709204860329aff2aeaf678c0280c315/examples/specs/rect_heatmap_weather.vl.json"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "query_001_001",
+      "path": "data/query_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.json",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "date": {
+          "column": "date"
+        }
+      },
+      "fact": "observations",
+      "input_id": "query_001_001",
+      "measures": {
+        "temp_max": {
+          "column": "temp_max"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

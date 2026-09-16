@@ -1,0 +1,121 @@
+{
+  "id": "python-graph-gallery-49fcb2b0caec95ce033e",
+  "question": "Reproduce the source program's correlation matrix across jointly observed variables using A, B, C, D, E, F, G, H, I, J measured on the same observational units. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "e493fab418963eb53bfc7584f96ba93cbb3c9b481830057da4bb298523aba1a5",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "A",
+            "id": "A",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "B",
+            "id": "B",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "C",
+            "id": "C",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "D",
+            "id": "D",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "E",
+            "id": "E",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "F",
+            "id": "F",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "G",
+            "id": "G",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "H",
+            "id": "H",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "I",
+            "id": "I",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "J",
+            "id": "J",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": []
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "8cc44284d20127672773",
+      "inputs": [
+        "8cc44284d20127672773/measurements.parquet",
+        "8cc44284d20127672773/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "dc176b61f8aa5d816b13",
+      "inputs": [
+        "dc176b61f8aa5d816b13/measurements.parquet",
+        "dc176b61f8aa5d816b13/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

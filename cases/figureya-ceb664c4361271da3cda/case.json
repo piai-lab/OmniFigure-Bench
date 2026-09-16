@@ -1,0 +1,83 @@
+{
+  "id": "figureya-ceb664c4361271da3cda",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa42oncoprintV2_update/FigureYa42oncoprintV2_update.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "mutation_classes",
+      "path": "data/mutation_classes.parquet"
+    },
+    {
+      "id": "gene_pathways",
+      "path": "data/gene_pathways.parquet"
+    },
+    {
+      "id": "clinical_types",
+      "path": "data/clinical_types.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        },
+        "sample": {
+          "column": "sample"
+        },
+        "variant_class": {
+          "column": "variant_class"
+        }
+      },
+      "fact": "mutation_classes",
+      "input_id": "mutation_classes",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "Unnamed: 0"
+        },
+        "pathway": {
+          "column": "PathwayID"
+        }
+      },
+      "fact": "gene_pathways",
+      "input_id": "gene_pathways",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "sample": {
+          "column": "sample"
+        },
+        "type_A": {
+          "column": "type_A"
+        },
+        "type_B": {
+          "column": "type_B"
+        },
+        "type_C": {
+          "column": "type_C"
+        }
+      },
+      "fact": "clinical_types",
+      "input_id": "clinical_types",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

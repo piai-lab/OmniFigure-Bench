@@ -1,0 +1,83 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-f661be532a26152004dc",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "categorical",
+        "id": "module",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "tool",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "params",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "exampledata",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "maxplex",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "module",
+            "ref": "module"
+          },
+          {
+            "id": "tool",
+            "ref": "tool"
+          },
+          {
+            "id": "params",
+            "ref": "params"
+          },
+          {
+            "id": "exampledata",
+            "ref": "exampledata"
+          }
+        ],
+        "measures": [
+          {
+            "id": "maxplex",
+            "ref": "maxplex"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "33d1fe3465b23fc740474d2168ce9ca0e2a93d4ac2d549b570298e3c7236328b"
+}

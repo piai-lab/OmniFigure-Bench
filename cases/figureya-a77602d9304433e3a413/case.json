@@ -1,0 +1,101 @@
+{
+  "id": "figureya-a77602d9304433e3a413",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa102multipanelROC/FigureYa102multipanelROC.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_predictors_train",
+      "path": "data/primary_predictors_train.parquet"
+    },
+    {
+      "id": "primary_predictors_test",
+      "path": "data/primary_predictors_test.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "gene"
+      },
+      "column_selector": {
+        "include": [
+          "CD86",
+          "FOS",
+          "IFI44L",
+          "MS4A4A",
+          "RPL35",
+          "UCHL3",
+          "XK",
+          "ZNF91"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "dataset_split": {
+          "column": "dataset_split"
+        },
+        "group": {
+          "column": "Group"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "patient": {
+          "column": "patient"
+        }
+      },
+      "fact": "predictors_train",
+      "input_id": "primary_predictors_train",
+      "measure": "gene_expression",
+      "measures": {},
+      "mode": "matrix"
+    },
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "gene"
+      },
+      "column_selector": {
+        "include": [
+          "CD86",
+          "FOS",
+          "IFI44L",
+          "MS4A4A",
+          "RPL35",
+          "UCHL3",
+          "XK",
+          "ZNF91"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "dataset_split": {
+          "column": "dataset_split"
+        },
+        "group": {
+          "column": "Group"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "patient": {
+          "column": "patient"
+        }
+      },
+      "fact": "predictors_test",
+      "input_id": "primary_predictors_test",
+      "measure": "gene_expression",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {}
+}

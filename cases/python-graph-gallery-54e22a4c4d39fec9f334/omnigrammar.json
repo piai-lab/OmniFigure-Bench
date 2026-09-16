@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-54e22a4c4d39fec9f334",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "step",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "income",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "expenses",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "income_expenses",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "step",
+            "ref": "step"
+          }
+        ],
+        "measures": [
+          {
+            "id": "income",
+            "ref": "income"
+          },
+          {
+            "id": "expenses",
+            "ref": "expenses"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "income_expenses",
+        "id": "income_expenses_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "income_expenses"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ea9c35bccc0bcfdaae1aa5dd848d52a249a2be2174c659ef972f781fc3d5e77d"
+}

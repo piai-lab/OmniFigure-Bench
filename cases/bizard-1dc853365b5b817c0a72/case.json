@@ -1,0 +1,56 @@
+{
+  "id": "bizard-1dc853365b5b817c0a72",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Omics/SankeyBubblePlot.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "provided_enrichment",
+      "path": "data/semantic/provided_enrichment.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-DAVID.txt.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "provided_enrichment",
+      "fact": "provided_enrichment",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "Category": {
+          "column": "Category"
+        },
+        "Term": {
+          "column": "Term"
+        }
+      },
+      "measures": {
+        "Count": {
+          "column": "Count"
+        },
+        "PValue": {
+          "column": "PValue"
+        },
+        "FDR": {
+          "column": "FDR"
+        },
+        "FoldEnrichment": {
+          "column": "FoldEnrichment"
+        }
+      }
+    }
+  ],
+  "tasks": {}
+}

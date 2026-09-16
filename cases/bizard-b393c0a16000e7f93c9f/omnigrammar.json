@@ -1,0 +1,61 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-b393c0a16000e7f93c9f",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "ensembl_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "ordinal",
+        "id": "column_level",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "matrix_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "ensembl_id",
+            "ref": "ensembl_id"
+          },
+          {
+            "id": "column_level",
+            "ref": "column_level"
+          }
+        ],
+        "measures": [
+          {
+            "id": "matrix_value",
+            "ref": "matrix_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "831d46f4b39a88bd11e27da0151be1f5f9d9734eb744045b4c56f3d762ec44ef"
+}

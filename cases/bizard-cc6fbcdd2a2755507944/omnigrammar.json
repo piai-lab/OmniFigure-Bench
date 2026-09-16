@@ -1,0 +1,50 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-cc6fbcdd2a2755507944",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "id",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "tcga_circle",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "id",
+            "ref": "id"
+          }
+        ],
+        "measures": [
+          {
+            "id": "tcga_circle",
+            "ref": "tcga_circle"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "008130db1c75bf635712e830b06ca08de4756c0249bff6e3073801cc4e198b74"
+}

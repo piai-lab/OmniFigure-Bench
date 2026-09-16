@@ -1,0 +1,53 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-ccf5a1c3f771ff4aec0a",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "node",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "hierarchy",
+        "dimensions": [
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "parent"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "child"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "source",
+          "target"
+        ],
+        "fact": "hierarchy",
+        "id": "hierarchy_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "hierarchy"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "bccbb731ddfc9ba8f033017dad116d2d450d686f675a93b931008d74bed1892f"
+}

@@ -1,0 +1,20 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import matplotlib.colors as mc # For the legend\nimport matplotlib.pyplot as plt\nimport numpy as np\nimport pandas as pd\n\n# Another utility for the legend\nfrom matplotlib.cm import ScalarMappable', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile('data = pd.read_csv("data/001-trentino_temperature.csv.gz")\ndata["date"] = pd.to_datetime(data["date"])\ndata', 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('# Subset data\nsubset = data[(data["date"].dt.year == 2004) & (data["date"].dt.month == 1)]\n\n# Extract hour, day, and temperature\nhour = subset["hour"]\nday = subset["date"].dt.day\ntemp = subset["temp"]\n\n# Re-arrange temperature values\ntemp = temp.values.reshape(24, len(day.unique()), order="F")\n\n# Compute x and y grids, passed to `ax.pcolormesh()`.\n\n# The first + 1 increases the length\n# The outer + 1 ensures days start at 1, and not at 0.\nxgrid = np.arange(day.max() + 1) + 1\n\n# Hours start at 0, length 2\nygrid = np.arange(25)', 'cell-3', 'exec'), globals(), globals())
+
+exec(compile('data = pd.read_csv("data/002-python-graph-gallery-908762c20d29b9662991.gz", compression="gzip")\n\nfig, ax = plt.subplots()\nax.pcolormesh(xgrid, ygrid, temp)\nax.set_frame_on(False) # remove all spines', 'cell-4', 'exec'), globals(), globals())
+
+exec(compile('MIN_TEMP = data["temp"].min()\nMAX_TEMP = data["temp"].max()', 'cell-5', 'exec'), globals(), globals())
+
+exec(compile('def single_plot(data, month, year, ax):\n    data = data[(data["date"].dt.year == year) & (data["date"].dt.month == month)]\n\n    hour = data["hour"]\n    day = data["date"].dt.day\n    temp = data["temp"]\n    temp = temp.values.reshape(24, len(day.unique()), order="F")\n\n    xgrid = np.arange(day.max() + 1) + 1\n    ygrid = np.arange(25)\n\n    ax.pcolormesh(xgrid, ygrid, temp, cmap="magma", vmin=MIN_TEMP, vmax=MAX_TEMP)\n    # Invert the vertical axis\n    ax.set_ylim(24, 0)\n    # Set tick positions for both axes\n    ax.yaxis.set_ticks([i for i in range(24)])\n    ax.xaxis.set_ticks([10, 20, 30])\n    # Remove ticks by setting their length to 0\n    ax.yaxis.set_tick_params(length=0)\n    ax.xaxis.set_tick_params(length=0)\n\n    # Remove all spines\n    ax.set_frame_on(False)', 'cell-6', 'exec'), globals(), globals())
+
+exec(compile('fig, axes = plt.subplots(2, 12, figsize=(14, 10), sharey=True)\n\nfor i, year in enumerate([2004, 2005]):\n    for j, month in enumerate(range(1, 13)):\n        single_plot(data, month, year, axes[i, j])\n\n# Adjust margin and space between subplots\n# Extra space is on the left to add a label\nfig.subplots_adjust(left=0.05, right=0.98, top=0.9, hspace=0.08, wspace=0.04)', 'cell-7', 'exec'), globals(), globals())
+
+exec(compile('# First, let\'s make some room for the legend in the bottom.\nfig.subplots_adjust(bottom=0.15)\n\n# Create a new axis to contain the color bar\n# Values are:\n# (x coordinate of left border, \n#  y coordinate for bottom border,\n#  width,\n#  height)\ncbar_ax = fig.add_axes([0.3, 0.05, 0.4, 0.025])\n\n# Create a normalizer that goes from minimum to maximum temperature\nnorm = mc.Normalize(MIN_TEMP, MAX_TEMP)\n\n# Create the colorbar and set it to horizontal\ncb = fig.colorbar(\n    ScalarMappable(norm=norm, cmap="magma"), \n    cax=cbar_ax, # Pass the new axis\n    orientation = "horizontal"\n)\n\n# Remove tick marks\ncb.ax.xaxis.set_tick_params(size=0)\n\n# Set legend label\ncb.set_label("Temperature", size=12)\nfig', 'cell-8', 'exec'), globals(), globals())
+
+exec(compile('# Set common labels for x and y axes\nfig.text(0.5, 0.1, "Day", ha="center", va="center", fontsize=14)\nfig.text(0.02, 0.5, \'Hour Commencing\', ha="center", va="center", rotation="vertical", fontsize=14)\n\nfig.suptitle("Hourly temperatures - Station T0001", fontsize=20, y=0.95)\nfig', 'cell-9', 'exec'), globals(), globals())
+
+exec(compile('# If you want to save this plot, run:\n# fig.set_facecolor("white")\n# fig.savefig("plot.png", dpi=300)', 'cell-10', 'exec'), globals(), globals())

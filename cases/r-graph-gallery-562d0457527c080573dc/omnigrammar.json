@@ -1,0 +1,90 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-562d0457527c080573dc",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "structure.order",
+        "id": "index",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.order",
+        "id": "season",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.order",
+        "id": "episode",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "character",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "text",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "dialogue",
+        "dimensions": [
+          {
+            "id": "index",
+            "ref": "index"
+          },
+          {
+            "id": "season",
+            "ref": "season"
+          },
+          {
+            "id": "episode",
+            "ref": "episode"
+          },
+          {
+            "id": "character",
+            "ref": "character"
+          },
+          {
+            "id": "text",
+            "ref": "text"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "index"
+        ],
+        "fact": "dialogue",
+        "id": "dialogue_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "dialogue"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "5e7bd8b56899f30b232d9b8812c7dc1ee28a35e559307fae586997ceb2de4a7f"
+}

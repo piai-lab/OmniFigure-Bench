@@ -1,0 +1,82 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-e8100a69cce5c343fd3a",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "location",
+        "concept": "geo.region",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "time",
+        "concept": "temporal.timepoint",
+        "value": {
+          "kind": "datetime"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "count",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "count"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "location",
+            "ref": "location"
+          },
+          {
+            "id": "time",
+            "ref": "time"
+          }
+        ],
+        "measures": [
+          {
+            "id": "count",
+            "ref": "count"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "2ccd1bd79f3a65e62d80d44b7ea08995a52fe6b9675b58b150e9ef08a6979747"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t1-bizard-38e9508a7d3dabc7259c",
+  "inputs": [
+    "design.csv",
+    "values.csv"
+  ]
+}

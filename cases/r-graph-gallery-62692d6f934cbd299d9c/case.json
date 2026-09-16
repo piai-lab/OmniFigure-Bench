@@ -1,0 +1,49 @@
+{
+  "id": "r-graph-gallery-62692d6f934cbd299d9c",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-valued-dots-map-bertin.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "primary_population_raster",
+      "path": "data/primary_population_raster.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "raster_column": {
+          "column": "raster_column"
+        },
+        "raster_row": {
+          "column": "raster_row"
+        },
+        "x": {
+          "column": "x"
+        },
+        "y": {
+          "column": "y"
+        }
+      },
+      "fact": "population_raster",
+      "input_id": "primary_population_raster",
+      "measures": {
+        "population_density": {
+          "column": "population_density"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

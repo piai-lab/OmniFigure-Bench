@@ -1,0 +1,94 @@
+{
+  "id": "r-graph-gallery-ab0b1755a42c3b8c3e2d",
+  "question": "Reproduce the source program's Euclidean-distance clustering of the five selected sample features (source columns 4 through 8) using variable4, variable5, variable6, variable7, variable8 measured on the same observational units. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "63f9c77115e12dfb3fcd2da63880d5cf78f5b6f787184a0325e3178eda81bdb6",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "variable4",
+            "id": "variable4",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "variable5",
+            "id": "variable5",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "variable6",
+            "id": "variable6",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "variable7",
+            "id": "variable7",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "variable8",
+            "id": "variable8",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "sample",
+            "id": "sample",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "6b5f14cd3184eede580e",
+      "inputs": [
+        "6b5f14cd3184eede580e/measurements.parquet",
+        "6b5f14cd3184eede580e/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "f193083a5327e4521b2b",
+      "inputs": [
+        "f193083a5327e4521b2b/measurements.parquet",
+        "f193083a5327e4521b2b/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

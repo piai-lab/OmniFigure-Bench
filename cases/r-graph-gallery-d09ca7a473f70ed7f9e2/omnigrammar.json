@@ -1,0 +1,116 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-d09ca7a473f70ed7f9e2",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "state",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "iso3166_2",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "geometry",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "pop",
+        "unit": "person",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "state_population",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "state",
+            "ref": "state"
+          }
+        ],
+        "measures": [
+          {
+            "id": "pop",
+            "ref": "pop"
+          }
+        ]
+      },
+      {
+        "id": "state_hex_boundaries",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "state",
+            "ref": "state"
+          },
+          {
+            "id": "iso3166_2",
+            "ref": "iso3166_2"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "state_population",
+        "id": "state_population_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "state_hex_boundaries",
+        "id": "state_hex_boundaries_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "state_population",
+      "state_hex_boundaries"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ade2891d3500f03ba04fa039a5d36a2107ae75c51b4e2be766a3d8159f8c3d4e"
+}

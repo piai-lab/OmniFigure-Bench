@@ -1,0 +1,83 @@
+{
+  "id": "bizard-ecb0e1c84aadf654a0b9",
+  "question": "Use the supplied measurements to produce patient-level tumor stage and survival-time bubbles sized by age. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "7387d701c508141008591f5f802d74690179dcb462452d37cabf48fd8d9b42f2",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "survival_time",
+            "id": "survival_time",
+            "kind": "measure",
+            "concept": "temporal.survival_time",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "T",
+            "id": "T",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          },
+          {
+            "column": "Age",
+            "id": "Age",
+            "kind": "measure",
+            "concept": "temporal.duration",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "1fe68e19c17c823eb8d4",
+      "inputs": [
+        "1fe68e19c17c823eb8d4/design.csv",
+        "1fe68e19c17c823eb8d4/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "2f66e396d326a5bd7815",
+      "inputs": [
+        "2f66e396d326a5bd7815/design.csv",
+        "2f66e396d326a5bd7815/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

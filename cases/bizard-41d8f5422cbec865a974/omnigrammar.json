@@ -1,0 +1,153 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-41d8f5422cbec865a974",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "category",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "go_term",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "term_description",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "gene",
+        "concept": "bio.gene",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "gene_count",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "count"
+      },
+      {
+        "id": "logFC",
+        "concept": "measurement.log_fold_change",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "adjusted_p",
+        "concept": "statistics.adjusted_p_value",
+        "value": {
+          "kind": "number",
+          "domain": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "id": "zscore",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "category",
+            "ref": "category"
+          },
+          {
+            "id": "go_term",
+            "ref": "go_term"
+          },
+          {
+            "id": "term_description",
+            "ref": "term_description"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": [
+          {
+            "id": "gene_count",
+            "ref": "gene_count"
+          },
+          {
+            "id": "logFC",
+            "ref": "logFC"
+          },
+          {
+            "id": "adjusted_p",
+            "ref": "adjusted_p"
+          },
+          {
+            "id": "zscore",
+            "ref": "zscore"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      },
+      {
+        "id": "term_annotation_fd",
+        "op": "functional_dependency",
+        "fact": "source_subject",
+        "from": [
+          "go_term"
+        ],
+        "to": [
+          "category",
+          "term_description"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ff537e5282fa38266bf8f665e73dfa2c6cf7c0b9470fa81aa23699f1f3fef5b7"
+}

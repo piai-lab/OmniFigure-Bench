@@ -1,0 +1,72 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-edafb001a54ae9d02100",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "Sepal_Width",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "cm"
+      },
+      {
+        "id": "Sepal_Length",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "cm"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "Sepal_Width",
+            "ref": "Sepal_Width"
+          },
+          {
+            "id": "Sepal_Length",
+            "ref": "Sepal_Length"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "270ccbe6fd55f81a9939a2b3b0651f5f10e463eee3fb95d434f9d24f5751c7d1"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "r-graph-gallery-90cd8846fc9c70cab0f6",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-horizontal-barplot-with-labels-the-economist.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "literal_infection_counts",
+      "path": "data/literal_infection_counts.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "name": {
+          "column": "name"
+        },
+        "period_end": {
+          "column": "period_end"
+        },
+        "period_start": {
+          "column": "period_start"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "literal_infection_counts",
+      "measures": {
+        "count": {
+          "column": "count"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

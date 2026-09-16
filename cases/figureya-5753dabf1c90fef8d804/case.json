@@ -1,0 +1,64 @@
+{
+  "id": "figureya-5753dabf1c90fef8d804",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa229PCOA/FigureYa229PCOA.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "expression",
+      "path": "data/expression.parquet"
+    },
+    {
+      "id": "sample_metadata",
+      "path": "data/sample_metadata.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "expression",
+      "input_id": "expression",
+      "measures": {
+        "expression": {
+          "column": "expression"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cohort": {
+          "column": "Cohort"
+        },
+        "pam50": {
+          "column": "PAM50"
+        },
+        "sample": {
+          "column": "Unnamed: 0"
+        }
+      },
+      "fact": "sample_metadata",
+      "input_id": "sample_metadata",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

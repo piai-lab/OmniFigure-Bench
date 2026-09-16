@@ -1,0 +1,93 @@
+{
+  "id": "figureya-0ebc1324805cf09689af",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa89ggplotCirco/FigureYa89ggplotCirco.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_gbm_provided_expression_statistics",
+      "path": "data/primary_gbm_provided_expression_statistics.parquet"
+    },
+    {
+      "id": "primary_gsc_provided_expression_statistics",
+      "path": "data/primary_gsc_provided_expression_statistics.parquet"
+    },
+    {
+      "id": "primary_gene_survival_annotation",
+      "path": "data/primary_gene_survival_annotation.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "gene": {
+          "column": "Gene"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "gbm_provided_expression_statistics",
+      "input_id": "primary_gbm_provided_expression_statistics",
+      "measures": {
+        "log2_fold_change": {
+          "column": "log2FC"
+        },
+        "p_value": {
+          "column": "P_value"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "gene": {
+          "column": "Gene"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "gsc_provided_expression_statistics",
+      "input_id": "primary_gsc_provided_expression_statistics",
+      "measures": {
+        "log2_fold_change": {
+          "column": "log2FC"
+        },
+        "p_value": {
+          "column": "P_value"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "gene": {
+          "column": "Gene"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "survival_reduction": {
+          "column": "survival"
+        }
+      },
+      "fact": "gene_survival_annotation",
+      "input_id": "primary_gene_survival_annotation",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

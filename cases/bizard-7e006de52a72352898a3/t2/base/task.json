@@ -1,0 +1,76 @@
+{
+  "id": "bizard-7e006de52a72352898a3",
+  "question": "Use the supplied measurements to produce per-series kernel density and histogram overlay. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "3ece2924403ecb3d82f133a528846599f47076a893ace54c7a011a2ade2999ac",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "series",
+            "id": "series",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "value",
+            "id": "value",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "017471327156869a2f8d",
+      "inputs": [
+        "017471327156869a2f8d/design.csv",
+        "017471327156869a2f8d/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "642cacb4793b468ea938",
+      "inputs": [
+        "642cacb4793b468ea938/design.csv",
+        "642cacb4793b468ea938/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

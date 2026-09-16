@@ -1,0 +1,59 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "vegalite-bar_1d_binned",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "delay",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "delay",
+            "ref": "delay"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "observations",
+        "id": "observation_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "66c5904a4d223608bf5640b959283fecd2ed85463e51ed39545928b4c8451578"
+}

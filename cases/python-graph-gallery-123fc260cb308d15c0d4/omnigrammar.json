@@ -1,0 +1,93 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-123fc260cb308d15c0d4",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "state",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "party",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "pct",
+        "unit": "percent",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "election_shares",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          },
+          {
+            "id": "state",
+            "ref": "state"
+          },
+          {
+            "id": "party",
+            "ref": "party"
+          }
+        ],
+        "measures": [
+          {
+            "id": "pct",
+            "ref": "pct"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "election_shares",
+        "id": "election_shares_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "election_shares"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "276766d2e4798aacf4c8cf4f8428bf90caddaf5c70f65dfdd51c9a3e110f9f6b"
+}

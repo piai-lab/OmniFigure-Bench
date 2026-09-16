@@ -1,0 +1,58 @@
+{
+  "id": "figureya-7a672c8bbe8c90b2c4e3",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa85timeROC/FigureYa85timeROC.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_patient_time_roc_predictors",
+      "path": "data/primary_patient_time_roc_predictors.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "id": {
+          "column": "id"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "sex": {
+          "column": "sex"
+        },
+        "status": {
+          "column": "status"
+        }
+      },
+      "fact": "patient_time_roc_predictors",
+      "input_id": "primary_patient_time_roc_predictors",
+      "measures": {
+        "a": {
+          "column": "a"
+        },
+        "age": {
+          "column": "age"
+        },
+        "b": {
+          "column": "b"
+        },
+        "c": {
+          "column": "c"
+        },
+        "time": {
+          "column": "time"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

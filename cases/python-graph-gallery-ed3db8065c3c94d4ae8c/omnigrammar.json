@@ -1,0 +1,230 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-ed3db8065c3c94d4ae8c",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "coefficient",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "program",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "draw",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "authoritarianism",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "mean",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "sd",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "auth_draw",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "program_draw",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "response0_first",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "response1_first",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "response0_second",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "response2_first",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "response1_second",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "author_model_parameters",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "coefficient",
+            "ref": "coefficient"
+          }
+        ],
+        "measures": [
+          {
+            "id": "mean",
+            "ref": "mean"
+          },
+          {
+            "id": "sd",
+            "ref": "sd"
+          }
+        ]
+      },
+      {
+        "id": "model_coefficient_draws",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "program",
+            "ref": "program"
+          },
+          {
+            "id": "draw",
+            "ref": "draw"
+          }
+        ],
+        "measures": [
+          {
+            "id": "auth_draw",
+            "ref": "auth_draw"
+          },
+          {
+            "id": "program_draw",
+            "ref": "program_draw"
+          },
+          {
+            "id": "response0_first",
+            "ref": "response0_first"
+          },
+          {
+            "id": "response1_first",
+            "ref": "response1_first"
+          },
+          {
+            "id": "response0_second",
+            "ref": "response0_second"
+          },
+          {
+            "id": "response2_first",
+            "ref": "response2_first"
+          },
+          {
+            "id": "response1_second",
+            "ref": "response1_second"
+          }
+        ]
+      },
+      {
+        "id": "model_predictor_grid",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "authoritarianism",
+            "ref": "authoritarianism"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "author_model_parameters",
+        "id": "author_model_parameters_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "model_coefficient_draws",
+        "id": "model_coefficient_draws_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "model_predictor_grid",
+        "id": "model_predictor_grid_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "author_model_parameters",
+      "model_coefficient_draws",
+      "model_predictor_grid"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "7cd788f9ba1a4f18fc315b0407497ace295f2853b70fd9cc26fb790228b98d74"
+}

@@ -1,0 +1,83 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-f3763786537fe68034b1",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "survival",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.survival_time",
+        "id": "time",
+        "unit": "month",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "tumor_size",
+        "unit": "mm",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "patient_tumor_survival",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "survival",
+            "ref": "survival"
+          }
+        ],
+        "measures": [
+          {
+            "id": "time",
+            "ref": "time"
+          },
+          {
+            "id": "tumor_size",
+            "ref": "tumor_size"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "patient_tumor_survival",
+        "id": "patient_tumor_survival_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "patient_tumor_survival"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "b61b8881aca353d424290f3534ab879e69708bfad9292cd2ed01dcedef07baa2"
+}

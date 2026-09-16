@@ -1,0 +1,103 @@
+{
+  "id": "r-graph-gallery-82b58412e57dad962ddd",
+  "question": "Reproduce the source program's correlation of complete vehicle profiles over five common features using mpg, disp, hp, drat, wt measured on the same observational units within cyl. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "2f99deaf0ae8ac54ef124e0741f624613e91acbfaa58e578b31554a3aeb0b802",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "mpg",
+            "id": "mpg",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "disp",
+            "id": "disp",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "hp",
+            "id": "hp",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "drat",
+            "id": "drat",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "wt",
+            "id": "wt",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "vehicle",
+            "id": "vehicle",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "cyl",
+            "id": "cyl",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "cyl"
+    ]
+  },
+  "samples": [
+    {
+      "id": "ba4366b6c1175cc1d8d4",
+      "inputs": [
+        "ba4366b6c1175cc1d8d4/measurements.parquet",
+        "ba4366b6c1175cc1d8d4/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "d8a1fdff1203d0fffcf8",
+      "inputs": [
+        "d8a1fdff1203d0fffcf8/measurements.parquet",
+        "d8a1fdff1203d0fffcf8/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

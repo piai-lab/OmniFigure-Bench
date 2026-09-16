@@ -1,0 +1,50 @@
+{
+  "id": "python-graph-gallery-1bb7529e0e2291af001f",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/552-table-combined-with-plot.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "series_observations",
+      "path": "data/series_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "disaster"
+      },
+      "column_selector": {
+        "include": [
+          "Freeze",
+          "Wind",
+          "Flood",
+          "Quake",
+          "Hail"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "rows": {
+          "column": "rows"
+        }
+      },
+      "fact": "series_observations",
+      "input_id": "series_observations",
+      "measure": "value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {}
+}

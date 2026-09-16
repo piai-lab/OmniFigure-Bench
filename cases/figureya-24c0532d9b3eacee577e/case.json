@@ -1,0 +1,50 @@
+{
+  "id": "figureya-24c0532d9b3eacee577e",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa197SmoothHaz/FigureYa197SmoothHaz.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_patient_disease_free_survival",
+      "path": "data/primary_patient_disease_free_survival.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "bcr_patient_barcode": {
+          "column": "bcr_patient_barcode"
+        },
+        "dfi": {
+          "column": "DFI"
+        },
+        "gender": {
+          "column": "gender"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "patient_disease_free_survival",
+      "input_id": "primary_patient_disease_free_survival",
+      "measures": {
+        "dfi_time": {
+          "column": "DFI.time"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-666fc6111fefc505845e",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "phrase",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.proportion",
+        "id": "assigned_probability",
+        "unit": "%",
+        "value": {
+          "domain": [
+            0,
+            100
+          ],
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "phrase",
+            "ref": "phrase"
+          }
+        ],
+        "measures": [
+          {
+            "id": "assigned_probability",
+            "ref": "assigned_probability"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation",
+          "phrase"
+        ],
+        "fact": "primary_observations",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "5bcdfcb398b70cab5856eecaa8a2d9a5eb5aba11c4038973a87a65ae59bb6fb5"
+}

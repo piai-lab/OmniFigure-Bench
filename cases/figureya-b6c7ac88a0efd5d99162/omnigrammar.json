@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-b6c7ac88a0efd5d99162",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "tissue_class",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "chronological_age",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "methylation_age",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "paired_patient_ages",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "tissue_class",
+            "ref": "tissue_class"
+          }
+        ],
+        "measures": [
+          {
+            "id": "chronological_age",
+            "ref": "chronological_age"
+          },
+          {
+            "id": "methylation_age",
+            "ref": "methylation_age"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "paired_patient_ages",
+        "id": "paired_patient_ages_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "paired_patient_ages"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "1a591dee519fdab35d21fe48b9504e6c91449ba824f37154e8e2c2b386f0c155"
+}

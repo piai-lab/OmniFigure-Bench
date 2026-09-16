@@ -1,0 +1,83 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-2e1b27f8d0fbb566d579",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "flower",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.taxon",
+        "id": "Species",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "Sepal.Length",
+        "unit": "cm",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "Sepal.Width",
+        "unit": "cm",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "flower",
+            "ref": "flower"
+          },
+          {
+            "id": "Species",
+            "ref": "Species"
+          }
+        ],
+        "measures": [
+          {
+            "id": "Sepal.Length",
+            "ref": "Sepal.Length"
+          },
+          {
+            "id": "Sepal.Width",
+            "ref": "Sepal.Width"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "flower"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "a97cfc6122ae204d49166268946422ac9726409940d462d1d2f9292a60733901"
+}

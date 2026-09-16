@@ -1,0 +1,142 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-0b7058f6d411d58d3c40",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "time_2",
+        "value": {
+          "kind": "ordinal"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "item",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "composite",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "methylation_level",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "standardized_level",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "x",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "item_3",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "count_2",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          }
+        ],
+        "measures": [
+          {
+            "id": "item",
+            "ref": "item"
+          },
+          {
+            "id": "composite",
+            "ref": "composite"
+          },
+          {
+            "id": "methylation_level",
+            "ref": "methylation_level"
+          },
+          {
+            "id": "standardized_level",
+            "ref": "standardized_level"
+          }
+        ]
+      },
+      {
+        "id": "fact_input_002_002",
+        "dimensions": [],
+        "measures": [
+          {
+            "id": "x",
+            "ref": "x"
+          }
+        ]
+      },
+      {
+        "id": "fact_input_003_003",
+        "dimensions": [
+          {
+            "id": "time_2",
+            "ref": "time_2"
+          }
+        ],
+        "measures": [
+          {
+            "id": "item_3",
+            "ref": "item_3"
+          },
+          {
+            "id": "count_2",
+            "ref": "count_2"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001",
+      "fact_input_002_002",
+      "fact_input_003_003"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "0d21c617a8a75b019d67d151a147ca0a658936b4dbbc0cc7fe5d6057a2aa852a"
+}

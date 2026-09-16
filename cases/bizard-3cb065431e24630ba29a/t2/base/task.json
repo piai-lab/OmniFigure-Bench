@@ -1,0 +1,76 @@
+{
+  "id": "bizard-3cb065431e24630ba29a",
+  "question": "Use the supplied measurements to produce group boxplots with sample-size-scaled widths. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "bc012d8821b94eabb05bdbd77a0d9388d46459185f0941a2f5ce4bd7ca8ba947",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "group",
+            "id": "group",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "value",
+            "id": "value",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "354c070b7011a1b7fd6b",
+      "inputs": [
+        "354c070b7011a1b7fd6b/design.csv",
+        "354c070b7011a1b7fd6b/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "a119dcda1a4f0b2e0584",
+      "inputs": [
+        "a119dcda1a4f0b2e0584/design.csv",
+        "a119dcda1a4f0b2e0584/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-d7b83a6ec9f1be34bfce",
+  "model": {
+    "dimensions": [
+      {
+        "id": "sender",
+        "concept": "bio.cell_type",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "receiver",
+        "concept": "bio.cell_type",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "count",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number",
+          "domain": [
+            0,
+            null
+          ]
+        }
+      },
+      {
+        "id": "weight",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number",
+          "domain": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "id": "sender_group_size",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number",
+          "domain": [
+            0,
+            null
+          ]
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "communication_edges",
+        "dimensions": [
+          {
+            "id": "sender",
+            "ref": "sender",
+            "role": "source"
+          },
+          {
+            "id": "receiver",
+            "ref": "receiver",
+            "role": "target"
+          }
+        ],
+        "measures": [
+          {
+            "id": "count",
+            "ref": "count"
+          },
+          {
+            "id": "weight",
+            "ref": "weight"
+          },
+          {
+            "id": "sender_group_size",
+            "ref": "sender_group_size"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "sender_receiver_key",
+        "op": "key",
+        "fact": "communication_edges",
+        "dimensions": [
+          "sender",
+          "receiver"
+        ]
+      },
+      {
+        "id": "communication_is_directed",
+        "op": "directed",
+        "fact": "communication_edges"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "communication_edges"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "fbf116015aef2933a049c86710e26f7682d35b75e386fea0192e1ad6ad320868"
+}

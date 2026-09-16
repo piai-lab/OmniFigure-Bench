@@ -1,0 +1,110 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-3c3b8b221504ef989f0f",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "geo.region",
+        "id": "State",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "Year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "event",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "value",
+        "unit": "cases per million people",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "event_year",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "State",
+            "ref": "State"
+          },
+          {
+            "id": "Year",
+            "ref": "Year"
+          }
+        ],
+        "measures": [
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ]
+      },
+      {
+        "id": "reference_event",
+        "dimensions": [
+          {
+            "id": "event",
+            "ref": "event"
+          }
+        ],
+        "measures": [
+          {
+            "id": "event_year",
+            "ref": "event_year"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "State",
+          "Year"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "event"
+        ],
+        "fact": "reference_event",
+        "id": "event_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values",
+      "reference_event"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "9913326547a242b4b7277bbb4cf1f56c2acb81e5f08f68fd816639b2a5c08572"
+}

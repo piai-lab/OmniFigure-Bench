@@ -1,0 +1,57 @@
+{
+  "id": "r-graph-gallery-66ce03fc39d04b65539b",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-lollipop-plot-with-r-mario-kart-64-world-records.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "three_lap_record_history",
+      "path": "data/three_lap_record_history.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "date": {
+          "column": "date"
+        },
+        "player": {
+          "column": "player"
+        },
+        "record": {
+          "row_index": true
+        },
+        "shortcut": {
+          "column": "shortcut"
+        },
+        "system_played": {
+          "column": "system_played"
+        },
+        "track": {
+          "column": "track"
+        },
+        "type": {
+          "column": "type"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "three_lap_record_history",
+      "measures": {
+        "time": {
+          "column": "time"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

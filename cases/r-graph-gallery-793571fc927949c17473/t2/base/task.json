@@ -1,0 +1,68 @@
+{
+  "id": "r-graph-gallery-793571fc927949c17473",
+  "question": "Reproduce the source program's density estimates for Sepal.Length within Species. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "f56d37ded32e03013cab887ac51fefdd5d52f935af5c208884e02123cafebe7b",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "Sepal.Length",
+            "id": "Sepal.Length",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "Species",
+            "id": "Species",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "Species"
+    ]
+  },
+  "samples": [
+    {
+      "id": "4aa633fc6fb023472dba",
+      "inputs": [
+        "4aa633fc6fb023472dba/measurements.parquet",
+        "4aa633fc6fb023472dba/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "9338ef51bb7623b912b8",
+      "inputs": [
+        "9338ef51bb7623b912b8/measurements.parquet",
+        "9338ef51bb7623b912b8/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

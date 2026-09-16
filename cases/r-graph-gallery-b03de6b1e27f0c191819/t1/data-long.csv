@@ -1,0 +1,13 @@
+opaque_id,entity,context,role,value
+66d63187aa12b83d,Chinstrap,{},body_mass_g,3733.0882352941176
+b971353e5d1afab9,Gentoo,{},body_mass_g,5076.016260162602
+c092c20dd85ce618,Gentoo,{},flipper_length_mm,217.1869918699187
+447c646bd6364911,Adelie,{},body_mass_g,3700.662251655629
+7060aecca3d8ce15,Adelie,{},flipper_length_mm,189.95364238410596
+6351887f2f057a03,Adelie,{},bill_depth_mm,18.346357615894043
+32156f64fbb076d0,Gentoo,{},bill_depth_mm,14.982113821138212
+7df210082ca8c920,Gentoo,{},bill_length_mm,47.50487804878049
+e5fcdc4b8d8fdd8d,Adelie,{},bill_length_mm,38.79139072847682
+f2a33198c147c1dd,Chinstrap,{},bill_depth_mm,18.420588235294115
+58180876602cc946,Chinstrap,{},bill_length_mm,48.83382352941176
+04caeba3158b6c2f,Chinstrap,{},flipper_length_mm,195.8235294117647

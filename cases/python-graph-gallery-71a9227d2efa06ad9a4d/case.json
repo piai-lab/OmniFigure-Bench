@@ -1,0 +1,40 @@
+{
+  "id": "python-graph-gallery-71a9227d2efa06ad9a4d",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/calendar-heatmaps-with-python-and-matplotlib.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/primary_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "dates": {
+          "column": "dates"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "primary_observations",
+      "measures": {
+        "values": {
+          "column": "values"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

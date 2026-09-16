@@ -1,0 +1,6 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.read_csv("data/001-tips.gz", compression="gzip")', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile('# Add a dark grid\nsns.set_theme(style="darkgrid")\n\n# Create and display the plot\nsns.boxplot(x="day",\n            y="total_bill",\n            hue="smoker",\n            data=df,\n            palette="Set1",\n            width=0.8)\nplt.show()', 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('# Customization\nsns.set_theme(style="darkgrid")\nplt.figure(figsize=(8, 6))\n\n# Define a custom color palette\ncustom_palette = {"Yes": "red", "No": "green"}\n\n# Create and display the plot\nsns.boxplot(x="day",\n            y="total_bill",\n            hue="smoker",\n            data=df,\n            palette=custom_palette,  # Use the custom palette\n            width=0.6,\n            linewidth=0.6,\n            showmeans=True,\n            fliersize=1,\n            )  \n\n# Add a title\nplt.title("Box Plot of Total Bill by Day and Smoker Status")\n\n# Add labels to the axes\nplt.xlabel("Day of the week")\nplt.ylabel("Total Bill")\n\n# Show the plot\nplt.show()', 'cell-3', 'exec'), globals(), globals())

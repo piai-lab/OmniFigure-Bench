@@ -1,0 +1,157 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-f8a9f1acf4de701f783c",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "id",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "state",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "county",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "geometry",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "rate",
+        "unit": "percent",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "county_rates",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "id",
+            "ref": "id"
+          },
+          {
+            "id": "state",
+            "ref": "state"
+          },
+          {
+            "id": "county",
+            "ref": "county"
+          }
+        ],
+        "measures": [
+          {
+            "id": "rate",
+            "ref": "rate"
+          }
+        ]
+      },
+      {
+        "id": "county_boundaries",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "id",
+            "ref": "id"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "county_rates",
+        "id": "county_rates_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "id"
+        ],
+        "fact": "county_rates",
+        "id": "county_rates_region_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "county_boundaries",
+        "id": "county_boundaries_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "id"
+        ],
+        "fact": "county_boundaries",
+        "id": "county_boundaries_region_key",
+        "op": "key"
+      },
+      {
+        "id": "county_rate_boundary_join",
+        "kind": "many-to-one",
+        "left_fact": "county_rates",
+        "op": "cardinality",
+        "pairs": [
+          {
+            "left": "id",
+            "right": "id"
+          }
+        ],
+        "right_fact": "county_boundaries",
+        "unmatched": "keep"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "county_rates",
+      "county_boundaries"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "9002dff2c197efdaa7196c7ffa4e4c363671a6332ce34d5c3020a694845e4502"
+}

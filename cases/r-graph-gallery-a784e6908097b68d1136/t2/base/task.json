@@ -1,0 +1,90 @@
+{
+  "id": "r-graph-gallery-a784e6908097b68d1136",
+  "question": "Reproduce the source program's split violin density for tip within day, sex. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "ae45b11df1e7519231039b955af0908e8896411da82a5422cc9c462ef172f75a",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "tip",
+            "id": "tip",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "smoker",
+            "id": "smoker",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "time",
+            "id": "time",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "day",
+            "id": "day",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "sex",
+            "id": "sex",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "day",
+      "sex"
+    ]
+  },
+  "samples": [
+    {
+      "id": "11df32f9c1a39415c1fa",
+      "inputs": [
+        "11df32f9c1a39415c1fa/measurements.parquet",
+        "11df32f9c1a39415c1fa/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "b8b9ea6680da029fae56",
+      "inputs": [
+        "b8b9ea6680da029fae56/measurements.parquet",
+        "b8b9ea6680da029fae56/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

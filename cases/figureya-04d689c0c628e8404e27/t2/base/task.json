@@ -1,0 +1,87 @@
+{
+  "id": "figureya-04d689c0c628e8404e27",
+  "question": "Reproduce the source program's four gene-stratified Kaplan-Meier curves and survival comparisons using AKAP12, MAP2K6, futime, fustat measured on the same observational units. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions. Use the supplied cohort with nonnegative follow-up: futime is follow-up in months and fustat=1 denotes an event.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "ae66d98f8b6224a6f994b93cc3e9310f65de37fe953478b9dc77911333fe22b1",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "AKAP12",
+            "id": "AKAP12",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "MAP2K6",
+            "id": "MAP2K6",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "futime",
+            "id": "futime",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "fustat",
+            "id": "fustat",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "patient",
+            "id": "patient",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "e6742ffeac9e31c907c0",
+      "inputs": [
+        "e6742ffeac9e31c907c0/measurements.parquet",
+        "e6742ffeac9e31c907c0/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "efe90d696a5a47b1ecf2",
+      "inputs": [
+        "efe90d696a5a47b1ecf2/measurements.parquet",
+        "efe90d696a5a47b1ecf2/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

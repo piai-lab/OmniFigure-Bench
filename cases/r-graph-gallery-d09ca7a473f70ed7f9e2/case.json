@@ -1,0 +1,67 @@
+{
+  "id": "r-graph-gallery-d09ca7a473f70ed7f9e2",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/332-hexbin-chloropleth-cartogram.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_state_population",
+      "path": "data/primary_state_population.parquet"
+    },
+    {
+      "id": "primary_state_hex_boundaries",
+      "path": "data/primary_state_hex_boundaries.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "state": {
+          "column": "state"
+        }
+      },
+      "fact": "state_population",
+      "input_id": "primary_state_population",
+      "measures": {
+        "pop": {
+          "column": "pop"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "geometry": {
+          "column": "geometry"
+        },
+        "iso3166_2": {
+          "column": "iso3166_2"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "state": {
+          "column": "state"
+        }
+      },
+      "fact": "state_hex_boundaries",
+      "input_id": "primary_state_hex_boundaries",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

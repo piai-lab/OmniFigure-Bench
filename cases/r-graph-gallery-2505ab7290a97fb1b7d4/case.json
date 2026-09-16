@@ -1,0 +1,67 @@
+{
+  "id": "r-graph-gallery-2505ab7290a97fb1b7d4",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/215-the-heatmap-function.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "am": {
+          "column": "am"
+        },
+        "vehicle": {
+          "column": ".row"
+        },
+        "vs": {
+          "column": "vs"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "input_001_001",
+      "measures": {
+        "carb": {
+          "column": "carb"
+        },
+        "cyl": {
+          "column": "cyl"
+        },
+        "disp": {
+          "column": "disp"
+        },
+        "drat": {
+          "column": "drat"
+        },
+        "gear": {
+          "column": "gear"
+        },
+        "hp": {
+          "column": "hp"
+        },
+        "mpg": {
+          "column": "mpg"
+        },
+        "qsec": {
+          "column": "qsec"
+        },
+        "wt": {
+          "column": "wt"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

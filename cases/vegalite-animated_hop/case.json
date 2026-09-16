@@ -1,0 +1,39 @@
+{
+  "id": "vegalite-animated_hop",
+  "source": {
+    "name": "vega-lite",
+    "url": "https://github.com/vega/vega-lite/blob/f4bb2188709204860329aff2aeaf678c0280c315/examples/specs/animated_hop.vl.json"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "query_001_001",
+      "path": "data/query_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.json",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "date": {
+          "column": "date"
+        }
+      },
+      "fact": "observations",
+      "input_id": "query_001_001",
+      "measures": {
+        "precipitation": {
+          "column": "precipitation"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

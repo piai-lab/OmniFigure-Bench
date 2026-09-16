@@ -1,0 +1,76 @@
+{
+  "id": "bizard-ebea9cbadd3fc871ae3c",
+  "question": "Use the supplied measurements to produce the GSEA running enrichment score of GO_ADAPTIVE_IMMUNE_RESPONSE along the ranked gene universe. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "gene_set_score_overlap",
+  "intervention": "cohort_split",
+  "family": "d6538845b289d9c831f5a3833ae1a06d6b70104f28ab2ce06cd14fbe95ad556e",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "pathway_member",
+            "id": "pathway_member",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "score",
+            "id": "score",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "58e5d55b5ed0c9c6d593",
+      "inputs": [
+        "58e5d55b5ed0c9c6d593/design.csv",
+        "58e5d55b5ed0c9c6d593/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "db5ba576711b460e1cbc",
+      "inputs": [
+        "db5ba576711b460e1cbc/design.csv",
+        "db5ba576711b460e1cbc/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

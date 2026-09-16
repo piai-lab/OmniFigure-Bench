@@ -1,0 +1,90 @@
+{
+  "id": "bizard-faf7d98782d80d589458",
+  "question": "Use the supplied measurements to produce subject-specific weighted glucose-category flows from before to after observations. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "longitudinal_subject_identity",
+  "intervention": "cohort_split",
+  "family": "e8e06c6e70c5f655d328bdf9deb454f1b3b83bc9a88326be33bb22db5547472c",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "glucose_value_before",
+            "id": "glucose_value_before",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "glucose_category_before",
+            "id": "glucose_category_before",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "glucose_value_after",
+            "id": "glucose_value_after",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "glucose_category_after",
+            "id": "glucose_category_after",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "1724e57d2e6d906dad88",
+      "inputs": [
+        "1724e57d2e6d906dad88/design.csv",
+        "1724e57d2e6d906dad88/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "3f116c0d6bde3d3d6cb9",
+      "inputs": [
+        "3f116c0d6bde3d3d6cb9/design.csv",
+        "3f116c0d6bde3d3d6cb9/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

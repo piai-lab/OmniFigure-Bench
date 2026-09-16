@@ -1,0 +1,116 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-d0a67d4936cc81108039",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "state",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "iso3166_2",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "geometry",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "y_2015",
+        "unit": "marriages per1000people",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "state_marriage_rates",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "state",
+            "ref": "state"
+          }
+        ],
+        "measures": [
+          {
+            "id": "y_2015",
+            "ref": "y_2015"
+          }
+        ]
+      },
+      {
+        "id": "state_hex_boundaries",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "state",
+            "ref": "state"
+          },
+          {
+            "id": "iso3166_2",
+            "ref": "iso3166_2"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "state_marriage_rates",
+        "id": "state_marriage_rates_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "state_hex_boundaries",
+        "id": "state_hex_boundaries_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "state_marriage_rates",
+      "state_hex_boundaries"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "1eba7b2b5fbe8c14f86ddd1163d778d9dc461142e7490f14ad490cf0b7c4abc0"
+}

@@ -1,0 +1,154 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-fe3bb2c8b703d4238670",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "time",
+        "value": {
+          "kind": "ordinal"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "time_2",
+        "value": {
+          "kind": "ordinal"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "item",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "composite",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "methylation_level",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "standardized_level",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "x",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "count",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "count_2",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          }
+        ],
+        "measures": [
+          {
+            "id": "item",
+            "ref": "item"
+          },
+          {
+            "id": "composite",
+            "ref": "composite"
+          },
+          {
+            "id": "methylation_level",
+            "ref": "methylation_level"
+          },
+          {
+            "id": "standardized_level",
+            "ref": "standardized_level"
+          }
+        ]
+      },
+      {
+        "id": "fact_input_002_002",
+        "dimensions": [
+          {
+            "id": "time",
+            "ref": "time"
+          }
+        ],
+        "measures": [
+          {
+            "id": "x",
+            "ref": "x"
+          },
+          {
+            "id": "count",
+            "ref": "count"
+          }
+        ]
+      },
+      {
+        "id": "fact_input_003_003",
+        "dimensions": [
+          {
+            "id": "time_2",
+            "ref": "time_2"
+          }
+        ],
+        "measures": [
+          {
+            "id": "count_2",
+            "ref": "count_2"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001",
+      "fact_input_002_002",
+      "fact_input_003_003"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "e27239848659d46b817d7be04a745f3bd121a99a00aa34a8880d05001b808d0c"
+}

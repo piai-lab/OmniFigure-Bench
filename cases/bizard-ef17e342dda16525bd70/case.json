@@ -1,0 +1,53 @@
+{
+  "id": "bizard-ef17e342dda16525bd70",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Correlation/Heatmap.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-mtcars.gz"
+    },
+    {
+      "id": "input_002_002",
+      "path": "data/002-TCGA-CHOL.methylation450.tsv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.jpg"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "methylation_probe": {
+          "column": "methylation_probe"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "measures": {
+        "methylation_value": {
+          "column": "methylation_value"
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

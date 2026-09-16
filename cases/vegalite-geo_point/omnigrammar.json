@@ -1,0 +1,72 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "vegalite-geo_point",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "geo.place",
+        "id": "iata",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "geo.latitude",
+        "id": "latitude",
+        "unit": "degree",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.longitude",
+        "id": "longitude",
+        "unit": "degree",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "observations",
+        "dimensions": [
+          {
+            "id": "iata",
+            "ref": "iata"
+          }
+        ],
+        "measures": [
+          {
+            "id": "latitude",
+            "ref": "latitude"
+          },
+          {
+            "id": "longitude",
+            "ref": "longitude"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "iata"
+        ],
+        "fact": "observations",
+        "id": "observation_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "dbc7bbf63529eeedc843af4573b1ba882e916fe2ed792846f3727cfe791de738"
+}

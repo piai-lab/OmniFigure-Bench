@@ -1,0 +1,68 @@
+{
+  "id": "python-graph-gallery-49a6daea49452b6c410d",
+  "question": "Reproduce the source program's grouped boxplots for numerical_variable within categorical_variable. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "4ecb1d2a115ed14da99c81bf76f11e72e1afbe8b3ee832bc794cd6fd6472b28a",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "numerical_variable",
+            "id": "numerical_variable",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "categorical_variable",
+            "id": "categorical_variable",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "categorical_variable"
+    ]
+  },
+  "samples": [
+    {
+      "id": "04a0dd8492e145cc3bdf",
+      "inputs": [
+        "04a0dd8492e145cc3bdf/measurements.parquet",
+        "04a0dd8492e145cc3bdf/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "c90b32f7431fa4234e5a",
+      "inputs": [
+        "c90b32f7431fa4234e5a/measurements.parquet",
+        "c90b32f7431fa4234e5a/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

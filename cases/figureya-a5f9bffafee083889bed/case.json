@@ -1,0 +1,84 @@
+{
+  "id": "figureya-a5f9bffafee083889bed",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa144DiagHeatmap/FigureYa144DiagHeatmap.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "supplied_gain",
+      "path": "data/supplied_gain.parquet"
+    },
+    {
+      "id": "supplied_loss",
+      "path": "data/supplied_loss.parquet"
+    },
+    {
+      "id": "regulator_classes",
+      "path": "data/regulator_classes.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cancer": {
+          "column": "cancer"
+        },
+        "gene": {
+          "column": "gene"
+        }
+      },
+      "fact": "supplied_gain",
+      "input_id": "supplied_gain",
+      "measures": {
+        "gain_frequency": {
+          "column": "gain_frequency"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cancer": {
+          "column": "cancer"
+        },
+        "gene": {
+          "column": "gene"
+        }
+      },
+      "fact": "supplied_loss",
+      "input_id": "supplied_loss",
+      "measures": {
+        "loss_frequency": {
+          "column": "loss_frequency"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        },
+        "regulator_class": {
+          "column": "regulator_class"
+        }
+      },
+      "fact": "regulator_classes",
+      "input_id": "regulator_classes",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

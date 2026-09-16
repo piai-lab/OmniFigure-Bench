@@ -1,0 +1,56 @@
+{
+  "id": "python-graph-gallery-49fcb2b0caec95ce033e",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/327-network-from-correlation-matrix.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "raw_observations",
+      "path": "data/raw_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "feature"
+      },
+      "column_selector": {
+        "include": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "raw_observations",
+      "input_id": "raw_observations",
+      "measure": "raw_observations_value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

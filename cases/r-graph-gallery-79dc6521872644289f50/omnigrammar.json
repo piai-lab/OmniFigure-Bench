@@ -1,0 +1,71 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-79dc6521872644289f50",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "coordinate",
+        "id": "grid_row",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "grid_column",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "elevation",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "grid_row",
+            "ref": "grid_row"
+          },
+          {
+            "id": "grid_column",
+            "ref": "grid_column"
+          }
+        ],
+        "measures": [
+          {
+            "id": "elevation",
+            "ref": "elevation"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "grid_row",
+          "grid_column"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "3b40605a2e10a55ab9b2131654c3e556722aa262e4cd127adb5d956f26def0c9"
+}

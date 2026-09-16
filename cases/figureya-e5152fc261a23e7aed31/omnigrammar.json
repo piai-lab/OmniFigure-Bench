@@ -1,0 +1,125 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-e5152fc261a23e7aed31",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "subgroup",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "count",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.proportion",
+        "id": "percent",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.hazard_ratio",
+        "id": "hazard_ratio",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.interval_lower",
+        "id": "interval_lower",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.interval_upper",
+        "id": "interval_upper",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.p_value",
+        "id": "p_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_subgroup_estimates",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "subgroup",
+            "ref": "subgroup"
+          }
+        ],
+        "measures": [
+          {
+            "id": "count",
+            "ref": "count"
+          },
+          {
+            "id": "percent",
+            "ref": "percent"
+          },
+          {
+            "id": "hazard_ratio",
+            "ref": "hazard_ratio"
+          },
+          {
+            "id": "interval_lower",
+            "ref": "interval_lower"
+          },
+          {
+            "id": "interval_upper",
+            "ref": "interval_upper"
+          },
+          {
+            "id": "p_value",
+            "ref": "p_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "provided_subgroup_estimates",
+        "id": "provided_subgroup_estimates_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_subgroup_estimates"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "c2e55bad316b6d58f79ff5fc2d6f5a9860415bbad1ac01f1d3c7455db0d8703b"
+}

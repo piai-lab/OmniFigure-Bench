@@ -1,0 +1,167 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-051f77caaf631323c69c",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "reg",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "dep",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "depcom",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "dciris",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "an",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "typequ",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "code",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "geometry",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "nb_equip",
+        "unit": "restaurant",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "district_restaurant_counts",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "reg",
+            "ref": "reg"
+          },
+          {
+            "id": "dep",
+            "ref": "dep"
+          },
+          {
+            "id": "depcom",
+            "ref": "depcom"
+          },
+          {
+            "id": "dciris",
+            "ref": "dciris"
+          },
+          {
+            "id": "an",
+            "ref": "an"
+          },
+          {
+            "id": "typequ",
+            "ref": "typequ"
+          }
+        ],
+        "measures": [
+          {
+            "id": "nb_equip",
+            "ref": "nb_equip"
+          }
+        ]
+      },
+      {
+        "id": "southern_commune_boundaries",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "code",
+            "ref": "code"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "district_restaurant_counts",
+        "id": "district_restaurant_counts_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "southern_commune_boundaries",
+        "id": "southern_commune_boundaries_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "district_restaurant_counts",
+      "southern_commune_boundaries"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "b44e6dbce65a01253eb49ffbbf0865be15e2a9e89ee9228e707ad3d7784969da"
+}

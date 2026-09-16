@@ -1,0 +1,103 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-a3b7539fd70dfbc131c3",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "id",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "episode",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "to",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "text",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "number",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "dialog_lines",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "id",
+            "ref": "id"
+          },
+          {
+            "id": "episode",
+            "ref": "episode"
+          },
+          {
+            "id": "to",
+            "ref": "to"
+          },
+          {
+            "id": "text",
+            "ref": "text"
+          }
+        ],
+        "measures": [
+          {
+            "id": "number",
+            "ref": "number"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "dialog_lines",
+        "id": "dialog_lines_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "dialog_lines"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "9b73a26e52d481d7fd3abcafe8aff6b18df97ce4112616d81aa0de5a91ae8b83"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "bizard-2d36e159112ff8bb2c3e",
+  "question": "Use the supplied measurements to produce within-flower sepal scatter and species-specific lines. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "9cc6fdf64959659717069586b2c93792c86c941ca01ca1f49f5ca48d06d41398",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Width",
+            "id": "Sepal_Width",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Length",
+            "id": "Sepal_Length",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "Species",
+            "id": "Species",
+            "kind": "dimension",
+            "concept": "bio.taxon",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "660ee4e69853701f5a4e",
+      "inputs": [
+        "660ee4e69853701f5a4e/design.csv",
+        "660ee4e69853701f5a4e/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "a554ae12fcb980b80cc1",
+      "inputs": [
+        "a554ae12fcb980b80cc1/design.csv",
+        "a554ae12fcb980b80cc1/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

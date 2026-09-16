@@ -1,0 +1,39 @@
+entity,role,value
+"{""cell_type"":""NK cells activated"",""gene"":""COL17A1""}",correlation,0.24
+"{""cell_type"":""Eosinophils"",""gene"":""COL17A1""}",p_value,1.1e-06
+"{""cell_type"":""Macrophages M2"",""gene"":""COL17A1""}",p_value,5.4e-06
+"{""cell_type"":""Macrophages M0"",""gene"":""COL17A1""}",p_value,0.00094
+"{""cell_type"":""B cells memory"",""gene"":""COL17A1""}",p_value,0.00035
+"{""cell_type"":""NK cells resting"",""gene"":""COL17A1""}",p_value,0.014
+"{""cell_type"":""T cells CD8"",""gene"":""COL17A1""}",p_value,0.013
+"{""cell_type"":""Neutrophils"",""gene"":""COL17A1""}",correlation,-0.44
+"{""cell_type"":""Mast cells resting"",""gene"":""COL17A1""}",p_value,0.618
+"{""cell_type"":""T cells follicular helper"",""gene"":""COL17A1""}",p_value,0.336
+"{""cell_type"":""B cells naive"",""gene"":""COL17A1""}",correlation,0.32
+"{""cell_type"":""NK cells activated"",""gene"":""COL17A1""}",p_value,0.0022
+"{""cell_type"":""T cells CD4 memory activated"",""gene"":""COL17A1""}",p_value,0.367
+"{""cell_type"":""T cells CD4 naive"",""gene"":""COL17A1""}",correlation,0.08
+"{""cell_type"":""T cells CD4 memory activated"",""gene"":""COL17A1""}",correlation,-0.08
+"{""cell_type"":""Monocytes"",""gene"":""COL17A1""}",p_value,0.293
+"{""cell_type"":""NK cells resting"",""gene"":""COL17A1""}",correlation,-0.19
+"{""cell_type"":""Eosinophils"",""gene"":""COL17A1""}",correlation,0.38
+"{""cell_type"":""Monocytes"",""gene"":""COL17A1""}",correlation,-0.09
+"{""cell_type"":""Macrophages M1"",""gene"":""COL17A1""}",p_value,0.2
+"{""cell_type"":""B cells memory"",""gene"":""COL17A1""}",correlation,-0.28
+"{""cell_type"":""Macrophages M1"",""gene"":""COL17A1""}",correlation,0.1
+"{""cell_type"":""Plasma cells"",""gene"":""COL17A1""}",correlation,0.43
+"{""cell_type"":""T cells CD4 memory resting"",""gene"":""COL17A1""}",p_value,0.213
+"{""cell_type"":""T cells CD4 memory resting"",""gene"":""COL17A1""}",correlation,0.1
+"{""cell_type"":""T cells regulatory (Tregs)"",""gene"":""COL17A1""}",correlation,0.09
+"{""cell_type"":""T cells CD8"",""gene"":""COL17A1""}",correlation,0.2
+"{""cell_type"":""Dendritic cells activated"",""gene"":""COL17A1""}",correlation,0.03
+"{""cell_type"":""B cells naive"",""gene"":""COL17A1""}",p_value,5.8e-05
+"{""cell_type"":""Dendritic cells activated"",""gene"":""COL17A1""}",p_value,0.793
+"{""cell_type"":""T cells regulatory (Tregs)"",""gene"":""COL17A1""}",p_value,0.272
+"{""cell_type"":""T cells CD4 naive"",""gene"":""COL17A1""}",p_value,0.323
+"{""cell_type"":""Mast cells resting"",""gene"":""COL17A1""}",correlation,-0.05
+"{""cell_type"":""Macrophages M2"",""gene"":""COL17A1""}",correlation,-0.36
+"{""cell_type"":""T cells follicular helper"",""gene"":""COL17A1""}",correlation,0.08
+"{""cell_type"":""Plasma cells"",""gene"":""COL17A1""}",p_value,3.6e-08
+"{""cell_type"":""Neutrophils"",""gene"":""COL17A1""}",p_value,1.1e-08
+"{""cell_type"":""Macrophages M0"",""gene"":""COL17A1""}",correlation,0.26

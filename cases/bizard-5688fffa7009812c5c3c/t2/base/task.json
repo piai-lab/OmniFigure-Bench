@@ -1,0 +1,83 @@
+{
+  "id": "bizard-5688fffa7009812c5c3c",
+  "question": "Use the supplied measurements to produce supplement-by-dose tooth-length distributions and Wilcoxon contrasts. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "d77afd8f57df256024b410ad036914ee17f8d8a692607c663effda4f31d61c73",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "supp",
+            "id": "supp",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          },
+          {
+            "column": "dose",
+            "id": "dose",
+            "kind": "dimension",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "len",
+            "id": "len",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "298f8ee7b49603533b37",
+      "inputs": [
+        "298f8ee7b49603533b37/design.csv",
+        "298f8ee7b49603533b37/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "733c12071e9f0f84aa5d",
+      "inputs": [
+        "733c12071e9f0f84aa5d/design.csv",
+        "733c12071e9f0f84aa5d/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

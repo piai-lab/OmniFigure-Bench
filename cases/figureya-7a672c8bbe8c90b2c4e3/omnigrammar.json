@@ -1,0 +1,136 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-7a672c8bbe8c90b2c4e3",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.patient",
+        "id": "id",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "status",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "sex",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.survival_time",
+        "id": "time",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "age",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "a",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "b",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "c",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "patient_time_roc_predictors",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "id",
+            "ref": "id"
+          },
+          {
+            "id": "status",
+            "ref": "status"
+          },
+          {
+            "id": "sex",
+            "ref": "sex"
+          }
+        ],
+        "measures": [
+          {
+            "id": "time",
+            "ref": "time"
+          },
+          {
+            "id": "age",
+            "ref": "age"
+          },
+          {
+            "id": "a",
+            "ref": "a"
+          },
+          {
+            "id": "b",
+            "ref": "b"
+          },
+          {
+            "id": "c",
+            "ref": "c"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "patient_time_roc_predictors",
+        "id": "patient_time_roc_predictors_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "patient_time_roc_predictors"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "16ea0dfad918888aaa3479002c663adecac03c9b4ac888c706b872ae432788fa"
+}

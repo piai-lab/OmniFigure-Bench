@@ -1,0 +1,43 @@
+{
+  "id": "r-graph-gallery-6f9b89328965de2329c8",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-dumbell-chart.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "original_match_counts",
+      "path": "data/original_match_counts.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "team": {
+          "column": "team"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "original_match_counts",
+      "measures": {
+        "lost": {
+          "column": "lost"
+        },
+        "matches": {
+          "column": "matches"
+        },
+        "won": {
+          "column": "won"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,103 @@
+{
+  "id": "figureya-7295ec7f5b4d01426c56",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa26circos_R/FigureYa26circos_R.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_gene_intervals",
+      "path": "data/primary_gene_intervals.parquet"
+    },
+    {
+      "id": "primary_gene_features",
+      "path": "data/primary_gene_features.parquet"
+    },
+    {
+      "id": "primary_gene_links",
+      "path": "data/primary_gene_links.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "gene": {
+          "column": "GeneID"
+        },
+        "gene_end": {
+          "column": "Gene_End"
+        },
+        "gene_start": {
+          "column": "Gene_Start"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "gene_intervals",
+      "input_id": "primary_gene_intervals",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "feature_end": {
+          "column": "Feature_End"
+        },
+        "feature_start": {
+          "column": "Feature_Start"
+        },
+        "gene": {
+          "column": "GeneID"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "subgroup": {
+          "column": "Subgroup"
+        }
+      },
+      "fact": "gene_features",
+      "input_id": "primary_gene_features",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "association_sign": {
+          "column": "association_sign"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "source_gene": {
+          "column": "Gene_1"
+        },
+        "source_position": {
+          "column": "Point_1"
+        },
+        "target_gene": {
+          "column": "Gene_2"
+        },
+        "target_position": {
+          "column": "Point_2"
+        }
+      },
+      "fact": "gene_links",
+      "input_id": "primary_gene_links",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

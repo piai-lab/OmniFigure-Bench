@@ -1,0 +1,101 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-16ac533870d80966eb26",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "incident_number",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "cal_year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "borough_code",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "borough",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "animal_group_parent",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "rescue_incidents",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "incident_number",
+            "ref": "incident_number"
+          },
+          {
+            "id": "cal_year",
+            "ref": "cal_year"
+          },
+          {
+            "id": "borough_code",
+            "ref": "borough_code"
+          },
+          {
+            "id": "borough",
+            "ref": "borough"
+          },
+          {
+            "id": "animal_group_parent",
+            "ref": "animal_group_parent"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "rescue_incidents",
+        "id": "rescue_incidents_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "rescue_incidents"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "87cd130d75839002e574486303907a57dea75d96a2cb49a873a44281528e96ac"
+}

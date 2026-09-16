@@ -1,0 +1,96 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-92cb36c643b22ba676d7",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "Sepal_Length",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "cm"
+      },
+      {
+        "id": "Sepal_Width",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "cm"
+      },
+      {
+        "id": "Petal_Length",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "cm"
+      },
+      {
+        "id": "Petal_Width",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "cm"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "Sepal_Length",
+            "ref": "Sepal_Length"
+          },
+          {
+            "id": "Sepal_Width",
+            "ref": "Sepal_Width"
+          },
+          {
+            "id": "Petal_Length",
+            "ref": "Petal_Length"
+          },
+          {
+            "id": "Petal_Width",
+            "ref": "Petal_Width"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "f48069378f42ee4c9c2da52dcf70ce4f28e5f4137e68c2a43bda5870e3e87051"
+}

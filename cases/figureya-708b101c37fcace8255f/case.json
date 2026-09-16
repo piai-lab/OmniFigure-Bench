@@ -1,0 +1,50 @@
+{
+  "id": "figureya-708b101c37fcace8255f",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa99smoothHRv2/FigureYa99smoothHRv2.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_patient_heart_disease",
+      "path": "data/primary_patient_heart_disease.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "fstat": {
+          "column": "fstat"
+        },
+        "gender": {
+          "column": "gender"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "patient_heart_disease",
+      "input_id": "primary_patient_heart_disease",
+      "measures": {
+        "bmi": {
+          "column": "bmi"
+        },
+        "lenfol": {
+          "column": "lenfol"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

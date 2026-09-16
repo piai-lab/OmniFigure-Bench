@@ -1,0 +1,84 @@
+{
+  "id": "figureya-6dd31104cecc78c5c689",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa278heatmapPoints/FigureYa278heatmapPoints.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "cell_counts",
+      "path": "data/cell_counts.parquet"
+    },
+    {
+      "id": "supplied_enrichment",
+      "path": "data/supplied_enrichment.parquet"
+    },
+    {
+      "id": "specimen_groups",
+      "path": "data/specimen_groups.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cell_type": {
+          "column": "cell_type"
+        },
+        "specimen": {
+          "column": "specimen"
+        }
+      },
+      "fact": "cell_counts",
+      "input_id": "cell_counts",
+      "measures": {
+        "cell_count": {
+          "column": "cell_count"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cell_type": {
+          "column": "cell_type"
+        },
+        "specimen": {
+          "column": "specimen"
+        }
+      },
+      "fact": "supplied_enrichment",
+      "input_id": "supplied_enrichment",
+      "measures": {
+        "enrichment_residual": {
+          "column": "enrichment_residual"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "patient_group": {
+          "column": "patient_group"
+        },
+        "specimen": {
+          "column": "specimen"
+        }
+      },
+      "fact": "specimen_groups",
+      "input_id": "specimen_groups",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

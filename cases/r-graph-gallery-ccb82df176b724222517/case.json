@@ -1,0 +1,48 @@
+{
+  "id": "r-graph-gallery-ccb82df176b724222517",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-choropleth-map-lego-style.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_department_sport_membership",
+      "path": "data/primary_department_sport_membership.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "cd_dprt": {
+          "column": "cd_dprt"
+        },
+        "dprtmnt": {
+          "column": "dprtmnt"
+        },
+        "geometry": {
+          "column": "geometry"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "department_sport_membership",
+      "input_id": "primary_department_sport_membership",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

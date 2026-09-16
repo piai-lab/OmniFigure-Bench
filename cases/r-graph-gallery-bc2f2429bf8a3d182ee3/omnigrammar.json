@@ -1,0 +1,111 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-bc2f2429bf8a3d182ee3",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "geo.country",
+        "id": "country",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "continent",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "geometry",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "Happiness_Score",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "GDP_per_capita",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "continent",
+            "ref": "continent"
+          }
+        ],
+        "measures": [
+          {
+            "id": "Happiness_Score",
+            "ref": "Happiness_Score"
+          },
+          {
+            "id": "GDP_per_capita",
+            "ref": "GDP_per_capita"
+          }
+        ]
+      },
+      {
+        "id": "world_boundaries",
+        "dimensions": [
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "country"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "country"
+        ],
+        "fact": "world_boundaries",
+        "id": "country_geometry_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values",
+      "world_boundaries"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ffa3ed32e52c5cd7b6c3a117e2f63e183504f89ced4fdc8954f6ccbfd8a165aa"
+}

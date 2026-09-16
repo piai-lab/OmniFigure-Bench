@@ -1,0 +1,59 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "vegalite-circle_github_punchcard",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "temporal.timepoint",
+        "id": "time",
+        "value": {
+          "kind": "datetime"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "count",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "observations",
+        "dimensions": [
+          {
+            "id": "time",
+            "ref": "time"
+          }
+        ],
+        "measures": [
+          {
+            "id": "count",
+            "ref": "count"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "time"
+        ],
+        "fact": "observations",
+        "id": "observation_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "84c1f5e481cbbe2149e8d14e0ca2af4e3c5d38bc465ed89139b1d72a9bf38f33"
+}

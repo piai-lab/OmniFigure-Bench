@@ -1,0 +1,93 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-ca37b9741bc81a9732c3",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.patient",
+        "id": "patient",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "group",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.feature",
+        "id": "probe",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "probe_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "patient_probe_predictors",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "patient",
+            "ref": "patient"
+          },
+          {
+            "id": "group",
+            "ref": "group"
+          },
+          {
+            "id": "probe",
+            "ref": "probe"
+          }
+        ],
+        "measures": [
+          {
+            "id": "probe_value",
+            "ref": "probe_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation",
+          "probe"
+        ],
+        "fact": "patient_probe_predictors",
+        "id": "patient_probe_predictors_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "patient_probe_predictors"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "fbd31fbd213f6a054d54b79b8a86f1000d69b77ebf4267282adcfb6faba8d82c"
+}

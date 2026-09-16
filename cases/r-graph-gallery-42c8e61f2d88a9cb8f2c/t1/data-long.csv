@@ -1,0 +1,427 @@
+opaque_id,country,continent,role,value
+13ff1ccf78a6e981,Saudi Arabia,Asia,pop,27601038
+bd468874afc8b2d8,El Salvador,Americas,gdpPercap,5728.353514
+6e0bc48108bbc98f,Netherlands,Europe,gdpPercap,36797.93332
+f2152c280ffb92e3,Canada,Americas,pop,33390141
+1b15d3c7e2ec238d,Iceland,Europe,lifeExp,81.757
+0e7fb3fa5f4c77d3,Pakistan,Asia,lifeExp,65.483
+dc06289ada968ae4,Greece,Europe,lifeExp,79.483
+a7f0ff983eb92926,Chad,Africa,pop,10238807
+874f7a98e131f114,Mauritania,Africa,gdpPercap,1803.151496
+c2becf6139eed714,Iran,Asia,pop,69453570
+07d07fe267d7996a,"Yemen, Rep.",Asia,lifeExp,62.698
+c765848687057c31,Djibouti,Africa,lifeExp,54.791
+0fc5c9f7f80bd19a,Iran,Asia,gdpPercap,11605.71449
+63afbbbb9df672ca,Liberia,Africa,pop,3193942
+d1cc9aace349ad35,Nicaragua,Americas,pop,5675356
+b4511436ee20f378,Kuwait,Asia,gdpPercap,47306.98978
+9cd3c59d189e3bff,Honduras,Americas,pop,7483763
+b52c59468f1e6d1f,United Kingdom,Europe,gdpPercap,33203.26128
+7daacd0efef202f4,Sweden,Europe,pop,9031088
+6a944a79bb335919,Rwanda,Africa,lifeExp,46.242
+45c1d2b240f2e596,Vietnam,Asia,lifeExp,74.249
+92e73454604d4172,Morocco,Africa,pop,33757175
+ac7f0fc72c384826,Nigeria,Africa,lifeExp,46.859
+2d81f01f53442d9d,Kenya,Africa,pop,35610177
+1d0a3b9ebcef6edd,Albania,Europe,lifeExp,76.423
+4dfd83fa3cdf4f56,Angola,Africa,gdpPercap,4797.231267
+2a2a936ae10e08a8,Taiwan,Asia,lifeExp,78.4
+f078fa1a7b4e94fe,El Salvador,Americas,pop,6939688
+4a835c116d4dbbf8,Puerto Rico,Americas,pop,3942491
+c03da0d180eec219,Reunion,Africa,lifeExp,76.442
+a0937a5d9170278e,Uruguay,Americas,lifeExp,76.384
+41d527f074296f46,Egypt,Africa,gdpPercap,5581.180998
+c68cb07835138a39,Eritrea,Africa,lifeExp,58.04
+a3d3f344493b300b,Finland,Europe,pop,5238460
+59fefc7c968ab520,Ireland,Europe,lifeExp,78.885
+a983e392b27ff78d,Malawi,Africa,pop,13327079
+95957c049c491e50,Israel,Asia,gdpPercap,25523.2771
+18e78cf5e350d404,"Congo, Dem. Rep.",Africa,pop,64606759
+0392f0b1efb8e930,Bangladesh,Asia,pop,150448339
+4d539aeed46c337a,Ghana,Africa,lifeExp,60.022
+3ff53c5731dc51ae,Kenya,Africa,gdpPercap,1463.249282
+00d79cbaad033baa,India,Asia,gdpPercap,2452.210407
+00e4f4074a34149f,Canada,Americas,gdpPercap,36319.23501
+ce74edebbfd29a5b,Bahrain,Asia,gdpPercap,29796.04834
+ed53844d094f58a2,Slovak Republic,Europe,gdpPercap,18678.31435
+85ed6f94d85f12ab,Australia,Oceania,gdpPercap,34435.36744
+93d62aae38d36169,Japan,Asia,pop,127467972
+79ce0f0cf2078f5a,Gambia,Africa,lifeExp,59.448
+38d9584c0f3fbd52,Senegal,Africa,lifeExp,63.062
+219189809a60fd4f,Singapore,Asia,gdpPercap,47143.17964
+be61fe67696659bb,Senegal,Africa,pop,12267493
+b6df02f52cb20fd4,Greece,Europe,gdpPercap,27538.41188
+26102d079e5b7a04,Cameroon,Africa,lifeExp,50.43
+5d5a85c03dcf7675,Guatemala,Americas,pop,12572928
+3d7a69b60a0fe995,Tunisia,Africa,lifeExp,73.923
+ee42931ca463bd53,Sao Tome and Principe,Africa,pop,199579
+5343cd7b8f3ff868,Dominican Republic,Americas,pop,9319622
+92e22df162fd7da0,Lebanon,Asia,gdpPercap,10461.05868
+10db5104a2a7c2c8,Haiti,Americas,pop,8502814
+a62547d67c35bb80,Chile,Americas,gdpPercap,13171.63885
+12661df30faa8343,Austria,Europe,gdpPercap,36126.4927
+18768480f24fb267,Chad,Africa,gdpPercap,1704.063724
+f9966427fb17aedc,"Korea, Dem. Rep.",Asia,pop,23301725
+7dc379e5d03d0ef7,Mauritania,Africa,lifeExp,64.164
+bf0620620782ac2a,Botswana,Africa,gdpPercap,12569.85177
+e3584df59536eb5c,Albania,Europe,pop,3600523
+5200a1e5fd57f80a,Comoros,Africa,gdpPercap,986.1478792
+e0550fe2d63e418e,New Zealand,Oceania,lifeExp,80.204
+fbc6604b92e87ede,Rwanda,Africa,pop,8860588
+ef62a2bd333cea80,Germany,Europe,pop,82400996
+9c236cdf82fa0791,Bosnia and Herzegovina,Europe,lifeExp,74.852
+eb422b91bcc346c9,Bolivia,Americas,pop,9119152
+99f7c53eccc8716c,Guinea-Bissau,Africa,lifeExp,46.388
+614e869b9df05cfa,Hungary,Europe,pop,9956108
+530658d3c596fca9,Morocco,Africa,gdpPercap,3820.17523
+5a6b450c8ca1e224,Sri Lanka,Asia,gdpPercap,3970.095407
+98255eb65261be19,Gabon,Africa,lifeExp,56.735
+c997b6ddee5e60b0,"Korea, Dem. Rep.",Asia,lifeExp,67.297
+aea99727bffb0bbb,Tanzania,Africa,lifeExp,52.517
+ad65af7d294d4e67,Gabon,Africa,gdpPercap,13206.48452
+b5c843df3b6e8a9e,Togo,Africa,pop,5701579
+327c82be4c4cb440,Algeria,Africa,lifeExp,72.301
+4a10b13633304e1d,Italy,Europe,lifeExp,80.546
+76d3d517067aa53a,Madagascar,Africa,lifeExp,59.443
+af0f0fb164680329,Eritrea,Africa,gdpPercap,641.3695236
+05225dfbc92de97e,South Africa,Africa,pop,43997828
+a8b2bb759432c895,Ecuador,Americas,pop,13755680
+7b7c0f3637836dbf,Reunion,Africa,gdpPercap,7670.122558
+734306c1bcdb817b,United Kingdom,Europe,pop,60776238
+ad3317f457fac2b1,Bulgaria,Europe,gdpPercap,10680.79282
+9f5de5e386689d5a,China,Asia,lifeExp,72.961
+3b7804985810eb9c,Swaziland,Africa,gdpPercap,4513.480643
+2f2f7ee2a1654724,Venezuela,Americas,pop,26084662
+ca6a0b7f5293c6ae,Cuba,Americas,lifeExp,78.273
+ac8389b94bd27074,Nepal,Asia,gdpPercap,1091.359778
+0aa55c6b83ae22a3,Uganda,Africa,gdpPercap,1056.380121
+5c961e5ab7220b6c,"Hong Kong, China",Asia,lifeExp,82.208
+b01ae93e912280bc,Madagascar,Africa,pop,19167654
+0f2a960ffe7b7689,Mexico,Americas,lifeExp,76.195
+6817ff81a9f1522f,Lesotho,Africa,gdpPercap,1569.331442
+d2d2515578ac9905,Netherlands,Europe,pop,16570613
+05186e87a78ef824,Guinea,Africa,gdpPercap,942.6542111
+53069d191129d6e5,Benin,Africa,pop,8078314
+d33f50bbe2c996ad,Namibia,Africa,gdpPercap,4811.060429
+48f47ca443737f28,Colombia,Americas,pop,44227550
+c1dedf2b9bb6209d,Japan,Asia,lifeExp,82.603
+2caf51f7f739d4b4,Saudi Arabia,Asia,gdpPercap,21654.83194
+8d6e27589aa242d0,Mozambique,Africa,gdpPercap,823.6856205
+5f994e570408593d,Turkey,Europe,lifeExp,71.777
+4cce1e7f90b1d4c0,Cote d'Ivoire,Africa,gdpPercap,1544.750112
+505bec82ae49ae05,Senegal,Africa,gdpPercap,1712.472136
+2fa51b6612ea64da,Australia,Oceania,pop,20434176
+fc8c5e6c84e79707,United States,Americas,pop,301139947
+a6feeeeb71974f15,"Korea, Rep.",Asia,pop,49044790
+7e55fc4af9820bae,Croatia,Europe,pop,4493312
+ebcb0591612eaba4,Montenegro,Europe,pop,684736
+48bd2ba54e6df5d9,Argentina,Americas,gdpPercap,12779.37964
+d32420dd01725de5,Italy,Europe,gdpPercap,28569.7197
+188ad95ad270845d,Zambia,Africa,gdpPercap,1271.211593
+e7cf6a54d6696001,Bosnia and Herzegovina,Europe,pop,4552198
+2f4d8874b29f5a2f,Ghana,Africa,pop,22873338
+2f25b842744522e5,Syria,Asia,lifeExp,74.143
+00568ab11f7ddb9f,Czech Republic,Europe,pop,10228744
+809e779902c27637,France,Europe,lifeExp,80.657
+727bfb805ad32526,Honduras,Americas,gdpPercap,3548.330846
+e8ead8e902f43ce0,Iran,Asia,lifeExp,70.964
+019dbb56859d297f,Uruguay,Americas,pop,3447496
+3dbac79a7f7e897f,Philippines,Asia,gdpPercap,3190.481016
+a6da2312079835b1,France,Europe,pop,61083916
+46efd836fadeceae,Kuwait,Asia,pop,2505559
+9013c3961e62e34d,Germany,Europe,gdpPercap,32170.37442
+a1d1bcac168abc6c,Vietnam,Asia,gdpPercap,2441.576404
+7d0528ab69194919,New Zealand,Oceania,gdpPercap,25185.00911
+493db2c2df0a78f4,Taiwan,Asia,pop,23174294
+0944d7bb45569ea4,Chad,Africa,lifeExp,50.651
+6dbc02a4c69db6fc,Singapore,Asia,lifeExp,79.972
+d1062c9c15da0df1,Brazil,Americas,lifeExp,72.39
+092a9c9655c603a3,Taiwan,Asia,gdpPercap,28718.27684
+1231dfb82ea465ec,Mongolia,Asia,gdpPercap,3095.772271
+f12623b0260d8029,Trinidad and Tobago,Americas,lifeExp,69.819
+c7e83f0c38f1f67a,Central African Republic,Africa,pop,4369038
+65cfde919a3ce32a,Singapore,Asia,pop,4553009
+f0174213f3d383e5,Jamaica,Americas,gdpPercap,7320.880262
+16bd621e28b35299,Central African Republic,Africa,lifeExp,44.741
+3b81551fdc4e024e,Canada,Americas,lifeExp,80.653
+8ecb837622b82140,Portugal,Europe,lifeExp,78.098
+fe8b9df84e572a68,Turkey,Europe,pop,71158647
+8b80547007c8c248,Benin,Africa,lifeExp,56.728
+75a863300a6e2cf2,Angola,Africa,pop,12420476
+dde259e693d10419,Puerto Rico,Americas,gdpPercap,19328.70901
+59e9367c7d3aafd9,Norway,Europe,lifeExp,80.196
+e8bb02d930a2191b,Pakistan,Asia,pop,169270617
+12875c17fd7fd523,Kuwait,Asia,lifeExp,77.588
+df3609111f85b2f3,Slovak Republic,Europe,lifeExp,74.663
+aef28e6e55dc4e26,Norway,Europe,pop,4627926
+6409c2975233e8cf,United States,Americas,gdpPercap,42951.65309
+2d58adfea69d9fdd,Burundi,Africa,lifeExp,49.58
+d785148cc503c21c,Mauritius,Africa,pop,1250882
+e8d3e7d2dfb30a6d,Iraq,Asia,pop,27499638
+6791c1df18ae235c,Equatorial Guinea,Africa,lifeExp,51.579
+966258162b9a3d37,Peru,Americas,lifeExp,71.421
+1bd3124a8ffe64c4,Cambodia,Asia,lifeExp,59.723
+8c32a18b1a867399,Sweden,Europe,gdpPercap,33859.74835
+b36d67a832aefdd6,Tanzania,Africa,pop,38139640
+f67321fd3e756f33,Mauritius,Africa,lifeExp,72.801
+6994ab71071cc9f2,Myanmar,Asia,pop,47761980
+f2c9602d01f95176,Portugal,Europe,gdpPercap,20509.64777
+3f4032a85f60cfdd,Central African Republic,Africa,gdpPercap,706.016537
+c786137c6cbe0ffb,Iceland,Europe,gdpPercap,36180.78919
+acd014a86c8a42c3,"Yemen, Rep.",Asia,gdpPercap,2280.769906
+6b4bc7dc8ab5bb34,Colombia,Americas,lifeExp,72.889
+a19338467b2ef5ca,South Africa,Africa,lifeExp,49.339
+bba96fc3ae002f8e,Sri Lanka,Asia,pop,20378239
+2a7bf7e10806a4a4,Bahrain,Asia,lifeExp,75.635
+40cf05016a57a42f,Syria,Asia,pop,19314747
+9ddbe79ddf7f34f3,Nepal,Asia,pop,28901790
+ed11e35d97128bed,Sudan,Africa,lifeExp,58.556
+cfc016e460603501,Syria,Asia,gdpPercap,4184.548089
+c6ead1ca0ad5f468,Bulgaria,Europe,pop,7322858
+421928de0f4705ba,India,Asia,lifeExp,64.698
+698b9174433e88b2,Mongolia,Asia,lifeExp,66.803
+715c9fe7a54b6846,Bahrain,Asia,pop,708573
+94c5e34db59b09ec,Brazil,Americas,gdpPercap,9065.800825
+ceaafcbc085e67ff,Ethiopia,Africa,pop,76511887
+ddf9a596e60d85a0,Israel,Asia,lifeExp,80.745
+ecfd38c85830e36f,Niger,Africa,lifeExp,56.867
+9698920dd088a764,Finland,Europe,gdpPercap,33207.0844
+022810a42e403a12,India,Asia,pop,1110396331
+38c7b5688b99b98b,Burkina Faso,Africa,pop,14326203
+76088b20c085fbd7,Benin,Africa,gdpPercap,1441.284873
+c8839a147e03dd71,Somalia,Africa,pop,9118773
+c8f2d2379392c523,Morocco,Africa,lifeExp,71.164
+fbd84c3cee9f5284,West Bank and Gaza,Asia,pop,4018332
+cbf677c868666547,Slovenia,Europe,gdpPercap,25768.25759
+c40f129f085070b6,Slovenia,Europe,pop,2009245
+b693e8df14dda116,Israel,Asia,pop,6426679
+fd7940e507d5ec3f,Madagascar,Africa,gdpPercap,1044.770126
+4a442c344f848d9e,Argentina,Americas,pop,40301927
+f410d7da20e3349d,Jordan,Asia,pop,6053193
+bb2571f7a029114c,"Yemen, Rep.",Asia,pop,22211743
+8299b1371ea94268,Egypt,Africa,lifeExp,71.338
+101e50c30f897511,Switzerland,Europe,pop,7554661
+6bb177ada7984c7a,Albania,Europe,gdpPercap,5937.029526
+f4438af431fe18a1,Burundi,Africa,pop,8390505
+bc28afb5510b6ba8,"Congo, Rep.",Africa,pop,3800610
+c3ee29dbcf9b0e52,Mongolia,Asia,pop,2874127
+43c803e35fd148c1,"Congo, Rep.",Africa,gdpPercap,3632.557798
+3365c76704551472,Dominican Republic,Americas,lifeExp,72.235
+4a73852fddd2c87f,Botswana,Africa,pop,1639131
+c9658dbeb22d62db,Tanzania,Africa,gdpPercap,1107.482182
+794ddd776671288a,Togo,Africa,gdpPercap,882.9699438
+9946a4e7b1ca8c72,Zimbabwe,Africa,lifeExp,43.487
+9dcc53f2fa3245ff,Panama,Americas,gdpPercap,9809.185636
+b7344220d1e4ce5a,New Zealand,Oceania,pop,4115771
+abdbd5ec7425d9dc,Lesotho,Africa,pop,2012649
+9ebe744082c193a2,Guinea,Africa,lifeExp,56.007
+ceeede144dbf4bfa,Kenya,Africa,lifeExp,54.11
+5ab4d382bcffdc3e,Cambodia,Asia,pop,14131858
+ed9336eada824123,Iraq,Asia,lifeExp,59.545
+e94b29f462fe8c07,Romania,Europe,pop,22276056
+d846fdc4b399a2b1,Belgium,Europe,pop,10392226
+c5d556d9d6f5686f,Gambia,Africa,gdpPercap,752.7497265
+1e5419a89a6d9940,United States,Americas,lifeExp,78.242
+b69c694bdc8cdb16,Paraguay,Americas,gdpPercap,4172.838464
+06346fe4b011e24d,Poland,Europe,gdpPercap,15389.92468
+5a2fbacccfc4b9f9,Cote d'Ivoire,Africa,lifeExp,48.328
+4825ebf8090adc15,Puerto Rico,Americas,lifeExp,78.746
+18047aba6bea6d09,Algeria,Africa,gdpPercap,6223.367465
+d7b1e9720acea47d,Portugal,Europe,pop,10642836
+e93f37b862113108,Australia,Oceania,lifeExp,81.235
+ece2c0ecad9ca3bc,Mauritius,Africa,gdpPercap,10956.99112
+094b3a195cf577c8,Zimbabwe,Africa,gdpPercap,469.7092981
+2ed7fe2aaffa431e,Slovenia,Europe,lifeExp,77.926
+c82768d61e6868fb,Libya,Africa,pop,6036914
+b022524892edb89b,Angola,Africa,lifeExp,42.731
+dfe267e963ff3efa,Sierra Leone,Africa,pop,6144562
+707d540b5eea0c72,Finland,Europe,lifeExp,79.313
+ee19908a54f8ee17,Lesotho,Africa,lifeExp,42.592
+c8890e34608b4bf6,Djibouti,Africa,pop,496374
+a38a019ecc38dc06,Guinea,Africa,pop,9947814
+c64f727a51bddc5c,Djibouti,Africa,gdpPercap,2082.481567
+1ea00f4ce0417149,Bolivia,Americas,lifeExp,65.554
+5da624151974d92f,Cameroon,Africa,gdpPercap,2042.09524
+e5b9e32c7c935f28,Swaziland,Africa,lifeExp,39.613
+bc1378f2eead6ecd,Uganda,Africa,pop,29170398
+e0148014f9a5c471,Myanmar,Asia,gdpPercap,944
+e5c75a6f7aa60a60,Libya,Africa,gdpPercap,12057.49928
+19f2c5bea277ab43,Liberia,Africa,gdpPercap,414.5073415
+6c4d8eb1489a9950,Panama,Americas,pop,3242173
+a604e3b592c49d14,France,Europe,gdpPercap,30470.0167
+768168c801dd0bf7,Croatia,Europe,gdpPercap,14619.22272
+5fd082296a7faf91,Mozambique,Africa,lifeExp,42.082
+81781e11604eba25,Spain,Europe,pop,40448191
+e903bd50b96dcf93,Gambia,Africa,pop,1688359
+d6b725ab323fe6c5,Malawi,Africa,lifeExp,48.303
+5e2f52ec4c7ce014,Reunion,Africa,pop,798094
+12ef0f5ff5a18dc9,Indonesia,Asia,pop,223547000
+2263fdf16163c1a8,Niger,Africa,gdpPercap,619.6768924
+4bd39c28e22c0f94,Spain,Europe,gdpPercap,28821.0637
+797f26fcaf7d9132,Sao Tome and Principe,Africa,lifeExp,65.528
+042a89509e7ead68,Serbia,Europe,pop,10150265
+4d599285c0bf775b,Ethiopia,Africa,lifeExp,52.947
+0283eb75800f8b57,Indonesia,Asia,gdpPercap,3540.651564
+19b4e5948f66b1ee,Mali,Africa,pop,12031795
+d0c2e99e31d2a3fc,Romania,Europe,gdpPercap,10808.47561
+a81cbdf06d8d2e1b,Bolivia,Americas,gdpPercap,3822.137084
+0fb3645ffaeb92dc,Honduras,Americas,lifeExp,70.198
+05435d7a75f010d2,Chile,Americas,lifeExp,78.553
+549ec661dd548aea,Poland,Europe,lifeExp,75.563
+0122a446a500fba9,Guinea-Bissau,Africa,gdpPercap,579.231743
+73cec4c008a4a6fd,Ireland,Europe,pop,4109086
+6c8dbbce683ff418,"Hong Kong, China",Asia,pop,6980412
+4ce87a921c7ddd11,Haiti,Americas,lifeExp,60.916
+3e11252f08ed6082,China,Asia,pop,1318683096
+1ee54f0db15e2480,Malaysia,Asia,lifeExp,74.241
+83f03e9ca024a888,Romania,Europe,lifeExp,72.476
+81bfddb761d5265e,Oman,Asia,gdpPercap,22316.19287
+40cc038e83f17333,Nigeria,Africa,pop,135031164
+2e38c891e799aa7a,Spain,Europe,lifeExp,80.941
+b9d8e6c93301d83e,Mozambique,Africa,pop,19951656
+8fc10ebfe8207c27,Netherlands,Europe,lifeExp,79.762
+be822d258bd721a4,"Korea, Dem. Rep.",Asia,gdpPercap,1593.06548
+680c63469b90e4a9,Jamaica,Americas,pop,2780132
+7f8d1240afb624b1,Equatorial Guinea,Africa,gdpPercap,12154.08975
+7c334053f8f696b0,Belgium,Europe,gdpPercap,33692.60508
+911414ff4ed26152,El Salvador,Americas,lifeExp,71.878
+2affa02dee6bc7ac,Mali,Africa,lifeExp,54.467
+208bc4160d7d8bca,Burkina Faso,Africa,gdpPercap,1217.032994
+7de394a56e29989a,Nicaragua,Americas,gdpPercap,2749.320965
+5f06ea4ba8d9e058,Paraguay,Americas,lifeExp,71.752
+ae37d2d3c4b92568,Sri Lanka,Asia,lifeExp,72.396
+91ce0ea4dc7691d8,Croatia,Europe,lifeExp,75.748
+9b9c69cd82c60778,Dominican Republic,Americas,gdpPercap,6025.374752
+513c5fceea9e2b3b,Mali,Africa,gdpPercap,1042.581557
+64203f55346f6afd,Slovak Republic,Europe,pop,5447502
+20d605aaf61bf6ad,Namibia,Africa,pop,2055080
+135e15fca54ba39f,West Bank and Gaza,Asia,gdpPercap,3025.349798
+88b8314750477217,Thailand,Asia,gdpPercap,7458.396327
+8713b103629b75f5,Jordan,Asia,lifeExp,72.535
+9495ae57cb510756,Rwanda,Africa,gdpPercap,863.0884639
+5589aa3c02b14594,Serbia,Europe,gdpPercap,9786.534714
+bdef0be905fce1da,Bangladesh,Asia,lifeExp,64.062
+1fe3e1a4746f6b1f,Bosnia and Herzegovina,Europe,gdpPercap,7446.298803
+67aadcbc265e69ae,Cuba,Americas,gdpPercap,8948.102923
+a1a674cbe08f4289,Venezuela,Americas,lifeExp,73.747
+e8fd938c0cb13b19,Sierra Leone,Africa,gdpPercap,862.5407561
+1671a73e085b4d91,Nepal,Asia,lifeExp,63.785
+3024296c47aaccad,Bulgaria,Europe,lifeExp,73.005
+608c981dc4525d0a,Uruguay,Americas,gdpPercap,10611.46299
+5ae028b4f5d17edc,Burkina Faso,Africa,lifeExp,52.295
+b456b0a4002d0de6,Ecuador,Americas,gdpPercap,6873.262326
+f3f654d3a0490fb0,Malawi,Africa,gdpPercap,759.3499101
+df9968a842a8de3d,Cameroon,Africa,pop,17696293
+cc619e90ed4222d4,Sudan,Africa,gdpPercap,2602.394995
+90c6b88588c55b0e,Afghanistan,Asia,lifeExp,43.828
+853d338de6812788,Liberia,Africa,lifeExp,45.678
+64dc000be2cec3fc,Namibia,Africa,lifeExp,52.906
+c50f56058a1b5b9a,Lebanon,Asia,lifeExp,71.993
+35544d0b76d0cab4,Indonesia,Asia,lifeExp,70.65
+720d820637b4b701,Costa Rica,Americas,lifeExp,78.782
+1f9da3258bd7e332,Cuba,Americas,pop,11416987
+55268661eab81879,Czech Republic,Europe,lifeExp,76.486
+3548ed9dfdb0a657,Jordan,Asia,gdpPercap,4519.461171
+9ef85f564ca08be9,Czech Republic,Europe,gdpPercap,22833.30851
+b0e9d2f01bb46ac0,"Korea, Rep.",Asia,lifeExp,78.623
+3648ff939ab51581,Austria,Europe,pop,8199783
+c1d626e684ed5e60,Thailand,Asia,pop,65068149
+a98f02afec6f39c8,Niger,Africa,pop,12894865
+f9977210c0dd8a67,Guatemala,Americas,lifeExp,70.259
+59f71d8da0698158,Paraguay,Americas,pop,6667147
+464e5b4ac0c41b8a,Tunisia,Africa,pop,10276158
+4b533ea2f035f800,Guinea-Bissau,Africa,pop,1472041
+10611e256d37802f,Colombia,Americas,gdpPercap,7006.580419
+bfc54d856133a23a,"Hong Kong, China",Asia,gdpPercap,39724.97867
+4a85e4a804859501,Italy,Europe,pop,58147733
+41637000ca5cb5f6,Montenegro,Europe,gdpPercap,9253.896111
+edbdd6be0f2cb3ce,"Korea, Rep.",Asia,gdpPercap,23348.13973
+08cd05e5b896322b,West Bank and Gaza,Asia,lifeExp,73.422
+3b13f078e35f739d,Mexico,Americas,gdpPercap,11977.57496
+dcb4c3e5cbafac6f,Germany,Europe,lifeExp,79.406
+0ab2ebaaf981af63,Malaysia,Asia,pop,24821286
+97746313d28725ee,Chile,Americas,pop,16284741
+fccb4892a4641342,Denmark,Europe,lifeExp,78.332
+199456069e77dee4,Nicaragua,Americas,lifeExp,72.899
+294b25d52e4d90ce,Somalia,Africa,lifeExp,48.159
+49b65dc913634206,Zambia,Africa,lifeExp,42.384
+809b5ea33b3eee0a,Greece,Europe,pop,10706290
+da361b2313b38100,"Congo, Rep.",Africa,lifeExp,55.322
+134f5e7896b7166b,Iceland,Europe,pop,301931
+a6a0ed90ccf89e45,Ecuador,Americas,lifeExp,74.994
+17c924a1d4965b46,Oman,Asia,pop,3204897
+4c52871a55eb5b1e,Afghanistan,Asia,pop,31889923
+bb1d5679bc893368,United Kingdom,Europe,lifeExp,79.425
+5f0059e4c9accc01,Eritrea,Africa,pop,4906585
+84a37486b0bf71d1,Trinidad and Tobago,Americas,pop,1056608
+239a614aba7b5509,Equatorial Guinea,Africa,pop,551201
+1ed917042663a354,Philippines,Asia,lifeExp,71.688
+86fdcf208c1f50a1,Sao Tome and Principe,Africa,gdpPercap,1598.435089
+aec2102290a7c1c8,Ireland,Europe,gdpPercap,40675.99635
+d75b53e5aed6cebf,Saudi Arabia,Asia,lifeExp,72.777
+b60c549b7ad782a3,Nigeria,Africa,gdpPercap,2013.977305
+036d8ef673a5231b,Somalia,Africa,gdpPercap,926.1410683
+861c888a732b77cf,Mexico,Americas,pop,108700891
+79c14fd7ad36ba7f,Oman,Asia,lifeExp,75.64
+2e95dd748d75d5c1,Jamaica,Americas,lifeExp,72.567
+e674bd495b7a01c4,Zambia,Africa,pop,11746035
+a9801d92c7f2e310,Gabon,Africa,pop,1454867
+aeb4fb588087c7ac,Guatemala,Americas,gdpPercap,5186.050003
+4a0353306d63a0e6,Botswana,Africa,lifeExp,50.728
+f964ee10c89784ec,Trinidad and Tobago,Americas,gdpPercap,18008.50924
+bc54f4d7815e849d,Ethiopia,Africa,gdpPercap,690.8055759
+61b17c9ba5473f58,Turkey,Europe,gdpPercap,8458.276384
+7600cd8e9e631fc3,Comoros,Africa,lifeExp,65.152
+eb26d12984d4bbb8,Hungary,Europe,gdpPercap,18008.94444
+128598f69c2f584c,Costa Rica,Americas,gdpPercap,9645.06142
+7110c687b2b1ac03,Cote d'Ivoire,Africa,pop,18013409
+97e6c3e61e44fb6d,Comoros,Africa,pop,710960
+314b1def5abd6a43,South Africa,Africa,gdpPercap,9269.657808
+22a30f5339e0a637,Thailand,Asia,lifeExp,70.616
+886f3a94136d2f07,Venezuela,Americas,gdpPercap,11415.80569
+220fcf8dc264cf7d,Sierra Leone,Africa,lifeExp,42.568
+69b490c0cda70f6f,Malaysia,Asia,gdpPercap,12451.6558
+2094f13f8db6e63c,Serbia,Europe,lifeExp,74.002
+7a59a1f8a473a67a,Denmark,Europe,gdpPercap,35278.41874
+3cbfb15982cf073c,Peru,Americas,pop,28674757
+a6f0a25b262d2af9,Norway,Europe,gdpPercap,49357.19017
+2543750198d4b763,China,Asia,gdpPercap,4959.114854
+5d992af937a6257b,Switzerland,Europe,lifeExp,81.701
+d9af1fa0d6d86f00,"Congo, Dem. Rep.",Africa,gdpPercap,277.5518587
+95a2d5e54c12c89e,Argentina,Americas,lifeExp,75.32
+b56462cbac34ff51,Algeria,Africa,pop,33333216
+5ace6ebb5806c43d,Libya,Africa,lifeExp,73.952
+cb57e25b79a4047c,Burundi,Africa,gdpPercap,430.0706916
+67b35e2511c393c1,Poland,Europe,pop,38518241
+39e865c46caf6148,Ghana,Africa,gdpPercap,1327.60891
+9ec40b0ae56f1e0e,Vietnam,Asia,pop,85262356
+577db979fade1b77,Bangladesh,Asia,gdpPercap,1391.253792
+93e91776722048bb,Uganda,Africa,lifeExp,51.542
+379be2dfcd501aa4,Mauritania,Africa,pop,3270065
+7e34ec171796a23f,Japan,Asia,gdpPercap,31656.06806
+de91939a4a79a0ee,Swaziland,Africa,pop,1133066
+9f75c8ed60da3f24,Pakistan,Asia,gdpPercap,2605.94758
+f2f95951c4ef6f64,Hungary,Europe,lifeExp,73.338
+f2ed50780d7a0434,Togo,Africa,lifeExp,58.42
+b28e586a4fb3be17,Egypt,Africa,pop,80264543
+8f3d6508371f0225,Haiti,Americas,gdpPercap,1201.637154
+ea3389044870c86d,Costa Rica,Americas,pop,4133884
+6368ca76be098663,Iraq,Asia,gdpPercap,4471.061906
+5727638c4e7a5060,Austria,Europe,lifeExp,79.829
+3acdedfcb7c6a8e4,Sudan,Africa,pop,42292929
+c91e3ff7ceba8343,Philippines,Asia,pop,91077287
+15b461f5ec9b0098,Denmark,Europe,pop,5468120
+c5ca6a3d592e3768,Afghanistan,Asia,gdpPercap,974.5803384
+62ae63d890eaf847,Panama,Americas,lifeExp,75.537
+b71cdeb8fedef655,Montenegro,Europe,lifeExp,74.543
+a5dc8fb04a688bd9,Switzerland,Europe,gdpPercap,37506.41907
+d34ac2bb8ac0ee2e,Myanmar,Asia,lifeExp,62.069
+d0a0363f5e08ca64,Sweden,Europe,lifeExp,80.884
+bd2cc9304b4f37f8,Lebanon,Asia,pop,3921278
+2fed3a6e961867bc,Peru,Americas,gdpPercap,7408.905561
+e61cf54ed2870e5c,Belgium,Europe,lifeExp,79.441
+dd6aae63bc31d964,Brazil,Americas,pop,190010647
+c9ae2605938453ff,Zimbabwe,Africa,pop,12311143
+fb02ca19fe75255d,Tunisia,Africa,gdpPercap,7092.923025
+1dcdc94fe8097e67,"Congo, Dem. Rep.",Africa,lifeExp,46.462
+95ef29ec9d163eef,Cambodia,Asia,gdpPercap,1713.778686

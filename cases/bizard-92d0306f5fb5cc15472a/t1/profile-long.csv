@@ -1,0 +1,22 @@
+entity,role,value
+"{""Term"":""GO:0006956~complement activation""}",Ratio,4.188481675
+"{""Term"":""GO:0030198~extracellular matrix organization""}",Count,11
+"{""Term"":""GO:0006955~immune response""}",Count,20
+"{""Term"":""GO:0007155~cell adhesion""}",Count,17
+"{""Term"":""GO:0006956~complement activation""}",Count,8
+"{""Term"":""GO:0007155~cell adhesion""}",PValue,2.73e-05
+"{""Term"":""GO:0007155~cell adhesion""}",Ratio,8.90052356
+"{""Term"":""GO:0060326~cell chemotaxis""}",Ratio,4.188481675
+"{""Term"":""GO:0006958~complement activation, classical pathway""}",PValue,8.16e-05
+"{""Term"":""GO:0042742~defense response to bacterium""}",Ratio,5.759162304
+"{""Term"":""GO:0006955~immune response""}",Ratio,10.47120419
+"{""Term"":""GO:0006955~immune response""}",PValue,9.61e-08
+"{""Term"":""GO:0042742~defense response to bacterium""}",PValue,3.02e-06
+"{""Term"":""GO:0006958~complement activation, classical pathway""}",Ratio,4.188481675
+"{""Term"":""GO:0042742~defense response to bacterium""}",Count,11
+"{""Term"":""GO:0030198~extracellular matrix organization""}",PValue,4.23e-05
+"{""Term"":""GO:0030198~extracellular matrix organization""}",Ratio,5.759162304
+"{""Term"":""GO:0060326~cell chemotaxis""}",PValue,5.14e-06
+"{""Term"":""GO:0006958~complement activation, classical pathway""}",Count,8
+"{""Term"":""GO:0006956~complement activation""}",PValue,3.56e-05
+"{""Term"":""GO:0060326~cell chemotaxis""}",Count,8

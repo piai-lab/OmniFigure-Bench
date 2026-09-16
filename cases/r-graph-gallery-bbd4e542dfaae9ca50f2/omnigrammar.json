@@ -1,0 +1,107 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-bbd4e542dfaae9ca50f2",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "geo.country",
+        "id": "country",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "continent",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.duration",
+        "id": "lifeExp",
+        "unit": "year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "pop",
+        "unit": "people",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "gdpPercap",
+        "unit": "inflation-adjusted USD/person",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          },
+          {
+            "id": "continent",
+            "ref": "continent"
+          }
+        ],
+        "measures": [
+          {
+            "id": "lifeExp",
+            "ref": "lifeExp"
+          },
+          {
+            "id": "pop",
+            "ref": "pop"
+          },
+          {
+            "id": "gdpPercap",
+            "ref": "gdpPercap"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "country",
+          "year"
+        ],
+        "fact": "primary_observations",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "0ff3de70d0e2845c8fc23d7031b6d66a7136c2b8a04c28f4a2159ed28e6547b6"
+}

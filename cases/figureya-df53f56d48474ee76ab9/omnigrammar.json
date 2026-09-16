@@ -1,0 +1,87 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-df53f56d48474ee76ab9",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "interaction_record",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.protein",
+        "id": "protein",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "location",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "interaction_score",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "protein_interactions",
+        "dimensions": [
+          {
+            "id": "interaction_record",
+            "ref": "interaction_record"
+          },
+          {
+            "id": "protein",
+            "ref": "protein",
+            "role": "source"
+          },
+          {
+            "id": "partner",
+            "ref": "protein",
+            "role": "target"
+          },
+          {
+            "id": "location",
+            "ref": "location"
+          }
+        ],
+        "measures": [
+          {
+            "id": "interaction_score",
+            "ref": "interaction_score"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "interaction_record"
+        ],
+        "fact": "protein_interactions",
+        "id": "protein_interactions_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "protein_interactions"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "f26f06f62de5859a7d20d37e0fbcd3a5770785cdf92b85dc682ddaf297bb08cf"
+}

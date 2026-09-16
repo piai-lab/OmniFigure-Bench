@@ -1,0 +1,89 @@
+{
+  "id": "python-graph-gallery-147b4c394440f6cccef8",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/101-make-a-color-palette-with-seaborn.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "iris_observations",
+      "path": "data/iris_observations.parquet"
+    },
+    {
+      "id": "synthetic_observations_0",
+      "path": "data/synthetic_observations_0.parquet"
+    },
+    {
+      "id": "synthetic_observations_1",
+      "path": "data/synthetic_observations_1.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "species": {
+          "column": "species"
+        }
+      },
+      "fact": "iris_observations",
+      "input_id": "iris_observations",
+      "measures": {
+        "sepal_length": {
+          "column": "sepal_length"
+        },
+        "sepal_width": {
+          "column": "sepal_width"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "synthetic_observations_0",
+      "input_id": "synthetic_observations_0",
+      "measures": {
+        "x": {
+          "column": "x"
+        },
+        "y": {
+          "column": "y"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "synthetic_observations_1",
+      "input_id": "synthetic_observations_1",
+      "measures": {
+        "x": {
+          "column": "x"
+        },
+        "y": {
+          "column": "y"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

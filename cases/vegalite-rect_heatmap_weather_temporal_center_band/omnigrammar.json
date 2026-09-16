@@ -1,0 +1,60 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "vegalite-rect_heatmap_weather_temporal_center_band",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "temporal.timepoint",
+        "id": "date",
+        "value": {
+          "kind": "datetime"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "temp_max",
+        "unit": "degC",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "observations",
+        "dimensions": [
+          {
+            "id": "date",
+            "ref": "date"
+          }
+        ],
+        "measures": [
+          {
+            "id": "temp_max",
+            "ref": "temp_max"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "date"
+        ],
+        "fact": "observations",
+        "id": "observation_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ba4bdf9cf5bd475148f99c82efbb45e1a45c1ce041040cb7dc4c108b53803b6f"
+}

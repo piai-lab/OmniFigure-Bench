@@ -1,0 +1,43 @@
+{
+  "id": "python-graph-gallery-65961ff7e7da49ea0ee5",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/370-3d-scatterplot.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/primary_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "x": {
+          "column": "X"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "primary_observations",
+      "measures": {
+        "y": {
+          "column": "Y"
+        },
+        "z": {
+          "column": "Z"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

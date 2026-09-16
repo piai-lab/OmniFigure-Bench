@@ -1,0 +1,125 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-1cf711ddff17cd1146e7",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "event",
+        "concept": "statistics.event_status",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "time",
+        "concept": "temporal.survival_time",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "riskscore",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "TAGLN2",
+        "concept": "measurement.expression",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "PDPN",
+        "concept": "measurement.expression",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "TIMP1",
+        "concept": "measurement.expression",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "EMP3",
+        "concept": "measurement.expression",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "event",
+            "ref": "event"
+          }
+        ],
+        "measures": [
+          {
+            "id": "time",
+            "ref": "time"
+          },
+          {
+            "id": "riskscore",
+            "ref": "riskscore"
+          },
+          {
+            "id": "TAGLN2",
+            "ref": "TAGLN2"
+          },
+          {
+            "id": "PDPN",
+            "ref": "PDPN"
+          },
+          {
+            "id": "TIMP1",
+            "ref": "TIMP1"
+          },
+          {
+            "id": "EMP3",
+            "ref": "EMP3"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "1d2484f06583edf63955bf862c40f5c3d272c359e6bfd5890ab9890eda0652fd"
+}

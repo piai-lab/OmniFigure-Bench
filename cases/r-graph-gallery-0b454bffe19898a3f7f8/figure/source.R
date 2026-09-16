@@ -1,0 +1,19 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+knitr::opts_chunk$set( warning=FALSE, message=FALSE)
+
+ # library
+library(ggplot2)
+ 
+# create a dataset
+specie <- c(rep("sorgho" , 3) , rep("poacee" , 3) , rep("banana" , 3) , rep("triticum" , 3) )
+condition <- rep(c("normal" , "stress" , "Nitrogen") , 4)
+value <- abs(rnorm(12 , 0 , 15))
+data <- data.frame(specie,condition,value)
+ 
+# Grouped
+
+data <- read.csv(gzfile("data/001-data.gz"), check.names=FALSE)
+
+ggplot(data, aes(fill=condition, y=value, x=specie)) + 
+    geom_bar(position="dodge", stat="identity")
+ 

@@ -1,0 +1,104 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-3f158ba1569037346bca",
+  "model": {
+    "dimensions": [
+      {
+        "id": "genome",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "gene",
+        "concept": "bio.gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "interval_start",
+        "concept": "genomic.position",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "bp"
+      },
+      {
+        "id": "interval_end",
+        "concept": "genomic.position",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "bp"
+      },
+      {
+        "id": "strand",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "authored_direction_flag",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "genes",
+        "dimensions": [
+          {
+            "id": "genome",
+            "ref": "genome"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "interval_start",
+            "ref": "interval_start"
+          },
+          {
+            "id": "interval_end",
+            "ref": "interval_end"
+          },
+          {
+            "id": "strand",
+            "ref": "strand"
+          },
+          {
+            "id": "authored_direction_flag",
+            "ref": "authored_direction_flag"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "id": "gene_key",
+        "op": "key",
+        "fact": "genes",
+        "dimensions": [
+          "genome",
+          "gene"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "genes"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "cab39c96c6c93b1d5750cc9837faaf4c76e697715969ec536e4135bdd9ebb4ae"
+}

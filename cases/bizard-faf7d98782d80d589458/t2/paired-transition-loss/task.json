@@ -1,0 +1,72 @@
+{
+  "id": "bizard-faf7d98782d80d589458/paired-transition-loss",
+  "question": "Plot the paired before-to-after glucose-state flows, joining the two observations belonging to each original alluvium rather than connecting unrelated records.",
+  "relation": "paired_state_transition",
+  "intervention": "occasion_specific_identity",
+  "family": "e8e06c6e70c5f655d328bdf9deb454f1b3b83bc9a88326be33bb22db5547472c",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "dataframe.csv",
+        "layout": "design",
+        "key": [
+          "subject",
+          "visit"
+        ],
+        "fields": [
+          {
+            "column": "subject",
+            "id": "subject",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "visit",
+            "id": "visit",
+            "kind": "dimension",
+            "concept": "temporal",
+            "value_kind": "category"
+          },
+          {
+            "column": "state",
+            "id": "state",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "value",
+            "id": "value",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "repetitions": [
+      {
+        "entity": "subject",
+        "over": "visit"
+      }
+    ]
+  },
+  "design": "paired_state_transition",
+  "samples": [
+    {
+      "id": "801cc0795adc4c0f3a14",
+      "inputs": [
+        "801cc0795adc4c0f3a14/dataframe.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "fe76424202a3eaee91c0",
+      "inputs": [
+        "fe76424202a3eaee91c0/dataframe.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

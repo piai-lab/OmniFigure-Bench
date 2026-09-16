@@ -1,0 +1,189 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-85b2a3c5b161eec26af5",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "normal",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "uniform",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "bimodal",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "poisson",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "exponential",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "gamma",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "beta",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "lognormal",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "triangular",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "group_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "distribution_samples",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "normal",
+            "ref": "normal"
+          },
+          {
+            "id": "uniform",
+            "ref": "uniform"
+          },
+          {
+            "id": "bimodal",
+            "ref": "bimodal"
+          },
+          {
+            "id": "poisson",
+            "ref": "poisson"
+          },
+          {
+            "id": "exponential",
+            "ref": "exponential"
+          },
+          {
+            "id": "gamma",
+            "ref": "gamma"
+          },
+          {
+            "id": "beta",
+            "ref": "beta"
+          },
+          {
+            "id": "lognormal",
+            "ref": "lognormal"
+          },
+          {
+            "id": "triangular",
+            "ref": "triangular"
+          }
+        ]
+      },
+      {
+        "id": "initial_groups",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "group",
+            "ref": "group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "group_value",
+            "ref": "group_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "distribution_samples",
+        "id": "distribution_samples_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "initial_groups",
+        "id": "initial_groups_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "distribution_samples",
+      "initial_groups"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "34b8440fcf7339402e5fd5872ef79267f27e08a66ffa8f101c68bcfd56108d6a"
+}

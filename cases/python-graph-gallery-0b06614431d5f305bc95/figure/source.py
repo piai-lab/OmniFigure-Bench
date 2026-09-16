@@ -1,0 +1,8 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import pandas as pd\n# libraries & dataset\nimport seaborn as sns\nimport matplotlib.pyplot as plt\n\nsns.set_theme(style="darkgrid")\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\n# Use a color palette\nsns.violinplot(x=df["species"], y=df["sepal_length"], palette="Blues")\nplt.show()', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile('# libraries & dataset\nimport seaborn as sns\nimport matplotlib.pyplot as plt\n\nsns.set_theme(style="darkgrid")\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\n# plot\nsns.violinplot(x=df["species"], y=df["sepal_length"], color="skyblue")\nplt.show()', 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('# libraries & dataset\nimport seaborn as sns\nimport matplotlib.pyplot as plt\n\nsns.set_theme(style="darkgrid")\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\n# creating a dictionary with one specific color per group:\nmy_pal = {"versicolor": "g", "setosa": "b", "virginica": "m"}\n\n# plot it\nsns.violinplot(x=df["species"], y=df["sepal_length"], palette=my_pal)\nplt.show()', 'cell-3', 'exec'), globals(), globals())
+
+exec(compile('# libraries & dataset\nimport seaborn as sns\nimport matplotlib.pyplot as plt\n\nsns.set_theme(style="darkgrid")\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\n# creating a dictionary composed of species as keys and colors as values: red for the interesting group, blue for others\nmy_pal = {species: "r" if species ==\n          "versicolor" else "b" for species in df["species"].unique()}\n\n# make the plot\nsns.violinplot(x=df["species"], y=df["sepal_length"], palette=my_pal)\nplt.show()', 'cell-4', 'exec'), globals(), globals())

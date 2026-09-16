@@ -1,0 +1,97 @@
+opaque_id,entity,context,role,value
+b0e1abe1ca80541b,Merc 230,{},drat,3.92
+4e203db2e4b7d1a0,Porsche 914-2,{},qsec,16.7
+514863deb72885eb,Mazda RX4 Wag,{},cyl,6
+539548024d3ab905,Toyota Corona,{},cyl,4
+276cf2d88fefecc9,Pontiac Firebird,{},cyl,8
+09f71c148631f915,Merc 280,{},cyl,6
+5ce668eea79a6ae9,Volvo 142E,{},cyl,4
+40ff453002c236ef,Dodge Challenger,{},drat,2.76
+1e72f7559bfc6a75,AMC Javelin,{},qsec,17.3
+89c43a8eb8534ec2,Pontiac Firebird,{},drat,3.08
+1ba6f945202eb9fa,Lotus Europa,{},drat,3.77
+2047941bef1625e3,Camaro Z28,{},drat,3.73
+588072e6ed39859d,Camaro Z28,{},cyl,8
+7459daaec1e22b65,Fiat 128,{},drat,4.08
+a75ea1100183397e,Merc 280,{},qsec,18.3
+dede1be575f2a6a6,Lotus Europa,{},qsec,16.9
+ca2174456f3106da,Duster 360,{},qsec,15.84
+ec703109b52bbee1,Merc 450SLC,{},qsec,18
+94597eda0e301fc4,Merc 450SL,{},drat,3.07
+54eeeb13537d31e5,Merc 450SLC,{},cyl,8
+dfababd41103f9a8,Maserati Bora,{},drat,3.54
+bdce0e4947d2e81e,Cadillac Fleetwood,{},qsec,17.98
+2160a2c80c1d107b,Lincoln Continental,{},drat,3
+79463bb20c80d50e,Datsun 710,{},drat,3.85
+39bec7fcbc87d185,Ford Pantera L,{},cyl,8
+6ed8cd00d979be7c,Chrysler Imperial,{},drat,3.23
+ac8fbff3ab3ebb1b,Mazda RX4 Wag,{},drat,3.9
+6c12ef03f09a2976,Dodge Challenger,{},cyl,8
+0b8fb8d225069b04,Hornet 4 Drive,{},drat,3.08
+d474f86ee4af6d88,Merc 450SL,{},qsec,17.6
+9aecee46d9627610,Merc 450SE,{},qsec,17.4
+552d7810b84e0259,Maserati Bora,{},qsec,14.6
+89c21524ca05713f,Honda Civic,{},cyl,4
+4066942497be25ed,Hornet Sportabout,{},drat,3.15
+8cb4eaeb738b09fb,Chrysler Imperial,{},cyl,8
+49056ae30a238672,Merc 450SE,{},cyl,8
+d6800888b94bdaf7,Merc 280C,{},drat,3.92
+3d5d1214af55947e,Pontiac Firebird,{},qsec,17.05
+0d2a90cf0636da16,Lotus Europa,{},cyl,4
+c221cccb7e49ad0a,Toyota Corona,{},drat,3.7
+0edc8e2f32b4340c,Hornet Sportabout,{},cyl,8
+96dbd9747a8627ed,Fiat X1-9,{},drat,4.08
+e0b6a0ae8e17ab11,Hornet Sportabout,{},qsec,17.02
+af030082389a492f,Fiat X1-9,{},cyl,4
+3145ffc358e7c4cb,Ferrari Dino,{},drat,3.62
+3fde9c7fbaf3ac06,Fiat 128,{},cyl,4
+616f3440a2fa0659,Merc 230,{},qsec,22.9
+fed417e66b50d2a7,AMC Javelin,{},drat,3.15
+3b9a887f41446600,Ford Pantera L,{},qsec,14.5
+56cd41b50df3f091,Merc 230,{},cyl,4
+29fd82f7a564b884,Hornet 4 Drive,{},qsec,19.44
+9a8290a054053763,Camaro Z28,{},qsec,15.41
+66813a3b7829e598,Ford Pantera L,{},drat,4.22
+5a72470bd157f308,Datsun 710,{},cyl,4
+4f6cc70fb2ae7f61,Fiat 128,{},qsec,19.47
+adade2402e671366,Hornet 4 Drive,{},cyl,6
+cfed683943b63b61,Datsun 710,{},qsec,18.61
+deb368a1e0f49509,Merc 280,{},drat,3.92
+f414223f7371b4a1,Merc 280C,{},qsec,18.9
+e1a5e97a6109732d,AMC Javelin,{},cyl,8
+5b32e94f314426c8,Duster 360,{},drat,3.21
+b2703a46b2973982,Merc 450SL,{},cyl,8
+928cc002ba093e5e,Merc 240D,{},cyl,4
+3fe22f29aa20ed16,Ferrari Dino,{},qsec,15.5
+883c3e4b6bd26ee0,Valiant,{},qsec,20.22
+26781d46212adcfb,Volvo 142E,{},qsec,18.6
+77dff5af2d08143c,Ferrari Dino,{},cyl,6
+4fdbaafe11a23b18,Lincoln Continental,{},cyl,8
+81c3de73f930b32f,Mazda RX4 Wag,{},qsec,17.02
+23b1e5b9b418c1c1,Valiant,{},cyl,6
+f60081aa83a88fbb,Merc 280C,{},cyl,6
+64bf54929ef5dcef,Fiat X1-9,{},qsec,18.9
+f61593ce9bc19e98,Toyota Corolla,{},qsec,19.9
+f1a5aae1b7e975bb,Porsche 914-2,{},cyl,4
+1cfe1ca04f5ed946,Maserati Bora,{},cyl,8
+30a0711fed9a0094,Porsche 914-2,{},drat,4.43
+6797519160e6d899,Chrysler Imperial,{},qsec,17.42
+f63113e0595d3108,Valiant,{},drat,2.76
+4177b6cf95727d7e,Volvo 142E,{},drat,4.11
+a3f0edb365e4144c,Toyota Corolla,{},cyl,4
+f5ac3af950bd1f19,Merc 240D,{},drat,3.69
+ccdb4e50a6d94d67,Dodge Challenger,{},qsec,16.87
+135038fb497a5205,Merc 240D,{},qsec,20
+5010e29c36697d2e,Duster 360,{},cyl,8
+8ad4e69a225acbf6,Honda Civic,{},qsec,18.52
+2517d4e79ba07189,Mazda RX4,{},drat,3.9
+75425e50f6802876,Cadillac Fleetwood,{},drat,2.93
+b25bba8d0a2a835f,Lincoln Continental,{},qsec,17.82
+6285c44ae8ebe3db,Merc 450SLC,{},drat,3.07
+837c0913e1d9b4ab,Toyota Corolla,{},drat,4.22
+9a3ab135fadb93ce,Cadillac Fleetwood,{},cyl,8
+531caede2778225c,Mazda RX4,{},cyl,6
+b8898c920f8d34af,Merc 450SE,{},drat,3.07
+5276c069091677b0,Mazda RX4,{},qsec,16.46
+c3246c08c1d37e7c,Honda Civic,{},drat,4.93
+072480b7aa1445a6,Toyota Corona,{},qsec,20.01

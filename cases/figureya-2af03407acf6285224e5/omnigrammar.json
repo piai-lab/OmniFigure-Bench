@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-2af03407acf6285224e5",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.feature",
+        "id": "probe",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "genomic_feature",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.signed_effect",
+        "id": "beta_difference",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.p_value",
+        "id": "provided_p_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_methylation_contrasts",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "probe",
+            "ref": "probe"
+          },
+          {
+            "id": "genomic_feature",
+            "ref": "genomic_feature"
+          }
+        ],
+        "measures": [
+          {
+            "id": "beta_difference",
+            "ref": "beta_difference"
+          },
+          {
+            "id": "provided_p_value",
+            "ref": "provided_p_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "provided_methylation_contrasts",
+        "id": "provided_methylation_contrasts_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_methylation_contrasts"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "2b4730af7acb6b6db4dc9ccaae1bf0250e8eac743227e8856c947644c2a11000"
+}

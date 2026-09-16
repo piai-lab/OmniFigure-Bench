@@ -1,0 +1,68 @@
+{
+  "id": "r-graph-gallery-f9a70035d36a2e225b28",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-waffle-chart-for-evolution-of-energy-mix.rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "france_annual_energy",
+      "path": "data/france_annual_energy.csv"
+    },
+    {
+      "id": "source_nuclear_reference",
+      "path": "data/source_nuclear_reference.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "energy_source"
+      },
+      "column_selector": {},
+      "combine": "columns",
+      "dimensions": {
+        "country": {
+          "column": "country"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "france_annual_energy",
+      "measure": "consumption",
+      "measures": {},
+      "mode": "matrix"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "country": {
+          "column": "country"
+        },
+        "reference": {
+          "column": "reference"
+        },
+        "reference_year": {
+          "column": "reference_year"
+        }
+      },
+      "fact": "authored_reference",
+      "input_id": "source_nuclear_reference",
+      "measures": {
+        "share": {
+          "column": "share"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

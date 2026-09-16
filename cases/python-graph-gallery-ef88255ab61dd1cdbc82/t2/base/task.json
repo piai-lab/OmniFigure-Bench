@@ -1,0 +1,68 @@
+{
+  "id": "python-graph-gallery-ef88255ab61dd1cdbc82",
+  "question": "Reproduce the source program's grouped box and violin distributions for value within group. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "978526d4b7ed05c1c798a99bc7c30039b354a6ead4e607bc2fcb214c62621cad",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "value",
+            "id": "value",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "group",
+            "id": "group",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "group"
+    ]
+  },
+  "samples": [
+    {
+      "id": "3ee97a9739cf1b774752",
+      "inputs": [
+        "3ee97a9739cf1b774752/measurements.parquet",
+        "3ee97a9739cf1b774752/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "f6c331226229b9795f3c",
+      "inputs": [
+        "f6c331226229b9795f3c/measurements.parquet",
+        "f6c331226229b9795f3c/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

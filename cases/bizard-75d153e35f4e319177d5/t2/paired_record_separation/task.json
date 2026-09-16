@@ -1,0 +1,65 @@
+{
+  "id": "bizard-75d153e35f4e319177d5/paired_record_separation",
+  "question": "Reconstruct the source before-to-after blood-glucose category transitions. Record identifies one paired clinical medication record, not a distinct patient; occasion distinguishes its before and after measurements.",
+  "relation": "paired_before_after_identity",
+  "intervention": "occasion_specific_identity",
+  "family": "2c6485442e0435d8c20e86d2e777d858d720fe966d48ef5ac4248e5328615326",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "observations.csv",
+        "key": [
+          "record",
+          "occasion"
+        ],
+        "fields": [
+          {
+            "column": "record",
+            "id": "record",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "occasion",
+            "id": "occasion",
+            "kind": "dimension",
+            "concept": "temporal.visit",
+            "value_kind": "ordinal"
+          },
+          {
+            "column": "glucose",
+            "id": "glucose",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "design"
+      }
+    ],
+    "repetitions": [
+      {
+        "entity": "record",
+        "over": "occasion"
+      }
+    ]
+  },
+  "design": "paired_before_after",
+  "samples": [
+    {
+      "id": "0999aba326e204a49e2f",
+      "inputs": [
+        "0999aba326e204a49e2f/observations.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "cc692d64512605ea51f3",
+      "inputs": [
+        "cc692d64512605ea51f3/observations.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

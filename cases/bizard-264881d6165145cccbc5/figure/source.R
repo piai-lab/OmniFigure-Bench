@@ -1,0 +1,153 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+sessioninfo::session_info("attached")
+
+# load built-in R datasets `mtcars`
+mtcars <- read.csv(gzfile("data/001-mtcars.gz"), check.names=FALSE)
+mtcars_matrix <- as.matrix(mtcars)
+
+# Load and process methylation data
+raw_methylation_data <- readr::read_tsv("data/002-TCGA-CHOL.methylation450.tsv.gz")
+
+# Convert to matrix and clean up row/column names
+methylation_matrix <- raw_methylation_data[, -1] %>%
+  as.data.frame() %>%
+  `rownames<-`(raw_methylation_data$Composite)
+
+# Tidy to long format
+methylation_long <- methylation_matrix %>%
+  rownames_to_column("Composite") %>%
+  pivot_longer(cols = -Composite, names_to = "Sample", values_to = "Methylation_Level") %>%
+  mutate(
+    Methylation_Level = as.numeric(Methylation_Level),
+    Composite = gsub("^cg0+", "cg", Composite),
+    Sample = substr(Sample, 9, 12)
+  )
+
+# Standardize methylation values
+methylation_long_standardized <- methylation_long %>%
+  group_by(Composite) %>%
+  mutate(Standardized_Level = scale(Methylation_Level)[,1]) %>%
+  ungroup()
+
+# Convert back to wide format matrix
+standardized_methylation_matrix <- methylation_long_standardized %>%
+  select(Composite, Sample, Standardized_Level) %>%
+  pivot_wider(names_from = Sample, values_from = Standardized_Level) %>%
+  column_to_rownames("Composite") %>%
+  as.matrix()
+
+
+# Clean up raw methylation matrix (numerical version for raw heatmap)
+methylation_matrix_num <- methylation_matrix %>%
+  mutate(across(everything(), ~ as.numeric(as.character(.)))) %>%
+  `rownames<-`(gsub("^cg0+", "cg", rownames(.))) %>%
+  { `colnames<-`(., substr(colnames(.), 9, 12)) } %>%
+  as.matrix()
+
+#| label: fig-BasicHeatBasicR
+#| fig-cap: "Basic Heatmap Basic R"
+#| out.width: "95%"
+#| warning: false
+
+heatmap(mtcars_matrix)
+
+#| label: fig-StandardizationBasicR
+#| fig-cap: "Standardization Basic R"
+#| out.width: "95%"
+#| warning: false
+
+heatmap(mtcars_matrix, scale="column")
+
+#| label: fig-ClusteringandReorderingBasicR
+#| fig-cap: "Clustering Dendrograms and Reordering Basic R"
+#| out.width: "95%"
+#| warning: false
+
+heatmap(mtcars_matrix, Colv = NA, Rowv = NA, scale="column")
+
+#| label: fig-ColorPalettesBasicR
+#| fig-cap: "Color Palettes Basic R"
+#| out.width: "95%"
+#| warning: false
+
+# Native color palette
+heatmap(mtcars_matrix, scale="column", col = cm.colors(256))
+heatmap(mtcars_matrix, scale="column", col = terrain.colors(256))
+
+# Using Rcolorbrewer
+coul <- colorRampPalette(brewer.pal(8, "PiYG"))(25)
+heatmap(mtcars_matrix, scale="column", col = coul)
+
+# Custom color palette
+my_palette <- colorRampPalette(c("blue", "white", "red"))(256)
+heatmap(mtcars_matrix, scale = "column", col = my_palette)
+
+#| label: fig-RColorBrewerBasicR
+#| fig-cap: "RColorBrewer Basic R"
+#| out.width: "95%"
+#| warning: false
+
+par(plt=c(0.1,1,0,1))
+display.brewer.all()
+
+#| label: fig-CustomizingLayoutBasicR
+#| fig-cap: "Customizing Layout Basic R"
+#| out.width: "95%"
+#| warning: false
+
+# Custom titles and axis titles
+p5 <- heatmap(mtcars_matrix, Colv = NA, Rowv = NA, scale="column", col = coul, xlab="variable", main="heatmap")
+
+# Custom labels
+p6 <- par(mar = c(5, 0, 4, 2))  # Adjust margins
+heatmap(mtcars_matrix, scale="column", cexRow=.8, labRow=paste("new_", rownames(mtcars_matrix),sep=""), col= colorRampPalette(brewer.pal(8, "Blues"))(25))
+
+#| label: fig-ColorAnnotationsBasicR
+#| fig-cap: "Heatmaps with Color Annotations Basic R"
+#| out.width: "95%"
+#| warning: false
+
+my_group <- as.numeric(as.factor(substr(rownames(mtcars_matrix), 1 , 1))) # Group row labels by the first letter and convert to numeric
+colSide <- brewer.pal(9, "Set1")[my_group] # Use the Set1 color scheme from RColorBrewer to generate 9 colors, assigning each group a color
+colMain <- colorRampPalette(brewer.pal(8, "Blues"))(25)
+heatmap(mtcars_matrix, Colv = NA, Rowv = NA, scale="column" , RowSideColors=colSide, col=colMain)
+
+#| label: fig-BasicHeatggplot2
+#| fig-cap: "Basic Heatmap ggplot2"
+#| out.width: "95%"
+#| warning: false
+
+p <- ggplot(methylation_long_standardized, aes(x = Sample, y = Composite, fill= Standardized_Level)) + 
+  geom_tile()
+
+p 
+
+#| label: fig-ColorPalettesggplot2
+#| fig-cap: "Color Palettes ggplot2"
+#| out.width: "95%"
+#| warning: false
+#| fig-width: 25
+#| fig-height: 6
+
+# Extreme colors
+p7 <- ggplot(methylation_long_standardized, aes(x = Sample, y = Composite, fill= Standardized_Level)) + 
+  geom_tile()+
+  scale_fill_gradient(low="white", high="blue") +
+  theme_ipsum() +
+  theme(axis.text.x = element_text(size = 10))
+
+# ColorBrewer color palette
+p8 <- ggplot(methylation_long_standardized, aes(x = Sample, y = Composite, fill= Standardized_Level)) + 
+  geom_tile() +
+  scale_fill_distiller(palette = "RdPu") +
+  theme_ipsum() +
+  theme(axis.text.x = element_text(size = 10)) 
+
+# Using Viridis
+p9 <- ggplot(methylation_long_standardized, aes(x = Sample, y = Composite, fill= Standardized_Level)) + 
+  geom_tile()+
+  scale_fill_viridis(discrete=FALSE) +
+  theme_ipsum() + 
+  theme(axis.text.x = element_text(size = 10))
+
+plot_grid(p7, p8, p9, ncol = 3)

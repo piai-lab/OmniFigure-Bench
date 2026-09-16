@@ -1,0 +1,43 @@
+{
+  "id": "python-graph-gallery-d958455183f223e6c911",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-heatmap-comparison.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "regional_energy",
+      "path": "data/regional_energy.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "region_observation": {
+          "column": "region_observation"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "regional_energy",
+      "input_id": "regional_energy",
+      "measures": {
+        "energy_mwh": {
+          "column": "energy_mwh"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

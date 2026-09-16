@@ -1,0 +1,50 @@
+{
+  "id": "r-graph-gallery-31e68136f2d39f399a91",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/320-the-basis-of-bubble-plot.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "gapminder_context",
+      "path": "data/gapminder_context.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "country": {
+          "column": "country"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "gapminder_context",
+      "measures": {
+        "gdpPercap": {
+          "column": "gdpPercap"
+        },
+        "lifeExp": {
+          "column": "lifeExp"
+        },
+        "pop": {
+          "column": "pop"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-8b9f059ddef1700e3ba7",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "mutation_record",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "variant_class",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "metastasis_status",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "statistics.adjusted_p_value",
+        "id": "q_value",
+        "value": {
+          "domain": [
+            0,
+            1
+          ],
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "mutation_records",
+        "dimensions": [
+          {
+            "id": "mutation_record",
+            "ref": "mutation_record"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "variant_class",
+            "ref": "variant_class"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "sample_status",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "metastasis_status",
+            "ref": "metastasis_status"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "supplied_mutsigcv",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": [
+          {
+            "id": "q_value",
+            "ref": "q_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "mutation_record"
+        ],
+        "fact": "mutation_records",
+        "id": "mutation_records_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "sample"
+        ],
+        "fact": "sample_status",
+        "id": "sample_status_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "gene"
+        ],
+        "fact": "supplied_mutsigcv",
+        "id": "supplied_mutsigcv_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "mutation_records",
+      "sample_status",
+      "supplied_mutsigcv"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "8f33b8c3efe8b32e577665625463a5ceb54f747679b3e9977a3e3c93b115a3c1"
+}

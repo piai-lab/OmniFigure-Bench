@@ -1,0 +1,97 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-f23be1e786e9135466da",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "cohort",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.cell_type",
+        "id": "cell_type",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "statistics.correlation",
+        "id": "correlation",
+        "value": {
+          "domain": [
+            -1,
+            1
+          ],
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.p_value",
+        "id": "p_value",
+        "value": {
+          "domain": [
+            0,
+            1
+          ],
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "supplied_correlations",
+        "dimensions": [
+          {
+            "id": "cohort",
+            "ref": "cohort"
+          },
+          {
+            "id": "cell_type",
+            "ref": "cell_type",
+            "role": "source"
+          },
+          {
+            "id": "other_cell_type",
+            "ref": "cell_type",
+            "role": "target"
+          }
+        ],
+        "measures": [
+          {
+            "id": "correlation",
+            "ref": "correlation"
+          },
+          {
+            "id": "p_value",
+            "ref": "p_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "cohort",
+          "cell_type",
+          "other_cell_type"
+        ],
+        "fact": "supplied_correlations",
+        "id": "supplied_correlations_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "supplied_correlations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "77a362f337bc85d17c7925f09f403db904e838fd0e47ecfb0247a9e205da8b74"
+}

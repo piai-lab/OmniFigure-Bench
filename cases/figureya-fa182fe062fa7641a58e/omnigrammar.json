@@ -1,0 +1,82 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-fa182fe062fa7641a58e",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "expression",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "status",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.survival_time",
+        "id": "months",
+        "unit": "month",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "patient_survival_groups",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "expression",
+            "ref": "expression"
+          },
+          {
+            "id": "status",
+            "ref": "status"
+          }
+        ],
+        "measures": [
+          {
+            "id": "months",
+            "ref": "months"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "patient_survival_groups",
+        "id": "patient_survival_groups_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "patient_survival_groups"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "1f116e0631cc3844ae61110389c5b445a2df84a39c8850281834065d9c90c9ae"
+}

@@ -1,0 +1,145 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-a5f9bffafee083889bed",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "cancer",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "regulator_class",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.proportion",
+        "id": "gain_frequency",
+        "value": {
+          "domain": [
+            0,
+            1
+          ],
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.proportion",
+        "id": "loss_frequency",
+        "value": {
+          "domain": [
+            0,
+            1
+          ],
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "supplied_gain",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "cancer",
+            "ref": "cancer"
+          }
+        ],
+        "measures": [
+          {
+            "id": "gain_frequency",
+            "ref": "gain_frequency"
+          }
+        ]
+      },
+      {
+        "id": "supplied_loss",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "cancer",
+            "ref": "cancer"
+          }
+        ],
+        "measures": [
+          {
+            "id": "loss_frequency",
+            "ref": "loss_frequency"
+          }
+        ]
+      },
+      {
+        "id": "regulator_classes",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "regulator_class",
+            "ref": "regulator_class"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "gene",
+          "cancer"
+        ],
+        "fact": "supplied_gain",
+        "id": "supplied_gain_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "gene",
+          "cancer"
+        ],
+        "fact": "supplied_loss",
+        "id": "supplied_loss_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "gene"
+        ],
+        "fact": "regulator_classes",
+        "id": "regulator_classes_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "supplied_gain",
+      "supplied_loss",
+      "regulator_classes"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "17b6c6b3d7d07c9fd2ef4d869933eccee9387f3441d6a180fc6da8275d79d751"
+}

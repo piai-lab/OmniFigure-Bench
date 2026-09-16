@@ -1,0 +1,76 @@
+{
+  "id": "bizard-3de4bf48d948ed210bee",
+  "question": "Use the supplied measurements to produce cut-specific price density contributions. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "3ea5e876d674fff6e9644397157fa82fcc13ec3cd9e3fcc59b6529d21ab35e0f",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "cut",
+            "id": "cut",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "price",
+            "id": "price",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "4ef90425028b8b423020",
+      "inputs": [
+        "4ef90425028b8b423020/design.csv",
+        "4ef90425028b8b423020/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "f69224aef8f56e380b59",
+      "inputs": [
+        "f69224aef8f56e380b59/design.csv",
+        "f69224aef8f56e380b59/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "r-graph-gallery-1e367c858ad878de5c39",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/package/ggbeeswarm.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "augmented_primary_iris",
+      "path": "data/augmented_primary_iris.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "Species": {
+          "column": "Species"
+        },
+        "flower": {
+          "column": "flower"
+        },
+        "replica": {
+          "column": "replica"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "augmented_primary_iris",
+      "measures": {
+        "augmented_sepal_length": {
+          "column": "Sepal.Length"
+        },
+        "original_sepal_length": {
+          "column": "Sepal.Length.original"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

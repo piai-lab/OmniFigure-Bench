@@ -1,0 +1,46 @@
+{
+  "id": "python-graph-gallery-8803548415169d393373",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/515-intro-pca-graph-python.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "unscaled_primary_samples",
+      "path": "data/unscaled_primary_samples.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "unscaled_primary_samples",
+      "input_id": "unscaled_primary_samples",
+      "measures": {
+        "variable1": {
+          "column": "variable1"
+        },
+        "variable2": {
+          "column": "variable2"
+        },
+        "variable3": {
+          "column": "variable3"
+        },
+        "variable4": {
+          "column": "variable4"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,30 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+sessioninfo::session_info("attached")
+flea <- read.csv(gzfile("data/001-flea.gz"), check.names=FALSE)
+data_flea <- flea
+mtcars <- read.csv(gzfile("data/002-mtcars.gz"), check.names=FALSE)
+data_mtcars <- mtcars
+tips <- read.csv(gzfile("data/003-tips.gz"), check.names=FALSE)
+data_tips <- tips
+
+ggpairs(data_flea, columns = 2:5)
+
+ggpairs(data_flea, columns = 2:4, ggplot2::aes(colour=species,alpha=0.7)) 
+
+ggpairs(data_tips[, c(1, 3, 4, 2)])
+
+summary(data_tips)
+
+# Changing the plotting type
+ggpairs(
+  data_tips[, c(1, 3, 4, 2)],
+  upper = list(continuous = "density",
+               combo = "box_no_facet"),
+  lower = list(continuous = "points",
+               combo = "dot_no_facet")
+)
+
+ggcorr(data_mtcars) # Draw a correlation coefficient heatmap, with Pearson as the default
+
+corr <- cor(data_mtcars)
+corrplot(corr)

@@ -1,0 +1,48 @@
+{
+  "id": "figureya-17d9f7d30af4ce14e404",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa138NiceCalibration/FigureYa138NiceCalibration.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_patient_predictors",
+      "path": "data/primary_patient_predictors.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "metastatus": {
+          "column": "MetaStatus"
+        },
+        "mll2": {
+          "column": "MLL2"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "patient": {
+          "column": "patient"
+        }
+      },
+      "fact": "patient_predictors",
+      "input_id": "primary_patient_predictors",
+      "measures": {
+        "metascore": {
+          "column": "MetaScore"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

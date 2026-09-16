@@ -1,0 +1,76 @@
+{
+  "id": "bizard-3843699a6aa47fa144d0",
+  "question": "Use the supplied measurements to produce gene-specific expression distributions with standard deviations and t-tests. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "59ed2b2cf80b8dc383c3a1b1320e2f9ef4284fd330bf3b87acbdd04fd29c0d82",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "gene",
+            "id": "gene",
+            "kind": "dimension",
+            "concept": "bio.gene",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "gene_expression",
+            "id": "gene_expression",
+            "kind": "measure",
+            "concept": "measurement.expression",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "53741d6b69d28da0a470",
+      "inputs": [
+        "53741d6b69d28da0a470/design.csv",
+        "53741d6b69d28da0a470/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "9a867d6585b05b7c7af7",
+      "inputs": [
+        "9a867d6585b05b7c7af7/design.csv",
+        "9a867d6585b05b7c7af7/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

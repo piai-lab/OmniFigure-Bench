@@ -1,0 +1,65 @@
+{
+  "id": "r-graph-gallery-100a6bf8ab80a5c788f9",
+  "question": "Reproduce the source program's histogram bin frequencies for a, b. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "bbabeaae97659cdf46fea21c62b96974a0b37e3c4aaa0667b8cc5eedb66d2ee8",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "a",
+            "id": "a",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "b",
+            "id": "b",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": []
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "0dc68099d1e28d127d16",
+      "inputs": [
+        "0dc68099d1e28d127d16/measurements.parquet",
+        "0dc68099d1e28d127d16/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "47b915bb3f1fb5d64c8a",
+      "inputs": [
+        "47b915bb3f1fb5d64c8a/measurements.parquet",
+        "47b915bb3f1fb5d64c8a/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

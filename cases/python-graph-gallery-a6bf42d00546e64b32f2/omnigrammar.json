@@ -1,0 +1,103 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-a6bf42d00546e64b32f2",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "password",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "category",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "time_unit",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "value",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "rank",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "password_cracking_values",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "password",
+            "ref": "password"
+          },
+          {
+            "id": "category",
+            "ref": "category"
+          },
+          {
+            "id": "time_unit",
+            "ref": "time_unit"
+          }
+        ],
+        "measures": [
+          {
+            "id": "value",
+            "ref": "value"
+          },
+          {
+            "id": "rank",
+            "ref": "rank"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "password_cracking_values",
+        "id": "password_cracking_values_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "password_cracking_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "b6a199c35381b08ef57075fc1327f9b972947432e2cf055d8a2ac7d593aae5bf"
+}

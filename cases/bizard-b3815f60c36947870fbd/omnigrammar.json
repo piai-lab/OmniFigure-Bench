@@ -1,0 +1,809 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-b3815f60c36947870fbd",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "disease_type",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "case_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "submitter_id",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "primary_site",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "alcohol_history_exposures",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "race_demographic",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "gender_demographic",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "ethnicity_demographic",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "vital_status_demographic",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "primary_site_project",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "project_id_project",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "disease_type_project",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_project",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "name_program_project",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.source",
+        "id": "tissue_source_site_id_tissue_source_site",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.source",
+        "id": "code_tissue_source_site",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.source",
+        "id": "name_tissue_source_site",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.source",
+        "id": "project_tissue_source_site",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.source",
+        "id": "bcr_id_tissue_source_site",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "entity_submitter_id_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "notes_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "submitter_id_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "classification_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "entity_id_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "created_datetime_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "annotation_id_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "entity_type_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "updated_datetime_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "case_id_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "state_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "category_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "status_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "case_submitter_id_annotations",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "synchronous_malignancy_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "ajcc_pathologic_stage_diagnoses",
+        "value": {
+          "kind": "ordinal"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "last_known_disease_status_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.tissue",
+        "id": "tissue_or_organ_of_origin_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "primary_diagnosis_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "prior_malignancy_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "prior_treatment_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "ajcc_staging_system_edition_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "ajcc_pathologic_t_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "morphology_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "ajcc_pathologic_n_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "ajcc_pathologic_m_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "classification_of_tumor_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "icd_10_code_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "site_of_resection_or_biopsy_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "tumor_grade_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "progression_or_recurrence_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "treatment_id_treatments_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "submitter_id_treatments_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "treatment_type_treatments_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "treatment_or_therapy_treatments_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "created_datetime_treatments_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "updated_datetime_treatments_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "state_treatments_diagnoses",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "tumor_descriptor_samples",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.sample",
+        "id": "sample_id_samples",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.sample",
+        "id": "sample_type_samples",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "composition_samples",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "preservation_method_samples",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "pathology_report_uuid_samples",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "boolean",
+        "id": "oct_embedded_samples",
+        "value": {
+          "kind": "boolean"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "specimen_type_samples",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "boolean",
+        "id": "is_ffpe_samples",
+        "value": {
+          "kind": "boolean"
+        }
+      },
+      {
+        "concept": "bio.tissue",
+        "id": "tissue_type_samples",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "ordinal",
+        "id": "column_level",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "quantitative",
+        "id": "matrix_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "id",
+            "ref": "id"
+          },
+          {
+            "id": "disease_type",
+            "ref": "disease_type"
+          },
+          {
+            "id": "case_id",
+            "ref": "case_id"
+          },
+          {
+            "id": "submitter_id",
+            "ref": "submitter_id"
+          },
+          {
+            "id": "primary_site",
+            "ref": "primary_site"
+          },
+          {
+            "id": "alcohol_history_exposures",
+            "ref": "alcohol_history_exposures"
+          },
+          {
+            "id": "race_demographic",
+            "ref": "race_demographic"
+          },
+          {
+            "id": "gender_demographic",
+            "ref": "gender_demographic"
+          },
+          {
+            "id": "ethnicity_demographic",
+            "ref": "ethnicity_demographic"
+          },
+          {
+            "id": "vital_status_demographic",
+            "ref": "vital_status_demographic"
+          },
+          {
+            "id": "primary_site_project",
+            "ref": "primary_site_project"
+          },
+          {
+            "id": "project_id_project",
+            "ref": "project_id_project"
+          },
+          {
+            "id": "disease_type_project",
+            "ref": "disease_type_project"
+          },
+          {
+            "id": "name_project",
+            "ref": "name_project"
+          },
+          {
+            "id": "name_program_project",
+            "ref": "name_program_project"
+          },
+          {
+            "id": "tissue_source_site_id_tissue_source_site",
+            "ref": "tissue_source_site_id_tissue_source_site"
+          },
+          {
+            "id": "code_tissue_source_site",
+            "ref": "code_tissue_source_site"
+          },
+          {
+            "id": "name_tissue_source_site",
+            "ref": "name_tissue_source_site"
+          },
+          {
+            "id": "project_tissue_source_site",
+            "ref": "project_tissue_source_site"
+          },
+          {
+            "id": "bcr_id_tissue_source_site",
+            "ref": "bcr_id_tissue_source_site"
+          },
+          {
+            "id": "entity_submitter_id_annotations",
+            "ref": "entity_submitter_id_annotations"
+          },
+          {
+            "id": "notes_annotations",
+            "ref": "notes_annotations"
+          },
+          {
+            "id": "submitter_id_annotations",
+            "ref": "submitter_id_annotations"
+          },
+          {
+            "id": "classification_annotations",
+            "ref": "classification_annotations"
+          },
+          {
+            "id": "entity_id_annotations",
+            "ref": "entity_id_annotations"
+          },
+          {
+            "id": "created_datetime_annotations",
+            "ref": "created_datetime_annotations"
+          },
+          {
+            "id": "annotation_id_annotations",
+            "ref": "annotation_id_annotations"
+          },
+          {
+            "id": "entity_type_annotations",
+            "ref": "entity_type_annotations"
+          },
+          {
+            "id": "updated_datetime_annotations",
+            "ref": "updated_datetime_annotations"
+          },
+          {
+            "id": "case_id_annotations",
+            "ref": "case_id_annotations"
+          },
+          {
+            "id": "state_annotations",
+            "ref": "state_annotations"
+          },
+          {
+            "id": "category_annotations",
+            "ref": "category_annotations"
+          },
+          {
+            "id": "status_annotations",
+            "ref": "status_annotations"
+          },
+          {
+            "id": "case_submitter_id_annotations",
+            "ref": "case_submitter_id_annotations"
+          },
+          {
+            "id": "synchronous_malignancy_diagnoses",
+            "ref": "synchronous_malignancy_diagnoses"
+          },
+          {
+            "id": "ajcc_pathologic_stage_diagnoses",
+            "ref": "ajcc_pathologic_stage_diagnoses"
+          },
+          {
+            "id": "last_known_disease_status_diagnoses",
+            "ref": "last_known_disease_status_diagnoses"
+          },
+          {
+            "id": "tissue_or_organ_of_origin_diagnoses",
+            "ref": "tissue_or_organ_of_origin_diagnoses"
+          },
+          {
+            "id": "primary_diagnosis_diagnoses",
+            "ref": "primary_diagnosis_diagnoses"
+          },
+          {
+            "id": "prior_malignancy_diagnoses",
+            "ref": "prior_malignancy_diagnoses"
+          },
+          {
+            "id": "prior_treatment_diagnoses",
+            "ref": "prior_treatment_diagnoses"
+          },
+          {
+            "id": "ajcc_staging_system_edition_diagnoses",
+            "ref": "ajcc_staging_system_edition_diagnoses"
+          },
+          {
+            "id": "ajcc_pathologic_t_diagnoses",
+            "ref": "ajcc_pathologic_t_diagnoses"
+          },
+          {
+            "id": "morphology_diagnoses",
+            "ref": "morphology_diagnoses"
+          },
+          {
+            "id": "ajcc_pathologic_n_diagnoses",
+            "ref": "ajcc_pathologic_n_diagnoses"
+          },
+          {
+            "id": "ajcc_pathologic_m_diagnoses",
+            "ref": "ajcc_pathologic_m_diagnoses"
+          },
+          {
+            "id": "classification_of_tumor_diagnoses",
+            "ref": "classification_of_tumor_diagnoses"
+          },
+          {
+            "id": "icd_10_code_diagnoses",
+            "ref": "icd_10_code_diagnoses"
+          },
+          {
+            "id": "site_of_resection_or_biopsy_diagnoses",
+            "ref": "site_of_resection_or_biopsy_diagnoses"
+          },
+          {
+            "id": "tumor_grade_diagnoses",
+            "ref": "tumor_grade_diagnoses"
+          },
+          {
+            "id": "progression_or_recurrence_diagnoses",
+            "ref": "progression_or_recurrence_diagnoses"
+          },
+          {
+            "id": "treatment_id_treatments_diagnoses",
+            "ref": "treatment_id_treatments_diagnoses"
+          },
+          {
+            "id": "submitter_id_treatments_diagnoses",
+            "ref": "submitter_id_treatments_diagnoses"
+          },
+          {
+            "id": "treatment_type_treatments_diagnoses",
+            "ref": "treatment_type_treatments_diagnoses"
+          },
+          {
+            "id": "treatment_or_therapy_treatments_diagnoses",
+            "ref": "treatment_or_therapy_treatments_diagnoses"
+          },
+          {
+            "id": "created_datetime_treatments_diagnoses",
+            "ref": "created_datetime_treatments_diagnoses"
+          },
+          {
+            "id": "updated_datetime_treatments_diagnoses",
+            "ref": "updated_datetime_treatments_diagnoses"
+          },
+          {
+            "id": "state_treatments_diagnoses",
+            "ref": "state_treatments_diagnoses"
+          },
+          {
+            "id": "tumor_descriptor_samples",
+            "ref": "tumor_descriptor_samples"
+          },
+          {
+            "id": "sample_id_samples",
+            "ref": "sample_id_samples"
+          },
+          {
+            "id": "sample_type_samples",
+            "ref": "sample_type_samples"
+          },
+          {
+            "id": "composition_samples",
+            "ref": "composition_samples"
+          },
+          {
+            "id": "preservation_method_samples",
+            "ref": "preservation_method_samples"
+          },
+          {
+            "id": "pathology_report_uuid_samples",
+            "ref": "pathology_report_uuid_samples"
+          },
+          {
+            "id": "oct_embedded_samples",
+            "ref": "oct_embedded_samples"
+          },
+          {
+            "id": "specimen_type_samples",
+            "ref": "specimen_type_samples"
+          },
+          {
+            "id": "is_ffpe_samples",
+            "ref": "is_ffpe_samples"
+          },
+          {
+            "id": "tissue_type_samples",
+            "ref": "tissue_type_samples"
+          },
+          {
+            "id": "column_level",
+            "ref": "column_level"
+          }
+        ],
+        "measures": [
+          {
+            "id": "matrix_value",
+            "ref": "matrix_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "b08beb25e82ca9e8f101831daa37f6e64e5bbdbeffa3786ea376e6b016e36ab2"
+}

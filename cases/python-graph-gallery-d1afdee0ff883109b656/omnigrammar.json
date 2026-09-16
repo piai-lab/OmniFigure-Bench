@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-d1afdee0ff883109b656",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "team",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "matches",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "won",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "lost",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "team_match_counts",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "team",
+            "ref": "team"
+          }
+        ],
+        "measures": [
+          {
+            "id": "matches",
+            "ref": "matches"
+          },
+          {
+            "id": "won",
+            "ref": "won"
+          },
+          {
+            "id": "lost",
+            "ref": "lost"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "team_match_counts",
+        "id": "team_match_counts_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "team_match_counts"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "19114227ea809c3d1dc5ba7575bace8505a256219577ee5773746793651a518e"
+}

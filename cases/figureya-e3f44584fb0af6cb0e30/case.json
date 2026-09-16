@@ -1,0 +1,57 @@
+{
+  "id": "figureya-e3f44584fb0af6cb0e30",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa281wheel/FigureYa281wheel.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_cell_profile",
+      "path": "data/primary_cell_profile.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "profile_component"
+      },
+      "column_selector": {
+        "include": [
+          "NProg",
+          "ProgFP",
+          "eES",
+          "ProgBP",
+          "Rgl",
+          "Gaba",
+          "Sert",
+          "DA",
+          "OMTN",
+          "RN",
+          "NbM",
+          "NbML1"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "celltype": {
+          "column": "celltype"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "cell_profile",
+      "input_id": "primary_cell_profile",
+      "measure": "profile_value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {}
+}

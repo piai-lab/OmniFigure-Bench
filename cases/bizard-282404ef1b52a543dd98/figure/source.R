@@ -1,0 +1,39 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+sessioninfo::session_info("attached")
+otutab <- read.csv(gzfile("data/001-otutab.gz"), check.names=FALSE)
+t(otutab) -> totu
+c_net_calculate(totu, method = "spearman") -> corr
+c_net_build(corr, r_threshold = 0.6, p_threshold = 0.05, delete_single = T) -> co_net
+class(co_net) 
+
+# Get overall network properties
+get_n(co_net)
+# View node properties
+get_v(co_net) %>% head(5)
+# View edge properties
+get_e(co_net) %>% head(5)
+
+# Adding classification information to a node
+c_net_annotate(co_net, taxonomy["Phylum"], mode = "v") -> co_net1
+anno <- data.frame("from" = "s__un_f__Thermomonosporaceae", 
+                   "to" = "s__Actinocorallia_herbida", new_atr = "new")
+c_net_annotate(co_net, anno, mode = "e") -> co_net1
+
+Abundance_df <- data.frame("Abundance" = colSums(totu))
+co_net1 <- c_net_set(co_net, taxonomy["Phylum"], Abundance_df)
+co_net1 <- co_net
+V(co_net1)$new_attri <- seq_len(length(co_net1))
+E(co_net1)$new_attri <- "new attribute"
+get_e(co_net1) %>% head(5)
+
+#| label: fig1.1BasicNetwork
+#| fig-cap: "Basic Network"
+#| out.width: "95%"
+#| warning: false
+#| message: false
+
+# Basic Network
+multi_test <- read.csv(gzfile("data/002-multi_test.gz"), check.names=FALSE)
+data("c_net", package = "MetaNet")
+multi1 <- multi_net_build(list(Microbiome = micro, Metabolome = metab, Transcriptome = transc))
+plot(multi1)

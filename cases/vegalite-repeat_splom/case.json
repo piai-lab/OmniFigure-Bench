@@ -1,0 +1,49 @@
+{
+  "id": "vegalite-repeat_splom",
+  "source": {
+    "name": "vega-lite",
+    "url": "https://github.com/vega/vega-lite/blob/f4bb2188709204860329aff2aeaf678c0280c315/examples/specs/repeat_splom.vl.json"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "query_001_001",
+      "path": "data/query_001_001.json"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.json",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "row_index": true
+        },
+        "species": {
+          "column": "Species"
+        }
+      },
+      "fact": "observations",
+      "input_id": "query_001_001",
+      "measures": {
+        "beak_depth_mm": {
+          "column": "Beak Depth (mm)"
+        },
+        "beak_length_mm": {
+          "column": "Beak Length (mm)"
+        },
+        "body_mass_g": {
+          "column": "Body Mass (g)"
+        },
+        "flipper_length_mm": {
+          "column": "Flipper Length (mm)"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

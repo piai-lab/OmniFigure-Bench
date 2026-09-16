@@ -1,0 +1,76 @@
+{
+  "id": "bizard-70a848e450d282279417",
+  "question": "Use the supplied measurements to produce chick-specific weight trajectories across observation times. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "longitudinal_subject_identity",
+  "intervention": "cohort_split",
+  "family": "2eef06a138c0870eb5bfa591fe2e39b5bbcceb1baabc80a362b12941c7e5bf91",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "weight_0",
+            "id": "weight_0",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "weight_2",
+            "id": "weight_2",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "609c31148e0a68232d19",
+      "inputs": [
+        "609c31148e0a68232d19/design.csv",
+        "609c31148e0a68232d19/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "aeccb359fa27ae7607fb",
+      "inputs": [
+        "aeccb359fa27ae7607fb/design.csv",
+        "aeccb359fa27ae7607fb/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

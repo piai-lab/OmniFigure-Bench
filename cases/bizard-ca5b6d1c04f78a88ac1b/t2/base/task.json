@@ -1,0 +1,83 @@
+{
+  "id": "bizard-ca5b6d1c04f78a88ac1b",
+  "question": "Use the supplied measurements to produce grouped response boxplots and t-test contrasts. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "d9c2fc72a77151aabb44e06eb1c36203acc83d4772b54d3bb0bd7471ddd69312",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Group1",
+            "id": "Group1",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "Group2",
+            "id": "Group2",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Value",
+            "id": "Value",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "4c4d63d9025aad069452",
+      "inputs": [
+        "4c4d63d9025aad069452/design.csv",
+        "4c4d63d9025aad069452/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "88b77e3b3e11ca2061fc",
+      "inputs": [
+        "88b77e3b3e11ca2061fc/design.csv",
+        "88b77e3b3e11ca2061fc/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

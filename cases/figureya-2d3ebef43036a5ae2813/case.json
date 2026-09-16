@@ -1,0 +1,54 @@
+{
+  "id": "figureya-2d3ebef43036a5ae2813",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa154immuneSubtypes/FigureYa154immuneSubtypes.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "immune_phenotypes",
+      "path": "data/immune_phenotypes.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "immune_subtype": {
+          "column": "Immune Subtype"
+        },
+        "participant": {
+          "column": "TCGA Participant Barcode"
+        }
+      },
+      "fact": "immune_phenotypes",
+      "input_id": "immune_phenotypes",
+      "measures": {
+        "ifn_gamma_response": {
+          "column": "IFN-gamma Response"
+        },
+        "lymphocytes": {
+          "column": "Lymphocytes"
+        },
+        "macrophages": {
+          "column": "Macrophages"
+        },
+        "tgf_beta_response": {
+          "column": "TGF-beta Response"
+        },
+        "wound_healing": {
+          "column": "Wound Healing"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

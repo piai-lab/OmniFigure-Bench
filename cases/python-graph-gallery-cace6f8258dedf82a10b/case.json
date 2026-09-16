@@ -1,0 +1,60 @@
+{
+  "id": "python-graph-gallery-cace6f8258dedf82a10b",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/how-to-add-plot-inside-plot.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "category_values",
+      "path": "data/category_values.parquet"
+    },
+    {
+      "id": "inset_samples",
+      "path": "data/inset_samples.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "x": {
+          "column": "x"
+        }
+      },
+      "fact": "category_values",
+      "input_id": "category_values",
+      "measures": {
+        "y": {
+          "column": "y"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "inset_samples",
+      "input_id": "inset_samples",
+      "measures": {
+        "sample_value": {
+          "column": "sample_value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

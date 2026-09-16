@@ -1,0 +1,10 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import matplotlib.pyplot as plt\nimport pandas as pd\nimport numpy as np', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile('df=pd.DataFrame({\'x_values\': range(1,11), \'y_values\': np.random.randn(10) })\n\n# Draw plot\n\ndf = pd.read_csv("data/001-python-graph-gallery-774b554ce851e12e9749.gz", compression="gzip")\n\nplt.plot( \'x_values\', \'y_values\', data=df, color=\'skyblue\')\nplt.show()\n\n# Draw line chart by modifiying transparency of the line\nplt.plot( \'x_values\', \'y_values\', data=df, color=\'skyblue\', alpha=0.3)\n\n# Show plot\nplt.show()', 'cell-2', 'exec'), globals(), globals())
+
+exec(compile("df = pd.DataFrame({'x_values': range(1,11), 'y_values': np.random.randn(10) })\n\n# Draw line chart with dashed line\nplt.plot( 'x_values', 'y_values', data=df, linestyle='dashed')\n\n# Show graph\nplt.show()", 'cell-3', 'exec'), globals(), globals())
+
+exec(compile('plt.plot( [1,1.1,1,1.1,1], linestyle=\'-\' , linewidth=4)\nplt.text(1.5, 1.3, "linestyle = \'-\' ", horizontalalignment=\'left\', size=\'medium\', color=\'C0\', weight=\'semibold\')\nplt.plot( [2,2.1,2,2.1,2], linestyle=\'--\' , linewidth=4 )\nplt.text(1.5, 2.3, "linestyle = \'--\' ", horizontalalignment=\'left\', size=\'medium\', color=\'C1\', weight=\'semibold\')\nplt.plot( [3,3.1,3,3.1,3], linestyle=\'-.\' , linewidth=4 )\nplt.text(1.5, 3.3, "linestyle = \'-.\' ", horizontalalignment=\'left\', size=\'medium\', color=\'C2\', weight=\'semibold\')\nplt.plot( [4,4.1,4,4.1,4], linestyle=\':\' , linewidth=4 )\nplt.text(1.5, 4.3, "linestyle = \':\' ", horizontalalignment=\'left\', size=\'medium\', color=\'C3\', weight=\'semibold\')\nplt.axis(\'off\')\nplt.show()', 'cell-4', 'exec'), globals(), globals())
+
+exec(compile("# Libraries and data\nimport matplotlib.pyplot as plt\nimport numpy as np\nimport pandas as pd\ndf=pd.DataFrame({'x_values': range(1,11), 'y_values': np.random.randn(10) })\n\n# Modify line width of the graph\nplt.plot( 'x_values', 'y_values', data=df, linewidth=22)\n\n# Show graph\nplt.show()", 'cell-5', 'exec'), globals(), globals())

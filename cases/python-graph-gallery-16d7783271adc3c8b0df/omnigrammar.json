@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-16d7783271adc3c8b0df",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "name",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "vulnerability",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "readiness",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "co2_per_capita",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "country_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "name",
+            "ref": "name"
+          }
+        ],
+        "measures": [
+          {
+            "id": "vulnerability",
+            "ref": "vulnerability"
+          },
+          {
+            "id": "readiness",
+            "ref": "readiness"
+          },
+          {
+            "id": "co2_per_capita",
+            "ref": "co2_per_capita"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "country_observations",
+        "id": "country_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "country_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "19114227ea809c3d1dc5ba7575bace8505a256219577ee5773746793651a518e"
+}

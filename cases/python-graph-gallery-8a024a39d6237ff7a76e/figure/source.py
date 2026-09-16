@@ -1,0 +1,10 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import pandas as pd\n# libraries & dataset\nimport seaborn as sns\nimport matplotlib.pyplot as plt\nfrom pypalettes import load_palette\n\nsns.set_theme(style="darkgrid")\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\npalette = load_palette("Acadia", keep_first_n=3)\n\nsns.boxplot(hue=df["species"], y=df["sepal_length"], palette=palette)\nplt.show()', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile('# libraries & dataset\nimport seaborn as sns\nimport matplotlib.pyplot as plt\n\nsns.set_theme(style="darkgrid")\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\nsns.boxplot(x=df["species"], y=df["sepal_length"], color="skyblue")\nplt.show()', 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('# libraries & dataset\nimport seaborn as sns\nimport matplotlib.pyplot as plt\n\nsns.set_theme(style="darkgrid")\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\nmy_pal = {"versicolor": "g", "setosa": "b", "virginica": "m"}\nsns.boxplot(hue=df["species"], y=df["sepal_length"], palette=my_pal)\nplt.show()', 'cell-3', 'exec'), globals(), globals())
+
+exec(compile('# libraries & dataset\nimport seaborn as sns\nimport matplotlib.pyplot as plt\n\nsns.set_theme(style="darkgrid")\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\nmy_pal = {\n    species: "r" if species == "versicolor" else "b" for species in df.species.unique()\n}\nsns.boxplot(hue=df["species"], y=df["sepal_length"], palette=my_pal)\nplt.show()', 'cell-4', 'exec'), globals(), globals())
+
+exec(compile('# libraries & dataset\nimport seaborn as sns\nimport matplotlib.pyplot as plt\n\nsns.set_theme(style="darkgrid")\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\n# usual boxplot, plotted on a matplotlib.axes object named ax\nax = sns.boxplot(x="species", y="sepal_length", data=df)\n\n# adding transparency to colors\nfor patch in ax.artists:\n    r, g, b, a = patch.get_facecolor()\n    patch.set_facecolor((r, g, b, 0.3))\n\nplt.show()', 'cell-5', 'exec'), globals(), globals())

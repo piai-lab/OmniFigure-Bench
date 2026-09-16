@@ -1,0 +1,44 @@
+{
+  "id": "bizard-e8d1070fb79bc3940d80",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Hiplot/024-circular-pie-chart.qmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "source_subject",
+      "path": "data/semantic/source_subject.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-data.json"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "source_subject",
+      "fact": "source_subject",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "labels": {
+          "column": "labels"
+        }
+      },
+      "measures": {
+        "values": {
+          "column": "values"
+        }
+      }
+    }
+  ],
+  "tasks": {}
+}

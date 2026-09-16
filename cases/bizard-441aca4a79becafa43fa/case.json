@@ -1,0 +1,50 @@
+{
+  "id": "bizard-441aca4a79becafa43fa",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Ranking/Lollipop.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-TCGA-BRCA.htseq_counts_processed.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "gene_id": {
+          "column": "gene_id"
+        },
+        "gene_name": {
+          "column": "gene_name"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "measures": {
+        "expression": {
+          "column": "expression"
+        }
+      }
+    }
+  ],
+  "tasks": {}
+}

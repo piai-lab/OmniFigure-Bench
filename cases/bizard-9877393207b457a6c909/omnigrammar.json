@@ -1,0 +1,72 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-9877393207b457a6c909",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "bill_length_mm",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "mm"
+      },
+      {
+        "id": "bill_depth_mm",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "mm"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "bill_length_mm",
+            "ref": "bill_length_mm"
+          },
+          {
+            "id": "bill_depth_mm",
+            "ref": "bill_depth_mm"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "0eb34d5b53b79e9ce313a8de81640e22fe588fa0afc4c4912e5283032e505145"
+}

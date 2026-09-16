@@ -1,0 +1,180 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-300cfea4a06c9163f00a",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "model",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "mpg",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "cyl",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "disp",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "hp",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "drat",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "wt",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "qsec",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "vs",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "am",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "gear",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "carb",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "car_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "model",
+            "ref": "model"
+          }
+        ],
+        "measures": [
+          {
+            "id": "mpg",
+            "ref": "mpg"
+          },
+          {
+            "id": "cyl",
+            "ref": "cyl"
+          },
+          {
+            "id": "disp",
+            "ref": "disp"
+          },
+          {
+            "id": "hp",
+            "ref": "hp"
+          },
+          {
+            "id": "drat",
+            "ref": "drat"
+          },
+          {
+            "id": "wt",
+            "ref": "wt"
+          },
+          {
+            "id": "qsec",
+            "ref": "qsec"
+          },
+          {
+            "id": "vs",
+            "ref": "vs"
+          },
+          {
+            "id": "am",
+            "ref": "am"
+          },
+          {
+            "id": "gear",
+            "ref": "gear"
+          },
+          {
+            "id": "carb",
+            "ref": "carb"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "car_observations",
+        "id": "car_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "car_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "11292c520719dad98314ca2d5563efb652abf36ee94b18f157ec06a53a145fbd"
+}

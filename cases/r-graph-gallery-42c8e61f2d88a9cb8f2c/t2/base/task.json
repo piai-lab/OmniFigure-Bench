@@ -1,0 +1,87 @@
+{
+  "id": "r-graph-gallery-42c8e61f2d88a9cb8f2c",
+  "question": "Reproduce the source program's country-level GDP, life expectancy and population bubble plot using gdpPercap, lifeExp, pop measured on the same observational units. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "b5f5a69971765d540aaf7718a7f590922dec2d964e55c8d605dfb71ea0b3b7bf",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "gdpPercap",
+            "id": "gdpPercap",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "lifeExp",
+            "id": "lifeExp",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "pop",
+            "id": "pop",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "country",
+            "id": "country",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "continent",
+            "id": "continent",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "8e6952c5dc19d625ddec",
+      "inputs": [
+        "8e6952c5dc19d625ddec/measurements.parquet",
+        "8e6952c5dc19d625ddec/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "fb1c58b115981b1dd569",
+      "inputs": [
+        "fb1c58b115981b1dd569/measurements.parquet",
+        "fb1c58b115981b1dd569/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

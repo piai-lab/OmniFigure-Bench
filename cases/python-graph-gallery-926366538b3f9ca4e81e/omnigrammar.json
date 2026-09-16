@@ -1,0 +1,133 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-926366538b3f9ca4e81e",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "feature",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "people",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "square_feature",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "value",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "original_square_samples_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "people_feature_values",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "feature",
+            "ref": "feature"
+          },
+          {
+            "id": "people",
+            "ref": "people"
+          }
+        ],
+        "measures": [
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ]
+      },
+      {
+        "id": "original_square_samples",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "square_feature",
+            "ref": "square_feature"
+          }
+        ],
+        "measures": [
+          {
+            "id": "original_square_samples_value",
+            "ref": "original_square_samples_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "people_feature_values",
+        "id": "people_feature_values_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "people",
+          "feature"
+        ],
+        "fact": "people_feature_values",
+        "id": "people_feature_cell_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation",
+          "square_feature"
+        ],
+        "fact": "original_square_samples",
+        "id": "original_square_samples_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "people_feature_values",
+      "original_square_samples"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "2071ff6149523b4aa8bfd98026c0fc4508d266f39d5e98b1f163fa60440a83b3"
+}

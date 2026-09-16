@@ -1,0 +1,94 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-70a848e450d282279417",
+  "model": {
+    "dimensions": [
+      {
+        "id": "chick",
+        "concept": "bio.subject",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "time",
+        "concept": "temporal.timepoint",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "diet",
+        "concept": "structure.group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "weight",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number",
+          "domain": [
+            0,
+            null
+          ]
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "chick_weights",
+        "dimensions": [
+          {
+            "id": "chick",
+            "ref": "chick"
+          },
+          {
+            "id": "time",
+            "ref": "time"
+          },
+          {
+            "id": "diet",
+            "ref": "diet"
+          }
+        ],
+        "measures": [
+          {
+            "id": "weight",
+            "ref": "weight"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "chick_time_key",
+        "op": "key",
+        "fact": "chick_weights",
+        "dimensions": [
+          "chick",
+          "time"
+        ]
+      },
+      {
+        "id": "chick_repeated_over_time",
+        "op": "repeat",
+        "fact": "chick_weights",
+        "entity": "chick",
+        "over": "time",
+        "min": 2
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "chick_weights"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "edee189f1c2cb61aee676f2a724ec2adf8d4d318197f8e66b489648fb57419a5"
+}

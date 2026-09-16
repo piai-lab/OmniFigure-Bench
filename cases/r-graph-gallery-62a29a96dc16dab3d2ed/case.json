@@ -1,0 +1,43 @@
+{
+  "id": "r-graph-gallery-62a29a96dc16dab3d2ed",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/37-barplot-with-number-of-observation.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "name": {
+          "column": "name"
+        },
+        "observation": {
+          "row_index": true
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "input_001_001",
+      "measures": {
+        "average": {
+          "column": "average"
+        },
+        "number": {
+          "column": "number"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,255 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-8a80dfb27530fbef3209",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "mutation_state",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.feature",
+        "id": "signature",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "subtype",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "gene_cna_state",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.feature",
+        "id": "lesion",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "regional_cna_state",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "log10_tmb",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.proportion",
+        "id": "signature_fraction",
+        "value": {
+          "domain": [
+            0,
+            1
+          ],
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "mutations",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "mutation_state",
+            "ref": "mutation_state"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "supplied_tmb",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          }
+        ],
+        "measures": [
+          {
+            "id": "log10_tmb",
+            "ref": "log10_tmb"
+          }
+        ]
+      },
+      {
+        "id": "supplied_signatures",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "signature",
+            "ref": "signature"
+          }
+        ],
+        "measures": [
+          {
+            "id": "signature_fraction",
+            "ref": "signature_fraction"
+          }
+        ]
+      },
+      {
+        "id": "sample_subtypes",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "subtype",
+            "ref": "subtype"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "gene_cna",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "gene_cna_state",
+            "ref": "gene_cna_state"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "regional_cna",
+        "dimensions": [
+          {
+            "id": "lesion",
+            "ref": "lesion"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "regional_cna_state",
+            "ref": "regional_cna_state"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "gene",
+          "sample"
+        ],
+        "fact": "mutations",
+        "id": "mutations_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "sample"
+        ],
+        "fact": "supplied_tmb",
+        "id": "supplied_tmb_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "sample",
+          "signature"
+        ],
+        "fact": "supplied_signatures",
+        "id": "supplied_signatures_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "sample"
+        ],
+        "fact": "sample_subtypes",
+        "id": "sample_subtypes_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "gene",
+          "sample"
+        ],
+        "fact": "gene_cna",
+        "id": "gene_cna_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "lesion",
+          "sample"
+        ],
+        "fact": "regional_cna",
+        "id": "regional_cna_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "mutations",
+      "supplied_tmb",
+      "supplied_signatures",
+      "sample_subtypes",
+      "gene_cna",
+      "regional_cna"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "5fad21a0dd1f8b6de0e737eda0c4fb461e535d963fde0561a23db72593c45df8"
+}

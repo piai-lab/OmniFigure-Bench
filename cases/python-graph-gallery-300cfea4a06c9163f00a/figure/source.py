@@ -1,0 +1,6 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile("# Libraries\nimport pandas as pd\nfrom matplotlib import pyplot as plt\nfrom scipy.cluster.hierarchy import dendrogram, linkage\nimport numpy as np\n\n# Import the mtcars dataset from the web + keep only numeric variables\nurl = 'https://raw.githubusercontent.com/holtzy/The-Python-Graph-Gallery/master/static/data/mtcars.csv'\ndf = pd.read_csv(url)\ndf = df.set_index('model')\ndf = df.reset_index(drop=True)\ndf.head()", 'cell-1', 'exec'), globals(), globals())
+
+exec(compile("# Calculate the distance between each sample\n# You have to think about the metric you use (how to measure similarity) + about the method of clusterization you use (How to group cars)\nZ = linkage(df, 'ward')", 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('# Plot title\n\ndf = pd.read_csv("data/001-python-graph-gallery-300cfea4a06c9163f00a.gz", compression="gzip")\n\nplt.title(\'Hierarchical Clustering Dendrogram\')\n\n# Plot axis labels\nplt.xlabel(\'sample index\')\nplt.ylabel(\'distance (Ward)\')\n\n# Make the dendrogram\ndendrogram(Z, labels=df.index, leaf_rotation=90)\n\n# Show the graph\nplt.show()', 'cell-3', 'exec'), globals(), globals())

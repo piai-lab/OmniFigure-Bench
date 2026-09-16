@@ -1,0 +1,48 @@
+{
+  "id": "bizard-da00f264da3717d25355",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Hiplot/017-bumpchart.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "source_subject",
+      "path": "data/semantic/source_subject.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-data.json"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "source_subject",
+      "fact": "source_subject",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "x": {
+          "column": "x"
+        },
+        "group": {
+          "column": "group"
+        },
+        "y": {
+          "column": "y"
+        }
+      },
+      "measures": {}
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

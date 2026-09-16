@@ -1,0 +1,44 @@
+{
+  "id": "r-graph-gallery-5ef42fa17557b457e62c",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/135-stacked-density-graph.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "diamonds_observations",
+      "path": "data/diamonds_observations.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cut": {
+          "column": "cut"
+        },
+        "observation": {
+          "row_index": true
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "diamonds_observations",
+      "measures": {
+        "price": {
+          "column": "price"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

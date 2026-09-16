@@ -1,0 +1,118 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-c29dcc09a31b7570fc75",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "vehicle",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "cyl",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "mpg",
+        "unit": "mile/US gallon",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "disp",
+        "unit": "cubic inch",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "hp",
+        "unit": "horsepower",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "drat",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "wt",
+        "unit": "1000 lb",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "vehicle_observations",
+        "dimensions": [
+          {
+            "id": "vehicle",
+            "ref": "vehicle"
+          },
+          {
+            "id": "cyl",
+            "ref": "cyl"
+          }
+        ],
+        "measures": [
+          {
+            "id": "mpg",
+            "ref": "mpg"
+          },
+          {
+            "id": "disp",
+            "ref": "disp"
+          },
+          {
+            "id": "hp",
+            "ref": "hp"
+          },
+          {
+            "id": "drat",
+            "ref": "drat"
+          },
+          {
+            "id": "wt",
+            "ref": "wt"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "vehicle"
+        ],
+        "fact": "vehicle_observations",
+        "id": "vehicle_observations_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "vehicle_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "3dd50dbc2d5ed2df38eff22c824144347fc8d0d02e7016973e665ba768871a71"
+}

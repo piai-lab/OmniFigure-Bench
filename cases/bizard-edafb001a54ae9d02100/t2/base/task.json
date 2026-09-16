@@ -1,0 +1,76 @@
+{
+  "id": "bizard-edafb001a54ae9d02100",
+  "question": "Use the supplied measurements to produce joint sepal scatter with marginal rugs. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "7ad4ad8a94809fccc9e443e7b444d3bcb6b1820f27288399f615371fa080fd16",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Width",
+            "id": "Sepal_Width",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Length",
+            "id": "Sepal_Length",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "141378bcdf7d25dcee06",
+      "inputs": [
+        "141378bcdf7d25dcee06/design.csv",
+        "141378bcdf7d25dcee06/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "5862156b69665e4a3eb1",
+      "inputs": [
+        "5862156b69665e4a3eb1/design.csv",
+        "5862156b69665e4a3eb1/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

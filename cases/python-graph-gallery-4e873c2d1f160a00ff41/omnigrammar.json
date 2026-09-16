@@ -1,0 +1,107 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-4e873c2d1f160a00ff41",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.taxon",
+        "id": "species",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "bill_length_mm",
+        "unit": "mm",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "bill_depth_mm",
+        "unit": "mm",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "flipper_length_mm",
+        "unit": "mm",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "body_mass_g",
+        "unit": "g",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "species",
+            "ref": "species"
+          }
+        ],
+        "measures": [
+          {
+            "id": "bill_length_mm",
+            "ref": "bill_length_mm"
+          },
+          {
+            "id": "bill_depth_mm",
+            "ref": "bill_depth_mm"
+          },
+          {
+            "id": "flipper_length_mm",
+            "ref": "flipper_length_mm"
+          },
+          {
+            "id": "body_mass_g",
+            "ref": "body_mass_g"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "primary_observations",
+        "id": "primary_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "e1a866e87d7e88a8aca99a7c365bffd8f49cc7c43235ebadc6f9335a46d41d03"
+}

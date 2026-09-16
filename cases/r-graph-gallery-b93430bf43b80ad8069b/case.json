@@ -1,0 +1,36 @@
+{
+  "id": "r-graph-gallery-b93430bf43b80ad8069b",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/14-venn-diagramm.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "set_membership",
+      "path": "data/set_membership.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "set": {
+          "column": "set"
+        },
+        "word": {
+          "column": "word"
+        }
+      },
+      "fact": "set_membership",
+      "input_id": "set_membership",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-d1dfda900dc04ec1cd3e",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Month",
+        "concept": "temporal.timepoint",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "Year",
+        "concept": "temporal.timepoint",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "year"
+      },
+      {
+        "id": "class",
+        "concept": "structure.group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "value",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "Month",
+            "ref": "Month"
+          },
+          {
+            "id": "Year",
+            "ref": "Year"
+          },
+          {
+            "id": "class",
+            "ref": "class"
+          }
+        ],
+        "measures": [
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "e8d8c9b9502c0a51bebb3593ebe3a52ca7d9957543c1503bd5f353f8598fe14d"
+}

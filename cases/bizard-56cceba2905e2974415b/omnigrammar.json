@@ -1,0 +1,57 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-56cceba2905e2974415b",
+  "model": {
+    "dimensions": [
+      {
+        "id": "sample",
+        "concept": "bio.sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "tumor_t_category",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "clinical_t",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "tumor_t_category",
+            "ref": "tumor_t_category"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "id": "sample_key",
+        "op": "key",
+        "fact": "clinical_t",
+        "dimensions": [
+          "sample"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "clinical_t"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "c825fdb9b002a4428d4612aa5e4ba5c6342c60c09086dd4941352bd2fc4ed1f2"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "python-graph-gallery-1dd5d44d9d309a8dfef8",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/introduction-to-pypalettes.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "analytic_sine",
+      "path": "data/analytic_sine.parquet"
+    },
+    {
+      "id": "normal_matrix",
+      "path": "data/normal_matrix.parquet"
+    },
+    {
+      "id": "world_boundaries",
+      "path": "data/world_boundaries.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "x": {
+          "column": "x"
+        }
+      },
+      "fact": "analytic_sine",
+      "input_id": "analytic_sine",
+      "measures": {
+        "y": {
+          "column": "y"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "matrix_column"
+      },
+      "column_selector": {
+        "include": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "normal_matrix",
+      "input_id": "normal_matrix",
+      "measure": "normal_matrix_value",
+      "measures": {},
+      "mode": "matrix"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "geometry": {
+          "column": "geometry"
+        },
+        "name": {
+          "column": "name"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "world_boundaries",
+      "input_id": "world_boundaries",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

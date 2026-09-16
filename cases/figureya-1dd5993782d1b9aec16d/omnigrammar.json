@@ -1,0 +1,103 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-1dd5993782d1b9aec16d",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.feature",
+        "id": "feature",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.pathway",
+        "id": "pathway",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "enrichment_score",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "provided_significance_axis",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.p_value",
+        "id": "p_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_pathway_enrichment",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "feature",
+            "ref": "feature"
+          },
+          {
+            "id": "pathway",
+            "ref": "pathway"
+          }
+        ],
+        "measures": [
+          {
+            "id": "enrichment_score",
+            "ref": "enrichment_score"
+          },
+          {
+            "id": "provided_significance_axis",
+            "ref": "provided_significance_axis"
+          },
+          {
+            "id": "p_value",
+            "ref": "p_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "provided_pathway_enrichment",
+        "id": "provided_pathway_enrichment_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_pathway_enrichment"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "984b3f0be44833adbfa455fed92b45af802e318c5c8d24a39d17fff2955c82f2"
+}

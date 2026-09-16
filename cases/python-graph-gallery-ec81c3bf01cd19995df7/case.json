@@ -1,0 +1,67 @@
+{
+  "id": "python-graph-gallery-ec81c3bf01cd19995df7",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-heatmap-and-radial-barchart-plastics.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "plastic_audit_observations",
+      "path": "data/plastic_audit_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "country": {
+          "column": "country"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "parent_company": {
+          "column": "parent_company"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "plastic_audit_observations",
+      "input_id": "plastic_audit_observations",
+      "measures": {
+        "empty": {
+          "column": "empty"
+        },
+        "hdpe": {
+          "column": "hdpe"
+        },
+        "ldpe": {
+          "column": "ldpe"
+        },
+        "o": {
+          "column": "o"
+        },
+        "pet": {
+          "column": "pet"
+        },
+        "pp": {
+          "column": "pp"
+        },
+        "ps": {
+          "column": "ps"
+        },
+        "pvc": {
+          "column": "pvc"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

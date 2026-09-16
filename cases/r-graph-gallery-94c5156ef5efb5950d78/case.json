@@ -1,0 +1,64 @@
+{
+  "id": "r-graph-gallery-94c5156ef5efb5950d78",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/414-map-multiple-charts-in-ggiraph.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "author_seed123_happiness",
+      "path": "data/author_seed123_happiness.csv"
+    },
+    {
+      "id": "source_world_boundaries",
+      "path": "data/source_world_boundaries.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "continent": {
+          "column": "continent"
+        },
+        "country": {
+          "column": "country"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "author_seed123_happiness",
+      "measures": {
+        "GDP_per_capita": {
+          "column": "GDP_per_capita"
+        },
+        "Happiness_Score": {
+          "column": "Happiness_Score"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "country": {
+          "column": "country"
+        },
+        "geometry": {
+          "column": "geometry"
+        }
+      },
+      "fact": "world_boundaries",
+      "input_id": "source_world_boundaries",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

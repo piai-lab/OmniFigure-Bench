@@ -1,0 +1,147 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-25db627da13fe30d3cb6",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "vehicle",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "reference",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "mpg",
+        "unit": "mile/US gallon",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "disp",
+        "unit": "cubic inch",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "mpg_threshold",
+        "unit": "mile/US gallon",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "displacement_threshold",
+        "unit": "cubic inch",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "partition_slope",
+        "unit": "cubic inch per (mile/US gallon)",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "partition_intercept",
+        "unit": "cubic inch",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "vehicle",
+            "ref": "vehicle"
+          }
+        ],
+        "measures": [
+          {
+            "id": "mpg",
+            "ref": "mpg"
+          },
+          {
+            "id": "disp",
+            "ref": "disp"
+          }
+        ]
+      },
+      {
+        "id": "authored_reference_values",
+        "dimensions": [
+          {
+            "id": "reference",
+            "ref": "reference"
+          }
+        ],
+        "measures": [
+          {
+            "id": "mpg_threshold",
+            "ref": "mpg_threshold"
+          },
+          {
+            "id": "displacement_threshold",
+            "ref": "displacement_threshold"
+          },
+          {
+            "id": "partition_slope",
+            "ref": "partition_slope"
+          },
+          {
+            "id": "partition_intercept",
+            "ref": "partition_intercept"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "vehicle"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "reference"
+        ],
+        "fact": "authored_reference_values",
+        "id": "authored_reference_values_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values",
+      "authored_reference_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "b6f94773dee6a86b7f3d9a7fa50a87c5c9f3fb073b2705ea1f71704a178b71cb"
+}

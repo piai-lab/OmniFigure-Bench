@@ -1,0 +1,60 @@
+{
+  "id": "figureya-f840a905527799141b7e",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa171subgroupSurv/FigureYa171subgroupSurv.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_patient_subgroup_survival",
+      "path": "data/primary_patient_subgroup_survival.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "age": {
+          "column": "age"
+        },
+        "fustat": {
+          "column": "fustat"
+        },
+        "gleason": {
+          "column": "gleason"
+        },
+        "id": {
+          "column": "Id"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "psa": {
+          "column": "psa"
+        },
+        "risk": {
+          "column": "Risk"
+        },
+        "stage": {
+          "column": "stage"
+        }
+      },
+      "fact": "patient_subgroup_survival",
+      "input_id": "primary_patient_subgroup_survival",
+      "measures": {
+        "futime": {
+          "column": "futime"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

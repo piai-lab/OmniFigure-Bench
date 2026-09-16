@@ -1,0 +1,70 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-b213bbf2fcd3a52aec4f",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "categorical",
+        "id": "module",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "tool",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "params",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "exampledata",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "module",
+            "ref": "module"
+          },
+          {
+            "id": "tool",
+            "ref": "tool"
+          },
+          {
+            "id": "params",
+            "ref": "params"
+          },
+          {
+            "id": "exampledata",
+            "ref": "exampledata"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "2128cee77024ccd908912ecf6ada28f1da2ba7adc273578faf5e45e1fb0e80d4"
+}

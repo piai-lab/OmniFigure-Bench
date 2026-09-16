@@ -1,0 +1,119 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-805cb81f5f0a7a752285",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "geo.region",
+        "id": "name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "mes",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "setmana",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "tendencia",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "casos",
+        "unit": "positive tests",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "poblacio",
+        "unit": "people",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "positius_x",
+        "unit": "positive tests per100000people",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "name",
+            "ref": "name"
+          },
+          {
+            "id": "mes",
+            "ref": "mes"
+          },
+          {
+            "id": "setmana",
+            "ref": "setmana"
+          },
+          {
+            "id": "tendencia",
+            "ref": "tendencia"
+          }
+        ],
+        "measures": [
+          {
+            "id": "casos",
+            "ref": "casos"
+          },
+          {
+            "id": "poblacio",
+            "ref": "poblacio"
+          },
+          {
+            "id": "positius_x",
+            "ref": "positius_x"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "name",
+          "mes",
+          "setmana"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "fec4d7ec879f1dc45fe9c7db28d2803924d29cda6d74c92d4ac2d6643bd738a3"
+}

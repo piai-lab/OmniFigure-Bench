@@ -1,0 +1,46 @@
+{
+  "id": "python-graph-gallery-908762c20d29b9662991",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/heatmap-for-timeseries-matplotlib.ipynb"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "temperature_observations",
+      "path": "data/temperature_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "date": {
+          "column": "date"
+        },
+        "hour": {
+          "column": "hour"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "stationid": {
+          "column": "stationid"
+        }
+      },
+      "fact": "temperature_observations",
+      "input_id": "temperature_observations",
+      "measures": {
+        "temp": {
+          "column": "temp"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,97 @@
+opaque_id,entity,context,role,value
+5354622b285f98a8,Maserati Bora,{},disp,301.0
+81ef9c35f40809e2,Valiant,{},cyl,6
+673bc627e400f6eb,Volvo 142E,{},cyl,4
+25de065a1e8409e4,AMC Javelin,{},disp,304.0
+dd77351d624c61c5,Merc 240D,{},cyl,4
+8d29c9a1d31ad8c8,Dodge Challenger,{},disp,318.0
+a3c1748b8e6e6809,Hornet 4 Drive,{},disp,258.0
+ef8f3238a60f340d,Fiat 128,{},mpg,32.4
+612b2f9815848c8b,Lotus Europa,{},cyl,4
+c6b1e1b7da4c876d,Cadillac Fleetwood,{},disp,472.0
+7d84974e20b5ed51,Porsche 914-2,{},mpg,26.0
+338c5f2e5ac4747b,Merc 450SL,{},mpg,17.3
+fe574f0872a07c9b,Fiat 128,{},disp,78.7
+05e6f81e5008dd30,Lincoln Continental,{},mpg,10.4
+07157103dfb7f34e,Merc 280C,{},disp,167.6
+2acb0a4726057f28,Merc 240D,{},mpg,24.4
+bc98609f25081158,Merc 450SE,{},mpg,16.4
+b91f7698c1d65d9c,Chrysler Imperial,{},disp,440.0
+285829f887fbda11,Dodge Challenger,{},mpg,15.5
+1c9c08ecaafe5924,Fiat X1-9,{},mpg,27.3
+662275ae78d4cc27,Ferrari Dino,{},mpg,19.7
+0a131f637f0746b1,AMC Javelin,{},mpg,15.2
+b72bd039460e759c,Honda Civic,{},mpg,30.4
+2c64b43740548a59,AMC Javelin,{},cyl,8
+6c6b32d82c422230,Merc 450SL,{},cyl,8
+36c0847a7f1ba41f,Datsun 710,{},cyl,4
+a87953d1d3c361c3,Datsun 710,{},disp,108.0
+a14c277607536ce1,Mazda RX4,{},mpg,21.0
+b11869191fa41720,Cadillac Fleetwood,{},cyl,8
+9868b044f862d31d,Mazda RX4,{},cyl,6
+6ec755d8eb676eb9,Hornet 4 Drive,{},mpg,21.4
+49f86f5dda50c5fd,Honda Civic,{},cyl,4
+6e802fdea88a12a3,Camaro Z28,{},mpg,13.3
+0c9da711e0d252e7,Lincoln Continental,{},disp,460.0
+4097ed0941a02e48,Duster 360,{},cyl,8
+8625b41915e7effd,Lotus Europa,{},disp,95.1
+41bac00627422609,Mazda RX4 Wag,{},cyl,6
+e52f034d09a98f16,Lincoln Continental,{},cyl,8
+10d77777b99e556b,Ford Pantera L,{},cyl,8
+76e658aa5323ba5d,Pontiac Firebird,{},cyl,8
+507d6b41e4ba70ea,Merc 230,{},disp,140.8
+10209d218df1d49a,Merc 280,{},cyl,6
+81d60631436d411c,Merc 450SLC,{},disp,275.8
+32c9a73a323622b8,Porsche 914-2,{},cyl,4
+ba608f73ee800003,Ferrari Dino,{},disp,145.0
+8a2888d12e13c709,Mazda RX4 Wag,{},mpg,21.0
+888fffd46b76eb34,Valiant,{},disp,225.0
+fb36bf5947dfd8e9,Merc 450SLC,{},cyl,8
+20dd3c74dfe13217,Hornet 4 Drive,{},cyl,6
+e162449abda251d0,Merc 450SE,{},disp,275.8
+6bce6bf3a707aefd,Ford Pantera L,{},mpg,15.8
+99903ee5f562ed2a,Duster 360,{},disp,360.0
+f0f8556384c79126,Camaro Z28,{},disp,350.0
+17446495e6420ef5,Hornet Sportabout,{},cyl,8
+4c1df0bddcdda2c2,Dodge Challenger,{},cyl,8
+45875d6326bd85ff,Toyota Corona,{},mpg,21.5
+85c11494f9daf503,Merc 280C,{},mpg,17.8
+c9399e9e7af8830f,Merc 280,{},disp,167.6
+d23d74e439d74eeb,Merc 230,{},cyl,4
+5def8c84e9662b5e,Chrysler Imperial,{},mpg,14.7
+57ef475f0320108a,Hornet Sportabout,{},disp,360.0
+e9a8958b434b1ba5,Toyota Corona,{},cyl,4
+78d8b9165956c8e7,Toyota Corolla,{},mpg,33.9
+4f4d350d555c6d5b,Camaro Z28,{},cyl,8
+1bc25da3045ef4d7,Ford Pantera L,{},disp,351.0
+b678e80655fc5ca8,Honda Civic,{},disp,75.7
+f830070b0468ebed,Chrysler Imperial,{},cyl,8
+fef8e7b04b61f84c,Fiat X1-9,{},cyl,4
+8f0854477234ac11,Lotus Europa,{},mpg,30.4
+64c6782159afbe3d,Ferrari Dino,{},cyl,6
+e2c4f803fd07d2c7,Volvo 142E,{},disp,121.0
+0915ef9f8da529ff,Valiant,{},mpg,18.1
+2688e00bfde1e842,Toyota Corolla,{},disp,71.1
+ff8e4cb1f9e66094,Toyota Corolla,{},cyl,4
+d244b9fc7655dd06,Merc 280C,{},cyl,6
+1c8a4921e3848ae2,Merc 240D,{},disp,146.7
+8162f481623e66f0,Datsun 710,{},mpg,22.8
+1c55d20457c066e8,Merc 450SLC,{},mpg,15.2
+4ec2f1c0f6e33baf,Merc 280,{},mpg,19.2
+835a515fc3978a05,Maserati Bora,{},mpg,15.0
+872c51e112354e70,Porsche 914-2,{},disp,120.3
+9f338ebaad4b5645,Toyota Corona,{},disp,120.1
+980b005e14ea98aa,Pontiac Firebird,{},mpg,19.2
+d3366795afd2ddc8,Fiat X1-9,{},disp,79.0
+26b5f87b982c7df9,Maserati Bora,{},cyl,8
+d7039fe1a385f81f,Duster 360,{},mpg,14.3
+5774081fc9f8dfc8,Merc 230,{},mpg,22.8
+39403a487e641427,Pontiac Firebird,{},disp,400.0
+20a64c2fa3f0f944,Merc 450SE,{},cyl,8
+a34ad2a7ad5b6d2f,Hornet Sportabout,{},mpg,18.7
+e2625a4c28d4213d,Volvo 142E,{},mpg,21.4
+65a8c5e3694f2db1,Mazda RX4,{},disp,160.0
+e663233a9e97e598,Fiat 128,{},cyl,4
+97fc082918cdf50a,Merc 450SL,{},disp,275.8
+626d164b61259b5a,Mazda RX4 Wag,{},disp,160.0
+c2617671c0e8f745,Cadillac Fleetwood,{},mpg,10.4

@@ -1,0 +1,56 @@
+{
+  "id": "bizard-3843699a6aa47fa144d0",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Distribution/Beeswarm.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-iris.gz"
+    },
+    {
+      "id": "input_002_002",
+      "path": "data/002-TCGA-LIHC.star_fpkm_processed.csv.gz"
+    },
+    {
+      "id": "input_003_003",
+      "path": "data/003-TCGA.LIHC.clinicalMatrix.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "gene": {
+          "column": "gene"
+        }
+      },
+      "measures": {
+        "gene_expression": {
+          "column": "gene_expression"
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "figureya-e9adc8668c54f5708d16",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa162boxViolin/FigureYa162boxViolin.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_provided_drug_sensitivity",
+      "path": "data/primary_provided_drug_sensitivity.parquet"
+    },
+    {
+      "id": "primary_provided_tgfb_enrichment",
+      "path": "data/primary_provided_tgfb_enrichment.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "dnam_age_group": {
+          "column": "DNAmAge"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "provided_drug_sensitivity",
+      "input_id": "primary_provided_drug_sensitivity",
+      "measures": {
+        "estimated_ic50": {
+          "column": "est.ic50"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "tgfb_cluster": {
+          "column": "TGFBcluster"
+        }
+      },
+      "fact": "provided_tgfb_enrichment",
+      "input_id": "primary_provided_tgfb_enrichment",
+      "measures": {
+        "enrichment_score": {
+          "column": "Enrichscore"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

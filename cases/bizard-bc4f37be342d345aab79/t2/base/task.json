@@ -1,0 +1,90 @@
+{
+  "id": "bizard-bc4f37be342d345aab79",
+  "question": "Use the supplied measurements to produce country-specific GDP and life-expectancy scatter with population sizes. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "389e2e4da1c2238e54f6450d95b152bd37b4a30064aac19434af4958b2618c86",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "gdpPercap",
+            "id": "gdpPercap",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "lifeExp",
+            "id": "lifeExp",
+            "kind": "measure",
+            "concept": "temporal.duration",
+            "value_kind": "number"
+          },
+          {
+            "column": "pop",
+            "id": "pop",
+            "kind": "measure",
+            "concept": "measurement.count",
+            "value_kind": "number"
+          },
+          {
+            "column": "continent",
+            "id": "continent",
+            "kind": "dimension",
+            "concept": "geo.region",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "1798e626b11fc43de754",
+      "inputs": [
+        "1798e626b11fc43de754/design.csv",
+        "1798e626b11fc43de754/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "99fe271bc40e44b9c838",
+      "inputs": [
+        "99fe271bc40e44b9c838/design.csv",
+        "99fe271bc40e44b9c838/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

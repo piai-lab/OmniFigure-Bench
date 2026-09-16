@@ -1,0 +1,90 @@
+{
+  "id": "bizard-6b57308a1da23c808360",
+  "question": "Use the supplied measurements to produce joint treatment-condition intersections and their conditional response distributions. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "factor_intersection_and_response_grain",
+  "intervention": "cohort_split",
+  "family": "fb8b129917bb090ee4c3d7cd85c25477f4b14845d6d265eb40f1f35497260691",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Timepoint",
+            "id": "Timepoint",
+            "kind": "dimension",
+            "concept": "temporal.timepoint",
+            "value_kind": "number"
+          },
+          {
+            "column": "KO",
+            "id": "KO",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          },
+          {
+            "column": "DrugA",
+            "id": "DrugA",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "response",
+            "id": "response",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "28ef12d15ff64fd06967",
+      "inputs": [
+        "28ef12d15ff64fd06967/design.csv",
+        "28ef12d15ff64fd06967/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "81c39dcab2d56a3718ba",
+      "inputs": [
+        "81c39dcab2d56a3718ba/design.csv",
+        "81c39dcab2d56a3718ba/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "r-graph-gallery-7cdca4441f4d6ec5585d",
+  "question": "Reproduce the source program's monthly ridgeline densities for Mean Temperature [F] within Month. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "8ed789a0c67b58b6822eafefdf4c25d9e69ad9908c9855225dbcc5bbf4c34026",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "Mean Temperature [F]",
+            "id": "Mean Temperature [F]",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "Month",
+            "id": "Month",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "Month"
+    ]
+  },
+  "samples": [
+    {
+      "id": "3340d818a68c3e00382a",
+      "inputs": [
+        "3340d818a68c3e00382a/measurements.parquet",
+        "3340d818a68c3e00382a/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "367eee617ed8c43ac0ad",
+      "inputs": [
+        "367eee617ed8c43ac0ad/measurements.parquet",
+        "367eee617ed8c43ac0ad/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

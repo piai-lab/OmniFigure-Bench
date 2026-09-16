@@ -1,0 +1,60 @@
+{
+  "id": "r-graph-gallery-b03de6b1e27f0c191819",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-radar-chart-with-R.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/input_001_001.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "island": {
+          "column": "island"
+        },
+        "sample": {
+          "row_index": true
+        },
+        "sex": {
+          "column": "sex"
+        },
+        "species": {
+          "column": "species"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "penguins",
+      "input_id": "input_001_001",
+      "measures": {
+        "bill_depth_mm": {
+          "column": "bill_depth_mm"
+        },
+        "bill_length_mm": {
+          "column": "bill_length_mm"
+        },
+        "body_mass_g": {
+          "column": "body_mass_g"
+        },
+        "flipper_length_mm": {
+          "column": "flipper_length_mm"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "r-graph-gallery-6dced5815848e3ba00b8",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/101_Manhattan_plot.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "simulated_gwas_inputs",
+      "path": "data/simulated_gwas_inputs.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "BP": {
+          "column": "BP"
+        },
+        "CHR": {
+          "column": "CHR"
+        },
+        "SNP": {
+          "column": "SNP"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "simulated_gwas_inputs",
+      "measures": {
+        "P": {
+          "column": "P"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

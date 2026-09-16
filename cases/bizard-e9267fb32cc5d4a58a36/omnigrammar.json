@@ -1,0 +1,86 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-e9267fb32cc5d4a58a36",
+  "model": {
+    "dimensions": [
+      {
+        "id": "gene",
+        "concept": "bio.gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "cell_type",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "correlation",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number",
+          "domain": [
+            -1,
+            1
+          ]
+        }
+      },
+      {
+        "id": "p_value",
+        "concept": "statistics.p_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "gene_cell_association",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "cell_type",
+            "ref": "cell_type"
+          }
+        ],
+        "measures": [
+          {
+            "id": "correlation",
+            "ref": "correlation"
+          },
+          {
+            "id": "p_value",
+            "ref": "p_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "association_key",
+        "op": "key",
+        "fact": "gene_cell_association",
+        "dimensions": [
+          "gene",
+          "cell_type"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "gene_cell_association"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "b73c2a6eb77742507748ab4b181468734a2eca4c1da5814c942a9a7b200f81d5"
+}

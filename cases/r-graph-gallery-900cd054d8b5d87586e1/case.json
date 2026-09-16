@@ -1,0 +1,41 @@
+{
+  "id": "r-graph-gallery-900cd054d8b5d87586e1",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/package/paletteer.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "paletteer_seeded_matrix",
+      "path": "data/paletteer_seeded_matrix.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "column"
+      },
+      "column_selector": {},
+      "combine": "columns",
+      "dimensions": {
+        "row": {
+          "column": "row"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "paletteer_seeded_matrix",
+      "measure": "value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

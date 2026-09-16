@@ -1,0 +1,58 @@
+{
+  "id": "bizard-493782149aadebb9fe2f",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Hiplot/086-heatmap.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "source_subject",
+      "path": "data/semantic/source_subject.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-data.json"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "source_subject",
+      "fact": "source_subject",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "gene": {
+          "column": "gene"
+        },
+        "sample": {
+          "column": "sample"
+        },
+        "sample_Group": {
+          "column": "sample_Group"
+        },
+        "gene_Pathway": {
+          "column": "gene_Pathway"
+        }
+      },
+      "measures": {
+        "expression": {
+          "column": "expression"
+        },
+        "sample_Age": {
+          "column": "sample_Age"
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

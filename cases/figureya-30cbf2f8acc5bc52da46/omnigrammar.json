@@ -1,0 +1,70 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-30cbf2f8acc5bc52da46",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "dnam_age_group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "estimated_ic50",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_drug_sensitivity",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "dnam_age_group",
+            "ref": "dnam_age_group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "estimated_ic50",
+            "ref": "estimated_ic50"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "provided_drug_sensitivity",
+        "id": "provided_drug_sensitivity_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_drug_sensitivity"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "e1874c8c49f93eecf4304bfb19d8d7ebe0e5bb54eb4560c0d814ec2cc98e53b1"
+}

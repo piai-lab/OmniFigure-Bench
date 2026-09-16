@@ -1,0 +1,288 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-6f82e49562616d3132e5",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "0",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "1",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "2",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "3",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "4",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "5",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "6",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "7",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "8",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "9",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_0",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_1",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_2",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_3",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_4",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_5",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_6",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_7",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_8",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "feature_9",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "stored_raw_matrix",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "0",
+            "ref": "0"
+          },
+          {
+            "id": "1",
+            "ref": "1"
+          },
+          {
+            "id": "2",
+            "ref": "2"
+          },
+          {
+            "id": "3",
+            "ref": "3"
+          },
+          {
+            "id": "4",
+            "ref": "4"
+          },
+          {
+            "id": "5",
+            "ref": "5"
+          },
+          {
+            "id": "6",
+            "ref": "6"
+          },
+          {
+            "id": "7",
+            "ref": "7"
+          },
+          {
+            "id": "8",
+            "ref": "8"
+          },
+          {
+            "id": "9",
+            "ref": "9"
+          }
+        ]
+      },
+      {
+        "id": "column_shifted_samples",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "feature_0",
+            "ref": "feature_0"
+          },
+          {
+            "id": "feature_1",
+            "ref": "feature_1"
+          },
+          {
+            "id": "feature_2",
+            "ref": "feature_2"
+          },
+          {
+            "id": "feature_3",
+            "ref": "feature_3"
+          },
+          {
+            "id": "feature_4",
+            "ref": "feature_4"
+          },
+          {
+            "id": "feature_5",
+            "ref": "feature_5"
+          },
+          {
+            "id": "feature_6",
+            "ref": "feature_6"
+          },
+          {
+            "id": "feature_7",
+            "ref": "feature_7"
+          },
+          {
+            "id": "feature_8",
+            "ref": "feature_8"
+          },
+          {
+            "id": "feature_9",
+            "ref": "feature_9"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "stored_raw_matrix",
+        "id": "stored_raw_matrix_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "column_shifted_samples",
+        "id": "column_shifted_samples_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "stored_raw_matrix",
+      "column_shifted_samples"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "8c50b69ee5b2c546849e84922975ee86f4a0d427ada5a8591a51a6ac5666c362"
+}

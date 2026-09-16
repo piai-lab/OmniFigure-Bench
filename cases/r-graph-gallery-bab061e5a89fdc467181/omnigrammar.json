@@ -1,0 +1,66 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-bab061e5a89fdc467181",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "node",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "weight",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "group_connections",
+        "dimensions": [
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "source"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "target"
+          }
+        ],
+        "measures": [
+          {
+            "id": "weight",
+            "ref": "weight"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "source",
+          "target"
+        ],
+        "fact": "group_connections",
+        "id": "group_connections_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "group_connections"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "8d530ba53225f181c66e48e85d8003e6d0fd1d88fd6b9d5abc285e438a1e4a72"
+}

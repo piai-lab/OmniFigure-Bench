@@ -1,0 +1,209 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-7295ec7f5b4d01426c56",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "genomic.position",
+        "id": "gene_start",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "genomic.position",
+        "id": "gene_end",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "subgroup",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "genomic.position",
+        "id": "feature_start",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "genomic.position",
+        "id": "feature_end",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "source_gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "genomic.position",
+        "id": "source_position",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "target_gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "genomic.position",
+        "id": "target_position",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "association_sign",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "gene_intervals",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "gene_start",
+            "ref": "gene_start"
+          },
+          {
+            "id": "gene_end",
+            "ref": "gene_end"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "gene_features",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "subgroup",
+            "ref": "subgroup"
+          },
+          {
+            "id": "feature_start",
+            "ref": "feature_start"
+          },
+          {
+            "id": "feature_end",
+            "ref": "feature_end"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "gene_links",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "source_gene",
+            "ref": "source_gene"
+          },
+          {
+            "id": "source_position",
+            "ref": "source_position"
+          },
+          {
+            "id": "target_gene",
+            "ref": "target_gene"
+          },
+          {
+            "id": "target_position",
+            "ref": "target_position"
+          },
+          {
+            "id": "association_sign",
+            "ref": "association_sign"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "gene_intervals",
+        "id": "gene_intervals_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "gene_features",
+        "id": "gene_features_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "gene_links",
+        "id": "gene_links_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "gene_intervals",
+      "gene_features",
+      "gene_links"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "2f5b89d188db1d33e433a9a80577d655f93b66a11ddf6f326c6089620268d644"
+}

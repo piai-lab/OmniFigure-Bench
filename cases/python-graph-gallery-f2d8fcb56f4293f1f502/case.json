@@ -1,0 +1,40 @@
+{
+  "id": "python-graph-gallery-f2d8fcb56f4293f1f502",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/243-area-chart-with-white-grid.ipynb"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "series_samples",
+      "path": "data/series_samples.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "step": {
+          "column": "step"
+        }
+      },
+      "fact": "series_samples",
+      "input_id": "series_samples",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

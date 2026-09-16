@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-758de31ac722cd38a5ad",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "subject",
+        "concept": "bio.subject",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "occasion",
+        "concept": "temporal.timepoint",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "glucose_category",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "glucose_value",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "subject",
+            "ref": "subject"
+          },
+          {
+            "id": "occasion",
+            "ref": "occasion"
+          },
+          {
+            "id": "glucose_category",
+            "ref": "glucose_category"
+          }
+        ],
+        "measures": [
+          {
+            "id": "glucose_value",
+            "ref": "glucose_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "dfa0699585dfced313f6d33929d366b41eeb37ea3ace8b7d8588b251764dbc54"
+}

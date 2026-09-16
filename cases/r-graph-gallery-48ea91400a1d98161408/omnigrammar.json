@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-48ea91400a1d98161408",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "structure.order",
+        "id": "rank",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "password",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "category",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "time_unit",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.duration",
+        "id": "value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "passwords",
+        "dimensions": [
+          {
+            "id": "rank",
+            "ref": "rank"
+          },
+          {
+            "id": "password",
+            "ref": "password"
+          },
+          {
+            "id": "category",
+            "ref": "category"
+          },
+          {
+            "id": "time_unit",
+            "ref": "time_unit"
+          }
+        ],
+        "measures": [
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "rank"
+        ],
+        "fact": "passwords",
+        "id": "passwords_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "passwords"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "7725cd125f789ee93a957bb7c1971825d59dd5769ca723a5244be26003ebb17d"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "r-graph-gallery-6fcf3712e3eb05346700",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-mekko-chart-with-interactivity.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "sport_licence_counts",
+      "path": "data/sport_licence_counts.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "country": {
+          "column": "country"
+        },
+        "deporte": {
+          "column": "deporte"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "sport_licence_counts",
+      "measures": {
+        "hombres": {
+          "column": "hombres"
+        },
+        "mujeres": {
+          "column": "mujeres"
+        },
+        "total": {
+          "column": "total"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,427 @@
+opaque_id,entity,context,role,value
+ec274f7dabf0f6de,Bulgaria,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,10680.79282
+b453d321e3f4e76b,Honduras,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,70.198
+8357c32a4d5d4925,Burundi,"{""continent"":""Africa"",""year"":""2007""}",pop,8390505
+c1649f982edbb507,"Korea, Rep.","{""continent"":""Asia"",""year"":""2007""}",gdpPercap,23348.13973
+000cb737b1c8c19b,"Korea, Rep.","{""continent"":""Asia"",""year"":""2007""}",pop,49044790
+daa82879f8caa9e8,Bolivia,"{""continent"":""Americas"",""year"":""2007""}",pop,9119152
+26c8109a13e7c3d2,Indonesia,"{""continent"":""Asia"",""year"":""2007""}",pop,223547000
+fcc800235d369a7b,Israel,"{""continent"":""Asia"",""year"":""2007""}",pop,6426679
+da61ef1af0032745,Thailand,"{""continent"":""Asia"",""year"":""2007""}",pop,65068149
+107484c9addb91c8,Germany,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,32170.37442
+02451cbedb407eaf,Malawi,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,759.3499101
+a169c1bb6fdb1224,Rwanda,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,863.0884639
+b1d63db66ccddfcf,Gambia,"{""continent"":""Africa"",""year"":""2007""}",pop,1688359
+b053a0e474133b07,Italy,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,28569.7197
+42e94a569499889a,Cameroon,"{""continent"":""Africa"",""year"":""2007""}",pop,17696293
+5f50225225a12ee1,Sao Tome and Principe,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,65.528
+febb9b0f785198d7,South Africa,"{""continent"":""Africa"",""year"":""2007""}",pop,43997828
+9c183a439c5733bd,Egypt,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,5581.180998
+1282369aff3e3dee,Mali,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,54.467
+11e67b2ce54d17b1,Mauritania,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1803.151496
+4dcce6f4317a0703,Ghana,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1327.60891
+bcef12035f9f16d7,Chile,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,13171.63885
+02a9023c7532e90e,New Zealand,"{""continent"":""Oceania"",""year"":""2007""}",gdpPercap,25185.00911
+fc89eccdda62bf24,Germany,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,79.406
+8244b3ec7e6ed1ea,Portugal,"{""continent"":""Europe"",""year"":""2007""}",pop,10642836
+1662225a6bc551f7,United States,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,42951.65309
+86985b0f6a329aba,"Congo, Rep.","{""continent"":""Africa"",""year"":""2007""}",pop,3800610
+99e8ab52b09ce527,Guatemala,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,70.259
+5ad53b05445bf248,Ethiopia,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,52.947
+ff022e23d91fccbf,Comoros,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,986.1478792
+8c8d1e749941d409,Italy,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,80.546
+a14cac4fffe438b0,"Yemen, Rep.","{""continent"":""Asia"",""year"":""2007""}",pop,22211743
+e25759ebe04dfbd5,Croatia,"{""continent"":""Europe"",""year"":""2007""}",pop,4493312
+cedbf0c86776fc5d,Mauritania,"{""continent"":""Africa"",""year"":""2007""}",pop,3270065
+64fd678ae028a9a3,Syria,"{""continent"":""Asia"",""year"":""2007""}",pop,19314747
+78b2b5c5b1473ec4,Benin,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1441.284873
+9ef3ecabf124d445,Nicaragua,"{""continent"":""Americas"",""year"":""2007""}",pop,5675356
+910c385c24abe0aa,Egypt,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,71.338
+638f8827147505fb,Nepal,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,63.785
+579346d3d33f56ee,Malaysia,"{""continent"":""Asia"",""year"":""2007""}",pop,24821286
+979fc4ba6e124e0b,Czech Republic,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,76.486
+9322fc44f7d6e3da,Djibouti,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,2082.481567
+6cdc3d982d0ea721,Taiwan,"{""continent"":""Asia"",""year"":""2007""}",pop,23174294
+c0e72d01bbb08284,Tunisia,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,7092.923025
+338301671f1b2a8c,South Africa,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,49.339
+9ef4489167a67294,Indonesia,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,3540.651564
+4322e8594cb8694e,"Hong Kong, China","{""continent"":""Asia"",""year"":""2007""}",gdpPercap,39724.97867
+2cb38ad73a07ea52,China,"{""continent"":""Asia"",""year"":""2007""}",pop,1318683096
+7ae3f2da11a5007a,Israel,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,80.745
+ad86386784651c21,Portugal,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,78.098
+c28facd653050b97,Guinea,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,56.007
+52fe9111c31d675a,Albania,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,5937.029526
+c31bd3e43f582570,Zimbabwe,"{""continent"":""Africa"",""year"":""2007""}",pop,12311143
+c790d9db85caa73b,Slovenia,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,25768.25759
+835db9989401cd54,Sri Lanka,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,72.396
+d5203206c6eff274,Nigeria,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,2013.977305
+fe1d8ad2fd7bc51f,Cote d'Ivoire,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1544.750112
+a2de9a6ce4296f48,Mexico,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,76.195
+ae87473722bfb738,Trinidad and Tobago,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,18008.50924
+0ad54b5feeb3a995,Ireland,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,40675.99635
+294c42893d66018f,Iceland,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,81.757
+f4ec7ebf52eec27b,Hungary,"{""continent"":""Europe"",""year"":""2007""}",pop,9956108
+dbb26a1ccc380478,Morocco,"{""continent"":""Africa"",""year"":""2007""}",pop,33757175
+bbfad79b13a922fe,Bulgaria,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,73.005
+150c7c98375275e5,Serbia,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,9786.534714
+8e9c2ac20f9f11f4,Colombia,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,7006.580419
+266f0755141e3510,Canada,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,36319.23501
+34bcdfb26298a092,Kenya,"{""continent"":""Africa"",""year"":""2007""}",pop,35610177
+2c6e2cde1c4d5554,Saudi Arabia,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,21654.83194
+f5ccb7dbf3968b24,Uganda,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,51.542
+f38dfec816b02a6c,Namibia,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,4811.060429
+4b26c764043ad3af,Turkey,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,71.777
+f55cf3c23f02c114,Puerto Rico,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,19328.70901
+93e69703dcbe4be9,Liberia,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,414.5073415
+07338e83dafbd1b4,Uganda,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1056.380121
+06a5ecd0c992fe71,Algeria,"{""continent"":""Africa"",""year"":""2007""}",pop,33333216
+d576d76fd3e312a2,Slovenia,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,77.926
+9b27d22d8435e980,Cameroon,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,50.43
+d22d6e0fffa954e0,West Bank and Gaza,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,3025.349798
+4f51a65f35323eca,Ghana,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,60.022
+f2db058e482012e4,Cuba,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,78.273
+43ff1d83452d2d20,Ireland,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,78.885
+3b168f0ee89a12c1,Ethiopia,"{""continent"":""Africa"",""year"":""2007""}",pop,76511887
+a33e61a110c765e3,Singapore,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,79.972
+5db0effcb6352974,Spain,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,80.941
+a82eaaf2711ae801,Argentina,"{""continent"":""Americas"",""year"":""2007""}",pop,40301927
+4003a1536bb54c99,Sweden,"{""continent"":""Europe"",""year"":""2007""}",pop,9031088
+fa1967a2d54bce70,Niger,"{""continent"":""Africa"",""year"":""2007""}",pop,12894865
+f85558c19ea154ee,Albania,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,76.423
+0317e46160af574d,Japan,"{""continent"":""Asia"",""year"":""2007""}",pop,127467972
+d78a100bdbbddfa9,Sudan,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,2602.394995
+cf0147835f9342aa,Slovak Republic,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,18678.31435
+67091ccdf303899a,Norway,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,80.196
+20383d6488b5ea55,Argentina,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,12779.37964
+fcd08eb57773c270,India,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,2452.210407
+62969cd921716df3,El Salvador,"{""continent"":""Americas"",""year"":""2007""}",pop,6939688
+800ebd4dcfda523e,Burkina Faso,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1217.032994
+6adcf5434e7c9606,Pakistan,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,2605.94758
+e693fe6d2e0a15e2,Burkina Faso,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,52.295
+64960cf9c7191713,Bahrain,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,75.635
+32984cba3c696bd2,Libya,"{""continent"":""Africa"",""year"":""2007""}",pop,6036914
+c126d2ed464af4e9,Cuba,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,8948.102923
+e132b00d54a3f5dd,Sao Tome and Principe,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1598.435089
+b50fc5ce50e0d51b,Kenya,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1463.249282
+a4f0124975703944,Namibia,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,52.906
+2670cbb90beae99d,Mozambique,"{""continent"":""Africa"",""year"":""2007""}",pop,19951656
+78a103538a3b7325,Guatemala,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,5186.050003
+638294234660a004,Morocco,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,3820.17523
+ac706f6620b843f4,Cote d'Ivoire,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,48.328
+deb0baeebf9058b6,Bulgaria,"{""continent"":""Europe"",""year"":""2007""}",pop,7322858
+5b5ac1be2b19393a,Gabon,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,56.735
+1b854fcdb29e11b3,Ecuador,"{""continent"":""Americas"",""year"":""2007""}",pop,13755680
+800a4b2f633daafa,Sierra Leone,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,42.568
+cafd36efd57800e2,Austria,"{""continent"":""Europe"",""year"":""2007""}",pop,8199783
+23267458fd430e25,Syria,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,4184.548089
+92a4251238ddbca7,Honduras,"{""continent"":""Americas"",""year"":""2007""}",pop,7483763
+0d75ef3b6065812f,Mozambique,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,42.082
+29556fd563347277,"Korea, Dem. Rep.","{""continent"":""Asia"",""year"":""2007""}",lifeExp,67.297
+2f97d9efeba3b97b,Bahrain,"{""continent"":""Asia"",""year"":""2007""}",pop,708573
+a983218b0f3484e0,Slovenia,"{""continent"":""Europe"",""year"":""2007""}",pop,2009245
+362717b9bc2f7219,Poland,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,15389.92468
+f3391a379f75d5ba,Mozambique,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,823.6856205
+0143ee7d2345b0c6,Ecuador,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,6873.262326
+a18cdde5d2aef2da,Mauritius,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,72.801
+ee886cdf8dfdf857,Montenegro,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,9253.896111
+ed4fee5e9fae9c92,Honduras,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,3548.330846
+2f5ff85c89dfc401,Finland,"{""continent"":""Europe"",""year"":""2007""}",pop,5238460
+e001d001eec19d80,Mali,"{""continent"":""Africa"",""year"":""2007""}",pop,12031795
+2f4bba8b4ecf9e00,India,"{""continent"":""Asia"",""year"":""2007""}",pop,1110396331
+452a026047d9ff74,Djibouti,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,54.791
+aca90929f928d380,Gambia,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,59.448
+f4cbfa0eb9a951b4,Central African Republic,"{""continent"":""Africa"",""year"":""2007""}",pop,4369038
+c317bdceabdf4c37,Pakistan,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,65.483
+e0570cd0ebc60978,Serbia,"{""continent"":""Europe"",""year"":""2007""}",pop,10150265
+5738472e8766db86,Israel,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,25523.2771
+23f399eb6d21b4c9,Norway,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,49357.19017
+81c619ddb06c0d57,Canada,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,80.653
+b52ea2cc8a1b8fd5,Zambia,"{""continent"":""Africa"",""year"":""2007""}",pop,11746035
+e88147af4d94eefd,Malaysia,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,74.241
+79032d74f8b4311b,Trinidad and Tobago,"{""continent"":""Americas"",""year"":""2007""}",pop,1056608
+a12126e856d55b5e,Switzerland,"{""continent"":""Europe"",""year"":""2007""}",pop,7554661
+80c34f2f29994e8f,Peru,"{""continent"":""Americas"",""year"":""2007""}",pop,28674757
+1c3c3dabd48b8dea,Paraguay,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,4172.838464
+753a68e22108baf7,Poland,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,75.563
+5b40db66e5eaaa8b,"Congo, Rep.","{""continent"":""Africa"",""year"":""2007""}",gdpPercap,3632.557798
+6b10d2bef44c7741,"Hong Kong, China","{""continent"":""Asia"",""year"":""2007""}",pop,6980412
+f5c13aa7532adba4,Senegal,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1712.472136
+d4243788e42e0d3e,Spain,"{""continent"":""Europe"",""year"":""2007""}",pop,40448191
+387460f2f4fca9a5,Mauritius,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,10956.99112
+e46bb2151e9c9c29,Kenya,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,54.11
+8e26e20fe8e7d632,Sao Tome and Principe,"{""continent"":""Africa"",""year"":""2007""}",pop,199579
+b85ad43d00b02a4d,Reunion,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,7670.122558
+afa209fb45627298,Romania,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,72.476
+1c828dc1133378b2,Chile,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,78.553
+587e2370adf4d435,Iraq,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,4471.061906
+bfead632df4d7046,Guinea-Bissau,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,579.231743
+4b6ee8756ec42af3,United Kingdom,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,79.425
+45ba670f4d00a646,Equatorial Guinea,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,12154.08975
+919a4f937a39afc3,Gambia,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,752.7497265
+c3a83eaf30c7a6e4,Cambodia,"{""continent"":""Asia"",""year"":""2007""}",pop,14131858
+be0bd1fb03766369,Tanzania,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,52.517
+3a12233dd8733cc8,Turkey,"{""continent"":""Europe"",""year"":""2007""}",pop,71158647
+fadbb79462f82ca6,Italy,"{""continent"":""Europe"",""year"":""2007""}",pop,58147733
+cd68813b9734aece,Haiti,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,60.916
+4294181f95a16c24,Uruguay,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,10611.46299
+ec48ae7fb483cb8c,Mauritius,"{""continent"":""Africa"",""year"":""2007""}",pop,1250882
+a486946e0278ef40,Philippines,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,71.688
+46fde6b3eff889c0,Oman,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,75.64
+4c55bf8cc5e230a0,Djibouti,"{""continent"":""Africa"",""year"":""2007""}",pop,496374
+417be0b6593c6ea9,Finland,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,33207.0844
+f0b27dfe86e274a0,Philippines,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,3190.481016
+2fb6cf8447218cb8,France,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,30470.0167
+51f06b1f8f765ec6,Venezuela,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,11415.80569
+f4ce4afc602a3a35,Germany,"{""continent"":""Europe"",""year"":""2007""}",pop,82400996
+7638543a964c8e05,Tunisia,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,73.923
+be6cc1e86e6e7cf7,Cote d'Ivoire,"{""continent"":""Africa"",""year"":""2007""}",pop,18013409
+a222c8a664c7295d,Zimbabwe,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,469.7092981
+5f4cd32b81ca4c6e,Afghanistan,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,974.5803384
+053e9e22d3854c59,Mexico,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,11977.57496
+cf9c60bab6fe0fe4,Zimbabwe,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,43.487
+35e5dcf271439724,Greece,"{""continent"":""Europe"",""year"":""2007""}",pop,10706290
+57e3bcf390607c97,Mongolia,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,66.803
+a90fd3e992bb05ff,Nepal,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,1091.359778
+df9867c9445ad7a1,Japan,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,82.603
+f7ddb5ad3ccfe58a,Hungary,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,73.338
+3047a6ae61a9b621,Myanmar,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,944.0
+00f666dda116e942,Czech Republic,"{""continent"":""Europe"",""year"":""2007""}",pop,10228744
+f67fa3413065a08d,Romania,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,10808.47561
+b5b4989eb314ea94,Egypt,"{""continent"":""Africa"",""year"":""2007""}",pop,80264543
+7ece5e86afbe1253,Uganda,"{""continent"":""Africa"",""year"":""2007""}",pop,29170398
+85b3649050fe2a88,Panama,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,9809.185636
+3b34b2ef085b9223,Myanmar,"{""continent"":""Asia"",""year"":""2007""}",pop,47761980
+42b2ae4518ddec78,Trinidad and Tobago,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,69.819
+f6bfc59adfb69227,Bosnia and Herzegovina,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,74.852
+01643a8070641945,Mali,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1042.581557
+daffe2bb8cf7f8b0,Central African Republic,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,44.741
+a4c0b76e80d87693,Haiti,"{""continent"":""Americas"",""year"":""2007""}",pop,8502814
+65f34fe49b5cbbf9,Taiwan,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,78.4
+b9616797ada044fc,Jordan,"{""continent"":""Asia"",""year"":""2007""}",pop,6053193
+486f2fa61944edb0,Poland,"{""continent"":""Europe"",""year"":""2007""}",pop,38518241
+23ddc31a44c01ca8,"Hong Kong, China","{""continent"":""Asia"",""year"":""2007""}",lifeExp,82.208
+b73602f134839e11,Indonesia,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,70.65
+54534d1d2d77ebff,Venezuela,"{""continent"":""Americas"",""year"":""2007""}",pop,26084662
+18ad3479e2c4b902,Algeria,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,72.301
+a2ee8566fcbaa2ee,Bangladesh,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,1391.253792
+0fe11cf76d2c77e2,Dominican Republic,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,72.235
+ee1de085d744d5d1,Paraguay,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,71.752
+a9b827445850879a,Senegal,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,63.062
+36471eac778bc7cb,Peru,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,7408.905561
+3f6575b95bb0bf48,Nepal,"{""continent"":""Asia"",""year"":""2007""}",pop,28901790
+84800fc13ed84e2e,China,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,4959.114854
+5fbff6a89be5d576,Costa Rica,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,9645.06142
+410c3fdbc68c6e14,Reunion,"{""continent"":""Africa"",""year"":""2007""}",pop,798094
+e70b3c9b8ea46649,Tanzania,"{""continent"":""Africa"",""year"":""2007""}",pop,38139640
+fe5a4fd63cdff1ff,Guinea,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,942.6542111
+d22abe1e9a5d031c,Chile,"{""continent"":""Americas"",""year"":""2007""}",pop,16284741
+f0be0b0fb5d02343,Serbia,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,74.002
+dd9ddc2c7865a41f,Jordan,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,72.535
+e2bec8cce8262df5,Libya,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,73.952
+468b290948086624,Somalia,"{""continent"":""Africa"",""year"":""2007""}",pop,9118773
+b58744f98c312430,China,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,72.961
+23de042fcb0f14cb,Iceland,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,36180.78919
+9d5e485a1217e5f8,Saudi Arabia,"{""continent"":""Asia"",""year"":""2007""}",pop,27601038
+3b8cfe2b0fbb5130,Senegal,"{""continent"":""Africa"",""year"":""2007""}",pop,12267493
+84630e1d8c506fdb,Botswana,"{""continent"":""Africa"",""year"":""2007""}",pop,1639131
+e6c1bb52a355f9f1,Tunisia,"{""continent"":""Africa"",""year"":""2007""}",pop,10276158
+872d455aec814796,Guinea-Bissau,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,46.388
+2764e5c80bdd9495,Cambodia,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,59.723
+d97f0391f5f30f9b,Nigeria,"{""continent"":""Africa"",""year"":""2007""}",pop,135031164
+9d61fd6b39dc11a7,Botswana,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,12569.85177
+dd55fb8097414d79,Madagascar,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,59.443
+58824d68c3300558,Czech Republic,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,22833.30851
+2f1cb90743a91f6e,Guinea,"{""continent"":""Africa"",""year"":""2007""}",pop,9947814
+5ee8b5a5c0c997bc,Kuwait,"{""continent"":""Asia"",""year"":""2007""}",pop,2505559
+dfa3f32f0533c67d,Bolivia,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,65.554
+fe83736222f3057b,Equatorial Guinea,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,51.579
+6c24ab750288e2fa,"Congo, Dem. Rep.","{""continent"":""Africa"",""year"":""2007""}",pop,64606759
+c6085a0302082323,Togo,"{""continent"":""Africa"",""year"":""2007""}",pop,5701579
+036e3904094dae5e,Cameroon,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,2042.09524
+5fb1a150b53f985e,Gabon,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,13206.48452
+e8465fc9b31f6366,Denmark,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,35278.41874
+317e6fe0b150a4b8,Belgium,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,33692.60508
+110f01db62242ec8,Ghana,"{""continent"":""Africa"",""year"":""2007""}",pop,22873338
+f6862f4581ff3c67,Lesotho,"{""continent"":""Africa"",""year"":""2007""}",pop,2012649
+f953f4f009ccaf81,Iran,"{""continent"":""Asia"",""year"":""2007""}",pop,69453570
+1533e8ccbe73be75,Colombia,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,72.889
+61c7120acf53d779,Somalia,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,48.159
+2d03c5487332239a,Burundi,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,430.0706916
+11d280e771e58938,Portugal,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,20509.64777
+62a7dd48cf86ad39,Kuwait,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,47306.98978
+6513d49cdaebe411,South Africa,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,9269.657808
+56ba84ceb71f3343,Kuwait,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,77.588
+27575c2d070859d4,Guatemala,"{""continent"":""Americas"",""year"":""2007""}",pop,12572928
+30816a86dc3e03bf,Singapore,"{""continent"":""Asia"",""year"":""2007""}",pop,4553009
+28ea49ae7e137860,Chad,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1704.063724
+7fd1d46e0ccd5d78,Mongolia,"{""continent"":""Asia"",""year"":""2007""}",pop,2874127
+17f0edbd4b5c9baa,France,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,80.657
+4c8e90d8b9df61bd,Oman,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,22316.19287
+4b8c0a33f6ac7434,Montenegro,"{""continent"":""Europe"",""year"":""2007""}",pop,684736
+5e0a49a7edd3df72,Austria,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,79.829
+0dc4b0f349ae5cf7,Slovak Republic,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,74.663
+fb86152d37dd0534,Greece,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,27538.41188
+77cd2a931c518afc,Pakistan,"{""continent"":""Asia"",""year"":""2007""}",pop,169270617
+d7095353cc3aa5ed,Mongolia,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,3095.772271
+6927bcd00907f6ae,Puerto Rico,"{""continent"":""Americas"",""year"":""2007""}",pop,3942491
+25555e7f33607ad7,Malaysia,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,12451.6558
+afd5d397bc31ade9,Togo,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,882.9699438
+04baa2517b69a5cb,New Zealand,"{""continent"":""Oceania"",""year"":""2007""}",lifeExp,80.204
+a3acdce4fb4f5174,Comoros,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,65.152
+7689d69a81a6d477,Central African Republic,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,706.016537
+680d42a3d59e9940,Austria,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,36126.4927
+9394c3af8bb6e492,Vietnam,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,74.249
+ecf58c992b9a5dba,Libya,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,12057.49928
+67f1c242577b2ecb,Panama,"{""continent"":""Americas"",""year"":""2007""}",pop,3242173
+58b58275d0643019,Norway,"{""continent"":""Europe"",""year"":""2007""}",pop,4627926
+b557036d8e6c7c48,Rwanda,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,46.242
+e67eb7029e58259d,Australia,"{""continent"":""Oceania"",""year"":""2007""}",lifeExp,81.235
+35c13086cef07a1a,Benin,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,56.728
+d7e26e7bf5a1d9c9,Sudan,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,58.556
+ae16147e14dbc820,Lebanon,"{""continent"":""Asia"",""year"":""2007""}",pop,3921278
+d32a338e3bab6cc1,Jamaica,"{""continent"":""Americas"",""year"":""2007""}",pop,2780132
+177ee1d530fffe5f,Burundi,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,49.58
+0f5159797f113d32,Madagascar,"{""continent"":""Africa"",""year"":""2007""}",pop,19167654
+fd50cbac64794d6e,Gabon,"{""continent"":""Africa"",""year"":""2007""}",pop,1454867
+aee9490a08224ed0,Costa Rica,"{""continent"":""Americas"",""year"":""2007""}",pop,4133884
+149102023687d1d5,"Korea, Rep.","{""continent"":""Asia"",""year"":""2007""}",lifeExp,78.623
+43a6129bd4b4be19,Uruguay,"{""continent"":""Americas"",""year"":""2007""}",pop,3447496
+0f98c9c9260ad535,New Zealand,"{""continent"":""Oceania"",""year"":""2007""}",pop,4115771
+bc5b86152400f283,Tanzania,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1107.482182
+4746bae35749256d,Syria,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,74.143
+dde6add207e27c1d,West Bank and Gaza,"{""continent"":""Asia"",""year"":""2007""}",pop,4018332
+5b7e03d575d144f0,Swaziland,"{""continent"":""Africa"",""year"":""2007""}",pop,1133066
+b71f161e67be1ac8,Ethiopia,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,690.8055759
+85c78afa0f6b7913,Iceland,"{""continent"":""Europe"",""year"":""2007""}",pop,301931
+a60cf6d82c1eca1d,Lesotho,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1569.331442
+08e24bbf763be35b,Philippines,"{""continent"":""Asia"",""year"":""2007""}",pop,91077287
+5ff25164086a6c93,Rwanda,"{""continent"":""Africa"",""year"":""2007""}",pop,8860588
+c02c8ba350ffc691,El Salvador,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,5728.353514
+a1d50dffcb12664d,Mexico,"{""continent"":""Americas"",""year"":""2007""}",pop,108700891
+08bbf4afade4bc8b,Lebanon,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,71.993
+a6043c7abcf402c1,Bosnia and Herzegovina,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,7446.298803
+ccc3004cdace8086,Finland,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,79.313
+c0a8496126bdcd6c,Swaziland,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,4513.480643
+126f900a5a5872a1,Myanmar,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,62.069
+6af8da84b19b4a7b,Jamaica,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,7320.880262
+b5344d0998e1a9c6,Brazil,"{""continent"":""Americas"",""year"":""2007""}",pop,190010647
+fd1011196f7a91c6,Bosnia and Herzegovina,"{""continent"":""Europe"",""year"":""2007""}",pop,4552198
+eabcef0100bff86b,El Salvador,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,71.878
+de1814f077d42f28,Nicaragua,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,72.899
+9a428c04ec4c8d51,Peru,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,71.421
+b096c376da5bdbf2,Netherlands,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,36797.93332
+4b5483d8782cbea5,Sri Lanka,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,3970.095407
+ea00c38eb4a6de65,Thailand,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,70.616
+814fc96bd373f267,West Bank and Gaza,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,73.422
+7cf1007bbcb53cec,Cambodia,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,1713.778686
+5d49ac7b54ef2212,Afghanistan,"{""continent"":""Asia"",""year"":""2007""}",pop,31889923
+cf02500dd2d70e7c,Paraguay,"{""continent"":""Americas"",""year"":""2007""}",pop,6667147
+a88121ec5183725e,Somalia,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,926.1410683
+99a55fc3f3bd9322,Denmark,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,78.332
+abd25ba8033ab240,Liberia,"{""continent"":""Africa"",""year"":""2007""}",pop,3193942
+ab52977ec615d971,Romania,"{""continent"":""Europe"",""year"":""2007""}",pop,22276056
+79284ff1eb38a4a1,Chad,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,50.651
+dd6ab050afb0827f,Haiti,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,1201.637154
+c566976277f03929,Eritrea,"{""continent"":""Africa"",""year"":""2007""}",pop,4906585
+5cf597415479e3a3,Cuba,"{""continent"":""Americas"",""year"":""2007""}",pop,11416987
+c551f5a5ae23d26a,Turkey,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,8458.276384
+e5ba1993f18c6f1c,Puerto Rico,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,78.746
+e6d112efaafad58a,Bolivia,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,3822.137084
+d0c9ad8f3ada6d8e,Botswana,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,50.728
+325001a2b22e297e,Liberia,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,45.678
+e077f3f49ba4729c,Japan,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,31656.06806
+0edb95e593ab1c1f,Ireland,"{""continent"":""Europe"",""year"":""2007""}",pop,4109086
+b29ad0acb048d6a7,Bangladesh,"{""continent"":""Asia"",""year"":""2007""}",pop,150448339
+2618f81385dfc0f2,Nicaragua,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,2749.320965
+2b463df90d6ef118,Netherlands,"{""continent"":""Europe"",""year"":""2007""}",pop,16570613
+ef6f5023677ee791,Zambia,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1271.211593
+fe664d282080bd7b,Angola,"{""continent"":""Africa"",""year"":""2007""}",pop,12420476
+878f3f6653e74338,Sweden,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,33859.74835
+67152198bf562807,Iraq,"{""continent"":""Asia"",""year"":""2007""}",pop,27499638
+a18af3f0a24a8e09,Angola,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,42.731
+2e119b43876c2bd3,Zambia,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,42.384
+f1391aa5227c60c8,Oman,"{""continent"":""Asia"",""year"":""2007""}",pop,3204897
+3eaa574e37ac2602,"Yemen, Rep.","{""continent"":""Asia"",""year"":""2007""}",gdpPercap,2280.769906
+914bead73312e257,Nigeria,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,46.859
+fcf82020ceac1bf9,"Korea, Dem. Rep.","{""continent"":""Asia"",""year"":""2007""}",gdpPercap,1593.06548
+c9b332de395cb969,Spain,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,28821.0637
+77bc1400e8213345,Belgium,"{""continent"":""Europe"",""year"":""2007""}",pop,10392226
+a44acb71d3c32e19,Algeria,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,6223.367465
+bea73b4ee0a842e8,"Korea, Dem. Rep.","{""continent"":""Asia"",""year"":""2007""}",pop,23301725
+ec64dfd06b4f5559,Madagascar,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,1044.770126
+ea86d38654ee2b02,Togo,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,58.42
+84334b60a185f1f9,Namibia,"{""continent"":""Africa"",""year"":""2007""}",pop,2055080
+fef572790954a33d,United States,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,78.242
+55a213f8dd40495f,Jordan,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,4519.461171
+4dfa8ef5653ef7c0,Venezuela,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,73.747
+347ebace0c2b7e92,United States,"{""continent"":""Americas"",""year"":""2007""}",pop,301139947
+b6f11f5c26a3b59e,Sweden,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,80.884
+e861f616310a4683,Sierra Leone,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,862.5407561
+156aac08142d28bb,Iran,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,11605.71449
+4141f7a7823b32a2,Panama,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,75.537
+7a70637fc8ef1425,Equatorial Guinea,"{""continent"":""Africa"",""year"":""2007""}",pop,551201
+89629bbe40b758fb,Bahrain,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,29796.04834
+bddf513624fb4c89,Sri Lanka,"{""continent"":""Asia"",""year"":""2007""}",pop,20378239
+76b59a045d870197,Denmark,"{""continent"":""Europe"",""year"":""2007""}",pop,5468120
+9ea0fe861ea4f202,Switzerland,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,37506.41907
+ecafd2bbc561a5b6,Reunion,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,76.442
+886f974b73f2caa6,Canada,"{""continent"":""Americas"",""year"":""2007""}",pop,33390141
+99e372ff914fadda,Brazil,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,9065.800825
+61757998df1fd9f8,Mauritania,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,64.164
+19fe47352eef8242,Chad,"{""continent"":""Africa"",""year"":""2007""}",pop,10238807
+28bc2bf7dd7d8429,Croatia,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,75.748
+bc747c33b65f345f,Malawi,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,48.303
+59935a64a3da9a26,"Congo, Rep.","{""continent"":""Africa"",""year"":""2007""}",lifeExp,55.322
+5a709fac010afbb8,Lebanon,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,10461.05868
+608f9e6b1b70c20f,Netherlands,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,79.762
+ef77b7b8fb234119,Uruguay,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,76.384
+d1e6c2c5685eb592,Vietnam,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,2441.576404
+9c11ccad5a392a12,Belgium,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,79.441
+61b342441589c5d2,Costa Rica,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,78.782
+af6af12e0a8aab45,Eritrea,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,641.3695236
+144ec2d6f1d15f48,Burkina Faso,"{""continent"":""Africa"",""year"":""2007""}",pop,14326203
+344410f8b0962c5a,Australia,"{""continent"":""Oceania"",""year"":""2007""}",pop,20434176
+3edb49d057e12df8,"Yemen, Rep.","{""continent"":""Asia"",""year"":""2007""}",lifeExp,62.698
+a6adaa842c704e83,Benin,"{""continent"":""Africa"",""year"":""2007""}",pop,8078314
+e612c0200298b80b,Argentina,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,75.32
+6c210923007a8e69,Singapore,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,47143.17964
+c374bcfaebdbf6bf,India,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,64.698
+3c250739d6594dba,United Kingdom,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,33203.26128
+83187e92bf98c7ef,Niger,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,56.867
+63e4e4c1e91bfe22,Dominican Republic,"{""continent"":""Americas"",""year"":""2007""}",pop,9319622
+ce478f8f4b0fe6a6,Ecuador,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,74.994
+beba62c18dc05147,United Kingdom,"{""continent"":""Europe"",""year"":""2007""}",pop,60776238
+7252f7608adddc37,Iraq,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,59.545
+85fd16771f1f75b8,Sierra Leone,"{""continent"":""Africa"",""year"":""2007""}",pop,6144562
+6378f4bb9fe3d1a0,"Congo, Dem. Rep.","{""continent"":""Africa"",""year"":""2007""}",gdpPercap,277.5518587
+b516ef41fffed29b,Bangladesh,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,64.062
+67436640c6a7c362,Comoros,"{""continent"":""Africa"",""year"":""2007""}",pop,710960
+e4483038d84e8656,Iran,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,70.964
+3f0e1a103515b49c,Saudi Arabia,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,72.777
+c40ef6c187b53533,Greece,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,79.483
+d7e66f577d0b9f42,Taiwan,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,28718.27684
+198c6cd3aaa85af6,Hungary,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,18008.94444
+eef0a01a96f750c7,Niger,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,619.6768924
+527b4761259d83b1,Slovak Republic,"{""continent"":""Europe"",""year"":""2007""}",pop,5447502
+f8a882e17d949138,"Congo, Dem. Rep.","{""continent"":""Africa"",""year"":""2007""}",lifeExp,46.462
+05b9412dc174d99a,Switzerland,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,81.701
+a3cfe83531c4ae3e,Malawi,"{""continent"":""Africa"",""year"":""2007""}",pop,13327079
+3be4cd3f01853a1a,Croatia,"{""continent"":""Europe"",""year"":""2007""}",gdpPercap,14619.22272
+86a2f102e07a287d,Eritrea,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,58.04
+4ce2c210c3dc0def,Lesotho,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,42.592
+2f8089b9bd7457bf,Colombia,"{""continent"":""Americas"",""year"":""2007""}",pop,44227550
+fef6d58c5ac01a09,Albania,"{""continent"":""Europe"",""year"":""2007""}",pop,3600523
+af7b3db0b9723bc2,Vietnam,"{""continent"":""Asia"",""year"":""2007""}",pop,85262356
+b26b3ff803c304ab,Morocco,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,71.164
+2ac8f77984964417,Australia,"{""continent"":""Oceania"",""year"":""2007""}",gdpPercap,34435.36744
+00ed4fdf41b1039a,Sudan,"{""continent"":""Africa"",""year"":""2007""}",pop,42292929
+0310722bdfd4c73e,Dominican Republic,"{""continent"":""Americas"",""year"":""2007""}",gdpPercap,6025.374752
+d8c404455e5a3ab3,Brazil,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,72.39
+8d8e3ce3a76f9ad2,Montenegro,"{""continent"":""Europe"",""year"":""2007""}",lifeExp,74.543
+695f53fc45985509,Afghanistan,"{""continent"":""Asia"",""year"":""2007""}",lifeExp,43.828
+e0031852a26ea02d,Angola,"{""continent"":""Africa"",""year"":""2007""}",gdpPercap,4797.231267
+5ad7e09565347187,Jamaica,"{""continent"":""Americas"",""year"":""2007""}",lifeExp,72.567
+7ad7c92a060c04a1,Swaziland,"{""continent"":""Africa"",""year"":""2007""}",lifeExp,39.613
+370a52d029fafd64,France,"{""continent"":""Europe"",""year"":""2007""}",pop,61083916
+47bc12e133fdfce8,Guinea-Bissau,"{""continent"":""Africa"",""year"":""2007""}",pop,1472041
+776024879eecc05a,Thailand,"{""continent"":""Asia"",""year"":""2007""}",gdpPercap,7458.396327

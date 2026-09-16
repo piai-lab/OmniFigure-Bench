@@ -1,0 +1,70 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-f94ba1ace866f20eb8ae",
+  "model": {
+    "dimensions": [
+      {
+        "id": "term_id",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "term",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "pvalue",
+        "concept": "statistics.p_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_enrichment",
+        "dimensions": [
+          {
+            "id": "term_id",
+            "ref": "term_id"
+          },
+          {
+            "id": "term",
+            "ref": "term"
+          }
+        ],
+        "measures": [
+          {
+            "id": "pvalue",
+            "ref": "pvalue"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "term_key",
+        "op": "key",
+        "fact": "provided_enrichment",
+        "dimensions": [
+          "term_id"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_enrichment"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "f5408e3924ac1337d36b87a5543e2a18050bfcbb467a3fdedb7469640efe50d7"
+}

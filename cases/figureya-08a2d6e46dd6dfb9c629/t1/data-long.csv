@@ -1,0 +1,31 @@
+Term,metric,value
+"regulation of transcription, DNA-templat... GO:0006355",Count,206
+"regulation of transcription, DNA-templat... GO:0006355",Pop.Hits,73
+"regulation of transcription, DNA-templat... GO:0006355",PValue,0.00028
+metanephros development GO:0001656,Count,17
+metanephros development GO:0001656,Pop.Hits,8
+metanephros development GO:0001656,PValue,0.00147
+hippocampus development GO:0021766,Count,8
+hippocampus development GO:0021766,Pop.Hits,7
+hippocampus development GO:0021766,PValue,0.00515
+negative regulation of transcription fro... GO:0000122,Count,62
+negative regulation of transcription fro... GO:0000122,Pop.Hits,25
+negative regulation of transcription fro... GO:0000122,PValue,0.01306
+response to glucose GO:0009749,Count,13
+response to glucose GO:0009749,Pop.Hits,8
+response to glucose GO:0009749,PValue,0.01922
+G1/S transition of mitotic cell cycle GO:0000082,Count,9
+G1/S transition of mitotic cell cycle GO:0000082,Pop.Hits,6
+G1/S transition of mitotic cell cycle GO:0000082,PValue,0.01959
+negative regulation of oligodendrocyte d... GO:0048715,Count,3
+negative regulation of oligodendrocyte d... GO:0048715,Pop.Hits,3
+negative regulation of oligodendrocyte d... GO:0048715,PValue,0.02014
+thyroid gland development GO:0030878,Count,3
+thyroid gland development GO:0030878,Pop.Hits,3
+thyroid gland development GO:0030878,PValue,0.02014
+anterior/posterior pattern specification GO:0009952,Count,23
+anterior/posterior pattern specification GO:0009952,Pop.Hits,11
+anterior/posterior pattern specification GO:0009952,PValue,0.02132
+Type II pneumocyte differentiation GO:0060510,Count,4
+Type II pneumocyte differentiation GO:0060510,Pop.Hits,3
+Type II pneumocyte differentiation GO:0060510,PValue,0.06428

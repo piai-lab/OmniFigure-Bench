@@ -1,0 +1,94 @@
+{
+  "id": "bizard-71ebd7e85fbff343220d",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Correlation/Correlogram.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/001-flea.gz"
+    },
+    {
+      "id": "input_002_002",
+      "path": "data/002-mtcars.gz"
+    },
+    {
+      "id": "input_003_003",
+      "path": "data/003-tips.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "species": {
+          "column": "species"
+        }
+      },
+      "fact": "fact_input_001_001",
+      "input_id": "input_001_001",
+      "measures": {
+        "head": {
+          "column": "head"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "column_level"
+      },
+      "column_selector": {},
+      "combine": "columns",
+      "dimensions": {
+        "row": {
+          "column": ".row"
+        }
+      },
+      "fact": "fact_input_002_002",
+      "input_id": "input_002_002",
+      "measure": "matrix_value",
+      "measures": {},
+      "mode": "matrix"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "day": {
+          "column": "day"
+        },
+        "sex": {
+          "column": "sex"
+        },
+        "smoker": {
+          "column": "smoker"
+        },
+        "time": {
+          "column": "time"
+        }
+      },
+      "fact": "fact_input_003_003",
+      "input_id": "input_003_003",
+      "measures": {
+        "size": {
+          "column": "size"
+        },
+        "tip": {
+          "column": "tip"
+        },
+        "total_bill": {
+          "column": "total_bill"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

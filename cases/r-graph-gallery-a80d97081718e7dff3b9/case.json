@@ -1,0 +1,48 @@
+{
+  "id": "r-graph-gallery-a80d97081718e7dff3b9",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/223-faceting-with-ggplot2.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "mtcars_observations",
+      "path": "data/mtcars_observations.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cyl": {
+          "column": "cyl"
+        },
+        "vehicle": {
+          "column": "vehicle"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "mtcars_observations",
+      "measures": {
+        "mpg": {
+          "column": "mpg"
+        },
+        "wt": {
+          "column": "wt"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json",
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "r-graph-gallery-051f77caaf631323c69c",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/327-chloropleth-map-from-geojson-with-ggplot2.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_district_restaurant_counts",
+      "path": "data/primary_district_restaurant_counts.parquet"
+    },
+    {
+      "id": "primary_southern_commune_boundaries",
+      "path": "data/primary_southern_commune_boundaries.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "an": {
+          "column": "an"
+        },
+        "dciris": {
+          "column": "dciris"
+        },
+        "dep": {
+          "column": "dep"
+        },
+        "depcom": {
+          "column": "depcom"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "reg": {
+          "column": "reg"
+        },
+        "typequ": {
+          "column": "typequ"
+        }
+      },
+      "fact": "district_restaurant_counts",
+      "input_id": "primary_district_restaurant_counts",
+      "measures": {
+        "nb_equip": {
+          "column": "nb_equip"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "code": {
+          "column": "code"
+        },
+        "geometry": {
+          "column": "geometry"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "southern_commune_boundaries",
+      "input_id": "primary_southern_commune_boundaries",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

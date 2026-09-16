@@ -1,0 +1,158 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-d7a0458c9761d289ed71",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "date",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "time_utc",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "region",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.latitude",
+        "id": "latitude",
+        "unit": "degree",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.longitude",
+        "id": "longitude",
+        "unit": "degree",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "geometry",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "depth_km",
+        "unit": "km",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "earthquake_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "date",
+            "ref": "date"
+          },
+          {
+            "id": "time_utc",
+            "ref": "time_utc"
+          },
+          {
+            "id": "region",
+            "ref": "region"
+          },
+          {
+            "id": "latitude",
+            "ref": "latitude"
+          },
+          {
+            "id": "longitude",
+            "ref": "longitude"
+          }
+        ],
+        "measures": [
+          {
+            "id": "depth_km",
+            "ref": "depth_km"
+          }
+        ]
+      },
+      {
+        "id": "world_boundaries",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "name",
+            "ref": "name"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "earthquake_observations",
+        "id": "earthquake_observations_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "world_boundaries",
+        "id": "world_boundaries_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "earthquake_observations",
+      "world_boundaries"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "3aa54e673e17d7ba97c75fad049c3b6a77a5a3e52ed575c12f05964428314ba2"
+}

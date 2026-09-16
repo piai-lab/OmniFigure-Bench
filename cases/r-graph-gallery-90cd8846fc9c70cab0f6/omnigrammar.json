@@ -1,0 +1,82 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-90cd8846fc9c70cab0f6",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "structure.category",
+        "id": "name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "period_start",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "period_end",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "count",
+        "unit": "infections",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "name",
+            "ref": "name"
+          },
+          {
+            "id": "period_start",
+            "ref": "period_start"
+          },
+          {
+            "id": "period_end",
+            "ref": "period_end"
+          }
+        ],
+        "measures": [
+          {
+            "id": "count",
+            "ref": "count"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "name"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "8e3acdb23c3a15e88535651085c239291d920b35a337d9def9284ffb27226b30"
+}

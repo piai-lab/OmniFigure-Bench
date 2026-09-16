@@ -1,0 +1,43 @@
+{
+  "id": "python-graph-gallery-f41ed9148f42b6c8361e",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-waffle-chart-as-share.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/primary_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "lab": {
+          "column": "lab"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "type": {
+          "column": "type"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "primary_observations",
+      "measures": {
+        "percent": {
+          "column": "percent"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

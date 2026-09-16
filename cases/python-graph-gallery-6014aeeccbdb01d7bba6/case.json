@@ -1,0 +1,65 @@
+{
+  "id": "python-graph-gallery-6014aeeccbdb01d7bba6",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/basic-sankey-diagram-with-pysankey.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/primary_observations.parquet"
+    },
+    {
+      "id": "fruit_predictions",
+      "path": "data/fruit_predictions.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "customer": {
+          "column": "customer"
+        },
+        "good": {
+          "column": "good"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "primary_observations",
+      "measures": {
+        "revenue": {
+          "column": "revenue"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "predicted": {
+          "column": "predicted"
+        },
+        "true": {
+          "column": "true"
+        }
+      },
+      "fact": "fruit_predictions",
+      "input_id": "fruit_predictions",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

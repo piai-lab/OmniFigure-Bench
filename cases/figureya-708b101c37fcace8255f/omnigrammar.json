@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-708b101c37fcace8255f",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "gender",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "fstat",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "bmi",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "temporal.survival_time",
+        "id": "lenfol",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "patient_heart_disease",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "gender",
+            "ref": "gender"
+          },
+          {
+            "id": "fstat",
+            "ref": "fstat"
+          }
+        ],
+        "measures": [
+          {
+            "id": "bmi",
+            "ref": "bmi"
+          },
+          {
+            "id": "lenfol",
+            "ref": "lenfol"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "patient_heart_disease",
+        "id": "patient_heart_disease_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "patient_heart_disease"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "7605fe863d0c1958d346840f4ab497d857ac74e648b38f1d68d23b7f59d4c756"
+}

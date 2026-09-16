@@ -1,0 +1,43 @@
+{
+  "id": "r-graph-gallery-968b8677204917fcd6f5",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/223-faceting-with-ggplot2.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "baby_name_counts",
+      "path": "data/baby_name_counts.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "name": {
+          "column": "name"
+        },
+        "sex": {
+          "column": "sex"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "baby_name_counts",
+      "measures": {
+        "n": {
+          "column": "n"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

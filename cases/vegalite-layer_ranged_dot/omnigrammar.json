@@ -1,0 +1,73 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "vegalite-layer_ranged_dot",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "unit": "year",
+        "value": {
+          "kind": "ordinal"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "country",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.duration",
+        "id": "life_expect",
+        "unit": "year",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "observations",
+        "dimensions": [
+          {
+            "id": "year",
+            "ref": "year"
+          },
+          {
+            "id": "country",
+            "ref": "country"
+          }
+        ],
+        "measures": [
+          {
+            "id": "life_expect",
+            "ref": "life_expect"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "country",
+          "year"
+        ],
+        "fact": "observations",
+        "id": "observation_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "94398f22c6c2476e330c3b683c2cedadd3895781fbfa96cda54fd6eecddb2938"
+}

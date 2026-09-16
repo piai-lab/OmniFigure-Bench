@@ -1,0 +1,83 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-52d6ea82db8722efbbbf",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "year",
+        "concept": "temporal.timepoint",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "psavert",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "%"
+      },
+      {
+        "id": "uempmed",
+        "concept": "temporal.duration",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "weeks"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          }
+        ],
+        "measures": [
+          {
+            "id": "psavert",
+            "ref": "psavert"
+          },
+          {
+            "id": "uempmed",
+            "ref": "uempmed"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "8483443949bcbcd89e1ebcdeea7e413fc0b7591bb9b36b3cab65811a85401b1c"
+}

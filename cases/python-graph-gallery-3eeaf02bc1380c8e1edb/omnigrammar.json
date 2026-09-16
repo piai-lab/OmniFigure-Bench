@@ -1,0 +1,94 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-3eeaf02bc1380c8e1edb",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "country_name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "academic_year",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "participants_x",
+        "unit": "person",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "participants_y",
+        "unit": "person",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "country_year_mobility",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "country_name",
+            "ref": "country_name"
+          },
+          {
+            "id": "academic_year",
+            "ref": "academic_year"
+          }
+        ],
+        "measures": [
+          {
+            "id": "participants_x",
+            "ref": "participants_x"
+          },
+          {
+            "id": "participants_y",
+            "ref": "participants_y"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "country_year_mobility",
+        "id": "country_year_mobility_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "country_year_mobility"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "eb28097b6b5f263c730ba6be3b6a01fb4c253e44583e91e507638d5dee937d22"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "python-graph-gallery-00f0308b49028d1b6fad",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-line-chart-small-multiple.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "consumer_confidence",
+      "path": "data/consumer_confidence.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "country": {
+          "column": "country"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "time": {
+          "column": "Time"
+        }
+      },
+      "fact": "consumer_confidence",
+      "input_id": "consumer_confidence",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

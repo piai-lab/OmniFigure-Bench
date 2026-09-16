@@ -1,0 +1,78 @@
+{
+  "id": "figureya-04d689c0c628e8404e27",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa36nSurvV3/FigureYa36nSurvV3.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_patient_survival",
+      "path": "data/primary_patient_survival.parquet"
+    },
+    {
+      "id": "primary_patient_gene_expression",
+      "path": "data/primary_patient_gene_expression.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "fustat": {
+          "column": "fustat"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "patient": {
+          "column": "patient"
+        }
+      },
+      "fact": "patient_survival",
+      "input_id": "primary_patient_survival",
+      "measures": {
+        "futime": {
+          "column": "futime"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "gene"
+      },
+      "column_selector": {
+        "include": [
+          "AKAP12",
+          "MAP2K6"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "patient": {
+          "column": "patient"
+        }
+      },
+      "fact": "patient_gene_expression",
+      "input_id": "primary_patient_gene_expression",
+      "measure": "expression",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json",
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

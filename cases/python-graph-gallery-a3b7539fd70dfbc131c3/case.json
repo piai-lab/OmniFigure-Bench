@@ -1,0 +1,49 @@
+{
+  "id": "python-graph-gallery-a3b7539fd70dfbc131c3",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/532-customizing-circular-barplot-in-matplotlib.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "dialog_lines",
+      "path": "data/dialog_lines.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "episode": {
+          "column": "episode"
+        },
+        "id": {
+          "column": "id"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "text": {
+          "column": "text"
+        },
+        "to": {
+          "column": "to"
+        }
+      },
+      "fact": "dialog_lines",
+      "input_id": "dialog_lines",
+      "measures": {
+        "number": {
+          "column": "number"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

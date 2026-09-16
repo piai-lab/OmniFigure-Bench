@@ -1,0 +1,68 @@
+{
+  "id": "r-graph-gallery-bccc8de9a37fcfa4303f",
+  "question": "Reproduce the source program's boxplot for value within names. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "ce6f845582bec02456cafe194575b4f0c6e450d9e66d76bec13a2642305e09d8",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "value",
+            "id": "value",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "names",
+            "id": "names",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "names"
+    ]
+  },
+  "samples": [
+    {
+      "id": "239e21b84d4221525ea8",
+      "inputs": [
+        "239e21b84d4221525ea8/measurements.parquet",
+        "239e21b84d4221525ea8/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "41245f2f6e481e8ed6b0",
+      "inputs": [
+        "41245f2f6e481e8ed6b0/measurements.parquet",
+        "41245f2f6e481e8ed6b0/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

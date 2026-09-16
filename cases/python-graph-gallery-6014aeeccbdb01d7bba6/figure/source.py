@@ -1,0 +1,8 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import pandas as pd\n\n# Import the sankey function from the sankey module within pySankey\nfrom pySankey.sankey import sankey', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile('url = "https://raw.githubusercontent.com/anazalea/pySankey/master/pysankey/fruits.txt"\ndf = pd.read_csv(url, sep=" ", names=["true", "predicted"])\n\ncolors = {\n    "apple": "#f71b1b",\n    "blueberry": "#1b7ef7",\n    "banana": "#f3f71b",\n    "lime": "#12e23f",\n    "orange": "#f78c1b"\n}\n\nsankey(df["true"], df["predicted"], aspect=20, colorDict=colors, fontsize=12)', 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('url = "https://raw.githubusercontent.com/anazalea/pySankey/master/pysankey/customers-goods.csv"\ndf = pd.read_csv(url, sep=",")\n\nsankey(\n    left=df["customer"], right=df["good"], \n    leftWeight= df["revenue"], rightWeight=df["revenue"], \n    aspect=20, fontsize=20\n)', 'cell-3', 'exec'), globals(), globals())
+
+exec(compile('import matplotlib.pyplot as plt\n\n# Create Sankey diagram again\nsankey(\n    left=df["customer"], right=df["good"], \n    leftWeight= df["revenue"], rightWeight=df["revenue"], \n    aspect=20, fontsize=20\n)\n\n# Get current figure\n\ndf = pd.read_csv("data/001-python-graph-gallery-6014aeeccbdb01d7bba6.gz", compression="gzip")\n\nfig = plt.gcf()\n\n# Set size in inches\nfig.set_size_inches(6, 6)\n\n# Set the color of the background to white\nfig.set_facecolor("w")\n\n# Save the figure\nfig.savefig("customers-goods.png", bbox_inches="tight", dpi=150)', 'cell-4', 'exec'), globals(), globals())

@@ -1,0 +1,111 @@
+{
+  "id": "bizard-1cf711ddff17cd1146e7",
+  "question": "Use the supplied measurements to produce aligned patient-level risk-score, survival-outcome and gene-expression panels ordered by risk score. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "patient_level_multiview_alignment",
+  "intervention": "cohort_split",
+  "family": "7601c62f1ef81dffac7cd925e812fd36488e055363474cb477acdd4708c57cbe",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "time",
+            "id": "time",
+            "kind": "measure",
+            "concept": "temporal.survival_time",
+            "value_kind": "number"
+          },
+          {
+            "column": "event",
+            "id": "event",
+            "kind": "dimension",
+            "concept": "statistics.event_status",
+            "value_kind": "category"
+          },
+          {
+            "column": "riskscore",
+            "id": "riskscore",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "TAGLN2",
+            "id": "TAGLN2",
+            "kind": "measure",
+            "concept": "measurement.expression",
+            "value_kind": "number"
+          },
+          {
+            "column": "PDPN",
+            "id": "PDPN",
+            "kind": "measure",
+            "concept": "measurement.expression",
+            "value_kind": "number"
+          },
+          {
+            "column": "TIMP1",
+            "id": "TIMP1",
+            "kind": "measure",
+            "concept": "measurement.expression",
+            "value_kind": "number"
+          },
+          {
+            "column": "EMP3",
+            "id": "EMP3",
+            "kind": "measure",
+            "concept": "measurement.expression",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "22d3d847df6cab04a686",
+      "inputs": [
+        "22d3d847df6cab04a686/design.csv",
+        "22d3d847df6cab04a686/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "ef2ad34c7dfdf3d12c1b",
+      "inputs": [
+        "ef2ad34c7dfdf3d12c1b/design.csv",
+        "ef2ad34c7dfdf3d12c1b/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

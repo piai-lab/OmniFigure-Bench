@@ -1,0 +1,353 @@
+opaque_id,vehicle,role,value
+b1182aa62974f245,Chrysler Imperial,disp,440
+2e62f49b59ae3f8f,Fiat 128,am,1
+3c53684c52221a10,Chrysler Imperial,gear,3
+dff2c294806189e3,Porsche 914-2,wt,2.14
+592181d3639f8baa,Merc 280,am,0
+0ef7e697cf520372,Datsun 710,qsec,18.61
+57527d54abc2235c,Toyota Corona,carb,1
+2150a41f0c0c08bd,Camaro Z28,wt,3.84
+2ddd8ad1e02ae244,Ford Pantera L,gear,5
+d4365d089dccc7fe,Cadillac Fleetwood,carb,4
+32a2d85867791c71,Duster 360,drat,3.21
+a51788f9733e2d48,Lotus Europa,wt,1.513
+1c3a9100cabbc764,Mazda RX4 Wag,drat,3.9
+d705e039b4fe17c9,Datsun 710,am,1
+0a9b02af18305b1c,Lincoln Continental,carb,4
+42842309d996ac53,Merc 240D,am,0
+5b8d3f2468d74107,Lincoln Continental,cyl,8
+ee880ebf674a389d,Hornet 4 Drive,cyl,6
+2108381b615d621d,Hornet Sportabout,disp,360
+1c234608e57fe246,Maserati Bora,vs,0
+063322d0c6bebaa4,Merc 240D,qsec,20
+2ded5f7f46b47e08,Ford Pantera L,qsec,14.5
+25c9466b40b37c04,Dodge Challenger,cyl,8
+f6c24a3dc87d52f5,Datsun 710,disp,108
+d5d88923fff2dcc3,Lotus Europa,gear,5
+e9fc4929d1f95b27,Fiat 128,disp,78.7
+8e00237307e367ae,Datsun 710,wt,2.32
+6a67c0f09b229c14,Mazda RX4 Wag,disp,160
+1ec05b93b676cddd,Merc 450SE,hp,180
+080ed4e0dbe13066,Fiat X1-9,carb,1
+cf66bb252663638f,Hornet 4 Drive,drat,3.08
+d39695b4ae9fd9b6,AMC Javelin,mpg,15.2
+746dc6baa9025f08,Chrysler Imperial,wt,5.345
+245160d9fbb0597d,Hornet Sportabout,am,0
+2b5fb6e8badaa77a,Hornet 4 Drive,qsec,19.44
+91f444228825db1a,Merc 450SL,drat,3.07
+7c776068538d6661,Merc 280C,am,0
+b65b715df37bc279,Merc 280,disp,167.6
+cd61d977697836b1,Ferrari Dino,am,1
+a8a05a9d8670666e,Cadillac Fleetwood,wt,5.25
+ca5786f9606f2529,Lotus Europa,qsec,16.9
+fa1797e203d5a736,AMC Javelin,am,0
+92efa53e9ce716f2,Pontiac Firebird,drat,3.08
+30cb8a00a16b5258,Maserati Bora,cyl,8
+adeaf11cbc07ac9d,Porsche 914-2,drat,4.43
+8354f9c9a9e41733,Camaro Z28,qsec,15.41
+4e60ec35c05e421d,Ford Pantera L,mpg,15.8
+515b3d9e0e467f25,Ferrari Dino,qsec,15.5
+df7d20416f731686,Merc 280C,hp,123
+764b2d647099491c,Merc 280,qsec,18.3
+3e4f7529bb6c5743,Merc 280,vs,1
+24f644aafa303e00,Hornet 4 Drive,vs,1
+ba5c619817925d22,Fiat 128,hp,66
+cf99244632d1ffdf,Lincoln Continental,am,0
+00fe07282677a39a,Honda Civic,am,1
+d931366df0341971,Volvo 142E,cyl,4
+ba55a57be0e57ac3,Pontiac Firebird,am,0
+3705d679a9ca08f4,Merc 280,drat,3.92
+0f2168dd3f97c477,Merc 280,cyl,6
+854217937d7e848f,Porsche 914-2,hp,91
+3cb5ee5132e888ad,Hornet Sportabout,vs,0
+0bddc4e5743b710f,Merc 280C,drat,3.92
+8ce51b863d27406c,Cadillac Fleetwood,drat,2.93
+bef5ea1416874cc6,Pontiac Firebird,hp,175
+44401b0011499f52,Merc 450SLC,gear,3
+698bed73fc17ef21,Ford Pantera L,cyl,8
+1f752e5d2272fc62,Merc 230,drat,3.92
+bda6865fa7a07464,Volvo 142E,vs,1
+1d853baca10dd16d,Fiat X1-9,vs,1
+f60c483bd6b068bf,Volvo 142E,hp,109
+ca73fb3daaafd7c9,Fiat X1-9,disp,79
+4f26ef0ce6b0d94f,Mazda RX4,cyl,6
+f6dccc05257436c3,Merc 450SE,gear,3
+32771467eac24c83,Porsche 914-2,carb,2
+bbfdac0c32b8b5cd,Lotus Europa,am,1
+ccb6c19d82f4b4c2,AMC Javelin,qsec,17.3
+7f484cc6212739f6,Fiat 128,carb,1
+669fc006d524f65a,Fiat X1-9,hp,66
+3d9a03db2b679289,Ferrari Dino,disp,145
+34ff1084a472284b,Hornet 4 Drive,gear,3
+cbb0238600dea58e,Mazda RX4,disp,160
+5c6cf8f0c4b604f6,Maserati Bora,mpg,15
+cf06edf5406c6587,Valiant,qsec,20.22
+cc910f737cde0ea2,Merc 450SE,am,0
+740388a41f8a8dc3,Honda Civic,disp,75.7
+aa53ba149efcde46,Duster 360,qsec,15.84
+513414499faa7631,Toyota Corona,drat,3.7
+e5ed7efc65412023,AMC Javelin,vs,0
+d119f8393390e6f0,Lincoln Continental,mpg,10.4
+129f4defd0ec657b,Duster 360,vs,0
+8c540111ed7876bc,Hornet 4 Drive,wt,3.215
+938bd4e147bfad0a,Mazda RX4 Wag,gear,4
+9d1d6877f16bc2bd,Toyota Corolla,vs,1
+96b0465a7f363136,Cadillac Fleetwood,hp,205
+0a231c0423ece4bf,Merc 450SE,disp,275.8
+89166c8c2ea44a84,Dodge Challenger,mpg,15.5
+57f7e23a774efff2,Toyota Corolla,hp,65
+c936ea4565fa8fb8,Merc 280,gear,4
+b1c457c020153d57,Merc 230,hp,95
+8457c2ebeddeba78,Fiat X1-9,qsec,18.9
+6d3bdacb963ef3fa,Fiat 128,wt,2.2
+3d517923c4091729,Honda Civic,gear,4
+e156b930b00a9dd2,Chrysler Imperial,vs,0
+958a11faa3de6e8f,Mazda RX4,wt,2.62
+f49fdd96abb096b9,Toyota Corona,wt,2.465
+4a590aa896cc0fec,Merc 450SL,mpg,17.3
+b8c8f6751a744089,Ford Pantera L,vs,0
+5b244397cb8ac94f,Hornet 4 Drive,carb,1
+68217ab04718bd52,Merc 450SLC,wt,3.78
+c7e32a9a0fa6d36a,Merc 280C,disp,167.6
+aad062be7f80f00e,Porsche 914-2,mpg,26
+37e57aebea307b60,Datsun 710,drat,3.85
+62c9bbda2b0827d9,Lotus Europa,disp,95.1
+fc47fde8b2bad940,Honda Civic,vs,1
+d60c60003d4e86aa,Cadillac Fleetwood,disp,472
+a26cf35315693118,Merc 280,carb,4
+eee1a9ab9a84a96e,Ford Pantera L,carb,4
+c1f7f35a895f45bd,Fiat X1-9,gear,4
+ce2c7c987001d71d,Mazda RX4,carb,4
+0cd38d5516c11878,Merc 450SL,carb,3
+b02e4c9105764fdf,Toyota Corolla,qsec,19.9
+ba59f47364d65f51,Lincoln Continental,gear,3
+1b0f66267ecc4b23,Merc 450SE,qsec,17.4
+59d6ee9df97fc387,Volvo 142E,am,1
+2d4b7658b76acf8e,Valiant,mpg,18.1
+8959f21f5fcf7749,Toyota Corona,am,0
+372c2d966e002690,Camaro Z28,carb,4
+55fbac6f7d989586,Ford Pantera L,disp,351
+5c694f8de39312eb,Maserati Bora,gear,5
+3ef949a321e35d2b,Hornet Sportabout,gear,3
+e904fb2f32c77677,Merc 450SL,cyl,8
+34b2ff8f691f0814,Ferrari Dino,wt,2.77
+6e98652d0d6a9e0c,Lincoln Continental,vs,0
+be919a75df84b9ef,Ford Pantera L,drat,4.22
+837e412c4a28865e,Camaro Z28,gear,3
+ff214d5c329c6927,Lotus Europa,drat,3.77
+03b77245963846b5,Honda Civic,qsec,18.52
+f457aeb5276e337a,Mazda RX4,qsec,16.46
+adc46e2bec5b0d73,Maserati Bora,carb,8
+304ec641035f62ae,Merc 450SLC,drat,3.07
+99d8d2e1db3798ae,Merc 450SE,vs,0
+60236161e0597baf,Maserati Bora,qsec,14.6
+747454608bdd2d5c,Pontiac Firebird,wt,3.845
+721f6466b15d7963,Merc 280,wt,3.44
+649be644b16fc35b,Merc 450SLC,carb,3
+5b5ee524756dfdc7,Merc 450SL,qsec,17.6
+a8fa31e6274dae29,Cadillac Fleetwood,cyl,8
+1f2d4a65585ad128,Duster 360,mpg,14.3
+14e5c0f25366c48a,Duster 360,am,0
+ed61011296f801b1,Porsche 914-2,gear,5
+875fb1e244946689,Mazda RX4 Wag,mpg,21
+6ff7228b34d80b6c,Lincoln Continental,wt,5.424
+50558eac254c6399,Cadillac Fleetwood,gear,3
+0f56638004501f0c,Lotus Europa,hp,113
+d4aa29ee54aeebd0,Duster 360,gear,3
+00fa174e0f6241fa,Merc 280C,cyl,6
+dfb71a8553c1b271,Merc 450SL,am,0
+3e7e7006ff2675ac,Dodge Challenger,wt,3.52
+75332234782955d2,Merc 280,mpg,19.2
+0ca20a0a4f466b65,Valiant,am,0
+011e6ffe969331e8,Fiat X1-9,cyl,4
+93df2651931a38b2,Camaro Z28,vs,0
+e10e81f4c2babb77,Merc 450SE,drat,3.07
+9926700dcf828de4,Merc 280C,wt,3.44
+65b73475289042dc,Camaro Z28,disp,350
+1f3b2e83abd51cce,Merc 450SL,vs,0
+a356e51efd0a9d8a,Lincoln Continental,hp,215
+b7c9f5c4375dccc1,Lotus Europa,cyl,4
+7b1a3e722fdbc3f5,Dodge Challenger,disp,318
+569ee97b786e1102,Datsun 710,mpg,22.8
+b17b9c17c3e90dd5,Dodge Challenger,qsec,16.87
+4465dddabf59520a,Mazda RX4,vs,0
+7b70bd8d4e941786,Maserati Bora,drat,3.54
+6f4b33affe0e9b0e,Hornet Sportabout,drat,3.15
+47dc9bff46925a93,Chrysler Imperial,drat,3.23
+b75c8d4a03f0df12,AMC Javelin,hp,150
+e39bf68c6d8d726a,Volvo 142E,gear,4
+316c4c06fd6fd1d9,Honda Civic,cyl,4
+668ad876ad64f6d6,Dodge Challenger,am,0
+756aad40b7d72368,Merc 450SE,cyl,8
+24ab57e2c015dca3,Hornet Sportabout,cyl,8
+276970ada6773586,Merc 230,cyl,4
+778fea837c1d92f2,Pontiac Firebird,carb,2
+94c079fe9de6cbf5,Toyota Corona,hp,97
+6eca049cfacee9ac,Fiat 128,drat,4.08
+6bb1719e4579f0e0,Duster 360,disp,360
+48aa08efcb2abd0f,Camaro Z28,am,0
+481e09d2499aa51e,Pontiac Firebird,gear,3
+c9a3224fb533ba76,Fiat X1-9,drat,4.08
+724d34ce41ebceed,Valiant,carb,1
+e925fbf5e0d7437a,Fiat 128,mpg,32.4
+13dfff08e5e57d5a,Merc 230,wt,3.15
+faf9dc94636fd170,Valiant,vs,1
+08eb4b23a109c925,Hornet 4 Drive,mpg,21.4
+016a43bd26aa1aec,Ford Pantera L,wt,3.17
+7f265cf16482edca,Lincoln Continental,qsec,17.82
+f1c7dbaf81f8e2ce,AMC Javelin,wt,3.435
+987d58d5a3454851,AMC Javelin,disp,304
+8be190e4a1cf840d,Merc 450SLC,am,0
+822701698565c857,Toyota Corolla,carb,1
+5bf44ea70e60fbfc,Mazda RX4,gear,4
+6e692bc4be03618c,Lotus Europa,carb,2
+496c2c5c51e4c13f,Fiat X1-9,wt,1.935
+fa6d28371886dd64,Mazda RX4 Wag,wt,2.875
+06c623b4d98d05c9,Ferrari Dino,hp,175
+76bd33a4fca48cc4,Porsche 914-2,vs,0
+e61e65afaf094deb,Toyota Corolla,cyl,4
+c6ae39973ff16c22,Fiat 128,qsec,19.47
+306150139d061247,AMC Javelin,drat,3.15
+2ba574aeb4c06b85,Lotus Europa,vs,1
+5f15496f0295cee5,Merc 240D,disp,146.7
+adcf5b0c61d8e3a6,Fiat X1-9,mpg,27.3
+1514ccfa7a6800f5,Merc 240D,gear,4
+7d0c471c62855a79,Volvo 142E,carb,2
+788ff20fdb765ca7,Valiant,wt,3.46
+729e5aea731fde2a,Porsche 914-2,am,1
+64bff4c63acc608e,Chrysler Imperial,hp,230
+b8f8b4c4103fe2c6,Maserati Bora,wt,3.57
+f4a9c38201237ecb,Toyota Corona,mpg,21.5
+fbbaab436e777b91,Datsun 710,carb,1
+890d9d94556c2daf,Hornet Sportabout,wt,3.44
+5429aeddbdb52d3b,Volvo 142E,drat,4.11
+661fba3ab23256fa,Merc 450SE,carb,3
+e84cdd10171bb399,Ferrari Dino,gear,5
+5599ec4f2a3f48d9,Merc 280C,gear,4
+a4d7af21a10e7c47,Dodge Challenger,vs,0
+7c42e9472a82df8d,Hornet 4 Drive,disp,258
+121939d749c485aa,Cadillac Fleetwood,qsec,17.98
+7260365319064815,Chrysler Imperial,carb,4
+aee2bdcd29cd6c77,Toyota Corona,cyl,4
+018bbc2a54250dc8,Chrysler Imperial,cyl,8
+402b118059e65217,Dodge Challenger,gear,3
+f343ba130f6593e2,Datsun 710,vs,1
+9f66c8b49687a5ed,Camaro Z28,drat,3.73
+e5f280940d9ae08a,Toyota Corona,vs,1
+22e92a87b8c4731a,Merc 240D,mpg,24.4
+8c796b565a62acf0,Merc 450SL,hp,180
+d7158ac3bd464bab,Cadillac Fleetwood,mpg,10.4
+5320459e11cef6cd,Ferrari Dino,cyl,6
+3dfea22564486ff2,Lincoln Continental,drat,3
+d513111cd9b24705,Chrysler Imperial,am,0
+944849deba98c309,Fiat 128,vs,1
+e9ae1f8714ad1a36,Mazda RX4,hp,110
+6bc72d26d36cba83,Lincoln Continental,disp,460
+65726c0bdeca00e1,Merc 450SLC,vs,0
+730e02e947f79a96,Pontiac Firebird,cyl,8
+8d45af0f98be1e27,Hornet Sportabout,qsec,17.02
+5737d775c9b61bc3,Volvo 142E,disp,121
+887e6c5eebf76caf,Merc 240D,hp,62
+f041e72dda8afa74,Hornet Sportabout,hp,175
+b2e07ed4d4e97b26,Duster 360,cyl,8
+7e6a317cd00f24cf,Valiant,hp,105
+3faa19423737ce39,Merc 450SLC,hp,180
+3f6b9c6a1821280c,Ford Pantera L,am,1
+8aa9d0078a02cdf6,Honda Civic,drat,4.93
+8450f0ada2391be3,Toyota Corolla,am,1
+de69d38cbfbbb782,Mazda RX4 Wag,cyl,6
+d0ca0f8dc3e88528,Ferrari Dino,carb,6
+9ce67f69df19d3e4,Merc 280C,vs,1
+e20e949898fc36f6,Datsun 710,cyl,4
+7dc84e8a843a4e2d,Merc 450SE,wt,4.07
+3ec7773d51730370,Duster 360,hp,245
+ab4bc129c7051991,Valiant,drat,2.76
+603cabe54c0dc5f2,Merc 230,disp,140.8
+7a57dbae1bf838a0,Pontiac Firebird,qsec,17.05
+7fa7d34527ab2e0b,Mazda RX4,drat,3.9
+a02a512ecd5e72fe,Valiant,cyl,6
+b40278257bc42653,AMC Javelin,carb,2
+d3c5d94caa5fc862,Hornet Sportabout,carb,2
+4f4e407cbc721a77,Mazda RX4 Wag,vs,0
+ac5cccf62a8da917,AMC Javelin,cyl,8
+2f5c2d34f2eb8e24,Merc 450SE,mpg,16.4
+e11331f8855fe28e,Merc 280,hp,123
+f934da636e2b9200,Mazda RX4 Wag,am,1
+54bccb4f1211a54f,Toyota Corolla,disp,71.1
+6117c9f183099528,Ford Pantera L,hp,264
+38e306d60465d9af,Duster 360,wt,3.57
+8eeaf7e98a1fc7c3,Fiat 128,cyl,4
+d0ddab8f19d059fd,Volvo 142E,qsec,18.6
+17b5d1ad930bf3d0,Maserati Bora,disp,301
+60d2c4a14030f679,Toyota Corona,disp,120.1
+16d75fa834cfdaec,Valiant,disp,225
+beba24279a37858a,Volvo 142E,mpg,21.4
+e9ff2eb29d7dfc70,Merc 230,am,0
+066c1de7716f7e81,Honda Civic,carb,2
+6ce6d61c41dcdbb2,Porsche 914-2,disp,120.3
+cbc8359b1459d68e,Pontiac Firebird,mpg,19.2
+9421fe5ee2502a96,Mazda RX4 Wag,hp,110
+2d9c87d463045f00,Merc 450SLC,qsec,18
+92d7f41cee7f8470,Dodge Challenger,drat,2.76
+867cd16b2b0bf162,Honda Civic,mpg,30.4
+8d1cf35c724568ab,Duster 360,carb,4
+3f6c175293f7d764,Fiat 128,gear,4
+2537bbd81ea730ab,Merc 230,mpg,22.8
+2c5897a796007d29,Valiant,gear,3
+c75720a43b8b4eed,Honda Civic,wt,1.615
+23fb6cb6ba2d1351,Merc 450SLC,cyl,8
+2efe0829b909cc9b,Camaro Z28,mpg,13.3
+29fb6ee5311668b5,Merc 280C,qsec,18.9
+db68861b773748be,Merc 450SL,disp,275.8
+185beb05058d183b,Merc 240D,drat,3.69
+cdae22c004eee964,Maserati Bora,hp,335
+f1b3246b997dceaf,Toyota Corolla,drat,4.22
+1f5629233f30029f,Ferrari Dino,vs,0
+c624eeecc23e3b61,Pontiac Firebird,vs,0
+42aba8fcfb7c00dc,Dodge Challenger,hp,150
+2971a023b1781de7,Datsun 710,gear,4
+6b34e5cf7a8dd516,Toyota Corona,qsec,20.01
+393771037a34f74d,Pontiac Firebird,disp,400
+ac05e08b9cc7761f,Merc 230,carb,2
+8850aae19d4b7066,Datsun 710,hp,93
+45b0e941d48d4215,Toyota Corolla,gear,4
+14131d84f20bcf58,Ferrari Dino,mpg,19.7
+2caab8cc32b4c3bb,Fiat X1-9,am,1
+bde355c37f7bbcba,Porsche 914-2,cyl,4
+a3374e3b84890618,Mazda RX4,am,1
+1d350a4257bcd8a4,Merc 230,gear,4
+d058e967a59051b1,Dodge Challenger,carb,2
+aa5902b7fc6194c4,Hornet 4 Drive,hp,110
+6371029df4a093fd,Lotus Europa,mpg,30.4
+f2e58dafa55051bd,Hornet Sportabout,mpg,18.7
+66caa9e877be9e9e,Mazda RX4,mpg,21
+2c629d32ed35a12b,Merc 240D,cyl,4
+2fb381fde8e2d273,Mazda RX4 Wag,qsec,17.02
+e9e2a5fbc5dbe858,Chrysler Imperial,qsec,17.42
+11bf7b7d052cabf1,Hornet 4 Drive,am,0
+a78eaddc430af73a,Chrysler Imperial,mpg,14.7
+cd35d1b07f38e728,Cadillac Fleetwood,am,0
+b1ebf271b4df29ba,Camaro Z28,cyl,8
+f418d0a4ebc4806f,Mazda RX4 Wag,carb,4
+9d22c078dc617c1b,Merc 240D,vs,1
+65a19d25d3a8d4ac,Merc 240D,carb,2
+e3961e9eb990e688,Merc 280C,carb,4
+ce784313e182bfa1,Merc 450SL,wt,3.73
+5f8c72a6f7659311,Merc 280C,mpg,17.8
+7358efbc19fe858b,Honda Civic,hp,52
+1e6b0de5b31589b5,Porsche 914-2,qsec,16.7
+15dd1ae4843a1bbb,Toyota Corolla,wt,1.835
+b833425dd23fbbfa,Merc 450SLC,disp,275.8
+e676541071f3747a,Cadillac Fleetwood,vs,0
+0882d6451e3cd2ee,Camaro Z28,hp,245
+306676780769965d,Merc 230,qsec,22.9
+0f6ae810d27bea00,Maserati Bora,am,1
+5baeed46ba4b693f,Merc 450SLC,mpg,15.2
+13d803bf3ab85529,Volvo 142E,wt,2.78
+96288d5d59fc060e,Toyota Corona,gear,3
+9eb18318f26ffdb7,AMC Javelin,gear,3
+542f5835ba681bbb,Merc 450SL,gear,3
+93dceb0d94c46962,Ferrari Dino,drat,3.62
+17509214be986f42,Merc 240D,wt,3.19
+1bd916af10a30ce6,Toyota Corolla,mpg,33.9
+a2b7a2bac01b05a5,Merc 230,vs,1

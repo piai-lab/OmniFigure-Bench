@@ -1,0 +1,3177 @@
+M49,Area,Item,Year,Unit,Value,continent
+004,Afghanistan,Maize (corn),2010,hg/ha,16448,Asia
+004,Afghanistan,Maize (corn),2011,hg/ha,16400,Asia
+004,Afghanistan,Maize (corn),2012,hg/ha,21986,Asia
+004,Afghanistan,Maize (corn),2013,hg/ha,21972,Asia
+004,Afghanistan,Maize (corn),2014,hg/ha,24882,Asia
+004,Afghanistan,Maize (corn),2015,hg/ha,21457,Asia
+004,Afghanistan,Maize (corn),2016,hg/ha,20517,Asia
+004,Afghanistan,Maize (corn),2017,hg/ha,12957,Asia
+004,Afghanistan,Maize (corn),2018,hg/ha,14727,Asia
+004,Afghanistan,Maize (corn),2019,hg/ha,19457,Asia
+004,Afghanistan,Maize (corn),2020,hg/ha,19344,Asia
+004,Afghanistan,Wheat,2010,hg/ha,19252,Asia
+004,Afghanistan,Wheat,2011,hg/ha,15179,Asia
+004,Afghanistan,Wheat,2012,hg/ha,20104,Asia
+004,Afghanistan,Wheat,2013,hg/ha,20248,Asia
+004,Afghanistan,Wheat,2014,hg/ha,20237,Asia
+004,Afghanistan,Wheat,2015,hg/ha,21959,Asia
+004,Afghanistan,Wheat,2016,hg/ha,19803,Asia
+004,Afghanistan,Wheat,2017,hg/ha,20342,Asia
+004,Afghanistan,Wheat,2018,hg/ha,22100,Asia
+004,Afghanistan,Wheat,2019,hg/ha,20951,Asia
+004,Afghanistan,Wheat,2020,hg/ha,19434,Asia
+008,Albania,Maize (corn),2010,hg/ha,66790,Europe
+008,Albania,Maize (corn),2011,hg/ha,59869,Europe
+008,Albania,Maize (corn),2012,hg/ha,67290,Europe
+008,Albania,Maize (corn),2013,hg/ha,69533,Europe
+008,Albania,Maize (corn),2014,hg/ha,69091,Europe
+008,Albania,Maize (corn),2015,hg/ha,69597,Europe
+008,Albania,Maize (corn),2016,hg/ha,64877,Europe
+008,Albania,Maize (corn),2017,hg/ha,65632,Europe
+008,Albania,Maize (corn),2018,hg/ha,72273,Europe
+008,Albania,Maize (corn),2019,hg/ha,70529,Europe
+008,Albania,Maize (corn),2020,hg/ha,70359,Europe
+008,Albania,Wheat,2010,hg/ha,39905,Europe
+008,Albania,Wheat,2011,hg/ha,42301,Europe
+008,Albania,Wheat,2012,hg/ha,41096,Europe
+008,Albania,Wheat,2013,hg/ha,41292,Europe
+008,Albania,Wheat,2014,hg/ha,40001,Europe
+008,Albania,Wheat,2015,hg/ha,39511,Europe
+008,Albania,Wheat,2016,hg/ha,39000,Europe
+008,Albania,Wheat,2017,hg/ha,40367,Europe
+008,Albania,Wheat,2018,hg/ha,36927,Europe
+008,Albania,Wheat,2019,hg/ha,40680,Europe
+008,Albania,Wheat,2020,hg/ha,43271,Europe
+012,Algeria,Maize (corn),2010,hg/ha,25827,Africa
+012,Algeria,Maize (corn),2011,hg/ha,23374,Africa
+012,Algeria,Maize (corn),2012,hg/ha,25583,Africa
+012,Algeria,Maize (corn),2013,hg/ha,33649,Africa
+012,Algeria,Maize (corn),2014,hg/ha,26165,Africa
+012,Algeria,Maize (corn),2015,hg/ha,39242,Africa
+012,Algeria,Maize (corn),2016,hg/ha,45129,Africa
+012,Algeria,Maize (corn),2017,hg/ha,13007,Africa
+012,Algeria,Maize (corn),2018,hg/ha,44416,Africa
+012,Algeria,Maize (corn),2019,hg/ha,41539,Africa
+012,Algeria,Maize (corn),2020,hg/ha,60774,Africa
+012,Algeria,Wheat,2010,hg/ha,14838,Africa
+012,Algeria,Wheat,2011,hg/ha,17405,Africa
+012,Algeria,Wheat,2012,hg/ha,17639,Africa
+012,Algeria,Wheat,2013,hg/ha,19100,Africa
+012,Algeria,Wheat,2014,hg/ha,14753,Africa
+012,Algeria,Wheat,2015,hg/ha,14640,Africa
+012,Algeria,Wheat,2016,hg/ha,11833,Africa
+012,Algeria,Wheat,2017,hg/ha,11501,Africa
+012,Algeria,Wheat,2018,hg/ha,20433,Africa
+012,Algeria,Wheat,2019,hg/ha,19630,Africa
+012,Algeria,Wheat,2020,hg/ha,16811,Africa
+024,Angola,Maize (corn),2010,hg/ha,7200,Africa
+024,Angola,Maize (corn),2011,hg/ha,7376,Africa
+024,Angola,Maize (corn),2012,hg/ha,7770,Africa
+024,Angola,Maize (corn),2013,hg/ha,9467,Africa
+024,Angola,Maize (corn),2014,hg/ha,10386,Africa
+024,Angola,Maize (corn),2015,hg/ha,11234,Africa
+024,Angola,Maize (corn),2016,hg/ha,9785,Africa
+024,Angola,Maize (corn),2017,hg/ha,8935,Africa
+024,Angola,Maize (corn),2018,hg/ha,10477,Africa
+024,Angola,Maize (corn),2019,hg/ha,10666,Africa
+024,Angola,Maize (corn),2020,hg/ha,10807,Africa
+024,Angola,Wheat,2010,hg/ha,10526,Africa
+024,Angola,Wheat,2011,hg/ha,10959,Africa
+024,Angola,Wheat,2012,hg/ha,11294,Africa
+024,Angola,Wheat,2013,hg/ha,9398,Africa
+024,Angola,Wheat,2014,hg/ha,7797,Africa
+024,Angola,Wheat,2015,hg/ha,10057,Africa
+024,Angola,Wheat,2016,hg/ha,8830,Africa
+024,Angola,Wheat,2017,hg/ha,8811,Africa
+024,Angola,Wheat,2018,hg/ha,9202,Africa
+024,Angola,Wheat,2019,hg/ha,8945,Africa
+024,Angola,Wheat,2020,hg/ha,8984,Africa
+028,Antigua and Barbuda,Maize (corn),2010,hg/ha,15750,
+028,Antigua and Barbuda,Maize (corn),2011,hg/ha,16000,
+028,Antigua and Barbuda,Maize (corn),2012,hg/ha,15909,
+028,Antigua and Barbuda,Maize (corn),2013,hg/ha,16000,
+028,Antigua and Barbuda,Maize (corn),2014,hg/ha,15652,
+028,Antigua and Barbuda,Maize (corn),2015,hg/ha,15957,
+028,Antigua and Barbuda,Maize (corn),2016,hg/ha,18571,
+028,Antigua and Barbuda,Maize (corn),2017,hg/ha,21071,
+028,Antigua and Barbuda,Maize (corn),2018,hg/ha,22500,
+028,Antigua and Barbuda,Maize (corn),2019,hg/ha,24000,
+028,Antigua and Barbuda,Maize (corn),2020,hg/ha,36667,
+032,Argentina,Maize (corn),2010,hg/ha,78040,South America
+032,Argentina,Maize (corn),2011,hg/ha,63503,South America
+032,Argentina,Maize (corn),2012,hg/ha,57346,South America
+032,Argentina,Maize (corn),2013,hg/ha,66037,South America
+032,Argentina,Maize (corn),2014,hg/ha,68409,South America
+032,Argentina,Maize (corn),2015,hg/ha,73090,South America
+032,Argentina,Maize (corn),2016,hg/ha,74427,South America
+032,Argentina,Maize (corn),2017,hg/ha,75759,South America
+032,Argentina,Maize (corn),2018,hg/ha,60883,South America
+032,Argentina,Maize (corn),2019,hg/ha,78615,South America
+032,Argentina,Maize (corn),2020,hg/ha,75539,South America
+032,Argentina,Wheat,2010,hg/ha,27113,South America
+032,Argentina,Wheat,2011,hg/ha,35063,South America
+032,Argentina,Wheat,2012,hg/ha,32199,South America
+032,Argentina,Wheat,2013,hg/ha,26581,South America
+032,Argentina,Wheat,2014,hg/ha,26619,South America
+032,Argentina,Wheat,2015,hg/ha,28100,South America
+032,Argentina,Wheat,2016,hg/ha,28623,South America
+032,Argentina,Wheat,2017,hg/ha,33047,South America
+032,Argentina,Wheat,2018,hg/ha,31806,South America
+032,Argentina,Wheat,2019,hg/ha,32160,South America
+032,Argentina,Wheat,2020,hg/ha,29387,South America
+051,Armenia,Maize (corn),2010,hg/ha,46724,Asia
+051,Armenia,Maize (corn),2011,hg/ha,54257,Asia
+051,Armenia,Maize (corn),2012,hg/ha,62215,Asia
+051,Armenia,Maize (corn),2013,hg/ha,67114,Asia
+051,Armenia,Maize (corn),2014,hg/ha,70829,Asia
+051,Armenia,Maize (corn),2015,hg/ha,68821,Asia
+051,Armenia,Maize (corn),2016,hg/ha,63909,Asia
+051,Armenia,Maize (corn),2017,hg/ha,49002,Asia
+051,Armenia,Maize (corn),2018,hg/ha,55061,Asia
+051,Armenia,Maize (corn),2019,hg/ha,41847,Asia
+051,Armenia,Maize (corn),2020,hg/ha,52069,Asia
+051,Armenia,Wheat,2010,hg/ha,21192,Asia
+051,Armenia,Wheat,2011,hg/ha,28800,Asia
+051,Armenia,Wheat,2012,hg/ha,26010,Asia
+051,Armenia,Wheat,2013,hg/ha,31273,Asia
+051,Armenia,Wheat,2014,hg/ha,32260,Asia
+051,Armenia,Wheat,2015,hg/ha,33437,Asia
+051,Armenia,Wheat,2016,hg/ha,32427,Asia
+051,Armenia,Wheat,2017,hg/ha,21783,Asia
+051,Armenia,Wheat,2018,hg/ha,28240,Asia
+051,Armenia,Wheat,2019,hg/ha,19565,Asia
+051,Armenia,Wheat,2020,hg/ha,22528,Asia
+036,Australia,Maize (corn),2010,hg/ha,55593,Oceania
+036,Australia,Maize (corn),2011,hg/ha,57390,Oceania
+036,Australia,Maize (corn),2012,hg/ha,64654,Oceania
+036,Australia,Maize (corn),2013,hg/ha,64441,Oceania
+036,Australia,Maize (corn),2014,hg/ha,74554,Oceania
+036,Australia,Maize (corn),2015,hg/ha,83001,Oceania
+036,Australia,Maize (corn),2016,hg/ha,75080,Oceania
+036,Australia,Maize (corn),2017,hg/ha,64363,Oceania
+036,Australia,Maize (corn),2018,hg/ha,73365,Oceania
+036,Australia,Maize (corn),2019,hg/ha,55507,Oceania
+036,Australia,Maize (corn),2020,hg/ha,70912,Oceania
+036,Australia,Wheat,2010,hg/ha,15729,Oceania
+036,Australia,Wheat,2011,hg/ha,20301,Oceania
+036,Australia,Wheat,2012,hg/ha,21511,Oceania
+036,Australia,Wheat,2013,hg/ha,17609,Oceania
+036,Australia,Wheat,2014,hg/ha,20061,Oceania
+036,Australia,Wheat,2015,hg/ha,19172,Oceania
+036,Australia,Wheat,2016,hg/ha,19743,Oceania
+036,Australia,Wheat,2017,hg/ha,26100,Oceania
+036,Australia,Wheat,2018,hg/ha,19178,Oceania
+036,Australia,Wheat,2019,hg/ha,16917,Oceania
+036,Australia,Wheat,2020,hg/ha,14681,Oceania
+040,Austria,Maize (corn),2010,hg/ha,97247,Europe
+040,Austria,Maize (corn),2011,hg/ha,112996,Europe
+040,Austria,Maize (corn),2012,hg/ha,107025,Europe
+040,Austria,Maize (corn),2013,hg/ha,81173,Europe
+040,Austria,Maize (corn),2014,hg/ha,107916,Europe
+040,Austria,Maize (corn),2015,hg/ha,86787,Europe
+040,Austria,Maize (corn),2016,hg/ha,111629,Europe
+040,Austria,Maize (corn),2017,hg/ha,99104,Europe
+040,Austria,Maize (corn),2018,hg/ha,101493,Europe
+040,Austria,Maize (corn),2019,hg/ha,104168,Europe
+040,Austria,Maize (corn),2020,hg/ha,113449,Europe
+040,Austria,Wheat,2010,hg/ha,50117,Europe
+040,Austria,Wheat,2011,hg/ha,58549,Europe
+040,Austria,Wheat,2012,hg/ha,41388,Europe
+040,Austria,Wheat,2013,hg/ha,53743,Europe
+040,Austria,Wheat,2014,hg/ha,59217,Europe
+040,Austria,Wheat,2015,hg/ha,56962,Europe
+040,Austria,Wheat,2016,hg/ha,62534,Europe
+040,Austria,Wheat,2017,hg/ha,48712,Europe
+040,Austria,Wheat,2018,hg/ha,46453,Europe
+040,Austria,Wheat,2019,hg/ha,57372,Europe
+040,Austria,Wheat,2020,hg/ha,59234,Europe
+031,Azerbaijan,Maize (corn),2010,hg/ha,45551,Asia
+031,Azerbaijan,Maize (corn),2011,hg/ha,45460,Asia
+031,Azerbaijan,Maize (corn),2012,hg/ha,51029,Asia
+031,Azerbaijan,Maize (corn),2013,hg/ha,53903,Asia
+031,Azerbaijan,Maize (corn),2014,hg/ha,54180,Asia
+031,Azerbaijan,Maize (corn),2015,hg/ha,59700,Asia
+031,Azerbaijan,Maize (corn),2016,hg/ha,62485,Asia
+031,Azerbaijan,Maize (corn),2017,hg/ha,66077,Asia
+031,Azerbaijan,Maize (corn),2018,hg/ha,78177,Asia
+031,Azerbaijan,Maize (corn),2019,hg/ha,86560,Asia
+031,Azerbaijan,Maize (corn),2020,hg/ha,93380,Asia
+031,Azerbaijan,Wheat,2010,hg/ha,19381,Asia
+031,Azerbaijan,Wheat,2011,hg/ha,24376,Asia
+031,Azerbaijan,Wheat,2012,hg/ha,26144,Asia
+031,Azerbaijan,Wheat,2013,hg/ha,26719,Asia
+031,Azerbaijan,Wheat,2014,hg/ha,23285,Asia
+031,Azerbaijan,Wheat,2015,hg/ha,30385,Asia
+031,Azerbaijan,Wheat,2016,hg/ha,30475,Asia
+031,Azerbaijan,Wheat,2017,hg/ha,29687,Asia
+031,Azerbaijan,Wheat,2018,hg/ha,29383,Asia
+031,Azerbaijan,Wheat,2019,hg/ha,31555,Asia
+031,Azerbaijan,Wheat,2020,hg/ha,30908,Asia
+044,Bahamas,Maize (corn),2010,hg/ha,75333,North America
+044,Bahamas,Maize (corn),2011,hg/ha,73085,North America
+044,Bahamas,Maize (corn),2012,hg/ha,73404,North America
+044,Bahamas,Maize (corn),2013,hg/ha,74301,North America
+044,Bahamas,Maize (corn),2014,hg/ha,75604,North America
+044,Bahamas,Maize (corn),2015,hg/ha,82917,North America
+044,Bahamas,Maize (corn),2016,hg/ha,77529,North America
+044,Bahamas,Maize (corn),2017,hg/ha,78072,North America
+044,Bahamas,Maize (corn),2018,hg/ha,79250,North America
+044,Bahamas,Maize (corn),2019,hg/ha,77952,North America
+044,Bahamas,Maize (corn),2020,hg/ha,78415,North America
+050,Bangladesh,Maize (corn),2010,hg/ha,58378,Asia
+050,Bangladesh,Maize (corn),2011,hg/ha,61512,Asia
+050,Bangladesh,Maize (corn),2012,hg/ha,65838,Asia
+050,Bangladesh,Maize (corn),2013,hg/ha,65953,Asia
+050,Bangladesh,Maize (corn),2014,hg/ha,69151,Asia
+050,Bangladesh,Maize (corn),2015,hg/ha,69841,Asia
+050,Bangladesh,Maize (corn),2016,hg/ha,73008,Asia
+050,Bangladesh,Maize (corn),2017,hg/ha,77598,Asia
+050,Bangladesh,Maize (corn),2018,hg/ha,82104,Asia
+050,Bangladesh,Maize (corn),2019,hg/ha,80192,Asia
+050,Bangladesh,Maize (corn),2020,hg/ha,85123,Asia
+050,Bangladesh,Wheat,2010,hg/ha,23959,Asia
+050,Bangladesh,Wheat,2011,hg/ha,26012,Asia
+050,Bangladesh,Wheat,2012,hg/ha,27789,Asia
+050,Bangladesh,Wheat,2013,hg/ha,30138,Asia
+050,Bangladesh,Wheat,2014,hg/ha,30319,Asia
+050,Bangladesh,Wheat,2015,hg/ha,30860,Asia
+050,Bangladesh,Wheat,2016,hg/ha,30310,Asia
+050,Bangladesh,Wheat,2017,hg/ha,31576,Asia
+050,Bangladesh,Wheat,2018,hg/ha,31302,Asia
+050,Bangladesh,Wheat,2019,hg/ha,30780,Asia
+050,Bangladesh,Wheat,2020,hg/ha,30970,Asia
+052,Barbados,Maize (corn),2010,hg/ha,28889,
+052,Barbados,Maize (corn),2011,hg/ha,29889,
+052,Barbados,Maize (corn),2012,hg/ha,32000,
+052,Barbados,Maize (corn),2013,hg/ha,28333,
+052,Barbados,Maize (corn),2014,hg/ha,27000,
+052,Barbados,Maize (corn),2015,hg/ha,27111,
+052,Barbados,Maize (corn),2016,hg/ha,27429,
+052,Barbados,Maize (corn),2017,hg/ha,28462,
+052,Barbados,Maize (corn),2018,hg/ha,27949,
+052,Barbados,Maize (corn),2019,hg/ha,28000,
+052,Barbados,Maize (corn),2020,hg/ha,30000,
+112,Belarus,Maize (corn),2010,hg/ha,49306,Europe
+112,Belarus,Maize (corn),2011,hg/ha,65950,Europe
+112,Belarus,Maize (corn),2012,hg/ha,50407,Europe
+112,Belarus,Maize (corn),2013,hg/ha,55656,Europe
+112,Belarus,Maize (corn),2014,hg/ha,53555,Europe
+112,Belarus,Maize (corn),2015,hg/ha,43649,Europe
+112,Belarus,Maize (corn),2016,hg/ha,59619,Europe
+112,Belarus,Maize (corn),2017,hg/ha,53244,Europe
+112,Belarus,Maize (corn),2018,hg/ha,65191,Europe
+112,Belarus,Maize (corn),2019,hg/ha,57491,Europe
+112,Belarus,Maize (corn),2020,hg/ha,50378,Europe
+112,Belarus,Wheat,2010,hg/ha,28851,Europe
+112,Belarus,Wheat,2011,hg/ha,33088,Europe
+112,Belarus,Wheat,2012,hg/ha,35822,Europe
+112,Belarus,Wheat,2013,hg/ha,30610,Europe
+112,Belarus,Wheat,2014,hg/ha,39424,Europe
+112,Belarus,Wheat,2015,hg/ha,39623,Europe
+112,Belarus,Wheat,2016,hg/ha,32938,Europe
+112,Belarus,Wheat,2017,hg/ha,36540,Europe
+112,Belarus,Wheat,2018,hg/ha,27496,Europe
+112,Belarus,Wheat,2019,hg/ha,33274,Europe
+112,Belarus,Wheat,2020,hg/ha,39413,Europe
+056,Belgium,Maize (corn),2010,hg/ha,119283,Europe
+056,Belgium,Maize (corn),2011,hg/ha,119360,Europe
+056,Belgium,Maize (corn),2012,hg/ha,102438,Europe
+056,Belgium,Maize (corn),2013,hg/ha,111500,Europe
+056,Belgium,Maize (corn),2014,hg/ha,105024,Europe
+056,Belgium,Maize (corn),2015,hg/ha,102283,Europe
+056,Belgium,Maize (corn),2016,hg/ha,92268,Europe
+056,Belgium,Maize (corn),2017,hg/ha,124206,Europe
+056,Belgium,Maize (corn),2018,hg/ha,69744,Europe
+056,Belgium,Maize (corn),2019,hg/ha,88244,Europe
+056,Belgium,Maize (corn),2020,hg/ha,81151,Europe
+056,Belgium,Wheat,2010,hg/ha,88272,Europe
+056,Belgium,Wheat,2011,hg/ha,84046,Europe
+056,Belgium,Wheat,2012,hg/ha,84522,Europe
+056,Belgium,Wheat,2013,hg/ha,89349,Europe
+056,Belgium,Wheat,2014,hg/ha,94129,Europe
+056,Belgium,Wheat,2015,hg/ha,100152,Europe
+056,Belgium,Wheat,2016,hg/ha,67871,Europe
+056,Belgium,Wheat,2017,hg/ha,86174,Europe
+056,Belgium,Wheat,2018,hg/ha,84923,Europe
+056,Belgium,Wheat,2019,hg/ha,93364,Europe
+056,Belgium,Wheat,2020,hg/ha,89463,Europe
+084,Belize,Maize (corn),2010,hg/ha,29264,North America
+084,Belize,Maize (corn),2011,hg/ha,32236,North America
+084,Belize,Maize (corn),2012,hg/ha,36613,North America
+084,Belize,Maize (corn),2013,hg/ha,34406,North America
+084,Belize,Maize (corn),2014,hg/ha,36547,North America
+084,Belize,Maize (corn),2015,hg/ha,28632,North America
+084,Belize,Maize (corn),2016,hg/ha,29767,North America
+084,Belize,Maize (corn),2017,hg/ha,45586,North America
+084,Belize,Maize (corn),2018,hg/ha,42063,North America
+084,Belize,Maize (corn),2019,hg/ha,27539,North America
+084,Belize,Maize (corn),2020,hg/ha,35825,North America
+204,Benin,Maize (corn),2010,hg/ha,11028,Africa
+204,Benin,Maize (corn),2011,hg/ha,14216,Africa
+204,Benin,Maize (corn),2012,hg/ha,12622,Africa
+204,Benin,Maize (corn),2013,hg/ha,13084,Africa
+204,Benin,Maize (corn),2014,hg/ha,13991,Africa
+204,Benin,Maize (corn),2015,hg/ha,12813,Africa
+204,Benin,Maize (corn),2016,hg/ha,13762,Africa
+204,Benin,Maize (corn),2017,hg/ha,13215,Africa
+204,Benin,Maize (corn),2018,hg/ha,13040,Africa
+204,Benin,Maize (corn),2019,hg/ha,10752,Africa
+204,Benin,Maize (corn),2020,hg/ha,12718,Africa
+064,Bhutan,Maize (corn),2010,hg/ha,23177,Asia
+064,Bhutan,Maize (corn),2011,hg/ha,28053,Asia
+064,Bhutan,Maize (corn),2012,hg/ha,28422,Asia
+064,Bhutan,Maize (corn),2013,hg/ha,26093,Asia
+064,Bhutan,Maize (corn),2014,hg/ha,30169,Asia
+064,Bhutan,Maize (corn),2015,hg/ha,36401,Asia
+064,Bhutan,Maize (corn),2016,hg/ha,35793,Asia
+064,Bhutan,Maize (corn),2017,hg/ha,35175,Asia
+064,Bhutan,Maize (corn),2018,hg/ha,35237,Asia
+064,Bhutan,Maize (corn),2019,hg/ha,30668,Asia
+064,Bhutan,Maize (corn),2020,hg/ha,36207,Asia
+064,Bhutan,Wheat,2010,hg/ha,21639,Asia
+064,Bhutan,Wheat,2011,hg/ha,26687,Asia
+064,Bhutan,Wheat,2012,hg/ha,22471,Asia
+064,Bhutan,Wheat,2013,hg/ha,23392,Asia
+064,Bhutan,Wheat,2014,hg/ha,22341,Asia
+064,Bhutan,Wheat,2015,hg/ha,19011,Asia
+064,Bhutan,Wheat,2016,hg/ha,16751,Asia
+064,Bhutan,Wheat,2017,hg/ha,18239,Asia
+064,Bhutan,Wheat,2018,hg/ha,12675,Asia
+064,Bhutan,Wheat,2019,hg/ha,13137,Asia
+064,Bhutan,Wheat,2020,hg/ha,16312,Asia
+068,Bolivia (Plurinational State of),Maize (corn),2010,hg/ha,27890,South America
+068,Bolivia (Plurinational State of),Maize (corn),2011,hg/ha,24766,South America
+068,Bolivia (Plurinational State of),Maize (corn),2012,hg/ha,28517,South America
+068,Bolivia (Plurinational State of),Maize (corn),2013,hg/ha,21442,South America
+068,Bolivia (Plurinational State of),Maize (corn),2014,hg/ha,21719,South America
+068,Bolivia (Plurinational State of),Maize (corn),2015,hg/ha,23929,South America
+068,Bolivia (Plurinational State of),Maize (corn),2016,hg/ha,24971,South America
+068,Bolivia (Plurinational State of),Maize (corn),2017,hg/ha,22473,South America
+068,Bolivia (Plurinational State of),Maize (corn),2018,hg/ha,27282,South America
+068,Bolivia (Plurinational State of),Maize (corn),2019,hg/ha,21097,South America
+068,Bolivia (Plurinational State of),Maize (corn),2020,hg/ha,22580,South America
+068,Bolivia (Plurinational State of),Wheat,2010,hg/ha,13920,South America
+068,Bolivia (Plurinational State of),Wheat,2011,hg/ha,9731,South America
+068,Bolivia (Plurinational State of),Wheat,2012,hg/ha,9186,South America
+068,Bolivia (Plurinational State of),Wheat,2013,hg/ha,11167,South America
+068,Bolivia (Plurinational State of),Wheat,2014,hg/ha,10652,South America
+068,Bolivia (Plurinational State of),Wheat,2015,hg/ha,17208,South America
+068,Bolivia (Plurinational State of),Wheat,2016,hg/ha,14334,South America
+068,Bolivia (Plurinational State of),Wheat,2017,hg/ha,8848,South America
+068,Bolivia (Plurinational State of),Wheat,2018,hg/ha,15117,South America
+068,Bolivia (Plurinational State of),Wheat,2019,hg/ha,11993,South America
+068,Bolivia (Plurinational State of),Wheat,2020,hg/ha,15220,South America
+070,Bosnia and Herzegovina,Maize (corn),2010,hg/ha,45211,Europe
+070,Bosnia and Herzegovina,Maize (corn),2011,hg/ha,38992,Europe
+070,Bosnia and Herzegovina,Maize (corn),2012,hg/ha,27451,Europe
+070,Bosnia and Herzegovina,Maize (corn),2013,hg/ha,42125,Europe
+070,Bosnia and Herzegovina,Maize (corn),2014,hg/ha,47043,Europe
+070,Bosnia and Herzegovina,Maize (corn),2015,hg/ha,40782,Europe
+070,Bosnia and Herzegovina,Maize (corn),2016,hg/ha,61466,Europe
+070,Bosnia and Herzegovina,Maize (corn),2017,hg/ha,36526,Europe
+070,Bosnia and Herzegovina,Maize (corn),2018,hg/ha,66400,Europe
+070,Bosnia and Herzegovina,Maize (corn),2019,hg/ha,64408,Europe
+070,Bosnia and Herzegovina,Maize (corn),2020,hg/ha,71124,Europe
+070,Bosnia and Herzegovina,Wheat,2010,hg/ha,26621,Europe
+070,Bosnia and Herzegovina,Wheat,2011,hg/ha,35960,Europe
+070,Bosnia and Herzegovina,Wheat,2012,hg/ha,37082,Europe
+070,Bosnia and Herzegovina,Wheat,2013,hg/ha,39206,Europe
+070,Bosnia and Herzegovina,Wheat,2014,hg/ha,28640,Europe
+070,Bosnia and Herzegovina,Wheat,2015,hg/ha,35263,Europe
+070,Bosnia and Herzegovina,Wheat,2016,hg/ha,42945,Europe
+070,Bosnia and Herzegovina,Wheat,2017,hg/ha,41739,Europe
+070,Bosnia and Herzegovina,Wheat,2018,hg/ha,40196,Europe
+070,Bosnia and Herzegovina,Wheat,2019,hg/ha,38392,Europe
+070,Bosnia and Herzegovina,Wheat,2020,hg/ha,46029,Europe
+072,Botswana,Maize (corn),2010,hg/ha,1617,Africa
+072,Botswana,Maize (corn),2011,hg/ha,3473,Africa
+072,Botswana,Maize (corn),2012,hg/ha,1370,Africa
+072,Botswana,Maize (corn),2013,hg/ha,849,Africa
+072,Botswana,Maize (corn),2014,hg/ha,2740,Africa
+072,Botswana,Maize (corn),2015,hg/ha,2552,Africa
+072,Botswana,Maize (corn),2016,hg/ha,2502,Africa
+072,Botswana,Maize (corn),2017,hg/ha,2403,Africa
+072,Botswana,Maize (corn),2018,hg/ha,3215,Africa
+072,Botswana,Maize (corn),2019,hg/ha,2029,Africa
+072,Botswana,Maize (corn),2020,hg/ha,6670,Africa
+072,Botswana,Wheat,2018,hg/ha,13319,Africa
+072,Botswana,Wheat,2019,hg/ha,6081,Africa
+072,Botswana,Wheat,2020,hg/ha,13616,Africa
+076,Brazil,Maize (corn),2010,hg/ha,43667,South America
+076,Brazil,Maize (corn),2011,hg/ha,42107,South America
+076,Brazil,Maize (corn),2012,hg/ha,50057,South America
+076,Brazil,Maize (corn),2013,hg/ha,52536,South America
+076,Brazil,Maize (corn),2014,hg/ha,51761,South America
+076,Brazil,Maize (corn),2015,hg/ha,55353,South America
+076,Brazil,Maize (corn),2016,hg/ha,42877,South America
+076,Brazil,Maize (corn),2017,hg/ha,56183,South America
+076,Brazil,Maize (corn),2018,hg/ha,51076,South America
+076,Brazil,Maize (corn),2019,hg/ha,57734,South America
+076,Brazil,Maize (corn),2020,hg/ha,56955,South America
+076,Brazil,Wheat,2010,hg/ha,28288,South America
+076,Brazil,Wheat,2011,hg/ha,26602,South America
+076,Brazil,Wheat,2012,hg/ha,23100,South America
+076,Brazil,Wheat,2013,hg/ha,27491,South America
+076,Brazil,Wheat,2014,hg/ha,22088,South America
+076,Brazil,Wheat,2015,hg/ha,22278,South America
+076,Brazil,Wheat,2016,hg/ha,31551,South America
+076,Brazil,Wheat,2017,hg/ha,22790,South America
+076,Brazil,Wheat,2018,hg/ha,26292,South America
+076,Brazil,Wheat,2019,hg/ha,26578,South America
+076,Brazil,Wheat,2020,hg/ha,26073,South America
+100,Bulgaria,Maize (corn),2010,hg/ha,62512,Europe
+100,Bulgaria,Maize (corn),2011,hg/ha,55310,Europe
+100,Bulgaria,Maize (corn),2012,hg/ha,36800,Europe
+100,Bulgaria,Maize (corn),2013,hg/ha,63943,Europe
+100,Bulgaria,Maize (corn),2014,hg/ha,76823,Europe
+100,Bulgaria,Maize (corn),2015,hg/ha,54085,Europe
+100,Bulgaria,Maize (corn),2016,hg/ha,54703,Europe
+100,Bulgaria,Maize (corn),2017,hg/ha,64362,Europe
+100,Bulgaria,Maize (corn),2018,hg/ha,79225,Europe
+100,Bulgaria,Maize (corn),2019,hg/ha,72379,Europe
+100,Bulgaria,Maize (corn),2020,hg/ha,51830,Europe
+100,Bulgaria,Wheat,2010,hg/ha,36185,Europe
+100,Bulgaria,Wheat,2011,hg/ha,39197,Europe
+100,Bulgaria,Wheat,2012,hg/ha,37596,Europe
+100,Bulgaria,Wheat,2013,hg/ha,41885,Europe
+100,Bulgaria,Wheat,2014,hg/ha,42172,Europe
+100,Bulgaria,Wheat,2015,hg/ha,45316,Europe
+100,Bulgaria,Wheat,2016,hg/ha,47483,Europe
+100,Bulgaria,Wheat,2017,hg/ha,53583,Europe
+100,Bulgaria,Wheat,2018,hg/ha,49129,Europe
+100,Bulgaria,Wheat,2019,hg/ha,52722,Europe
+100,Bulgaria,Wheat,2020,hg/ha,40393,Europe
+854,Burkina Faso,Maize (corn),2010,hg/ha,14342,Africa
+854,Burkina Faso,Maize (corn),2011,hg/ha,15356,Africa
+854,Burkina Faso,Maize (corn),2012,hg/ha,18386,Africa
+854,Burkina Faso,Maize (corn),2013,hg/ha,17353,Africa
+854,Burkina Faso,Maize (corn),2014,hg/ha,19109,Africa
+854,Burkina Faso,Maize (corn),2015,hg/ha,17920,Africa
+854,Burkina Faso,Maize (corn),2016,hg/ha,17577,Africa
+854,Burkina Faso,Maize (corn),2017,hg/ha,16034,Africa
+854,Burkina Faso,Maize (corn),2018,hg/ha,16681,Africa
+854,Burkina Faso,Maize (corn),2019,hg/ha,16858,Africa
+854,Burkina Faso,Maize (corn),2020,hg/ha,16910,Africa
+108,Burundi,Maize (corn),2010,hg/ha,10595,Africa
+108,Burundi,Maize (corn),2011,hg/ha,11087,Africa
+108,Burundi,Maize (corn),2012,hg/ha,11763,Africa
+108,Burundi,Maize (corn),2013,hg/ha,13218,Africa
+108,Burundi,Maize (corn),2014,hg/ha,13145,Africa
+108,Burundi,Maize (corn),2015,hg/ha,13262,Africa
+108,Burundi,Maize (corn),2016,hg/ha,14835,Africa
+108,Burundi,Maize (corn),2017,hg/ha,12977,Africa
+108,Burundi,Maize (corn),2018,hg/ha,15289,Africa
+108,Burundi,Maize (corn),2019,hg/ha,10002,Africa
+108,Burundi,Maize (corn),2020,hg/ha,11627,Africa
+108,Burundi,Wheat,2010,hg/ha,7317,Africa
+108,Burundi,Wheat,2011,hg/ha,6973,Africa
+108,Burundi,Wheat,2012,hg/ha,4448,Africa
+108,Burundi,Wheat,2013,hg/ha,7276,Africa
+108,Burundi,Wheat,2014,hg/ha,5763,Africa
+108,Burundi,Wheat,2015,hg/ha,6834,Africa
+108,Burundi,Wheat,2016,hg/ha,3861,Africa
+108,Burundi,Wheat,2017,hg/ha,3982,Africa
+108,Burundi,Wheat,2018,hg/ha,14092,Africa
+108,Burundi,Wheat,2019,hg/ha,6402,Africa
+108,Burundi,Wheat,2020,hg/ha,7153,Africa
+132,Cabo Verde,Maize (corn),2010,hg/ha,2200,
+132,Cabo Verde,Maize (corn),2011,hg/ha,1778,
+132,Cabo Verde,Maize (corn),2012,hg/ha,1962,
+132,Cabo Verde,Maize (corn),2013,hg/ha,1823,
+132,Cabo Verde,Maize (corn),2014,hg/ha,343,
+132,Cabo Verde,Maize (corn),2015,hg/ha,2765,
+132,Cabo Verde,Maize (corn),2016,hg/ha,1780,
+132,Cabo Verde,Maize (corn),2017,hg/ha,1,
+132,Cabo Verde,Maize (corn),2018,hg/ha,227,
+132,Cabo Verde,Maize (corn),2019,hg/ha,232,
+132,Cabo Verde,Maize (corn),2020,hg/ha,157,
+116,Cambodia,Maize (corn),2010,hg/ha,36134,Asia
+116,Cambodia,Maize (corn),2011,hg/ha,41146,Asia
+116,Cambodia,Maize (corn),2012,hg/ha,44138,Asia
+116,Cambodia,Maize (corn),2013,hg/ha,44613,Asia
+116,Cambodia,Maize (corn),2014,hg/ha,45683,Asia
+116,Cambodia,Maize (corn),2015,hg/ha,48383,Asia
+116,Cambodia,Maize (corn),2016,hg/ha,49477,Asia
+116,Cambodia,Maize (corn),2017,hg/ha,51401,Asia
+116,Cambodia,Maize (corn),2018,hg/ha,51644,Asia
+116,Cambodia,Maize (corn),2019,hg/ha,52947,Asia
+116,Cambodia,Maize (corn),2020,hg/ha,54249,Asia
+120,Cameroon,Maize (corn),2010,hg/ha,19741,Africa
+120,Cameroon,Maize (corn),2011,hg/ha,20240,Africa
+120,Cameroon,Maize (corn),2012,hg/ha,17152,Africa
+120,Cameroon,Maize (corn),2013,hg/ha,19787,Africa
+120,Cameroon,Maize (corn),2014,hg/ha,17645,Africa
+120,Cameroon,Maize (corn),2015,hg/ha,17406,Africa
+120,Cameroon,Maize (corn),2016,hg/ha,17929,Africa
+120,Cameroon,Maize (corn),2017,hg/ha,17662,Africa
+120,Cameroon,Maize (corn),2018,hg/ha,17667,Africa
+120,Cameroon,Maize (corn),2019,hg/ha,17754,Africa
+120,Cameroon,Maize (corn),2020,hg/ha,17694,Africa
+120,Cameroon,Wheat,2010,hg/ha,13846,Africa
+120,Cameroon,Wheat,2011,hg/ha,13971,Africa
+120,Cameroon,Wheat,2012,hg/ha,12308,Africa
+120,Cameroon,Wheat,2013,hg/ha,12879,Africa
+120,Cameroon,Wheat,2014,hg/ha,13281,Africa
+120,Cameroon,Wheat,2015,hg/ha,13323,Africa
+120,Cameroon,Wheat,2016,hg/ha,13311,Africa
+120,Cameroon,Wheat,2017,hg/ha,13333,Africa
+120,Cameroon,Wheat,2018,hg/ha,13308,Africa
+120,Cameroon,Wheat,2019,hg/ha,13298,Africa
+120,Cameroon,Wheat,2020,hg/ha,13323,Africa
+124,Canada,Maize (corn),2010,hg/ha,97509,North America
+124,Canada,Maize (corn),2011,hg/ha,89312,North America
+124,Canada,Maize (corn),2012,hg/ha,91579,North America
+124,Canada,Maize (corn),2013,hg/ha,95451,North America
+124,Canada,Maize (corn),2014,hg/ha,92940,North America
+124,Canada,Maize (corn),2015,hg/ha,102055,North America
+124,Canada,Maize (corn),2016,hg/ha,98260,North America
+124,Canada,Maize (corn),2017,hg/ha,100238,North America
+124,Canada,Maize (corn),2018,hg/ha,97049,North America
+124,Canada,Maize (corn),2019,hg/ha,92364,North America
+124,Canada,Maize (corn),2020,hg/ha,96317,North America
+124,Canada,Wheat,2010,hg/ha,28085,North America
+124,Canada,Wheat,2011,hg/ha,29568,North America
+124,Canada,Wheat,2012,hg/ha,28743,North America
+124,Canada,Wheat,2013,hg/ha,35980,North America
+124,Canada,Wheat,2014,hg/ha,30818,North America
+124,Canada,Wheat,2015,hg/ha,28925,North America
+124,Canada,Wheat,2016,hg/ha,35805,North America
+124,Canada,Wheat,2017,hg/ha,33815,North America
+124,Canada,Wheat,2018,hg/ha,32742,North America
+124,Canada,Wheat,2019,hg/ha,33835,North America
+124,Canada,Wheat,2020,hg/ha,35120,North America
+140,Central African Republic,Maize (corn),2010,hg/ha,16148,Africa
+140,Central African Republic,Maize (corn),2011,hg/ha,16804,Africa
+140,Central African Republic,Maize (corn),2012,hg/ha,17505,Africa
+140,Central African Republic,Maize (corn),2013,hg/ha,12480,Africa
+140,Central African Republic,Maize (corn),2014,hg/ha,8000,Africa
+140,Central African Republic,Maize (corn),2015,hg/ha,8000,Africa
+140,Central African Republic,Maize (corn),2016,hg/ha,8000,Africa
+140,Central African Republic,Maize (corn),2017,hg/ha,8049,Africa
+140,Central African Republic,Maize (corn),2018,hg/ha,7812,Africa
+140,Central African Republic,Maize (corn),2019,hg/ha,7622,Africa
+140,Central African Republic,Maize (corn),2020,hg/ha,7200,Africa
+148,Chad,Maize (corn),2010,hg/ha,8174,Africa
+148,Chad,Maize (corn),2011,hg/ha,12271,Africa
+148,Chad,Maize (corn),2012,hg/ha,13679,Africa
+148,Chad,Maize (corn),2013,hg/ha,12273,Africa
+148,Chad,Maize (corn),2014,hg/ha,11640,Africa
+148,Chad,Maize (corn),2015,hg/ha,11461,Africa
+148,Chad,Maize (corn),2016,hg/ha,12726,Africa
+148,Chad,Maize (corn),2017,hg/ha,11814,Africa
+148,Chad,Maize (corn),2018,hg/ha,12809,Africa
+148,Chad,Maize (corn),2019,hg/ha,12625,Africa
+148,Chad,Maize (corn),2020,hg/ha,12029,Africa
+148,Chad,Wheat,2010,hg/ha,25007,Africa
+148,Chad,Wheat,2011,hg/ha,4923,Africa
+148,Chad,Wheat,2012,hg/ha,25000,Africa
+148,Chad,Wheat,2013,hg/ha,26421,Africa
+148,Chad,Wheat,2014,hg/ha,13006,Africa
+148,Chad,Wheat,2015,hg/ha,14006,Africa
+148,Chad,Wheat,2016,hg/ha,20000,Africa
+148,Chad,Wheat,2017,hg/ha,19684,Africa
+148,Chad,Wheat,2018,hg/ha,22447,Africa
+148,Chad,Wheat,2019,hg/ha,18712,Africa
+148,Chad,Wheat,2020,hg/ha,18096,Africa
+152,Chile,Maize (corn),2010,hg/ha,110808,South America
+152,Chile,Maize (corn),2011,hg/ha,119978,South America
+152,Chile,Maize (corn),2012,hg/ha,107224,South America
+152,Chile,Maize (corn),2013,hg/ha,106321,South America
+152,Chile,Maize (corn),2014,hg/ha,101017,South America
+152,Chile,Maize (corn),2015,hg/ha,122904,South America
+152,Chile,Maize (corn),2016,hg/ha,115440,South America
+152,Chile,Maize (corn),2017,hg/ha,112244,South America
+152,Chile,Maize (corn),2018,hg/ha,124706,South America
+152,Chile,Maize (corn),2019,hg/ha,121000,South America
+152,Chile,Maize (corn),2020,hg/ha,91814,South America
+152,Chile,Wheat,2010,hg/ha,57658,South America
+152,Chile,Wheat,2011,hg/ha,58060,South America
+152,Chile,Wheat,2012,hg/ha,49468,South America
+152,Chile,Wheat,2013,hg/ha,58143,South America
+152,Chile,Wheat,2014,hg/ha,53290,South America
+152,Chile,Wheat,2015,hg/ha,56326,South America
+152,Chile,Wheat,2016,hg/ha,60706,South America
+152,Chile,Wheat,2017,hg/ha,59966,South America
+152,Chile,Wheat,2018,hg/ha,62137,South America
+152,Chile,Wheat,2019,hg/ha,62860,South America
+152,Chile,Wheat,2020,hg/ha,60038,South America
+159,China,Maize (corn),2010,hg/ha,54598,
+159,China,Maize (corn),2011,hg/ha,57481,
+159,China,Maize (corn),2012,hg/ha,58699,
+159,China,Maize (corn),2013,hg/ha,60161,
+159,China,Maize (corn),2014,hg/ha,58091,
+159,China,Maize (corn),2015,hg/ha,58929,
+159,China,Maize (corn),2016,hg/ha,59667,
+159,China,Maize (corn),2017,hg/ha,61103,
+159,China,Maize (corn),2018,hg/ha,61042,
+159,China,Maize (corn),2019,hg/ha,63171,
+159,China,Maize (corn),2020,hg/ha,63178,
+159,China,Wheat,2010,hg/ha,47484,
+159,China,Wheat,2011,hg/ha,48374,
+159,China,Wheat,2012,hg/ha,49868,
+159,China,Wheat,2013,hg/ha,50553,
+159,China,Wheat,2014,hg/ha,52433,
+159,China,Wheat,2015,hg/ha,53923,
+159,China,Wheat,2016,hg/ha,53961,
+159,China,Wheat,2017,hg/ha,54838,
+159,China,Wheat,2018,hg/ha,54163,
+159,China,Wheat,2019,hg/ha,56294,
+159,China,Wheat,2020,hg/ha,57417,
+156,"China, mainland",Maize (corn),2010,hg/ha,54592,Asia
+156,"China, mainland",Maize (corn),2011,hg/ha,57475,Asia
+156,"China, mainland",Maize (corn),2012,hg/ha,58697,Asia
+156,"China, mainland",Maize (corn),2013,hg/ha,60159,Asia
+156,"China, mainland",Maize (corn),2014,hg/ha,58089,Asia
+156,"China, mainland",Maize (corn),2015,hg/ha,58929,Asia
+156,"China, mainland",Maize (corn),2016,hg/ha,59671,Asia
+156,"China, mainland",Maize (corn),2017,hg/ha,61103,Asia
+156,"China, mainland",Maize (corn),2018,hg/ha,61043,Asia
+156,"China, mainland",Maize (corn),2019,hg/ha,63173,Asia
+156,"China, mainland",Maize (corn),2020,hg/ha,63177,Asia
+156,"China, mainland",Wheat,2010,hg/ha,47486,Asia
+156,"China, mainland",Wheat,2011,hg/ha,48376,Asia
+156,"China, mainland",Wheat,2012,hg/ha,49869,Asia
+156,"China, mainland",Wheat,2013,hg/ha,50556,Asia
+156,"China, mainland",Wheat,2014,hg/ha,52435,Asia
+156,"China, mainland",Wheat,2015,hg/ha,53927,Asia
+156,"China, mainland",Wheat,2016,hg/ha,53965,Asia
+156,"China, mainland",Wheat,2017,hg/ha,54841,Asia
+156,"China, mainland",Wheat,2018,hg/ha,54166,Asia
+156,"China, mainland",Wheat,2019,hg/ha,56298,Asia
+156,"China, mainland",Wheat,2020,hg/ha,57421,Asia
+158,"China, Taiwan Province of",Maize (corn),2010,hg/ha,64802,
+158,"China, Taiwan Province of",Maize (corn),2011,hg/ha,67732,
+158,"China, Taiwan Province of",Maize (corn),2012,hg/ha,63193,
+158,"China, Taiwan Province of",Maize (corn),2013,hg/ha,63255,
+158,"China, Taiwan Province of",Maize (corn),2014,hg/ha,61396,
+158,"China, Taiwan Province of",Maize (corn),2015,hg/ha,59574,
+158,"China, Taiwan Province of",Maize (corn),2016,hg/ha,54299,
+158,"China, Taiwan Province of",Maize (corn),2017,hg/ha,60998,
+158,"China, Taiwan Province of",Maize (corn),2018,hg/ha,60376,
+158,"China, Taiwan Province of",Maize (corn),2019,hg/ha,60108,
+158,"China, Taiwan Province of",Maize (corn),2020,hg/ha,64524,
+158,"China, Taiwan Province of",Wheat,2010,hg/ha,27253,
+158,"China, Taiwan Province of",Wheat,2011,hg/ha,21630,
+158,"China, Taiwan Province of",Wheat,2012,hg/ha,33442,
+158,"China, Taiwan Province of",Wheat,2013,hg/ha,19889,
+158,"China, Taiwan Province of",Wheat,2014,hg/ha,30833,
+158,"China, Taiwan Province of",Wheat,2015,hg/ha,23540,
+158,"China, Taiwan Province of",Wheat,2016,hg/ha,15514,
+158,"China, Taiwan Province of",Wheat,2017,hg/ha,22487,
+158,"China, Taiwan Province of",Wheat,2018,hg/ha,24085,
+158,"China, Taiwan Province of",Wheat,2019,hg/ha,18871,
+158,"China, Taiwan Province of",Wheat,2020,hg/ha,21264,
+170,Colombia,Maize (corn),2010,hg/ha,27226,South America
+170,Colombia,Maize (corn),2011,hg/ha,28591,South America
+170,Colombia,Maize (corn),2012,hg/ha,29052,South America
+170,Colombia,Maize (corn),2013,hg/ha,28246,South America
+170,Colombia,Maize (corn),2014,hg/ha,35651,South America
+170,Colombia,Maize (corn),2015,hg/ha,36714,South America
+170,Colombia,Maize (corn),2016,hg/ha,30737,South America
+170,Colombia,Maize (corn),2017,hg/ha,35005,South America
+170,Colombia,Maize (corn),2018,hg/ha,34988,South America
+170,Colombia,Maize (corn),2019,hg/ha,37418,South America
+170,Colombia,Maize (corn),2020,hg/ha,40674,South America
+170,Colombia,Wheat,2010,hg/ha,17697,South America
+170,Colombia,Wheat,2011,hg/ha,15964,South America
+170,Colombia,Wheat,2012,hg/ha,15196,South America
+170,Colombia,Wheat,2013,hg/ha,16939,South America
+170,Colombia,Wheat,2014,hg/ha,14786,South America
+170,Colombia,Wheat,2015,hg/ha,18540,South America
+170,Colombia,Wheat,2016,hg/ha,15941,South America
+170,Colombia,Wheat,2017,hg/ha,20944,South America
+170,Colombia,Wheat,2018,hg/ha,18887,South America
+170,Colombia,Wheat,2019,hg/ha,20798,South America
+170,Colombia,Wheat,2020,hg/ha,24832,South America
+174,Comoros,Maize (corn),2010,hg/ha,20856,
+174,Comoros,Maize (corn),2011,hg/ha,20742,
+174,Comoros,Maize (corn),2012,hg/ha,20627,
+174,Comoros,Maize (corn),2013,hg/ha,20513,
+174,Comoros,Maize (corn),2014,hg/ha,20432,
+174,Comoros,Maize (corn),2015,hg/ha,20443,
+174,Comoros,Maize (corn),2016,hg/ha,20462,
+174,Comoros,Maize (corn),2017,hg/ha,20447,
+174,Comoros,Maize (corn),2018,hg/ha,20451,
+174,Comoros,Maize (corn),2019,hg/ha,20454,
+174,Comoros,Maize (corn),2020,hg/ha,20454,
+178,Congo,Maize (corn),2010,hg/ha,8174,Africa
+178,Congo,Maize (corn),2011,hg/ha,8285,Africa
+178,Congo,Maize (corn),2012,hg/ha,8219,Africa
+178,Congo,Maize (corn),2013,hg/ha,8239,Africa
+178,Congo,Maize (corn),2014,hg/ha,8540,Africa
+178,Congo,Maize (corn),2015,hg/ha,8691,Africa
+178,Congo,Maize (corn),2016,hg/ha,8969,Africa
+178,Congo,Maize (corn),2017,hg/ha,9302,Africa
+178,Congo,Maize (corn),2018,hg/ha,9572,Africa
+178,Congo,Maize (corn),2019,hg/ha,10000,Africa
+178,Congo,Maize (corn),2020,hg/ha,10000,Africa
+188,Costa Rica,Maize (corn),2010,hg/ha,19551,North America
+188,Costa Rica,Maize (corn),2011,hg/ha,22540,North America
+188,Costa Rica,Maize (corn),2012,hg/ha,23206,North America
+188,Costa Rica,Maize (corn),2013,hg/ha,22333,North America
+188,Costa Rica,Maize (corn),2014,hg/ha,16758,North America
+188,Costa Rica,Maize (corn),2015,hg/ha,18794,North America
+188,Costa Rica,Maize (corn),2016,hg/ha,19434,North America
+188,Costa Rica,Maize (corn),2017,hg/ha,15139,North America
+188,Costa Rica,Maize (corn),2018,hg/ha,21820,North America
+188,Costa Rica,Maize (corn),2019,hg/ha,18363,North America
+188,Costa Rica,Maize (corn),2020,hg/ha,18376,North America
+384,Côte d'Ivoire,Maize (corn),2010,hg/ha,19800,Africa
+384,Côte d'Ivoire,Maize (corn),2011,hg/ha,18969,Africa
+384,Côte d'Ivoire,Maize (corn),2012,hg/ha,21200,Africa
+384,Côte d'Ivoire,Maize (corn),2013,hg/ha,21479,Africa
+384,Côte d'Ivoire,Maize (corn),2014,hg/ha,21491,Africa
+384,Côte d'Ivoire,Maize (corn),2015,hg/ha,20608,Africa
+384,Côte d'Ivoire,Maize (corn),2016,hg/ha,20486,Africa
+384,Côte d'Ivoire,Maize (corn),2017,hg/ha,21117,Africa
+384,Côte d'Ivoire,Maize (corn),2018,hg/ha,21005,Africa
+384,Côte d'Ivoire,Maize (corn),2019,hg/ha,21030,Africa
+384,Côte d'Ivoire,Maize (corn),2020,hg/ha,21055,Africa
+191,Croatia,Maize (corn),2010,hg/ha,69678,Europe
+191,Croatia,Maize (corn),2011,hg/ha,56817,Europe
+191,Croatia,Maize (corn),2012,hg/ha,43374,Europe
+191,Croatia,Maize (corn),2013,hg/ha,65000,Europe
+191,Croatia,Maize (corn),2014,hg/ha,81046,Europe
+191,Croatia,Maize (corn),2015,hg/ha,64748,Europe
+191,Croatia,Maize (corn),2016,hg/ha,85470,Europe
+191,Croatia,Maize (corn),2017,hg/ha,63113,Europe
+191,Croatia,Maize (corn),2018,hg/ha,91238,Europe
+191,Croatia,Maize (corn),2019,hg/ha,89817,Europe
+191,Croatia,Maize (corn),2020,hg/ha,84279,Europe
+191,Croatia,Wheat,2010,hg/ha,40415,Europe
+191,Croatia,Wheat,2011,hg/ha,52237,Europe
+191,Croatia,Wheat,2012,hg/ha,53473,Europe
+191,Croatia,Wheat,2013,hg/ha,48846,Europe
+191,Croatia,Wheat,2014,hg/ha,41560,Europe
+191,Croatia,Wheat,2015,hg/ha,53809,Europe
+191,Croatia,Wheat,2016,hg/ha,56537,Europe
+191,Croatia,Wheat,2017,hg/ha,58084,Europe
+191,Croatia,Wheat,2018,hg/ha,54388,Europe
+191,Croatia,Wheat,2019,hg/ha,56114,Europe
+191,Croatia,Wheat,2020,hg/ha,58680,Europe
+192,Cuba,Maize (corn),2010,hg/ha,14382,North America
+192,Cuba,Maize (corn),2011,hg/ha,24700,North America
+192,Cuba,Maize (corn),2012,hg/ha,23471,North America
+192,Cuba,Maize (corn),2013,hg/ha,23921,North America
+192,Cuba,Maize (corn),2014,hg/ha,23058,North America
+192,Cuba,Maize (corn),2015,hg/ha,24281,North America
+192,Cuba,Maize (corn),2016,hg/ha,23734,North America
+192,Cuba,Maize (corn),2017,hg/ha,23691,North America
+192,Cuba,Maize (corn),2018,hg/ha,23905,North America
+192,Cuba,Maize (corn),2019,hg/ha,23935,North America
+192,Cuba,Maize (corn),2020,hg/ha,20001,North America
+196,Cyprus,Wheat,2010,hg/ha,24115,Asia
+196,Cyprus,Wheat,2011,hg/ha,22413,Asia
+196,Cyprus,Wheat,2012,hg/ha,26811,Asia
+196,Cyprus,Wheat,2013,hg/ha,21935,Asia
+196,Cyprus,Wheat,2014,hg/ha,7245,Asia
+196,Cyprus,Wheat,2015,hg/ha,29540,Asia
+196,Cyprus,Wheat,2016,hg/ha,8230,Asia
+196,Cyprus,Wheat,2017,hg/ha,19120,Asia
+196,Cyprus,Wheat,2018,hg/ha,15029,Asia
+196,Cyprus,Wheat,2019,hg/ha,27828,Asia
+196,Cyprus,Wheat,2020,hg/ha,25816,Asia
+203,Czechia,Maize (corn),2010,hg/ha,67062,Europe
+203,Czechia,Maize (corn),2011,hg/ha,87908,Europe
+203,Czechia,Maize (corn),2012,hg/ha,77778,Europe
+203,Czechia,Maize (corn),2013,hg/ha,69697,Europe
+203,Czechia,Maize (corn),2014,hg/ha,84278,Europe
+203,Czechia,Maize (corn),2015,hg/ha,55358,Europe
+203,Czechia,Maize (corn),2016,hg/ha,97882,Europe
+203,Czechia,Maize (corn),2017,hg/ha,68388,Europe
+203,Czechia,Maize (corn),2018,hg/ha,59762,Europe
+203,Czechia,Maize (corn),2019,hg/ha,82889,Europe
+203,Czechia,Maize (corn),2020,hg/ha,94635,Europe
+203,Czechia,Wheat,2010,hg/ha,49924,Europe
+203,Czechia,Wheat,2011,hg/ha,56921,Europe
+203,Czechia,Wheat,2012,hg/ha,43156,Europe
+203,Czechia,Wheat,2013,hg/ha,56676,Europe
+203,Czechia,Wheat,2014,hg/ha,65104,Europe
+203,Czechia,Wheat,2015,hg/ha,63559,Europe
+203,Czechia,Wheat,2016,hg/ha,64959,Europe
+203,Czechia,Wheat,2017,hg/ha,56705,Europe
+203,Czechia,Wheat,2018,hg/ha,53896,Europe
+203,Czechia,Wheat,2019,hg/ha,57325,Europe
+203,Czechia,Wheat,2020,hg/ha,61389,Europe
+408,Democratic People's Republic of Korea,Maize (corn),2010,hg/ha,33459,Asia
+408,Democratic People's Republic of Korea,Maize (corn),2011,hg/ha,36918,Asia
+408,Democratic People's Republic of Korea,Maize (corn),2012,hg/ha,38418,Asia
+408,Democratic People's Republic of Korea,Maize (corn),2013,hg/ha,37989,Asia
+408,Democratic People's Republic of Korea,Maize (corn),2014,hg/ha,44173,Asia
+408,Democratic People's Republic of Korea,Maize (corn),2015,hg/ha,40868,Asia
+408,Democratic People's Republic of Korea,Maize (corn),2016,hg/ha,40319,Asia
+408,Democratic People's Republic of Korea,Maize (corn),2017,hg/ha,43114,Asia
+408,Democratic People's Republic of Korea,Maize (corn),2018,hg/ha,36903,Asia
+408,Democratic People's Republic of Korea,Maize (corn),2019,hg/ha,46343,Asia
+408,Democratic People's Republic of Korea,Maize (corn),2020,hg/ha,37961,Asia
+408,Democratic People's Republic of Korea,Wheat,2010,hg/ha,21918,Asia
+408,Democratic People's Republic of Korea,Wheat,2011,hg/ha,20159,Asia
+408,Democratic People's Republic of Korea,Wheat,2012,hg/ha,14800,Asia
+408,Democratic People's Republic of Korea,Wheat,2013,hg/ha,15000,Asia
+408,Democratic People's Republic of Korea,Wheat,2014,hg/ha,15000,Asia
+408,Democratic People's Republic of Korea,Wheat,2015,hg/ha,13750,Asia
+408,Democratic People's Republic of Korea,Wheat,2016,hg/ha,12381,Asia
+408,Democratic People's Republic of Korea,Wheat,2017,hg/ha,12038,Asia
+408,Democratic People's Republic of Korea,Wheat,2018,hg/ha,12506,Asia
+408,Democratic People's Republic of Korea,Wheat,2019,hg/ha,11857,Asia
+408,Democratic People's Republic of Korea,Wheat,2020,hg/ha,12294,Asia
+180,Democratic Republic of the Congo,Maize (corn),2010,hg/ha,7996,Africa
+180,Democratic Republic of the Congo,Maize (corn),2011,hg/ha,7780,Africa
+180,Democratic Republic of the Congo,Maize (corn),2012,hg/ha,7782,Africa
+180,Democratic Republic of the Congo,Maize (corn),2013,hg/ha,7793,Africa
+180,Democratic Republic of the Congo,Maize (corn),2014,hg/ha,7757,Africa
+180,Democratic Republic of the Congo,Maize (corn),2015,hg/ha,7755,Africa
+180,Democratic Republic of the Congo,Maize (corn),2016,hg/ha,7727,Africa
+180,Democratic Republic of the Congo,Maize (corn),2017,hg/ha,7729,Africa
+180,Democratic Republic of the Congo,Maize (corn),2018,hg/ha,7737,Africa
+180,Democratic Republic of the Congo,Maize (corn),2019,hg/ha,7728,Africa
+180,Democratic Republic of the Congo,Maize (corn),2020,hg/ha,7720,Africa
+180,Democratic Republic of the Congo,Wheat,2010,hg/ha,12854,Africa
+180,Democratic Republic of the Congo,Wheat,2011,hg/ha,12986,Africa
+180,Democratic Republic of the Congo,Wheat,2012,hg/ha,13115,Africa
+180,Democratic Republic of the Congo,Wheat,2013,hg/ha,13043,Africa
+180,Democratic Republic of the Congo,Wheat,2014,hg/ha,13036,Africa
+180,Democratic Republic of the Congo,Wheat,2015,hg/ha,13091,Africa
+180,Democratic Republic of the Congo,Wheat,2016,hg/ha,12881,Africa
+180,Democratic Republic of the Congo,Wheat,2017,hg/ha,12690,Africa
+180,Democratic Republic of the Congo,Wheat,2018,hg/ha,12534,Africa
+180,Democratic Republic of the Congo,Wheat,2019,hg/ha,12365,Africa
+180,Democratic Republic of the Congo,Wheat,2020,hg/ha,11250,Africa
+208,Denmark,Maize (corn),2010,hg/ha,48105,Europe
+208,Denmark,Maize (corn),2011,hg/ha,52170,Europe
+208,Denmark,Maize (corn),2012,hg/ha,58217,Europe
+208,Denmark,Maize (corn),2013,hg/ha,59141,Europe
+208,Denmark,Maize (corn),2014,hg/ha,72178,Europe
+208,Denmark,Maize (corn),2015,hg/ha,62000,Europe
+208,Denmark,Maize (corn),2016,hg/ha,76842,Europe
+208,Denmark,Maize (corn),2017,hg/ha,76275,Europe
+208,Denmark,Maize (corn),2018,hg/ha,56317,Europe
+208,Denmark,Maize (corn),2019,hg/ha,75593,Europe
+208,Denmark,Maize (corn),2020,hg/ha,62484,Europe
+208,Denmark,Wheat,2010,hg/ha,66264,Europe
+208,Denmark,Wheat,2011,hg/ha,64672,Europe
+208,Denmark,Wheat,2012,hg/ha,73687,Europe
+208,Denmark,Wheat,2013,hg/ha,72992,Europe
+208,Denmark,Wheat,2014,hg/ha,77833,Europe
+208,Denmark,Wheat,2015,hg/ha,79527,Europe
+208,Denmark,Wheat,2016,hg/ha,72067,Europe
+208,Denmark,Wheat,2017,hg/ha,82409,Europe
+208,Denmark,Wheat,2018,hg/ha,61624,Europe
+208,Denmark,Wheat,2019,hg/ha,80957,Europe
+208,Denmark,Wheat,2020,hg/ha,80987,Europe
+262,Djibouti,Maize (corn),2010,hg/ha,17500,Africa
+262,Djibouti,Maize (corn),2011,hg/ha,18750,Africa
+262,Djibouti,Maize (corn),2012,hg/ha,20000,Africa
+262,Djibouti,Maize (corn),2013,hg/ha,20000,Africa
+262,Djibouti,Maize (corn),2014,hg/ha,20000,Africa
+262,Djibouti,Maize (corn),2015,hg/ha,20000,Africa
+262,Djibouti,Maize (corn),2016,hg/ha,21250,Africa
+262,Djibouti,Maize (corn),2017,hg/ha,18889,Africa
+262,Djibouti,Maize (corn),2018,hg/ha,18889,Africa
+262,Djibouti,Maize (corn),2019,hg/ha,18889,Africa
+262,Djibouti,Maize (corn),2020,hg/ha,18889,Africa
+212,Dominica,Maize (corn),2010,hg/ha,14167,
+212,Dominica,Maize (corn),2011,hg/ha,14000,
+212,Dominica,Maize (corn),2012,hg/ha,16667,
+212,Dominica,Maize (corn),2013,hg/ha,16667,
+212,Dominica,Maize (corn),2014,hg/ha,16303,
+212,Dominica,Maize (corn),2015,hg/ha,16017,
+212,Dominica,Maize (corn),2016,hg/ha,15932,
+212,Dominica,Maize (corn),2017,hg/ha,16134,
+212,Dominica,Maize (corn),2018,hg/ha,16271,
+212,Dominica,Maize (corn),2019,hg/ha,16496,
+212,Dominica,Maize (corn),2020,hg/ha,16496,
+214,Dominican Republic,Maize (corn),2010,hg/ha,16818,North America
+214,Dominican Republic,Maize (corn),2011,hg/ha,16229,North America
+214,Dominican Republic,Maize (corn),2012,hg/ha,15675,North America
+214,Dominican Republic,Maize (corn),2013,hg/ha,15764,North America
+214,Dominican Republic,Maize (corn),2014,hg/ha,14855,North America
+214,Dominican Republic,Maize (corn),2015,hg/ha,14504,North America
+214,Dominican Republic,Maize (corn),2016,hg/ha,16469,North America
+214,Dominican Republic,Maize (corn),2017,hg/ha,17115,North America
+214,Dominican Republic,Maize (corn),2018,hg/ha,17084,North America
+214,Dominican Republic,Maize (corn),2019,hg/ha,17029,North America
+214,Dominican Republic,Maize (corn),2020,hg/ha,17041,North America
+218,Ecuador,Maize (corn),2010,hg/ha,22348,South America
+218,Ecuador,Maize (corn),2011,hg/ha,16672,South America
+218,Ecuador,Maize (corn),2012,hg/ha,27324,South America
+218,Ecuador,Maize (corn),2013,hg/ha,23702,South America
+218,Ecuador,Maize (corn),2014,hg/ha,34336,South America
+218,Ecuador,Maize (corn),2015,hg/ha,44669,South America
+218,Ecuador,Maize (corn),2016,hg/ha,35646,South America
+218,Ecuador,Maize (corn),2017,hg/ha,40023,South America
+218,Ecuador,Maize (corn),2018,hg/ha,36245,South America
+218,Ecuador,Maize (corn),2019,hg/ha,45835,South America
+218,Ecuador,Maize (corn),2020,hg/ha,38233,South America
+218,Ecuador,Wheat,2010,hg/ha,8912,South America
+218,Ecuador,Wheat,2011,hg/ha,9249,South America
+218,Ecuador,Wheat,2012,hg/ha,7995,South America
+218,Ecuador,Wheat,2013,hg/ha,7064,South America
+218,Ecuador,Wheat,2014,hg/ha,11204,South America
+218,Ecuador,Wheat,2015,hg/ha,7166,South America
+218,Ecuador,Wheat,2016,hg/ha,15252,South America
+218,Ecuador,Wheat,2017,hg/ha,12924,South America
+218,Ecuador,Wheat,2018,hg/ha,17142,South America
+218,Ecuador,Wheat,2019,hg/ha,16444,South America
+218,Ecuador,Wheat,2020,hg/ha,21868,South America
+818,Egypt,Maize (corn),2010,hg/ha,72700,Africa
+818,Egypt,Maize (corn),2011,hg/ha,77409,Africa
+818,Egypt,Maize (corn),2012,hg/ha,77723,Africa
+818,Egypt,Maize (corn),2013,hg/ha,77223,Africa
+818,Egypt,Maize (corn),2014,hg/ha,77556,Africa
+818,Egypt,Maize (corn),2015,hg/ha,73546,Africa
+818,Egypt,Maize (corn),2016,hg/ha,76071,Africa
+818,Egypt,Maize (corn),2017,hg/ha,77895,Africa
+818,Egypt,Maize (corn),2018,hg/ha,75162,Africa
+818,Egypt,Maize (corn),2019,hg/ha,49513,Africa
+818,Egypt,Maize (corn),2020,hg/ha,51409,Africa
+818,Egypt,Wheat,2010,hg/ha,55741,Africa
+818,Egypt,Wheat,2011,hg/ha,65428,Africa
+818,Egypt,Wheat,2012,hg/ha,65823,Africa
+818,Egypt,Wheat,2013,hg/ha,66682,Africa
+818,Egypt,Wheat,2014,hg/ha,61752,Africa
+818,Egypt,Wheat,2015,hg/ha,65919,Africa
+818,Egypt,Wheat,2016,hg/ha,66311,Africa
+818,Egypt,Wheat,2017,hg/ha,68597,Africa
+818,Egypt,Wheat,2018,hg/ha,62942,Africa
+818,Egypt,Wheat,2019,hg/ha,65003,Africa
+818,Egypt,Wheat,2020,hg/ha,65682,Africa
+222,El Salvador,Maize (corn),2010,hg/ha,30253,North America
+222,El Salvador,Maize (corn),2011,hg/ha,28181,North America
+222,El Salvador,Maize (corn),2012,hg/ha,32580,North America
+222,El Salvador,Maize (corn),2013,hg/ha,29461,North America
+222,El Salvador,Maize (corn),2014,hg/ha,26064,North America
+222,El Salvador,Maize (corn),2015,hg/ha,25110,North America
+222,El Salvador,Maize (corn),2016,hg/ha,30425,North America
+222,El Salvador,Maize (corn),2017,hg/ha,31867,North America
+222,El Salvador,Maize (corn),2018,hg/ha,25312,North America
+222,El Salvador,Maize (corn),2019,hg/ha,29715,North America
+222,El Salvador,Maize (corn),2020,hg/ha,29627,North America
+232,Eritrea,Maize (corn),2010,hg/ha,9000,Africa
+232,Eritrea,Maize (corn),2011,hg/ha,9524,Africa
+232,Eritrea,Maize (corn),2012,hg/ha,10476,Africa
+232,Eritrea,Maize (corn),2013,hg/ha,10000,Africa
+232,Eritrea,Maize (corn),2014,hg/ha,9474,Africa
+232,Eritrea,Maize (corn),2015,hg/ha,10000,Africa
+232,Eritrea,Maize (corn),2016,hg/ha,10000,Africa
+232,Eritrea,Maize (corn),2017,hg/ha,10000,Africa
+232,Eritrea,Maize (corn),2018,hg/ha,10000,Africa
+232,Eritrea,Maize (corn),2019,hg/ha,10000,Africa
+232,Eritrea,Maize (corn),2020,hg/ha,10000,Africa
+232,Eritrea,Wheat,2010,hg/ha,11786,Africa
+232,Eritrea,Wheat,2011,hg/ha,11154,Africa
+232,Eritrea,Wheat,2012,hg/ha,12692,Africa
+232,Eritrea,Wheat,2013,hg/ha,12000,Africa
+232,Eritrea,Wheat,2014,hg/ha,12000,Africa
+232,Eritrea,Wheat,2015,hg/ha,10000,Africa
+232,Eritrea,Wheat,2016,hg/ha,10000,Africa
+232,Eritrea,Wheat,2017,hg/ha,10000,Africa
+232,Eritrea,Wheat,2018,hg/ha,10000,Africa
+232,Eritrea,Wheat,2019,hg/ha,10000,Africa
+232,Eritrea,Wheat,2020,hg/ha,10000,Africa
+233,Estonia,Wheat,2010,hg/ha,27440,Europe
+233,Estonia,Wheat,2011,hg/ha,28065,Europe
+233,Estonia,Wheat,2012,hg/ha,38994,Europe
+233,Estonia,Wheat,2013,hg/ha,32754,Europe
+233,Estonia,Wheat,2014,hg/ha,39864,Europe
+233,Estonia,Wheat,2015,hg/ha,47885,Europe
+233,Estonia,Wheat,2016,hg/ha,27685,Europe
+233,Estonia,Wheat,2017,hg/ha,42018,Europe
+233,Estonia,Wheat,2018,hg/ha,29129,Europe
+233,Estonia,Wheat,2019,hg/ha,50699,Europe
+233,Estonia,Wheat,2020,hg/ha,50019,Europe
+748,Eswatini,Maize (corn),2010,hg/ha,12040,Africa
+748,Eswatini,Maize (corn),2011,hg/ha,13452,Africa
+748,Eswatini,Maize (corn),2012,hg/ha,13375,Africa
+748,Eswatini,Maize (corn),2013,hg/ha,13702,Africa
+748,Eswatini,Maize (corn),2014,hg/ha,13652,Africa
+748,Eswatini,Maize (corn),2015,hg/ha,12608,Africa
+748,Eswatini,Maize (corn),2016,hg/ha,12249,Africa
+748,Eswatini,Maize (corn),2017,hg/ha,12473,Africa
+748,Eswatini,Maize (corn),2018,hg/ha,12661,Africa
+748,Eswatini,Maize (corn),2019,hg/ha,12696,Africa
+748,Eswatini,Maize (corn),2020,hg/ha,12755,Africa
+748,Eswatini,Wheat,2010,hg/ha,15000,Africa
+748,Eswatini,Wheat,2011,hg/ha,16848,Africa
+748,Eswatini,Wheat,2012,hg/ha,20000,Africa
+748,Eswatini,Wheat,2013,hg/ha,20000,Africa
+748,Eswatini,Wheat,2014,hg/ha,19399,Africa
+748,Eswatini,Wheat,2015,hg/ha,17526,Africa
+748,Eswatini,Wheat,2016,hg/ha,18311,Africa
+748,Eswatini,Wheat,2017,hg/ha,18780,Africa
+748,Eswatini,Wheat,2018,hg/ha,19134,Africa
+748,Eswatini,Wheat,2019,hg/ha,18753,Africa
+748,Eswatini,Wheat,2020,hg/ha,18915,Africa
+231,Ethiopia,Maize (corn),2010,hg/ha,21926,Africa
+231,Ethiopia,Maize (corn),2011,hg/ha,24963,Africa
+231,Ethiopia,Maize (corn),2012,hg/ha,25933,Africa
+231,Ethiopia,Maize (corn),2013,hg/ha,27403,Africa
+231,Ethiopia,Maize (corn),2014,hg/ha,29502,Africa
+231,Ethiopia,Maize (corn),2015,hg/ha,27765,Africa
+231,Ethiopia,Maize (corn),2016,hg/ha,29468,Africa
+231,Ethiopia,Maize (corn),2017,hg/ha,33119,Africa
+231,Ethiopia,Maize (corn),2018,hg/ha,41904,Africa
+231,Ethiopia,Maize (corn),2019,hg/ha,42368,Africa
+231,Ethiopia,Maize (corn),2020,hg/ha,42404,Africa
+231,Ethiopia,Wheat,2010,hg/ha,18385,Africa
+231,Ethiopia,Wheat,2011,hg/ha,20288,Africa
+231,Ethiopia,Wheat,2012,hg/ha,21102,Africa
+231,Ethiopia,Wheat,2013,hg/ha,24446,Africa
+231,Ethiopia,Wheat,2014,hg/ha,25433,Africa
+231,Ethiopia,Wheat,2015,hg/ha,27941,Africa
+231,Ethiopia,Wheat,2016,hg/ha,26755,Africa
+231,Ethiopia,Wheat,2017,hg/ha,27361,Africa
+231,Ethiopia,Wheat,2018,hg/ha,27679,Africa
+231,Ethiopia,Wheat,2019,hg/ha,29705,Africa
+231,Ethiopia,Wheat,2020,hg/ha,29954,Africa
+242,Fiji,Maize (corn),2010,hg/ha,20420,Oceania
+242,Fiji,Maize (corn),2011,hg/ha,19608,Oceania
+242,Fiji,Maize (corn),2012,hg/ha,19667,Oceania
+242,Fiji,Maize (corn),2013,hg/ha,19685,Oceania
+242,Fiji,Maize (corn),2014,hg/ha,19638,Oceania
+242,Fiji,Maize (corn),2015,hg/ha,29972,Oceania
+242,Fiji,Maize (corn),2016,hg/ha,30000,Oceania
+242,Fiji,Maize (corn),2017,hg/ha,30031,Oceania
+242,Fiji,Maize (corn),2018,hg/ha,30050,Oceania
+242,Fiji,Maize (corn),2019,hg/ha,29979,Oceania
+242,Fiji,Maize (corn),2020,hg/ha,32030,Oceania
+246,Finland,Wheat,2010,hg/ha,34299,Europe
+246,Finland,Wheat,2011,hg/ha,38469,Europe
+246,Finland,Wheat,2012,hg/ha,39028,Europe
+246,Finland,Wheat,2013,hg/ha,38215,Europe
+246,Finland,Wheat,2014,hg/ha,40696,Europe
+246,Finland,Wheat,2015,hg/ha,41030,Europe
+246,Finland,Wheat,2016,hg/ha,38303,Europe
+246,Finland,Wheat,2017,hg/ha,41276,Europe
+246,Finland,Wheat,2018,hg/ha,28211,Europe
+246,Finland,Wheat,2019,hg/ha,46264,Europe
+246,Finland,Wheat,2020,hg/ha,34538,Europe
+250,France,Maize (corn),2010,hg/ha,88299,Europe
+250,France,Maize (corn),2011,hg/ha,99668,Europe
+250,France,Maize (corn),2012,hg/ha,90024,Europe
+250,France,Maize (corn),2013,hg/ha,81592,Europe
+250,France,Maize (corn),2014,hg/ha,100505,Europe
+250,France,Maize (corn),2015,hg/ha,83784,Europe
+250,France,Maize (corn),2016,hg/ha,82060,Europe
+250,France,Maize (corn),2017,hg/ha,101239,Europe
+250,France,Maize (corn),2018,hg/ha,88206,Europe
+250,France,Maize (corn),2019,hg/ha,85287,Europe
+250,France,Maize (corn),2020,hg/ha,79350,Europe
+250,France,Wheat,2010,hg/ha,70405,Europe
+250,France,Wheat,2011,hg/ha,66563,Europe
+250,France,Wheat,2012,hg/ha,71512,Europe
+250,France,Wheat,2013,hg/ha,72656,Europe
+250,France,Wheat,2014,hg/ha,73530,Europe
+250,France,Wheat,2015,hg/ha,78008,Europe
+250,France,Wheat,2016,hg/ha,52896,Europe
+250,France,Wheat,2017,hg/ha,72538,Europe
+250,France,Wheat,2018,hg/ha,67680,Europe
+250,France,Wheat,2019,hg/ha,77428,Europe
+250,France,Wheat,2020,hg/ha,66803,Europe
+266,Gabon,Maize (corn),2010,hg/ha,15733,Africa
+266,Gabon,Maize (corn),2011,hg/ha,15736,Africa
+266,Gabon,Maize (corn),2012,hg/ha,15739,Africa
+266,Gabon,Maize (corn),2013,hg/ha,15741,Africa
+266,Gabon,Maize (corn),2014,hg/ha,15667,Africa
+266,Gabon,Maize (corn),2015,hg/ha,15653,Africa
+266,Gabon,Maize (corn),2016,hg/ha,15629,Africa
+266,Gabon,Maize (corn),2017,hg/ha,16171,Africa
+266,Gabon,Maize (corn),2018,hg/ha,15817,Africa
+266,Gabon,Maize (corn),2019,hg/ha,15870,Africa
+266,Gabon,Maize (corn),2020,hg/ha,15952,Africa
+270,Gambia,Maize (corn),2010,hg/ha,12500,Africa
+270,Gambia,Maize (corn),2011,hg/ha,9349,Africa
+270,Gambia,Maize (corn),2012,hg/ha,10643,Africa
+270,Gambia,Maize (corn),2013,hg/ha,9967,Africa
+270,Gambia,Maize (corn),2014,hg/ha,8252,Africa
+270,Gambia,Maize (corn),2015,hg/ha,7954,Africa
+270,Gambia,Maize (corn),2016,hg/ha,8046,Africa
+270,Gambia,Maize (corn),2017,hg/ha,7569,Africa
+270,Gambia,Maize (corn),2018,hg/ha,5143,Africa
+270,Gambia,Maize (corn),2019,hg/ha,4857,Africa
+270,Gambia,Maize (corn),2020,hg/ha,10000,Africa
+268,Georgia,Maize (corn),2010,hg/ha,14138,Asia
+268,Georgia,Maize (corn),2011,hg/ha,22867,Asia
+268,Georgia,Maize (corn),2012,hg/ha,24473,Asia
+268,Georgia,Maize (corn),2013,hg/ha,24806,Asia
+268,Georgia,Maize (corn),2014,hg/ha,23309,Asia
+268,Georgia,Maize (corn),2015,hg/ha,17108,Asia
+268,Georgia,Maize (corn),2016,hg/ha,26204,Asia
+268,Georgia,Maize (corn),2017,hg/ha,18130,Asia
+268,Georgia,Maize (corn),2018,hg/ha,27199,Asia
+268,Georgia,Maize (corn),2019,hg/ha,28370,Asia
+268,Georgia,Maize (corn),2020,hg/ha,31443,Asia
+268,Georgia,Wheat,2010,hg/ha,10189,Asia
+268,Georgia,Wheat,2011,hg/ha,20684,Asia
+268,Georgia,Wheat,2012,hg/ha,16989,Asia
+268,Georgia,Wheat,2013,hg/ha,18367,Asia
+268,Georgia,Wheat,2014,hg/ha,13533,Asia
+268,Georgia,Wheat,2015,hg/ha,25791,Asia
+268,Georgia,Wheat,2016,hg/ha,25732,Asia
+268,Georgia,Wheat,2017,hg/ha,22149,Asia
+268,Georgia,Wheat,2018,hg/ha,24734,Asia
+268,Georgia,Wheat,2019,hg/ha,23341,Asia
+268,Georgia,Wheat,2020,hg/ha,22022,Asia
+276,Germany,Maize (corn),2010,hg/ha,90261,Europe
+276,Germany,Maize (corn),2011,hg/ha,106243,Europe
+276,Germany,Maize (corn),2012,hg/ha,104802,Europe
+276,Germany,Maize (corn),2013,hg/ha,88276,Europe
+276,Germany,Maize (corn),2014,hg/ha,106838,Europe
+276,Germany,Maize (corn),2015,hg/ha,87223,Europe
+276,Germany,Maize (corn),2016,hg/ha,96512,Europe
+276,Germany,Maize (corn),2017,hg/ha,105269,Europe
+276,Germany,Maize (corn),2018,hg/ha,81390,Europe
+276,Germany,Maize (corn),2019,hg/ha,88096,Europe
+276,Germany,Maize (corn),2020,hg/ha,95874,Europe
+276,Germany,Wheat,2010,hg/ha,72120,Europe
+276,Germany,Wheat,2011,hg/ha,70139,Europe
+276,Germany,Wheat,2012,hg/ha,73312,Europe
+276,Germany,Wheat,2013,hg/ha,79979,Europe
+276,Germany,Wheat,2014,hg/ha,86296,Europe
+276,Germany,Wheat,2015,hg/ha,80877,Europe
+276,Germany,Wheat,2016,hg/ha,76409,Europe
+276,Germany,Wheat,2017,hg/ha,76443,Europe
+276,Germany,Wheat,2018,hg/ha,66737,Europe
+276,Germany,Wheat,2019,hg/ha,73964,Europe
+276,Germany,Wheat,2020,hg/ha,78195,Europe
+288,Ghana,Maize (corn),2010,hg/ha,18874,Africa
+288,Ghana,Maize (corn),2011,hg/ha,16458,Africa
+288,Ghana,Maize (corn),2012,hg/ha,18712,Africa
+288,Ghana,Maize (corn),2013,hg/ha,17240,Africa
+288,Ghana,Maize (corn),2014,hg/ha,17291,Africa
+288,Ghana,Maize (corn),2015,hg/ha,19218,Africa
+288,Ghana,Maize (corn),2016,hg/ha,19500,Africa
+288,Ghana,Maize (corn),2017,hg/ha,20112,Africa
+288,Ghana,Maize (corn),2018,hg/ha,19572,Africa
+288,Ghana,Maize (corn),2019,hg/ha,19398,Africa
+288,Ghana,Maize (corn),2020,hg/ha,19617,Africa
+300,Greece,Maize (corn),2010,hg/ha,103818,Europe
+300,Greece,Maize (corn),2011,hg/ha,107069,Europe
+300,Greece,Maize (corn),2012,hg/ha,104559,Europe
+300,Greece,Maize (corn),2013,hg/ha,106689,Europe
+300,Greece,Maize (corn),2014,hg/ha,111034,Europe
+300,Greece,Maize (corn),2015,hg/ha,116702,Europe
+300,Greece,Maize (corn),2016,hg/ha,113337,Europe
+300,Greece,Maize (corn),2017,hg/ha,115985,Europe
+300,Greece,Maize (corn),2018,hg/ha,106301,Europe
+300,Greece,Maize (corn),2019,hg/ha,106807,Europe
+300,Greece,Maize (corn),2020,hg/ha,100878,Europe
+300,Greece,Wheat,2010,hg/ha,26044,Europe
+300,Greece,Wheat,2011,hg/ha,27005,Europe
+300,Greece,Wheat,2012,hg/ha,26650,Europe
+300,Greece,Wheat,2013,hg/ha,27777,Europe
+300,Greece,Wheat,2014,hg/ha,27466,Europe
+300,Greece,Wheat,2015,hg/ha,29050,Europe
+300,Greece,Wheat,2016,hg/ha,28928,Europe
+300,Greece,Wheat,2017,hg/ha,29284,Europe
+300,Greece,Wheat,2018,hg/ha,26526,Europe
+300,Greece,Wheat,2019,hg/ha,27939,Europe
+300,Greece,Wheat,2020,hg/ha,30773,Europe
+308,Grenada,Maize (corn),2010,hg/ha,10088,
+308,Grenada,Maize (corn),2011,hg/ha,10115,
+308,Grenada,Maize (corn),2012,hg/ha,10286,
+308,Grenada,Maize (corn),2013,hg/ha,10000,
+308,Grenada,Maize (corn),2014,hg/ha,9952,
+308,Grenada,Maize (corn),2015,hg/ha,10028,
+308,Grenada,Maize (corn),2016,hg/ha,9974,
+308,Grenada,Maize (corn),2017,hg/ha,9974,
+308,Grenada,Maize (corn),2018,hg/ha,10000,
+308,Grenada,Maize (corn),2019,hg/ha,10000,
+308,Grenada,Maize (corn),2020,hg/ha,10000,
+320,Guatemala,Maize (corn),2010,hg/ha,19944,North America
+320,Guatemala,Maize (corn),2011,hg/ha,19976,North America
+320,Guatemala,Maize (corn),2012,hg/ha,20348,North America
+320,Guatemala,Maize (corn),2013,hg/ha,20827,North America
+320,Guatemala,Maize (corn),2014,hg/ha,20898,North America
+320,Guatemala,Maize (corn),2015,hg/ha,21148,North America
+320,Guatemala,Maize (corn),2016,hg/ha,21522,North America
+320,Guatemala,Maize (corn),2017,hg/ha,21540,North America
+320,Guatemala,Maize (corn),2018,hg/ha,21541,North America
+320,Guatemala,Maize (corn),2019,hg/ha,21619,North America
+320,Guatemala,Maize (corn),2020,hg/ha,21936,North America
+320,Guatemala,Wheat,2010,hg/ha,20572,North America
+320,Guatemala,Wheat,2011,hg/ha,20501,North America
+320,Guatemala,Wheat,2012,hg/ha,21674,North America
+320,Guatemala,Wheat,2013,hg/ha,20234,North America
+320,Guatemala,Wheat,2014,hg/ha,21769,North America
+320,Guatemala,Wheat,2015,hg/ha,21214,North America
+320,Guatemala,Wheat,2016,hg/ha,21318,North America
+320,Guatemala,Wheat,2017,hg/ha,21267,North America
+320,Guatemala,Wheat,2018,hg/ha,21091,North America
+320,Guatemala,Wheat,2019,hg/ha,21438,North America
+320,Guatemala,Wheat,2020,hg/ha,21410,North America
+324,Guinea,Maize (corn),2010,hg/ha,16313,Africa
+324,Guinea,Maize (corn),2011,hg/ha,16584,Africa
+324,Guinea,Maize (corn),2012,hg/ha,12200,Africa
+324,Guinea,Maize (corn),2013,hg/ha,12500,Africa
+324,Guinea,Maize (corn),2014,hg/ha,12323,Africa
+324,Guinea,Maize (corn),2015,hg/ha,12503,Africa
+324,Guinea,Maize (corn),2016,hg/ha,12265,Africa
+324,Guinea,Maize (corn),2017,hg/ha,13500,Africa
+324,Guinea,Maize (corn),2018,hg/ha,13386,Africa
+324,Guinea,Maize (corn),2019,hg/ha,14473,Africa
+324,Guinea,Maize (corn),2020,hg/ha,13998,Africa
+624,Guinea-Bissau,Maize (corn),2010,hg/ha,10469,Africa
+624,Guinea-Bissau,Maize (corn),2011,hg/ha,10508,Africa
+624,Guinea-Bissau,Maize (corn),2012,hg/ha,10467,Africa
+624,Guinea-Bissau,Maize (corn),2013,hg/ha,10466,Africa
+624,Guinea-Bissau,Maize (corn),2014,hg/ha,10000,Africa
+624,Guinea-Bissau,Maize (corn),2015,hg/ha,8571,Africa
+624,Guinea-Bissau,Maize (corn),2016,hg/ha,8571,Africa
+624,Guinea-Bissau,Maize (corn),2017,hg/ha,10000,Africa
+624,Guinea-Bissau,Maize (corn),2018,hg/ha,10000,Africa
+624,Guinea-Bissau,Maize (corn),2019,hg/ha,10000,Africa
+624,Guinea-Bissau,Maize (corn),2020,hg/ha,10000,Africa
+328,Guyana,Maize (corn),2010,hg/ha,13688,South America
+328,Guyana,Maize (corn),2011,hg/ha,13771,South America
+328,Guyana,Maize (corn),2012,hg/ha,13755,South America
+328,Guyana,Maize (corn),2013,hg/ha,13741,South America
+328,Guyana,Maize (corn),2014,hg/ha,13689,South America
+328,Guyana,Maize (corn),2015,hg/ha,13689,South America
+328,Guyana,Maize (corn),2016,hg/ha,13657,South America
+328,Guyana,Maize (corn),2017,hg/ha,13657,South America
+328,Guyana,Maize (corn),2018,hg/ha,13661,South America
+328,Guyana,Maize (corn),2019,hg/ha,13638,South America
+328,Guyana,Maize (corn),2020,hg/ha,13615,South America
+332,Haiti,Maize (corn),2010,hg/ha,8035,North America
+332,Haiti,Maize (corn),2011,hg/ha,8093,North America
+332,Haiti,Maize (corn),2012,hg/ha,8160,North America
+332,Haiti,Maize (corn),2013,hg/ha,8545,North America
+332,Haiti,Maize (corn),2014,hg/ha,7814,North America
+332,Haiti,Maize (corn),2015,hg/ha,7672,North America
+332,Haiti,Maize (corn),2016,hg/ha,7902,North America
+332,Haiti,Maize (corn),2017,hg/ha,7849,North America
+332,Haiti,Maize (corn),2018,hg/ha,5787,North America
+332,Haiti,Maize (corn),2019,hg/ha,11077,North America
+332,Haiti,Maize (corn),2020,hg/ha,8426,North America
+340,Honduras,Maize (corn),2010,hg/ha,16504,North America
+340,Honduras,Maize (corn),2011,hg/ha,16593,North America
+340,Honduras,Maize (corn),2012,hg/ha,15795,North America
+340,Honduras,Maize (corn),2013,hg/ha,16183,North America
+340,Honduras,Maize (corn),2014,hg/ha,18571,North America
+340,Honduras,Maize (corn),2015,hg/ha,17823,North America
+340,Honduras,Maize (corn),2016,hg/ha,18571,North America
+340,Honduras,Maize (corn),2017,hg/ha,18271,North America
+340,Honduras,Maize (corn),2018,hg/ha,18178,North America
+340,Honduras,Maize (corn),2019,hg/ha,18332,North America
+340,Honduras,Maize (corn),2020,hg/ha,18473,North America
+340,Honduras,Wheat,2010,hg/ha,5510,North America
+340,Honduras,Wheat,2011,hg/ha,5422,North America
+340,Honduras,Wheat,2012,hg/ha,5489,North America
+340,Honduras,Wheat,2013,hg/ha,5498,North America
+340,Honduras,Wheat,2014,hg/ha,5422,North America
+340,Honduras,Wheat,2015,hg/ha,5408,North America
+340,Honduras,Wheat,2016,hg/ha,5383,North America
+340,Honduras,Wheat,2017,hg/ha,5402,North America
+340,Honduras,Wheat,2018,hg/ha,5437,North America
+340,Honduras,Wheat,2019,hg/ha,5408,North America
+340,Honduras,Wheat,2020,hg/ha,5416,North America
+348,Hungary,Maize (corn),2010,hg/ha,64745,Europe
+348,Hungary,Maize (corn),2011,hg/ha,64976,Europe
+348,Hungary,Maize (corn),2012,hg/ha,39979,Europe
+348,Hungary,Maize (corn),2013,hg/ha,54373,Europe
+348,Hungary,Maize (corn),2014,hg/ha,78185,Europe
+348,Hungary,Maize (corn),2015,hg/ha,57871,Europe
+348,Hungary,Maize (corn),2016,hg/ha,86301,Europe
+348,Hungary,Maize (corn),2017,hg/ha,68154,Europe
+348,Hungary,Maize (corn),2018,hg/ha,84450,Europe
+348,Hungary,Maize (corn),2019,hg/ha,80087,Europe
+348,Hungary,Maize (corn),2020,hg/ha,85274,Europe
+348,Hungary,Wheat,2010,hg/ha,37038,Europe
+348,Hungary,Wheat,2011,hg/ha,41994,Europe
+348,Hungary,Wheat,2012,hg/ha,37485,Europe
+348,Hungary,Wheat,2013,hg/ha,46386,Europe
+348,Hungary,Wheat,2014,hg/ha,47288,Europe
+348,Hungary,Wheat,2015,hg/ha,51796,Europe
+348,Hungary,Wheat,2016,hg/ha,53654,Europe
+348,Hungary,Wheat,2017,hg/ha,54287,Europe
+348,Hungary,Wheat,2018,hg/ha,51244,Europe
+348,Hungary,Wheat,2019,hg/ha,52949,Europe
+348,Hungary,Wheat,2020,hg/ha,54680,Europe
+356,India,Maize (corn),2010,hg/ha,25401,Asia
+356,India,Maize (corn),2011,hg/ha,24784,Asia
+356,India,Maize (corn),2012,hg/ha,25557,Asia
+356,India,Maize (corn),2013,hg/ha,25726,Asia
+356,India,Maize (corn),2014,hg/ha,26107,Asia
+356,India,Maize (corn),2015,hg/ha,25972,Asia
+356,India,Maize (corn),2016,hg/ha,26162,Asia
+356,India,Maize (corn),2017,hg/ha,26886,Asia
+356,India,Maize (corn),2018,hg/ha,30653,Asia
+356,India,Maize (corn),2019,hg/ha,30702,Asia
+356,India,Maize (corn),2020,hg/ha,30573,Asia
+356,India,Wheat,2010,hg/ha,28395,Asia
+356,India,Wheat,2011,hg/ha,29886,Asia
+356,India,Wheat,2012,hg/ha,31775,Asia
+356,India,Wheat,2013,hg/ha,31538,Asia
+356,India,Wheat,2014,hg/ha,31457,Asia
+356,India,Wheat,2015,hg/ha,27496,Asia
+356,India,Wheat,2016,hg/ha,30339,Asia
+356,India,Wheat,2017,hg/ha,31999,Asia
+356,India,Wheat,2018,hg/ha,33682,Asia
+356,India,Wheat,2019,hg/ha,35334,Asia
+356,India,Wheat,2020,hg/ha,34311,Asia
+360,Indonesia,Maize (corn),2010,hg/ha,44359,Asia
+360,Indonesia,Maize (corn),2011,hg/ha,45652,Asia
+360,Indonesia,Maize (corn),2012,hg/ha,48987,Asia
+360,Indonesia,Maize (corn),2013,hg/ha,48441,Asia
+360,Indonesia,Maize (corn),2014,hg/ha,49540,Asia
+360,Indonesia,Maize (corn),2015,hg/ha,51784,Asia
+360,Indonesia,Maize (corn),2016,hg/ha,53052,Asia
+360,Indonesia,Maize (corn),2017,hg/ha,52274,Asia
+360,Indonesia,Maize (corn),2018,hg/ha,53261,Asia
+360,Indonesia,Maize (corn),2019,hg/ha,54411,Asia
+360,Indonesia,Maize (corn),2020,hg/ha,56885,Asia
+364,Iran (Islamic Republic of),Maize (corn),2010,hg/ha,68981,Asia
+364,Iran (Islamic Republic of),Maize (corn),2011,hg/ha,71959,Asia
+364,Iran (Islamic Republic of),Maize (corn),2012,hg/ha,61856,Asia
+364,Iran (Islamic Republic of),Maize (corn),2013,hg/ha,63859,Asia
+364,Iran (Islamic Republic of),Maize (corn),2014,hg/ha,71007,Asia
+364,Iran (Islamic Republic of),Maize (corn),2015,hg/ha,70330,Asia
+364,Iran (Islamic Republic of),Maize (corn),2016,hg/ha,73838,Asia
+364,Iran (Islamic Republic of),Maize (corn),2017,hg/ha,66924,Asia
+364,Iran (Islamic Republic of),Maize (corn),2018,hg/ha,66924,Asia
+364,Iran (Islamic Republic of),Maize (corn),2019,hg/ha,67893,Asia
+364,Iran (Islamic Republic of),Maize (corn),2020,hg/ha,68169,Asia
+364,Iran (Islamic Republic of),Wheat,2010,hg/ha,18337,Asia
+364,Iran (Islamic Republic of),Wheat,2011,hg/ha,13608,Asia
+364,Iran (Islamic Republic of),Wheat,2012,hg/ha,13482,Asia
+364,Iran (Islamic Republic of),Wheat,2013,hg/ha,14538,Asia
+364,Iran (Islamic Republic of),Wheat,2014,hg/ha,17453,Asia
+364,Iran (Islamic Republic of),Wheat,2015,hg/ha,20159,Asia
+364,Iran (Islamic Republic of),Wheat,2016,hg/ha,24612,Asia
+364,Iran (Islamic Republic of),Wheat,2017,hg/ha,19466,Asia
+364,Iran (Islamic Republic of),Wheat,2018,hg/ha,19466,Asia
+364,Iran (Islamic Republic of),Wheat,2019,hg/ha,19205,Asia
+364,Iran (Islamic Republic of),Wheat,2020,hg/ha,19778,Asia
+368,Iraq,Maize (corn),2010,hg/ha,23586,Asia
+368,Iraq,Maize (corn),2011,hg/ha,26077,Asia
+368,Iraq,Maize (corn),2012,hg/ha,33444,Asia
+368,Iraq,Maize (corn),2013,hg/ha,42214,Asia
+368,Iraq,Maize (corn),2014,hg/ha,34205,Asia
+368,Iraq,Maize (corn),2015,hg/ha,31844,Asia
+368,Iraq,Maize (corn),2016,hg/ha,38890,Asia
+368,Iraq,Maize (corn),2017,hg/ha,35625,Asia
+368,Iraq,Maize (corn),2018,hg/ha,45000,Asia
+368,Iraq,Maize (corn),2019,hg/ha,47027,Asia
+368,Iraq,Maize (corn),2020,hg/ha,41373,Asia
+368,Iraq,Wheat,2010,hg/ha,19872,Asia
+368,Iraq,Wheat,2011,hg/ha,19552,Asia
+368,Iraq,Wheat,2012,hg/ha,24181,Asia
+368,Iraq,Wheat,2013,hg/ha,23068,Asia
+368,Iraq,Wheat,2014,hg/ha,23964,Asia
+368,Iraq,Wheat,2015,hg/ha,28617,Asia
+368,Iraq,Wheat,2016,hg/ha,33181,Asia
+368,Iraq,Wheat,2017,hg/ha,28392,Asia
+368,Iraq,Wheat,2018,hg/ha,27789,Asia
+368,Iraq,Wheat,2019,hg/ha,28144,Asia
+368,Iraq,Wheat,2020,hg/ha,29105,Asia
+372,Ireland,Wheat,2010,hg/ha,86015,Europe
+372,Ireland,Wheat,2011,hg/ha,98641,Europe
+372,Ireland,Wheat,2012,hg/ha,72235,Europe
+372,Ireland,Wheat,2013,hg/ha,89983,Europe
+372,Ireland,Wheat,2014,hg/ha,100140,Europe
+372,Ireland,Wheat,2015,hg/ha,106677,Europe
+372,Ireland,Wheat,2016,hg/ha,95390,Europe
+372,Ireland,Wheat,2017,hg/ha,101672,Europe
+372,Ireland,Wheat,2018,hg/ha,83732,Europe
+372,Ireland,Wheat,2019,hg/ha,93787,Europe
+372,Ireland,Wheat,2020,hg/ha,77659,Europe
+376,Israel,Maize (corn),2010,hg/ha,292355,Asia
+376,Israel,Maize (corn),2011,hg/ha,338158,Asia
+376,Israel,Maize (corn),2012,hg/ha,255563,Asia
+376,Israel,Maize (corn),2013,hg/ha,225559,Asia
+376,Israel,Maize (corn),2014,hg/ha,340977,Asia
+376,Israel,Maize (corn),2015,hg/ha,206953,Asia
+376,Israel,Maize (corn),2016,hg/ha,229983,Asia
+376,Israel,Maize (corn),2017,hg/ha,257597,Asia
+376,Israel,Maize (corn),2018,hg/ha,226372,Asia
+376,Israel,Maize (corn),2019,hg/ha,232242,Asia
+376,Israel,Maize (corn),2020,hg/ha,192196,Asia
+376,Israel,Wheat,2010,hg/ha,17507,Asia
+376,Israel,Wheat,2011,hg/ha,23403,Asia
+376,Israel,Wheat,2012,hg/ha,32671,Asia
+376,Israel,Wheat,2013,hg/ha,27839,Asia
+376,Israel,Wheat,2014,hg/ha,22695,Asia
+376,Israel,Wheat,2015,hg/ha,34055,Asia
+376,Israel,Wheat,2016,hg/ha,38444,Asia
+376,Israel,Wheat,2017,hg/ha,16116,Asia
+376,Israel,Wheat,2018,hg/ha,13327,Asia
+376,Israel,Wheat,2019,hg/ha,20521,Asia
+376,Israel,Wheat,2020,hg/ha,23011,Asia
+380,Italy,Maize (corn),2010,hg/ha,91672,Europe
+380,Italy,Maize (corn),2011,hg/ha,98033,Europe
+380,Italy,Maize (corn),2012,hg/ha,80325,Europe
+380,Italy,Maize (corn),2013,hg/ha,86989,Europe
+380,Italy,Maize (corn),2014,hg/ha,106208,Europe
+380,Italy,Maize (corn),2015,hg/ha,97254,Europe
+380,Italy,Maize (corn),2016,hg/ha,103515,Europe
+380,Italy,Maize (corn),2017,hg/ha,93667,Europe
+380,Italy,Maize (corn),2018,hg/ha,104855,Europe
+380,Italy,Maize (corn),2019,hg/ha,99859,Europe
+380,Italy,Maize (corn),2020,hg/ha,112682,Europe
+380,Italy,Wheat,2010,hg/ha,37421,Europe
+380,Italy,Wheat,2011,hg/ha,38335,Europe
+380,Italy,Wheat,2012,hg/ha,41293,Europe
+380,Italy,Wheat,2013,hg/ha,38441,Europe
+380,Italy,Wheat,2014,hg/ha,38107,Europe
+380,Italy,Wheat,2015,hg/ha,39280,Europe
+380,Italy,Wheat,2016,hg/ha,42030,Europe
+380,Italy,Wheat,2017,hg/ha,38562,Europe
+380,Italy,Wheat,2018,hg/ha,38999,Europe
+380,Italy,Wheat,2019,hg/ha,38409,Europe
+380,Italy,Wheat,2020,hg/ha,39248,Europe
+388,Jamaica,Maize (corn),2010,hg/ha,11710,North America
+388,Jamaica,Maize (corn),2011,hg/ha,12747,North America
+388,Jamaica,Maize (corn),2012,hg/ha,11889,North America
+388,Jamaica,Maize (corn),2013,hg/ha,11883,North America
+388,Jamaica,Maize (corn),2014,hg/ha,11318,North America
+388,Jamaica,Maize (corn),2015,hg/ha,11366,North America
+388,Jamaica,Maize (corn),2016,hg/ha,10853,North America
+388,Jamaica,Maize (corn),2017,hg/ha,11625,North America
+388,Jamaica,Maize (corn),2018,hg/ha,11482,North America
+388,Jamaica,Maize (corn),2019,hg/ha,11258,North America
+388,Jamaica,Maize (corn),2020,hg/ha,11143,North America
+392,Japan,Maize (corn),2010,hg/ha,25538,Asia
+392,Japan,Maize (corn),2011,hg/ha,25846,Asia
+392,Japan,Maize (corn),2012,hg/ha,26154,Asia
+392,Japan,Maize (corn),2013,hg/ha,27273,Asia
+392,Japan,Maize (corn),2014,hg/ha,26957,Asia
+392,Japan,Maize (corn),2015,hg/ha,26182,Asia
+392,Japan,Maize (corn),2016,hg/ha,26984,Asia
+392,Japan,Maize (corn),2017,hg/ha,26935,Asia
+392,Japan,Maize (corn),2018,hg/ha,26667,Asia
+392,Japan,Maize (corn),2019,hg/ha,26774,Asia
+392,Japan,Maize (corn),2020,hg/ha,26452,Asia
+392,Japan,Wheat,2010,hg/ha,27612,Asia
+392,Japan,Wheat,2011,hg/ha,35286,Asia
+392,Japan,Wheat,2012,hg/ha,41004,Asia
+392,Japan,Wheat,2013,hg/ha,38616,Asia
+392,Japan,Wheat,2014,hg/ha,40094,Asia
+392,Japan,Wheat,2015,hg/ha,47114,Asia
+392,Japan,Wheat,2016,hg/ha,36884,Asia
+392,Japan,Wheat,2017,hg/ha,42708,Asia
+392,Japan,Wheat,2018,hg/ha,36097,Asia
+392,Japan,Wheat,2019,hg/ha,49008,Asia
+392,Japan,Wheat,2020,hg/ha,44652,Asia
+400,Jordan,Maize (corn),2010,hg/ha,193890,Asia
+400,Jordan,Maize (corn),2011,hg/ha,206784,Asia
+400,Jordan,Maize (corn),2012,hg/ha,105709,Asia
+400,Jordan,Maize (corn),2013,hg/ha,185326,Asia
+400,Jordan,Maize (corn),2014,hg/ha,161829,Asia
+400,Jordan,Maize (corn),2015,hg/ha,280447,Asia
+400,Jordan,Maize (corn),2016,hg/ha,409288,Asia
+400,Jordan,Maize (corn),2017,hg/ha,294604,Asia
+400,Jordan,Maize (corn),2018,hg/ha,350785,Asia
+400,Jordan,Maize (corn),2019,hg/ha,301671,Asia
+400,Jordan,Maize (corn),2020,hg/ha,296499,Asia
+400,Jordan,Wheat,2010,hg/ha,10307,Asia
+400,Jordan,Wheat,2011,hg/ha,13818,Asia
+400,Jordan,Wheat,2012,hg/ha,12391,Asia
+400,Jordan,Wheat,2013,hg/ha,13339,Asia
+400,Jordan,Wheat,2014,hg/ha,11926,Asia
+400,Jordan,Wheat,2015,hg/ha,9852,Asia
+400,Jordan,Wheat,2016,hg/ha,12932,Asia
+400,Jordan,Wheat,2017,hg/ha,14837,Asia
+400,Jordan,Wheat,2018,hg/ha,15044,Asia
+400,Jordan,Wheat,2019,hg/ha,23925,Asia
+400,Jordan,Wheat,2020,hg/ha,19903,Asia
+398,Kazakhstan,Maize (corn),2010,hg/ha,48331,Asia
+398,Kazakhstan,Maize (corn),2011,hg/ha,49864,Asia
+398,Kazakhstan,Maize (corn),2012,hg/ha,51877,Asia
+398,Kazakhstan,Maize (corn),2013,hg/ha,52779,Asia
+398,Kazakhstan,Maize (corn),2014,hg/ha,52820,Asia
+398,Kazakhstan,Maize (corn),2015,hg/ha,53297,Asia
+398,Kazakhstan,Maize (corn),2016,hg/ha,56423,Asia
+398,Kazakhstan,Maize (corn),2017,hg/ha,57412,Asia
+398,Kazakhstan,Maize (corn),2018,hg/ha,57449,Asia
+398,Kazakhstan,Maize (corn),2019,hg/ha,57332,Asia
+398,Kazakhstan,Maize (corn),2020,hg/ha,58847,Asia
+398,Kazakhstan,Wheat,2010,hg/ha,7336,Asia
+398,Kazakhstan,Wheat,2011,hg/ha,16609,Asia
+398,Kazakhstan,Wheat,2012,hg/ha,7929,Asia
+398,Kazakhstan,Wheat,2013,hg/ha,10762,Asia
+398,Kazakhstan,Wheat,2014,hg/ha,10901,Asia
+398,Kazakhstan,Wheat,2015,hg/ha,11882,Asia
+398,Kazakhstan,Wheat,2016,hg/ha,12111,Asia
+398,Kazakhstan,Wheat,2017,hg/ha,12427,Asia
+398,Kazakhstan,Wheat,2018,hg/ha,12281,Asia
+398,Kazakhstan,Wheat,2019,hg/ha,10137,Asia
+398,Kazakhstan,Wheat,2020,hg/ha,11825,Asia
+404,Kenya,Maize (corn),2010,hg/ha,17251,Africa
+404,Kenya,Maize (corn),2011,hg/ha,15840,Africa
+404,Kenya,Maize (corn),2012,hg/ha,17366,Africa
+404,Kenya,Maize (corn),2013,hg/ha,16922,Africa
+404,Kenya,Maize (corn),2014,hg/ha,16602,Africa
+404,Kenya,Maize (corn),2015,hg/ha,18230,Africa
+404,Kenya,Maize (corn),2016,hg/ha,14284,Africa
+404,Kenya,Maize (corn),2017,hg/ha,15272,Africa
+404,Kenya,Maize (corn),2018,hg/ha,17656,Africa
+404,Kenya,Maize (corn),2019,hg/ha,15600,Africa
+404,Kenya,Maize (corn),2020,hg/ha,17310,Africa
+404,Kenya,Wheat,2010,hg/ha,31991,Africa
+404,Kenya,Wheat,2011,hg/ha,20415,Africa
+404,Kenya,Wheat,2012,hg/ha,29720,Africa
+404,Kenya,Wheat,2013,hg/ha,27602,Africa
+404,Kenya,Wheat,2014,hg/ha,15549,Africa
+404,Kenya,Wheat,2015,hg/ha,19841,Africa
+404,Kenya,Wheat,2016,hg/ha,14022,Africa
+404,Kenya,Wheat,2017,hg/ha,12581,Africa
+404,Kenya,Wheat,2018,hg/ha,25280,Africa
+404,Kenya,Wheat,2019,hg/ha,26287,Africa
+404,Kenya,Wheat,2020,hg/ha,30606,Africa
+414,Kuwait,Maize (corn),2010,hg/ha,197306,Asia
+414,Kuwait,Maize (corn),2011,hg/ha,197232,Asia
+414,Kuwait,Maize (corn),2012,hg/ha,197306,Asia
+414,Kuwait,Maize (corn),2013,hg/ha,311478,Asia
+414,Kuwait,Maize (corn),2014,hg/ha,307532,Asia
+414,Kuwait,Maize (corn),2015,hg/ha,84708,Asia
+414,Kuwait,Maize (corn),2016,hg/ha,65533,Asia
+414,Kuwait,Maize (corn),2017,hg/ha,72143,Asia
+414,Kuwait,Maize (corn),2018,hg/ha,175972,Asia
+414,Kuwait,Maize (corn),2019,hg/ha,207665,Asia
+414,Kuwait,Maize (corn),2020,hg/ha,130381,Asia
+414,Kuwait,Wheat,2010,hg/ha,23478,Asia
+414,Kuwait,Wheat,2011,hg/ha,41333,Asia
+414,Kuwait,Wheat,2012,hg/ha,41429,Asia
+414,Kuwait,Wheat,2013,hg/ha,41111,Asia
+414,Kuwait,Wheat,2014,hg/ha,43077,Asia
+414,Kuwait,Wheat,2015,hg/ha,37500,Asia
+414,Kuwait,Wheat,2016,hg/ha,30000,Asia
+414,Kuwait,Wheat,2017,hg/ha,31429,Asia
+414,Kuwait,Wheat,2018,hg/ha,30000,Asia
+414,Kuwait,Wheat,2019,hg/ha,95000,Asia
+414,Kuwait,Wheat,2020,hg/ha,68000,Asia
+417,Kyrgyzstan,Maize (corn),2010,hg/ha,60632,Asia
+417,Kyrgyzstan,Maize (corn),2011,hg/ha,60143,Asia
+417,Kyrgyzstan,Maize (corn),2012,hg/ha,60965,Asia
+417,Kyrgyzstan,Maize (corn),2013,hg/ha,61825,Asia
+417,Kyrgyzstan,Maize (corn),2014,hg/ha,60462,Asia
+417,Kyrgyzstan,Maize (corn),2015,hg/ha,62722,Asia
+417,Kyrgyzstan,Maize (corn),2016,hg/ha,63779,Asia
+417,Kyrgyzstan,Maize (corn),2017,hg/ha,64452,Asia
+417,Kyrgyzstan,Maize (corn),2018,hg/ha,65949,Asia
+417,Kyrgyzstan,Maize (corn),2019,hg/ha,66996,Asia
+417,Kyrgyzstan,Maize (corn),2020,hg/ha,67990,Asia
+417,Kyrgyzstan,Wheat,2010,hg/ha,21674,Asia
+417,Kyrgyzstan,Wheat,2011,hg/ha,21445,Asia
+417,Kyrgyzstan,Wheat,2012,hg/ha,16751,Asia
+417,Kyrgyzstan,Wheat,2013,hg/ha,23654,Asia
+417,Kyrgyzstan,Wheat,2014,hg/ha,16893,Asia
+417,Kyrgyzstan,Wheat,2015,hg/ha,23701,Asia
+417,Kyrgyzstan,Wheat,2016,hg/ha,24461,Asia
+417,Kyrgyzstan,Wheat,2017,hg/ha,24053,Asia
+417,Kyrgyzstan,Wheat,2018,hg/ha,24268,Asia
+417,Kyrgyzstan,Wheat,2019,hg/ha,25093,Asia
+417,Kyrgyzstan,Wheat,2020,hg/ha,25465,Asia
+418,Lao People's Democratic Republic,Maize (corn),2010,hg/ha,47986,Asia
+418,Lao People's Democratic Republic,Maize (corn),2011,hg/ha,51684,Asia
+418,Lao People's Democratic Republic,Maize (corn),2012,hg/ha,57185,Asia
+418,Lao People's Democratic Republic,Maize (corn),2013,hg/ha,57260,Asia
+418,Lao People's Democratic Republic,Maize (corn),2014,hg/ha,58033,Asia
+418,Lao People's Democratic Republic,Maize (corn),2015,hg/ha,59689,Asia
+418,Lao People's Democratic Republic,Maize (corn),2016,hg/ha,59958,Asia
+418,Lao People's Democratic Republic,Maize (corn),2017,hg/ha,57557,Asia
+418,Lao People's Democratic Republic,Maize (corn),2018,hg/ha,59273,Asia
+418,Lao People's Democratic Republic,Maize (corn),2019,hg/ha,52302,Asia
+418,Lao People's Democratic Republic,Maize (corn),2020,hg/ha,57500,Asia
+428,Latvia,Wheat,2010,hg/ha,32849,Europe
+428,Latvia,Wheat,2011,hg/ha,30613,Europe
+428,Latvia,Wheat,2012,hg/ha,43695,Europe
+428,Latvia,Wheat,2013,hg/ha,38857,Europe
+428,Latvia,Wheat,2014,hg/ha,37474,Europe
+428,Latvia,Wheat,2015,hg/ha,50304,Europe
+428,Latvia,Wheat,2016,hg/ha,43045,Europe
+428,Latvia,Wheat,2017,hg/ha,47869,Europe
+428,Latvia,Wheat,2018,hg/ha,34314,Europe
+428,Latvia,Wheat,2019,hg/ha,48123,Europe
+428,Latvia,Wheat,2020,hg/ha,53384,Europe
+422,Lebanon,Maize (corn),2010,hg/ha,36614,Asia
+422,Lebanon,Maize (corn),2011,hg/ha,35419,Asia
+422,Lebanon,Maize (corn),2012,hg/ha,34682,Asia
+422,Lebanon,Maize (corn),2013,hg/ha,33975,Asia
+422,Lebanon,Maize (corn),2014,hg/ha,30000,Asia
+422,Lebanon,Maize (corn),2015,hg/ha,35681,Asia
+422,Lebanon,Maize (corn),2016,hg/ha,40727,Asia
+422,Lebanon,Maize (corn),2017,hg/ha,45121,Asia
+422,Lebanon,Maize (corn),2018,hg/ha,37221,Asia
+422,Lebanon,Maize (corn),2019,hg/ha,30000,Asia
+422,Lebanon,Maize (corn),2020,hg/ha,30000,Asia
+422,Lebanon,Wheat,2010,hg/ha,27815,Asia
+422,Lebanon,Wheat,2011,hg/ha,29683,Asia
+422,Lebanon,Wheat,2012,hg/ha,31245,Asia
+422,Lebanon,Wheat,2013,hg/ha,32567,Asia
+422,Lebanon,Wheat,2014,hg/ha,38043,Asia
+422,Lebanon,Wheat,2015,hg/ha,34750,Asia
+422,Lebanon,Wheat,2016,hg/ha,31490,Asia
+422,Lebanon,Wheat,2017,hg/ha,30156,Asia
+422,Lebanon,Wheat,2018,hg/ha,32500,Asia
+422,Lebanon,Wheat,2019,hg/ha,34146,Asia
+422,Lebanon,Wheat,2020,hg/ha,34146,Asia
+426,Lesotho,Maize (corn),2010,hg/ha,9071,Africa
+426,Lesotho,Maize (corn),2011,hg/ha,6344,Africa
+426,Lesotho,Maize (corn),2012,hg/ha,6952,Africa
+426,Lesotho,Maize (corn),2013,hg/ha,8227,Africa
+426,Lesotho,Maize (corn),2014,hg/ha,6786,Africa
+426,Lesotho,Maize (corn),2015,hg/ha,6571,Africa
+426,Lesotho,Maize (corn),2016,hg/ha,4680,Africa
+426,Lesotho,Maize (corn),2017,hg/ha,10409,Africa
+426,Lesotho,Maize (corn),2018,hg/ha,8684,Africa
+426,Lesotho,Maize (corn),2019,hg/ha,7688,Africa
+426,Lesotho,Maize (corn),2020,hg/ha,8750,Africa
+426,Lesotho,Wheat,2010,hg/ha,14693,Africa
+426,Lesotho,Wheat,2011,hg/ha,9965,Africa
+426,Lesotho,Wheat,2012,hg/ha,8641,Africa
+426,Lesotho,Wheat,2013,hg/ha,12345,Africa
+426,Lesotho,Wheat,2014,hg/ha,9104,Africa
+426,Lesotho,Wheat,2015,hg/ha,8499,Africa
+426,Lesotho,Wheat,2016,hg/ha,5937,Africa
+426,Lesotho,Wheat,2017,hg/ha,12934,Africa
+426,Lesotho,Wheat,2018,hg/ha,9391,Africa
+426,Lesotho,Wheat,2019,hg/ha,6248,Africa
+426,Lesotho,Wheat,2020,hg/ha,10000,Africa
+434,Libya,Maize (corn),2010,hg/ha,19333,Africa
+434,Libya,Maize (corn),2011,hg/ha,21650,Africa
+434,Libya,Maize (corn),2012,hg/ha,21845,Africa
+434,Libya,Maize (corn),2013,hg/ha,20000,Africa
+434,Libya,Maize (corn),2014,hg/ha,20979,Africa
+434,Libya,Maize (corn),2015,hg/ha,22886,Africa
+434,Libya,Maize (corn),2016,hg/ha,21323,Africa
+434,Libya,Maize (corn),2017,hg/ha,21723,Africa
+434,Libya,Maize (corn),2018,hg/ha,21309,Africa
+434,Libya,Maize (corn),2019,hg/ha,21460,Africa
+434,Libya,Maize (corn),2020,hg/ha,21493,Africa
+434,Libya,Wheat,2010,hg/ha,7772,Africa
+434,Libya,Wheat,2011,hg/ha,7730,Africa
+434,Libya,Wheat,2012,hg/ha,7856,Africa
+434,Libya,Wheat,2013,hg/ha,7850,Africa
+434,Libya,Wheat,2014,hg/ha,7725,Africa
+434,Libya,Wheat,2015,hg/ha,7662,Africa
+434,Libya,Wheat,2016,hg/ha,7587,Africa
+434,Libya,Wheat,2017,hg/ha,7640,Africa
+434,Libya,Wheat,2018,hg/ha,7733,Africa
+434,Libya,Wheat,2019,hg/ha,7724,Africa
+434,Libya,Wheat,2020,hg/ha,7715,Africa
+440,Lithuania,Maize (corn),2010,hg/ha,66901,Europe
+440,Lithuania,Maize (corn),2011,hg/ha,74896,Europe
+440,Lithuania,Maize (corn),2012,hg/ha,61085,Europe
+440,Lithuania,Maize (corn),2013,hg/ha,73953,Europe
+440,Lithuania,Maize (corn),2014,hg/ha,60526,Europe
+440,Lithuania,Maize (corn),2015,hg/ha,48205,Europe
+440,Lithuania,Maize (corn),2016,hg/ha,69397,Europe
+440,Lithuania,Maize (corn),2017,hg/ha,57381,Europe
+440,Lithuania,Maize (corn),2018,hg/ha,65414,Europe
+440,Lithuania,Maize (corn),2019,hg/ha,76719,Europe
+440,Lithuania,Maize (corn),2020,hg/ha,70144,Europe
+440,Lithuania,Wheat,2010,hg/ha,33045,Europe
+440,Lithuania,Wheat,2011,hg/ha,33919,Europe
+440,Lithuania,Wheat,2012,hg/ha,47829,Europe
+440,Lithuania,Wheat,2013,hg/ha,43022,Europe
+440,Lithuania,Wheat,2014,hg/ha,45630,Europe
+440,Lithuania,Wheat,2015,hg/ha,52384,Europe
+440,Lithuania,Wheat,2016,hg/ha,43661,Europe
+440,Lithuania,Wheat,2017,hg/ha,48247,Europe
+440,Lithuania,Wheat,2018,hg/ha,36731,Europe
+440,Lithuania,Wheat,2019,hg/ha,42912,Europe
+440,Lithuania,Wheat,2020,hg/ha,53931,Europe
+442,Luxembourg,Maize (corn),2010,hg/ha,83093,Europe
+442,Luxembourg,Maize (corn),2011,hg/ha,77800,Europe
+442,Luxembourg,Maize (corn),2012,hg/ha,80900,Europe
+442,Luxembourg,Maize (corn),2013,hg/ha,108000,Europe
+442,Luxembourg,Maize (corn),2014,hg/ha,77407,Europe
+442,Luxembourg,Maize (corn),2015,hg/ha,65816,Europe
+442,Luxembourg,Maize (corn),2016,hg/ha,67200,Europe
+442,Luxembourg,Maize (corn),2017,hg/ha,85802,Europe
+442,Luxembourg,Maize (corn),2018,hg/ha,51111,Europe
+442,Luxembourg,Maize (corn),2019,hg/ha,47143,Europe
+442,Luxembourg,Maize (corn),2020,hg/ha,55000,Europe
+442,Luxembourg,Wheat,2010,hg/ha,59586,Europe
+442,Luxembourg,Wheat,2011,hg/ha,55292,Europe
+442,Luxembourg,Wheat,2012,hg/ha,58665,Europe
+442,Luxembourg,Wheat,2013,hg/ha,63676,Europe
+442,Luxembourg,Wheat,2014,hg/ha,61542,Europe
+442,Luxembourg,Wheat,2015,hg/ha,62825,Europe
+442,Luxembourg,Wheat,2016,hg/ha,50745,Europe
+442,Luxembourg,Wheat,2017,hg/ha,54833,Europe
+442,Luxembourg,Wheat,2018,hg/ha,61888,Europe
+442,Luxembourg,Wheat,2019,hg/ha,61572,Europe
+442,Luxembourg,Wheat,2020,hg/ha,60687,Europe
+450,Madagascar,Maize (corn),2010,hg/ha,15577,Africa
+450,Madagascar,Maize (corn),2011,hg/ha,15455,Africa
+450,Madagascar,Maize (corn),2012,hg/ha,16591,Africa
+450,Madagascar,Maize (corn),2013,hg/ha,16581,Africa
+450,Madagascar,Maize (corn),2014,hg/ha,16832,Africa
+450,Madagascar,Maize (corn),2015,hg/ha,17142,Africa
+450,Madagascar,Maize (corn),2016,hg/ha,17309,Africa
+450,Madagascar,Maize (corn),2017,hg/ha,17341,Africa
+450,Madagascar,Maize (corn),2018,hg/ha,17427,Africa
+450,Madagascar,Maize (corn),2019,hg/ha,17363,Africa
+450,Madagascar,Maize (corn),2020,hg/ha,17654,Africa
+450,Madagascar,Wheat,2010,hg/ha,23924,Africa
+450,Madagascar,Wheat,2011,hg/ha,23889,Africa
+450,Madagascar,Wheat,2012,hg/ha,23958,Africa
+450,Madagascar,Wheat,2013,hg/ha,24027,Africa
+450,Madagascar,Wheat,2014,hg/ha,23958,Africa
+450,Madagascar,Wheat,2015,hg/ha,23935,Africa
+450,Madagascar,Wheat,2016,hg/ha,23958,Africa
+450,Madagascar,Wheat,2017,hg/ha,23981,Africa
+450,Madagascar,Wheat,2018,hg/ha,23946,Africa
+450,Madagascar,Wheat,2019,hg/ha,23969,Africa
+450,Madagascar,Wheat,2020,hg/ha,23981,Africa
+454,Malawi,Maize (corn),2010,hg/ha,20158,Africa
+454,Malawi,Maize (corn),2011,hg/ha,22079,Africa
+454,Malawi,Maize (corn),2012,hg/ha,21932,Africa
+454,Malawi,Maize (corn),2013,hg/ha,21708,Africa
+454,Malawi,Maize (corn),2014,hg/ha,23339,Africa
+454,Malawi,Maize (corn),2015,hg/ha,16563,Africa
+454,Malawi,Maize (corn),2016,hg/ha,14154,Africa
+454,Malawi,Maize (corn),2017,hg/ha,20078,Africa
+454,Malawi,Maize (corn),2018,hg/ha,16008,Africa
+454,Malawi,Maize (corn),2019,hg/ha,19578,Africa
+454,Malawi,Maize (corn),2020,hg/ha,20955,Africa
+454,Malawi,Wheat,2010,hg/ha,15123,Africa
+454,Malawi,Wheat,2011,hg/ha,15214,Africa
+454,Malawi,Wheat,2012,hg/ha,15104,Africa
+454,Malawi,Wheat,2013,hg/ha,14058,Africa
+454,Malawi,Wheat,2014,hg/ha,12262,Africa
+454,Malawi,Wheat,2015,hg/ha,12790,Africa
+454,Malawi,Wheat,2016,hg/ha,11116,Africa
+454,Malawi,Wheat,2017,hg/ha,12273,Africa
+454,Malawi,Wheat,2018,hg/ha,12314,Africa
+454,Malawi,Wheat,2019,hg/ha,7905,Africa
+454,Malawi,Wheat,2020,hg/ha,12650,Africa
+458,Malaysia,Maize (corn),2010,hg/ha,55351,Asia
+458,Malaysia,Maize (corn),2011,hg/ha,61320,Asia
+458,Malaysia,Maize (corn),2012,hg/ha,89681,Asia
+458,Malaysia,Maize (corn),2013,hg/ha,88991,Asia
+458,Malaysia,Maize (corn),2014,hg/ha,60975,Asia
+458,Malaysia,Maize (corn),2015,hg/ha,62273,Asia
+458,Malaysia,Maize (corn),2016,hg/ha,64596,Asia
+458,Malaysia,Maize (corn),2017,hg/ha,69257,Asia
+458,Malaysia,Maize (corn),2018,hg/ha,72169,Asia
+458,Malaysia,Maize (corn),2019,hg/ha,82783,Asia
+458,Malaysia,Maize (corn),2020,hg/ha,73650,Asia
+462,Maldives,Maize (corn),2010,hg/ha,44583,
+462,Maldives,Maize (corn),2011,hg/ha,48333,
+462,Maldives,Maize (corn),2012,hg/ha,52000,
+462,Maldives,Maize (corn),2013,hg/ha,50000,
+462,Maldives,Maize (corn),2014,hg/ha,40000,
+462,Maldives,Maize (corn),2015,hg/ha,38378,
+462,Maldives,Maize (corn),2016,hg/ha,44242,
+462,Maldives,Maize (corn),2017,hg/ha,43333,
+462,Maldives,Maize (corn),2018,hg/ha,42353,
+462,Maldives,Maize (corn),2019,hg/ha,43636,
+462,Maldives,Maize (corn),2020,hg/ha,42059,
+466,Mali,Maize (corn),2010,hg/ha,26886,Africa
+466,Mali,Maize (corn),2011,hg/ha,14037,Africa
+466,Mali,Maize (corn),2012,hg/ha,24427,Africa
+466,Mali,Maize (corn),2013,hg/ha,25927,Africa
+466,Mali,Maize (corn),2014,hg/ha,21715,Africa
+466,Mali,Maize (corn),2015,hg/ha,25299,Africa
+466,Mali,Maize (corn),2016,hg/ha,27255,Africa
+466,Mali,Maize (corn),2017,hg/ha,29182,Africa
+466,Mali,Maize (corn),2018,hg/ha,28802,Africa
+466,Mali,Maize (corn),2019,hg/ha,26649,Africa
+466,Mali,Maize (corn),2020,hg/ha,30055,Africa
+466,Mali,Wheat,2010,hg/ha,25543,Africa
+466,Mali,Wheat,2011,hg/ha,34378,Africa
+466,Mali,Wheat,2012,hg/ha,40285,Africa
+466,Mali,Wheat,2013,hg/ha,39754,Africa
+466,Mali,Wheat,2014,hg/ha,44420,Africa
+466,Mali,Wheat,2015,hg/ha,39401,Africa
+466,Mali,Wheat,2016,hg/ha,89273,Africa
+466,Mali,Wheat,2017,hg/ha,62311,Africa
+466,Mali,Wheat,2018,hg/ha,35419,Africa
+466,Mali,Wheat,2019,hg/ha,19301,Africa
+466,Mali,Wheat,2020,hg/ha,53034,Africa
+470,Malta,Wheat,2010,hg/ha,48004,
+470,Malta,Wheat,2011,hg/ha,47679,
+470,Malta,Wheat,2012,hg/ha,47440,
+470,Malta,Wheat,2013,hg/ha,47785,
+470,Malta,Wheat,2014,hg/ha,48766,
+470,Malta,Wheat,2015,hg/ha,49925,
+470,Malta,Wheat,2016,hg/ha,49817,
+470,Malta,Wheat,2017,hg/ha,50316,
+478,Mauritania,Maize (corn),2010,hg/ha,8592,Africa
+478,Mauritania,Maize (corn),2011,hg/ha,6611,Africa
+478,Mauritania,Maize (corn),2012,hg/ha,6904,Africa
+478,Mauritania,Maize (corn),2013,hg/ha,4731,Africa
+478,Mauritania,Maize (corn),2014,hg/ha,6818,Africa
+478,Mauritania,Maize (corn),2015,hg/ha,4551,Africa
+478,Mauritania,Maize (corn),2016,hg/ha,4552,Africa
+478,Mauritania,Maize (corn),2017,hg/ha,7000,Africa
+478,Mauritania,Maize (corn),2018,hg/ha,6866,Africa
+478,Mauritania,Maize (corn),2019,hg/ha,6855,Africa
+478,Mauritania,Maize (corn),2020,hg/ha,6879,Africa
+478,Mauritania,Wheat,2010,hg/ha,20820,Africa
+478,Mauritania,Wheat,2011,hg/ha,16018,Africa
+478,Mauritania,Wheat,2012,hg/ha,21278,Africa
+478,Mauritania,Wheat,2013,hg/ha,21172,Africa
+478,Mauritania,Wheat,2014,hg/ha,20203,Africa
+478,Mauritania,Wheat,2015,hg/ha,20143,Africa
+478,Mauritania,Wheat,2016,hg/ha,21504,Africa
+478,Mauritania,Wheat,2017,hg/ha,21307,Africa
+478,Mauritania,Wheat,2018,hg/ha,21405,Africa
+478,Mauritania,Wheat,2019,hg/ha,21079,Africa
+478,Mauritania,Wheat,2020,hg/ha,21170,Africa
+480,Mauritius,Maize (corn),2010,hg/ha,68333,
+480,Mauritius,Maize (corn),2011,hg/ha,74419,
+480,Mauritius,Maize (corn),2012,hg/ha,71207,
+480,Mauritius,Maize (corn),2013,hg/ha,67957,
+480,Mauritius,Maize (corn),2014,hg/ha,90580,
+480,Mauritius,Maize (corn),2015,hg/ha,63521,
+480,Mauritius,Maize (corn),2016,hg/ha,68033,
+480,Mauritius,Maize (corn),2017,hg/ha,74915,
+480,Mauritius,Maize (corn),2018,hg/ha,60469,
+480,Mauritius,Maize (corn),2019,hg/ha,71739,
+480,Mauritius,Maize (corn),2020,hg/ha,90471,
+484,Mexico,Maize (corn),2010,hg/ha,32599,North America
+484,Mexico,Maize (corn),2011,hg/ha,29058,North America
+484,Mexico,Maize (corn),2012,hg/ha,31874,North America
+484,Mexico,Maize (corn),2013,hg/ha,31941,North America
+484,Mexico,Maize (corn),2014,hg/ha,32964,North America
+484,Mexico,Maize (corn),2015,hg/ha,34782,North America
+484,Mexico,Maize (corn),2016,hg/ha,37180,North America
+484,Mexico,Maize (corn),2017,hg/ha,37888,North America
+484,Mexico,Maize (corn),2018,hg/ha,38146,North America
+484,Mexico,Maize (corn),2019,hg/ha,40697,North America
+484,Mexico,Maize (corn),2020,hg/ha,38322,North America
+484,Mexico,Wheat,2010,hg/ha,54185,North America
+484,Mexico,Wheat,2011,hg/ha,54778,North America
+484,Mexico,Wheat,2012,hg/ha,56568,North America
+484,Mexico,Wheat,2013,hg/ha,52934,North America
+484,Mexico,Wheat,2014,hg/ha,51935,North America
+484,Mexico,Wheat,2015,hg/ha,45256,North America
+484,Mexico,Wheat,2016,hg/ha,53388,North America
+484,Mexico,Wheat,2017,hg/ha,52967,North America
+484,Mexico,Wheat,2018,hg/ha,54373,North America
+484,Mexico,Wheat,2019,hg/ha,55308,North America
+484,Mexico,Wheat,2020,hg/ha,53212,North America
+583,Micronesia (Federated States of),Maize (corn),2010,hg/ha,13396,
+583,Micronesia (Federated States of),Maize (corn),2011,hg/ha,13636,
+583,Micronesia (Federated States of),Maize (corn),2012,hg/ha,14286,
+583,Micronesia (Federated States of),Maize (corn),2013,hg/ha,15000,
+583,Micronesia (Federated States of),Maize (corn),2014,hg/ha,14848,
+583,Micronesia (Federated States of),Maize (corn),2015,hg/ha,14333,
+583,Micronesia (Federated States of),Maize (corn),2016,hg/ha,14426,
+583,Micronesia (Federated States of),Maize (corn),2017,hg/ha,14516,
+583,Micronesia (Federated States of),Maize (corn),2018,hg/ha,14426,
+583,Micronesia (Federated States of),Maize (corn),2019,hg/ha,14590,
+583,Micronesia (Federated States of),Maize (corn),2020,hg/ha,14590,
+496,Mongolia,Wheat,2010,hg/ha,13805,Asia
+496,Mongolia,Wheat,2011,hg/ha,14961,Asia
+496,Mongolia,Wheat,2012,hg/ha,15650,Asia
+496,Mongolia,Wheat,2013,hg/ha,13369,Asia
+496,Mongolia,Wheat,2014,hg/ha,16980,Asia
+496,Mongolia,Wheat,2015,hg/ha,5717,Asia
+496,Mongolia,Wheat,2016,hg/ha,13154,Asia
+496,Mongolia,Wheat,2017,hg/ha,8538,Asia
+496,Mongolia,Wheat,2018,hg/ha,14164,Asia
+496,Mongolia,Wheat,2019,hg/ha,12815,Asia
+496,Mongolia,Wheat,2020,hg/ha,12351,Asia
+499,Montenegro,Maize (corn),2010,hg/ha,37950,Europe
+499,Montenegro,Maize (corn),2011,hg/ha,42007,Europe
+499,Montenegro,Maize (corn),2012,hg/ha,32007,Europe
+499,Montenegro,Maize (corn),2013,hg/ha,51775,Europe
+499,Montenegro,Maize (corn),2014,hg/ha,50846,Europe
+499,Montenegro,Maize (corn),2015,hg/ha,42925,Europe
+499,Montenegro,Maize (corn),2016,hg/ha,42197,Europe
+499,Montenegro,Maize (corn),2017,hg/ha,42181,Europe
+499,Montenegro,Maize (corn),2018,hg/ha,42527,Europe
+499,Montenegro,Maize (corn),2019,hg/ha,43906,Europe
+499,Montenegro,Maize (corn),2020,hg/ha,45389,Europe
+499,Montenegro,Wheat,2010,hg/ha,34029,Europe
+499,Montenegro,Wheat,2011,hg/ha,32024,Europe
+499,Montenegro,Wheat,2012,hg/ha,27984,Europe
+499,Montenegro,Wheat,2013,hg/ha,34343,Europe
+499,Montenegro,Wheat,2014,hg/ha,29215,Europe
+499,Montenegro,Wheat,2015,hg/ha,28682,Europe
+499,Montenegro,Wheat,2016,hg/ha,31513,Europe
+499,Montenegro,Wheat,2017,hg/ha,32154,Europe
+499,Montenegro,Wheat,2018,hg/ha,32081,Europe
+499,Montenegro,Wheat,2019,hg/ha,28182,Europe
+499,Montenegro,Wheat,2020,hg/ha,30655,Europe
+504,Morocco,Maize (corn),2010,hg/ha,12132,Africa
+504,Morocco,Maize (corn),2011,hg/ha,11533,Africa
+504,Morocco,Maize (corn),2012,hg/ha,7648,Africa
+504,Morocco,Maize (corn),2013,hg/ha,6632,Africa
+504,Morocco,Maize (corn),2014,hg/ha,7085,Africa
+504,Morocco,Maize (corn),2015,hg/ha,7544,Africa
+504,Morocco,Maize (corn),2016,hg/ha,9275,Africa
+504,Morocco,Maize (corn),2017,hg/ha,9362,Africa
+504,Morocco,Maize (corn),2018,hg/ha,7990,Africa
+504,Morocco,Maize (corn),2019,hg/ha,6397,Africa
+504,Morocco,Maize (corn),2020,hg/ha,4204,Africa
+504,Morocco,Wheat,2010,hg/ha,17095,Africa
+504,Morocco,Wheat,2011,hg/ha,19488,Africa
+504,Morocco,Wheat,2012,hg/ha,12342,Africa
+504,Morocco,Wheat,2013,hg/ha,21640,Africa
+504,Morocco,Wheat,2014,hg/ha,17132,Africa
+504,Morocco,Wheat,2015,hg/ha,24664,Africa
+504,Morocco,Wheat,2016,hg/ha,11315,Africa
+504,Morocco,Wheat,2017,hg/ha,20953,Africa
+504,Morocco,Wheat,2018,hg/ha,25752,Africa
+504,Morocco,Wheat,2019,hg/ha,16063,Africa
+504,Morocco,Wheat,2020,hg/ha,9004,Africa
+508,Mozambique,Maize (corn),2010,hg/ha,12024,Africa
+508,Mozambique,Maize (corn),2011,hg/ha,12020,Africa
+508,Mozambique,Maize (corn),2012,hg/ha,14980,Africa
+508,Mozambique,Maize (corn),2013,hg/ha,6814,Africa
+508,Mozambique,Maize (corn),2014,hg/ha,7967,Africa
+508,Mozambique,Maize (corn),2015,hg/ha,8036,Africa
+508,Mozambique,Maize (corn),2016,hg/ha,7323,Africa
+508,Mozambique,Maize (corn),2017,hg/ha,7400,Africa
+508,Mozambique,Maize (corn),2018,hg/ha,8719,Africa
+508,Mozambique,Maize (corn),2019,hg/ha,8831,Africa
+508,Mozambique,Maize (corn),2020,hg/ha,7139,Africa
+508,Mozambique,Wheat,2010,hg/ha,13367,Africa
+508,Mozambique,Wheat,2011,hg/ha,17042,Africa
+508,Mozambique,Wheat,2012,hg/ha,9958,Africa
+508,Mozambique,Wheat,2013,hg/ha,10951,Africa
+508,Mozambique,Wheat,2014,hg/ha,10900,Africa
+508,Mozambique,Wheat,2015,hg/ha,10787,Africa
+508,Mozambique,Wheat,2016,hg/ha,10938,Africa
+508,Mozambique,Wheat,2017,hg/ha,11032,Africa
+508,Mozambique,Wheat,2018,hg/ha,11452,Africa
+508,Mozambique,Wheat,2019,hg/ha,11507,Africa
+508,Mozambique,Wheat,2020,hg/ha,11508,Africa
+104,Myanmar,Maize (corn),2010,hg/ha,34826,Asia
+104,Myanmar,Maize (corn),2011,hg/ha,35511,Asia
+104,Myanmar,Maize (corn),2012,hg/ha,35851,Asia
+104,Myanmar,Maize (corn),2013,hg/ha,36386,Asia
+104,Myanmar,Maize (corn),2014,hg/ha,36965,Asia
+104,Myanmar,Maize (corn),2015,hg/ha,37215,Asia
+104,Myanmar,Maize (corn),2016,hg/ha,37505,Asia
+104,Myanmar,Maize (corn),2017,hg/ha,38138,Asia
+104,Myanmar,Maize (corn),2018,hg/ha,38213,Asia
+104,Myanmar,Maize (corn),2019,hg/ha,38505,Asia
+104,Myanmar,Maize (corn),2020,hg/ha,38685,Asia
+104,Myanmar,Wheat,2010,hg/ha,17819,Asia
+104,Myanmar,Wheat,2011,hg/ha,17779,Asia
+104,Myanmar,Wheat,2012,hg/ha,17840,Asia
+104,Myanmar,Wheat,2013,hg/ha,18078,Asia
+104,Myanmar,Wheat,2014,hg/ha,18472,Asia
+104,Myanmar,Wheat,2015,hg/ha,18616,Asia
+104,Myanmar,Wheat,2016,hg/ha,11859,Asia
+104,Myanmar,Wheat,2017,hg/ha,18832,Asia
+104,Myanmar,Wheat,2018,hg/ha,18727,Asia
+104,Myanmar,Wheat,2019,hg/ha,18799,Asia
+104,Myanmar,Wheat,2020,hg/ha,18772,Asia
+516,Namibia,Maize (corn),2010,hg/ha,19792,Africa
+516,Namibia,Maize (corn),2011,hg/ha,19188,Africa
+516,Namibia,Maize (corn),2012,hg/ha,18850,Africa
+516,Namibia,Maize (corn),2013,hg/ha,18491,Africa
+516,Namibia,Maize (corn),2014,hg/ha,16000,Africa
+516,Namibia,Maize (corn),2015,hg/ha,18510,Africa
+516,Namibia,Maize (corn),2016,hg/ha,19513,Africa
+516,Namibia,Maize (corn),2017,hg/ha,23542,Africa
+516,Namibia,Maize (corn),2018,hg/ha,23539,Africa
+516,Namibia,Maize (corn),2019,hg/ha,12857,Africa
+516,Namibia,Maize (corn),2020,hg/ha,18286,Africa
+516,Namibia,Wheat,2010,hg/ha,60951,Africa
+516,Namibia,Wheat,2011,hg/ha,61209,Africa
+516,Namibia,Wheat,2012,hg/ha,61702,Africa
+516,Namibia,Wheat,2013,hg/ha,62163,Africa
+516,Namibia,Wheat,2014,hg/ha,66667,Africa
+516,Namibia,Wheat,2015,hg/ha,56409,Africa
+516,Namibia,Wheat,2016,hg/ha,47289,Africa
+516,Namibia,Wheat,2017,hg/ha,53037,Africa
+516,Namibia,Wheat,2018,hg/ha,53037,Africa
+516,Namibia,Wheat,2019,hg/ha,30500,Africa
+516,Namibia,Wheat,2020,hg/ha,60000,Africa
+524,Nepal,Maize (corn),2010,hg/ha,21186,Asia
+524,Nepal,Maize (corn),2011,hg/ha,22814,Asia
+524,Nepal,Maize (corn),2012,hg/ha,25011,Asia
+524,Nepal,Maize (corn),2013,hg/ha,23528,Asia
+524,Nepal,Maize (corn),2014,hg/ha,24584,Asia
+524,Nepal,Maize (corn),2015,hg/ha,24312,Asia
+524,Nepal,Maize (corn),2016,hg/ha,25029,Asia
+524,Nepal,Maize (corn),2017,hg/ha,25549,Asia
+524,Nepal,Maize (corn),2018,hg/ha,27216,Asia
+524,Nepal,Maize (corn),2019,hg/ha,28199,Asia
+524,Nepal,Maize (corn),2020,hg/ha,29611,Asia
+524,Nepal,Wheat,2010,hg/ha,21289,Asia
+524,Nepal,Wheat,2011,hg/ha,22747,Asia
+524,Nepal,Wheat,2012,hg/ha,24123,Asia
+524,Nepal,Wheat,2013,hg/ha,22902,Asia
+524,Nepal,Wheat,2014,hg/ha,24960,Asia
+524,Nepal,Wheat,2015,hg/ha,25914,Asia
+524,Nepal,Wheat,2016,hg/ha,23288,Asia
+524,Nepal,Wheat,2017,hg/ha,25538,Asia
+524,Nepal,Wheat,2018,hg/ha,27573,Asia
+524,Nepal,Wheat,2019,hg/ha,28490,Asia
+524,Nepal,Wheat,2020,hg/ha,30887,Asia
+528,Netherlands,Maize (corn),2010,hg/ha,117673,Europe
+528,Netherlands,Maize (corn),2011,hg/ha,123355,Europe
+528,Netherlands,Maize (corn),2012,hg/ha,123420,Europe
+528,Netherlands,Maize (corn),2013,hg/ha,119446,Europe
+528,Netherlands,Maize (corn),2014,hg/ha,137419,Europe
+528,Netherlands,Maize (corn),2015,hg/ha,108253,Europe
+528,Netherlands,Maize (corn),2016,hg/ha,100476,Europe
+528,Netherlands,Maize (corn),2017,hg/ha,134599,Europe
+528,Netherlands,Maize (corn),2018,hg/ha,64884,Europe
+528,Netherlands,Maize (corn),2019,hg/ha,78012,Europe
+528,Netherlands,Maize (corn),2020,hg/ha,85371,Europe
+528,Netherlands,Wheat,2010,hg/ha,89092,Europe
+528,Netherlands,Wheat,2011,hg/ha,77812,Europe
+528,Netherlands,Wheat,2012,hg/ha,85870,Europe
+528,Netherlands,Wheat,2013,hg/ha,87412,Europe
+528,Netherlands,Wheat,2014,hg/ha,91698,Europe
+528,Netherlands,Wheat,2015,hg/ha,91255,Europe
+528,Netherlands,Wheat,2016,hg/ha,79832,Europe
+528,Netherlands,Wheat,2017,hg/ha,90935,Europe
+528,Netherlands,Wheat,2018,hg/ha,86147,Europe
+528,Netherlands,Wheat,2019,hg/ha,93781,Europe
+528,Netherlands,Wheat,2020,hg/ha,85560,Europe
+540,New Caledonia,Maize (corn),2010,hg/ha,39235,Oceania
+540,New Caledonia,Maize (corn),2011,hg/ha,34627,Oceania
+540,New Caledonia,Maize (corn),2012,hg/ha,46422,Oceania
+540,New Caledonia,Maize (corn),2013,hg/ha,41880,Oceania
+540,New Caledonia,Maize (corn),2014,hg/ha,56538,Oceania
+540,New Caledonia,Maize (corn),2015,hg/ha,79740,Oceania
+540,New Caledonia,Maize (corn),2016,hg/ha,84085,Oceania
+540,New Caledonia,Maize (corn),2017,hg/ha,90096,Oceania
+540,New Caledonia,Maize (corn),2018,hg/ha,91996,Oceania
+540,New Caledonia,Maize (corn),2019,hg/ha,83890,Oceania
+540,New Caledonia,Maize (corn),2020,hg/ha,89759,Oceania
+540,New Caledonia,Wheat,2012,hg/ha,20000,Oceania
+540,New Caledonia,Wheat,2013,hg/ha,19524,Oceania
+540,New Caledonia,Wheat,2015,hg/ha,7778,Oceania
+540,New Caledonia,Wheat,2016,hg/ha,6154,Oceania
+540,New Caledonia,Wheat,2017,hg/ha,6522,Oceania
+540,New Caledonia,Wheat,2018,hg/ha,6667,Oceania
+540,New Caledonia,Wheat,2019,hg/ha,7415,Oceania
+540,New Caledonia,Wheat,2020,hg/ha,7500,Oceania
+554,New Zealand,Maize (corn),2010,hg/ha,107597,Oceania
+554,New Zealand,Maize (corn),2011,hg/ha,113842,Oceania
+554,New Zealand,Maize (corn),2012,hg/ha,108647,Oceania
+554,New Zealand,Maize (corn),2013,hg/ha,108209,Oceania
+554,New Zealand,Maize (corn),2014,hg/ha,109890,Oceania
+554,New Zealand,Maize (corn),2015,hg/ha,114409,Oceania
+554,New Zealand,Maize (corn),2016,hg/ha,116893,Oceania
+554,New Zealand,Maize (corn),2017,hg/ha,100570,Oceania
+554,New Zealand,Maize (corn),2018,hg/ha,110678,Oceania
+554,New Zealand,Maize (corn),2019,hg/ha,117338,Oceania
+554,New Zealand,Maize (corn),2020,hg/ha,122124,Oceania
+554,New Zealand,Wheat,2010,hg/ha,81241,Oceania
+554,New Zealand,Wheat,2011,hg/ha,72858,Oceania
+554,New Zealand,Wheat,2012,hg/ha,89245,Oceania
+554,New Zealand,Wheat,2013,hg/ha,91053,Oceania
+554,New Zealand,Wheat,2014,hg/ha,86267,Oceania
+554,New Zealand,Wheat,2015,hg/ha,86722,Oceania
+554,New Zealand,Wheat,2016,hg/ha,91971,Oceania
+554,New Zealand,Wheat,2017,hg/ha,98644,Oceania
+554,New Zealand,Wheat,2018,hg/ha,89596,Oceania
+554,New Zealand,Wheat,2019,hg/ha,88522,Oceania
+554,New Zealand,Wheat,2020,hg/ha,99332,Oceania
+558,Nicaragua,Maize (corn),2010,hg/ha,13393,North America
+558,Nicaragua,Maize (corn),2011,hg/ha,14101,North America
+558,Nicaragua,Maize (corn),2012,hg/ha,13493,North America
+558,Nicaragua,Maize (corn),2013,hg/ha,11809,North America
+558,Nicaragua,Maize (corn),2014,hg/ha,11522,North America
+558,Nicaragua,Maize (corn),2015,hg/ha,10799,North America
+558,Nicaragua,Maize (corn),2016,hg/ha,11665,North America
+558,Nicaragua,Maize (corn),2017,hg/ha,12795,North America
+558,Nicaragua,Maize (corn),2018,hg/ha,13910,North America
+558,Nicaragua,Maize (corn),2019,hg/ha,13179,North America
+558,Nicaragua,Maize (corn),2020,hg/ha,12408,North America
+562,Niger,Maize (corn),2010,hg/ha,7869,Africa
+562,Niger,Maize (corn),2011,hg/ha,8405,Africa
+562,Niger,Maize (corn),2012,hg/ha,10437,Africa
+562,Niger,Maize (corn),2013,hg/ha,12326,Africa
+562,Niger,Maize (corn),2014,hg/ha,17602,Africa
+562,Niger,Maize (corn),2015,hg/ha,12229,Africa
+562,Niger,Maize (corn),2016,hg/ha,12177,Africa
+562,Niger,Maize (corn),2017,hg/ha,14257,Africa
+562,Niger,Maize (corn),2018,hg/ha,14633,Africa
+562,Niger,Maize (corn),2019,hg/ha,15599,Africa
+562,Niger,Maize (corn),2020,hg/ha,17584,Africa
+562,Niger,Wheat,2010,hg/ha,19911,Africa
+562,Niger,Wheat,2011,hg/ha,19770,Africa
+562,Niger,Wheat,2012,hg/ha,16537,Africa
+562,Niger,Wheat,2013,hg/ha,30090,Africa
+562,Niger,Wheat,2014,hg/ha,25132,Africa
+562,Niger,Wheat,2015,hg/ha,20664,Africa
+562,Niger,Wheat,2016,hg/ha,20083,Africa
+562,Niger,Wheat,2017,hg/ha,27537,Africa
+562,Niger,Wheat,2018,hg/ha,29618,Africa
+562,Niger,Wheat,2019,hg/ha,28374,Africa
+562,Niger,Wheat,2020,hg/ha,25915,Africa
+566,Nigeria,Maize (corn),2010,hg/ha,18502,Africa
+566,Nigeria,Maize (corn),2011,hg/ha,16271,Africa
+566,Nigeria,Maize (corn),2012,hg/ha,15118,Africa
+566,Nigeria,Maize (corn),2013,hg/ha,14616,Africa
+566,Nigeria,Maize (corn),2014,hg/ha,15850,Africa
+566,Nigeria,Maize (corn),2015,hg/ha,15599,Africa
+566,Nigeria,Maize (corn),2016,hg/ha,15793,Africa
+566,Nigeria,Maize (corn),2017,hg/ha,15933,Africa
+566,Nigeria,Maize (corn),2018,hg/ha,16201,Africa
+566,Nigeria,Maize (corn),2019,hg/ha,16236,Africa
+566,Nigeria,Maize (corn),2020,hg/ha,15927,Africa
+566,Nigeria,Wheat,2010,hg/ha,14844,Africa
+566,Nigeria,Wheat,2011,hg/ha,12791,Africa
+566,Nigeria,Wheat,2012,hg/ha,10189,Africa
+566,Nigeria,Wheat,2013,hg/ha,10000,Africa
+566,Nigeria,Wheat,2014,hg/ha,13043,Africa
+566,Nigeria,Wheat,2015,hg/ha,10000,Africa
+566,Nigeria,Wheat,2016,hg/ha,10000,Africa
+566,Nigeria,Wheat,2017,hg/ha,10377,Africa
+566,Nigeria,Wheat,2018,hg/ha,10601,Africa
+566,Nigeria,Wheat,2019,hg/ha,10718,Africa
+566,Nigeria,Wheat,2020,hg/ha,11000,Africa
+807,North Macedonia,Maize (corn),2010,hg/ha,44778,Europe
+807,North Macedonia,Maize (corn),2011,hg/ha,42704,Europe
+807,North Macedonia,Maize (corn),2012,hg/ha,39554,Europe
+807,North Macedonia,Maize (corn),2013,hg/ha,42269,Europe
+807,North Macedonia,Maize (corn),2014,hg/ha,44898,Europe
+807,North Macedonia,Maize (corn),2015,hg/ha,42143,Europe
+807,North Macedonia,Maize (corn),2016,hg/ha,46266,Europe
+807,North Macedonia,Maize (corn),2017,hg/ha,38437,Europe
+807,North Macedonia,Maize (corn),2018,hg/ha,51456,Europe
+807,North Macedonia,Maize (corn),2019,hg/ha,42702,Europe
+807,North Macedonia,Maize (corn),2020,hg/ha,45979,Europe
+807,North Macedonia,Wheat,2010,hg/ha,30443,Europe
+807,North Macedonia,Wheat,2011,hg/ha,33458,Europe
+807,North Macedonia,Wheat,2012,hg/ha,26956,Europe
+807,North Macedonia,Wheat,2013,hg/ha,31978,Europe
+807,North Macedonia,Wheat,2014,hg/ha,37550,Europe
+807,North Macedonia,Wheat,2015,hg/ha,27541,Europe
+807,North Macedonia,Wheat,2016,hg/ha,38385,Europe
+807,North Macedonia,Wheat,2017,hg/ha,27464,Europe
+807,North Macedonia,Wheat,2018,hg/ha,33965,Europe
+807,North Macedonia,Wheat,2019,hg/ha,34848,Europe
+807,North Macedonia,Wheat,2020,hg/ha,35266,Europe
+578,Norway,Wheat,2010,hg/ha,45975,
+578,Norway,Wheat,2011,hg/ha,38517,
+578,Norway,Wheat,2012,hg/ha,41011,
+578,Norway,Wheat,2013,hg/ha,38841,
+578,Norway,Wheat,2014,hg/ha,49211,
+578,Norway,Wheat,2015,hg/ha,57745,
+578,Norway,Wheat,2016,hg/ha,46339,
+578,Norway,Wheat,2017,hg/ha,52868,
+578,Norway,Wheat,2018,hg/ha,23477,
+578,Norway,Wheat,2019,hg/ha,57387,
+578,Norway,Wheat,2020,hg/ha,37875,
+512,Oman,Maize (corn),2010,hg/ha,77796,Asia
+512,Oman,Maize (corn),2011,hg/ha,78361,Asia
+512,Oman,Maize (corn),2012,hg/ha,78942,Asia
+512,Oman,Maize (corn),2013,hg/ha,71903,Asia
+512,Oman,Maize (corn),2014,hg/ha,67772,Asia
+512,Oman,Maize (corn),2015,hg/ha,119590,Asia
+512,Oman,Maize (corn),2016,hg/ha,68083,Asia
+512,Oman,Maize (corn),2017,hg/ha,69295,Asia
+512,Oman,Maize (corn),2018,hg/ha,86033,Asia
+512,Oman,Maize (corn),2019,hg/ha,86816,Asia
+512,Oman,Maize (corn),2020,hg/ha,81121,Asia
+512,Oman,Wheat,2010,hg/ha,41264,Asia
+512,Oman,Wheat,2011,hg/ha,33064,Asia
+512,Oman,Wheat,2012,hg/ha,46512,Asia
+512,Oman,Wheat,2013,hg/ha,36745,Asia
+512,Oman,Wheat,2014,hg/ha,36631,Asia
+512,Oman,Wheat,2015,hg/ha,29882,Asia
+512,Oman,Wheat,2016,hg/ha,42842,Asia
+512,Oman,Wheat,2017,hg/ha,42842,Asia
+512,Oman,Wheat,2018,hg/ha,38525,Asia
+512,Oman,Wheat,2019,hg/ha,38498,Asia
+512,Oman,Wheat,2020,hg/ha,25332,Asia
+586,Pakistan,Maize (corn),2010,hg/ha,38052,Asia
+586,Pakistan,Maize (corn),2011,hg/ha,39897,Asia
+586,Pakistan,Maize (corn),2012,hg/ha,39830,Asia
+586,Pakistan,Maize (corn),2013,hg/ha,42313,Asia
+586,Pakistan,Maize (corn),2014,hg/ha,43211,Asia
+586,Pakistan,Maize (corn),2015,hg/ha,44248,Asia
+586,Pakistan,Maize (corn),2016,hg/ha,45491,Asia
+586,Pakistan,Maize (corn),2017,hg/ha,47182,Asia
+586,Pakistan,Maize (corn),2018,hg/ha,49685,Asia
+586,Pakistan,Maize (corn),2019,hg/ha,56141,Asia
+586,Pakistan,Maize (corn),2020,hg/ha,59703,Asia
+586,Pakistan,Wheat,2010,hg/ha,25528,Asia
+586,Pakistan,Wheat,2011,hg/ha,28328,Asia
+586,Pakistan,Wheat,2012,hg/ha,27138,Asia
+586,Pakistan,Wheat,2013,hg/ha,27957,Asia
+586,Pakistan,Wheat,2014,hg/ha,28241,Asia
+586,Pakistan,Wheat,2015,hg/ha,27256,Asia
+586,Pakistan,Wheat,2016,hg/ha,27790,Asia
+586,Pakistan,Wheat,2017,hg/ha,29729,Asia
+586,Pakistan,Wheat,2018,hg/ha,28505,Asia
+586,Pakistan,Wheat,2019,hg/ha,28059,Asia
+586,Pakistan,Wheat,2020,hg/ha,28675,Asia
+275,Palestine,Wheat,2010,hg/ha,17892,Asia
+275,Palestine,Wheat,2011,hg/ha,16218,Asia
+275,Palestine,Wheat,2012,hg/ha,19993,Asia
+275,Palestine,Wheat,2013,hg/ha,24032,Asia
+275,Palestine,Wheat,2014,hg/ha,24032,Asia
+275,Palestine,Wheat,2015,hg/ha,19834,Asia
+275,Palestine,Wheat,2016,hg/ha,25715,Asia
+275,Palestine,Wheat,2017,hg/ha,22231,Asia
+275,Palestine,Wheat,2018,hg/ha,22203,Asia
+275,Palestine,Wheat,2019,hg/ha,22426,Asia
+275,Palestine,Wheat,2020,hg/ha,22694,Asia
+591,Panama,Maize (corn),2010,hg/ha,14002,North America
+591,Panama,Maize (corn),2011,hg/ha,18640,North America
+591,Panama,Maize (corn),2012,hg/ha,20173,North America
+591,Panama,Maize (corn),2013,hg/ha,23624,North America
+591,Panama,Maize (corn),2014,hg/ha,25596,North America
+591,Panama,Maize (corn),2015,hg/ha,15564,North America
+591,Panama,Maize (corn),2016,hg/ha,21679,North America
+591,Panama,Maize (corn),2017,hg/ha,21821,North America
+591,Panama,Maize (corn),2018,hg/ha,23843,North America
+591,Panama,Maize (corn),2019,hg/ha,23150,North America
+591,Panama,Maize (corn),2020,hg/ha,23890,North America
+598,Papua New Guinea,Maize (corn),2010,hg/ha,50000,Oceania
+598,Papua New Guinea,Maize (corn),2011,hg/ha,57778,Oceania
+598,Papua New Guinea,Maize (corn),2012,hg/ha,47619,Oceania
+598,Papua New Guinea,Maize (corn),2013,hg/ha,54545,Oceania
+598,Papua New Guinea,Maize (corn),2014,hg/ha,55466,Oceania
+598,Papua New Guinea,Maize (corn),2015,hg/ha,55238,Oceania
+598,Papua New Guinea,Maize (corn),2016,hg/ha,53018,Oceania
+598,Papua New Guinea,Maize (corn),2017,hg/ha,53912,Oceania
+598,Papua New Guinea,Maize (corn),2018,hg/ha,54930,Oceania
+598,Papua New Guinea,Maize (corn),2019,hg/ha,54298,Oceania
+598,Papua New Guinea,Maize (corn),2020,hg/ha,54070,Oceania
+600,Paraguay,Maize (corn),2010,hg/ha,39152,South America
+600,Paraguay,Maize (corn),2011,hg/ha,39198,South America
+600,Paraguay,Maize (corn),2012,hg/ha,30950,South America
+600,Paraguay,Maize (corn),2013,hg/ha,40000,South America
+600,Paraguay,Maize (corn),2014,hg/ha,40000,South America
+600,Paraguay,Maize (corn),2015,hg/ha,52483,South America
+600,Paraguay,Maize (corn),2016,hg/ha,53670,South America
+600,Paraguay,Maize (corn),2017,hg/ha,54850,South America
+600,Paraguay,Maize (corn),2018,hg/ha,49950,South America
+600,Paraguay,Maize (corn),2019,hg/ha,51400,South America
+600,Paraguay,Maize (corn),2020,hg/ha,53042,South America
+600,Paraguay,Wheat,2010,hg/ha,25000,South America
+600,Paraguay,Wheat,2011,hg/ha,25049,South America
+600,Paraguay,Wheat,2012,hg/ha,26010,South America
+600,Paraguay,Wheat,2013,hg/ha,26000,South America
+600,Paraguay,Wheat,2014,hg/ha,15000,South America
+600,Paraguay,Wheat,2015,hg/ha,18986,South America
+600,Paraguay,Wheat,2016,hg/ha,22000,South America
+600,Paraguay,Wheat,2017,hg/ha,20000,South America
+600,Paraguay,Wheat,2018,hg/ha,16800,South America
+600,Paraguay,Wheat,2019,hg/ha,28000,South America
+600,Paraguay,Wheat,2020,hg/ha,27098,South America
+604,Peru,Maize (corn),2010,hg/ha,30999,South America
+604,Peru,Maize (corn),2011,hg/ha,31866,South America
+604,Peru,Maize (corn),2012,hg/ha,33084,South America
+604,Peru,Maize (corn),2013,hg/ha,32686,South America
+604,Peru,Maize (corn),2014,hg/ha,31601,South America
+604,Peru,Maize (corn),2015,hg/ha,33988,South America
+604,Peru,Maize (corn),2016,hg/ha,32477,South America
+604,Peru,Maize (corn),2017,hg/ha,34126,South America
+604,Peru,Maize (corn),2018,hg/ha,34363,South America
+604,Peru,Maize (corn),2019,hg/ha,34844,South America
+604,Peru,Maize (corn),2020,hg/ha,33311,South America
+604,Peru,Wheat,2010,hg/ha,14224,South America
+604,Peru,Wheat,2011,hg/ha,14719,South America
+604,Peru,Wheat,2012,hg/ha,14891,South America
+604,Peru,Wheat,2013,hg/ha,14976,South America
+604,Peru,Wheat,2014,hg/ha,15554,South America
+604,Peru,Wheat,2015,hg/ha,15529,South America
+604,Peru,Wheat,2016,hg/ha,15027,South America
+604,Peru,Wheat,2017,hg/ha,15050,South America
+604,Peru,Wheat,2018,hg/ha,15403,South America
+604,Peru,Wheat,2019,hg/ha,15623,South America
+604,Peru,Wheat,2020,hg/ha,16446,South America
+608,Philippines,Maize (corn),2010,hg/ha,25517,Asia
+608,Philippines,Maize (corn),2011,hg/ha,27396,Asia
+608,Philippines,Maize (corn),2012,hg/ha,28555,Asia
+608,Philippines,Maize (corn),2013,hg/ha,28776,Asia
+608,Philippines,Maize (corn),2014,hg/ha,29756,Asia
+608,Philippines,Maize (corn),2015,hg/ha,29348,Asia
+608,Philippines,Maize (corn),2016,hg/ha,29056,Asia
+608,Philippines,Maize (corn),2017,hg/ha,31007,Asia
+608,Philippines,Maize (corn),2018,hg/ha,30946,Asia
+608,Philippines,Maize (corn),2019,hg/ha,31703,Asia
+608,Philippines,Maize (corn),2020,hg/ha,31790,Asia
+616,Poland,Maize (corn),2010,hg/ha,59824,Europe
+616,Poland,Maize (corn),2011,hg/ha,71770,Europe
+616,Poland,Maize (corn),2012,hg/ha,73481,Europe
+616,Poland,Maize (corn),2013,hg/ha,65761,Europe
+616,Poland,Maize (corn),2014,hg/ha,65881,Europe
+616,Poland,Maize (corn),2015,hg/ha,47087,Europe
+616,Poland,Maize (corn),2016,hg/ha,73173,Europe
+616,Poland,Maize (corn),2017,hg/ha,71545,Europe
+616,Poland,Maize (corn),2018,hg/ha,58756,Europe
+616,Poland,Maize (corn),2019,hg/ha,55110,Europe
+616,Poland,Maize (corn),2020,hg/ha,70763,Europe
+616,Poland,Wheat,2010,hg/ha,44290,Europe
+616,Poland,Wheat,2011,hg/ha,41348,Europe
+616,Poland,Wheat,2012,hg/ha,41438,Europe
+616,Poland,Wheat,2013,hg/ha,44367,Europe
+616,Poland,Wheat,2014,hg/ha,49721,Europe
+616,Poland,Wheat,2015,hg/ha,45744,Europe
+616,Poland,Wheat,2016,hg/ha,45802,Europe
+616,Poland,Wheat,2017,hg/ha,48773,Europe
+616,Poland,Wheat,2018,hg/ha,39871,Europe
+616,Poland,Wheat,2019,hg/ha,43035,Europe
+616,Poland,Wheat,2020,hg/ha,52388,Europe
+620,Portugal,Maize (corn),2010,hg/ha,69295,Europe
+620,Portugal,Maize (corn),2011,hg/ha,81040,Europe
+620,Portugal,Maize (corn),2012,hg/ha,83042,Europe
+620,Portugal,Maize (corn),2013,hg/ha,83149,Europe
+620,Portugal,Maize (corn),2014,hg/ha,83331,Europe
+620,Portugal,Maize (corn),2015,hg/ha,84520,Europe
+620,Portugal,Maize (corn),2016,hg/ha,80194,Europe
+620,Portugal,Maize (corn),2017,hg/ha,86121,Europe
+620,Portugal,Maize (corn),2018,hg/ha,85636,Europe
+620,Portugal,Maize (corn),2019,hg/ha,98043,Europe
+620,Portugal,Maize (corn),2020,hg/ha,93450,Europe
+620,Portugal,Wheat,2010,hg/ha,14305,Europe
+620,Portugal,Wheat,2011,hg/ha,12002,Europe
+620,Portugal,Wheat,2012,hg/ha,10766,Europe
+620,Portugal,Wheat,2013,hg/ha,17635,Europe
+620,Portugal,Wheat,2014,hg/ha,20657,Europe
+620,Portugal,Wheat,2015,hg/ha,20232,Europe
+620,Portugal,Wheat,2016,hg/ha,23565,Europe
+620,Portugal,Wheat,2017,hg/ha,20542,Europe
+620,Portugal,Wheat,2018,hg/ha,25938,Europe
+620,Portugal,Wheat,2019,hg/ha,27014,Europe
+620,Portugal,Wheat,2020,hg/ha,27704,Europe
+630,Puerto Rico,Maize (corn),2010,hg/ha,25094,North America
+630,Puerto Rico,Maize (corn),2011,hg/ha,26494,North America
+630,Puerto Rico,Maize (corn),2012,hg/ha,27647,North America
+630,Puerto Rico,Maize (corn),2013,hg/ha,28966,North America
+630,Puerto Rico,Maize (corn),2014,hg/ha,33333,North America
+630,Puerto Rico,Maize (corn),2015,hg/ha,32500,North America
+630,Puerto Rico,Maize (corn),2016,hg/ha,30000,North America
+630,Puerto Rico,Maize (corn),2017,hg/ha,33333,North America
+630,Puerto Rico,Maize (corn),2018,hg/ha,19167,North America
+630,Puerto Rico,Maize (corn),2019,hg/ha,26000,North America
+630,Puerto Rico,Maize (corn),2020,hg/ha,38889,North America
+634,Qatar,Maize (corn),2010,hg/ha,207556,Asia
+634,Qatar,Maize (corn),2011,hg/ha,125556,Asia
+634,Qatar,Maize (corn),2012,hg/ha,124894,Asia
+634,Qatar,Maize (corn),2013,hg/ha,124845,Asia
+634,Qatar,Maize (corn),2014,hg/ha,125290,Asia
+634,Qatar,Maize (corn),2015,hg/ha,125143,Asia
+634,Qatar,Maize (corn),2016,hg/ha,124783,Asia
+634,Qatar,Maize (corn),2017,hg/ha,126471,Asia
+634,Qatar,Maize (corn),2018,hg/ha,125235,Asia
+634,Qatar,Maize (corn),2019,hg/ha,123800,Asia
+634,Qatar,Maize (corn),2020,hg/ha,124605,Asia
+634,Qatar,Wheat,2010,hg/ha,22500,Asia
+634,Qatar,Wheat,2011,hg/ha,23636,Asia
+634,Qatar,Wheat,2012,hg/ha,22857,Asia
+634,Qatar,Wheat,2013,hg/ha,22632,Asia
+634,Qatar,Wheat,2014,hg/ha,25000,Asia
+634,Qatar,Wheat,2016,hg/ha,20000,Asia
+634,Qatar,Wheat,2017,hg/ha,22857,Asia
+634,Qatar,Wheat,2018,hg/ha,25000,Asia
+634,Qatar,Wheat,2019,hg/ha,10000,Asia
+634,Qatar,Wheat,2020,hg/ha,20000,Asia
+410,Republic of Korea,Maize (corn),2010,hg/ha,47874,Asia
+410,Republic of Korea,Maize (corn),2011,hg/ha,46522,Asia
+410,Republic of Korea,Maize (corn),2012,hg/ha,48944,Asia
+410,Republic of Korea,Maize (corn),2013,hg/ha,50591,Asia
+410,Republic of Korea,Maize (corn),2014,hg/ha,51776,Asia
+410,Republic of Korea,Maize (corn),2015,hg/ha,50953,Asia
+410,Republic of Korea,Maize (corn),2016,hg/ha,48529,Asia
+410,Republic of Korea,Maize (corn),2017,hg/ha,48154,Asia
+410,Republic of Korea,Maize (corn),2018,hg/ha,50421,Asia
+410,Republic of Korea,Maize (corn),2019,hg/ha,51439,Asia
+410,Republic of Korea,Maize (corn),2020,hg/ha,58700,Asia
+410,Republic of Korea,Wheat,2010,hg/ha,31173,Asia
+410,Republic of Korea,Wheat,2011,hg/ha,33484,Asia
+410,Republic of Korea,Wheat,2012,hg/ha,39098,Asia
+410,Republic of Korea,Wheat,2013,hg/ha,25852,Asia
+410,Republic of Korea,Wheat,2014,hg/ha,32603,Asia
+410,Republic of Korea,Wheat,2015,hg/ha,26234,Asia
+410,Republic of Korea,Wheat,2016,hg/ha,37074,Asia
+410,Republic of Korea,Wheat,2017,hg/ha,40316,Asia
+410,Republic of Korea,Wheat,2018,hg/ha,39073,Asia
+410,Republic of Korea,Wheat,2019,hg/ha,40214,Asia
+410,Republic of Korea,Wheat,2020,hg/ha,32513,Asia
+498,Republic of Moldova,Maize (corn),2010,hg/ha,34540,Europe
+498,Republic of Moldova,Maize (corn),2011,hg/ha,32548,Europe
+498,Republic of Moldova,Maize (corn),2012,hg/ha,30812,Europe
+498,Republic of Moldova,Maize (corn),2013,hg/ha,31042,Europe
+498,Republic of Moldova,Maize (corn),2014,hg/ha,33485,Europe
+498,Republic of Moldova,Maize (corn),2015,hg/ha,22047,Europe
+498,Republic of Moldova,Maize (corn),2016,hg/ha,29881,Europe
+498,Republic of Moldova,Maize (corn),2017,hg/ha,36960,Europe
+498,Republic of Moldova,Maize (corn),2018,hg/ha,42398,Europe
+498,Republic of Moldova,Maize (corn),2019,hg/ha,43255,Europe
+498,Republic of Moldova,Maize (corn),2020,hg/ha,18673,Europe
+498,Republic of Moldova,Wheat,2010,hg/ha,22872,Europe
+498,Republic of Moldova,Wheat,2011,hg/ha,26376,Europe
+498,Republic of Moldova,Wheat,2012,hg/ha,15760,Europe
+498,Republic of Moldova,Wheat,2013,hg/ha,27551,Europe
+498,Republic of Moldova,Wheat,2014,hg/ha,31667,Europe
+498,Republic of Moldova,Wheat,2015,hg/ha,26729,Europe
+498,Republic of Moldova,Wheat,2016,hg/ha,34869,Europe
+498,Republic of Moldova,Wheat,2017,hg/ha,37309,Europe
+498,Republic of Moldova,Wheat,2018,hg/ha,31251,Europe
+498,Republic of Moldova,Wheat,2019,hg/ha,32596,Europe
+498,Republic of Moldova,Wheat,2020,hg/ha,18970,Europe
+642,Romania,Maize (corn),2010,hg/ha,43176,Europe
+642,Romania,Maize (corn),2011,hg/ha,45292,Europe
+642,Romania,Maize (corn),2012,hg/ha,21870,Europe
+642,Romania,Maize (corn),2013,hg/ha,44941,Europe
+642,Romania,Maize (corn),2014,hg/ha,47870,Europe
+642,Romania,Maize (corn),2015,hg/ha,34716,Europe
+642,Romania,Maize (corn),2016,hg/ha,41677,Europe
+642,Romania,Maize (corn),2017,hg/ha,59610,Europe
+642,Romania,Maize (corn),2018,hg/ha,76368,Europe
+642,Romania,Maize (corn),2019,hg/ha,64999,Europe
+642,Romania,Maize (corn),2020,hg/ha,40828,Europe
+642,Romania,Wheat,2010,hg/ha,27000,Europe
+642,Romania,Wheat,2011,hg/ha,36650,Europe
+642,Romania,Wheat,2012,hg/ha,26593,Europe
+642,Romania,Wheat,2013,hg/ha,34786,Europe
+642,Romania,Wheat,2014,hg/ha,35984,Europe
+642,Romania,Wheat,2015,hg/ha,37872,Europe
+642,Romania,Wheat,2016,hg/ha,39484,Europe
+642,Romania,Wheat,2017,hg/ha,48911,Europe
+642,Romania,Wheat,2018,hg/ha,47935,Europe
+642,Romania,Wheat,2019,hg/ha,47488,Europe
+642,Romania,Wheat,2020,hg/ha,29603,Europe
+643,Russian Federation,Maize (corn),2010,hg/ha,30086,Europe
+643,Russian Federation,Maize (corn),2011,hg/ha,43444,Europe
+643,Russian Federation,Maize (corn),2012,hg/ha,42388,Europe
+643,Russian Federation,Maize (corn),2013,hg/ha,50110,Europe
+643,Russian Federation,Maize (corn),2014,hg/ha,43593,Europe
+643,Russian Federation,Maize (corn),2015,hg/ha,49337,Europe
+643,Russian Federation,Maize (corn),2016,hg/ha,55029,Europe
+643,Russian Federation,Maize (corn),2017,hg/ha,48875,Europe
+643,Russian Federation,Maize (corn),2018,hg/ha,48067,Europe
+643,Russian Federation,Maize (corn),2019,hg/ha,56987,Europe
+643,Russian Federation,Maize (corn),2020,hg/ha,50805,Europe
+643,Russian Federation,Wheat,2010,hg/ha,19181,Europe
+643,Russian Federation,Wheat,2011,hg/ha,22645,Europe
+643,Russian Federation,Wheat,2012,hg/ha,17727,Europe
+643,Russian Federation,Wheat,2013,hg/ha,22288,Europe
+643,Russian Federation,Wheat,2014,hg/ha,24976,Europe
+643,Russian Federation,Wheat,2015,hg/ha,23883,Europe
+643,Russian Federation,Wheat,2016,hg/ha,26854,Europe
+643,Russian Federation,Wheat,2017,hg/ha,31254,Europe
+643,Russian Federation,Wheat,2018,hg/ha,27250,Europe
+643,Russian Federation,Wheat,2019,hg/ha,27016,Europe
+643,Russian Federation,Wheat,2020,hg/ha,29759,Europe
+646,Rwanda,Maize (corn),2010,hg/ha,23416,Africa
+646,Rwanda,Maize (corn),2011,hg/ha,23529,Africa
+646,Rwanda,Maize (corn),2012,hg/ha,22587,Africa
+646,Rwanda,Maize (corn),2013,hg/ha,22845,Africa
+646,Rwanda,Maize (corn),2014,hg/ha,25009,Africa
+646,Rwanda,Maize (corn),2015,hg/ha,15313,Africa
+646,Rwanda,Maize (corn),2016,hg/ha,15748,Africa
+646,Rwanda,Maize (corn),2017,hg/ha,12050,Africa
+646,Rwanda,Maize (corn),2018,hg/ha,14315,Africa
+646,Rwanda,Maize (corn),2019,hg/ha,14611,Africa
+646,Rwanda,Maize (corn),2020,hg/ha,15237,Africa
+646,Rwanda,Wheat,2010,hg/ha,13934,Africa
+646,Rwanda,Wheat,2011,hg/ha,16364,Africa
+646,Rwanda,Wheat,2012,hg/ha,34884,Africa
+646,Rwanda,Wheat,2013,hg/ha,18140,Africa
+646,Rwanda,Wheat,2014,hg/ha,18758,Africa
+646,Rwanda,Wheat,2015,hg/ha,18092,Africa
+646,Rwanda,Wheat,2016,hg/ha,17059,Africa
+646,Rwanda,Wheat,2017,hg/ha,10156,Africa
+646,Rwanda,Wheat,2018,hg/ha,11022,Africa
+646,Rwanda,Wheat,2019,hg/ha,11853,Africa
+646,Rwanda,Wheat,2020,hg/ha,10408,Africa
+670,Saint Vincent and the Grenadines,Maize (corn),2010,hg/ha,187742,
+670,Saint Vincent and the Grenadines,Maize (corn),2011,hg/ha,276400,
+670,Saint Vincent and the Grenadines,Maize (corn),2012,hg/ha,258788,
+670,Saint Vincent and the Grenadines,Maize (corn),2013,hg/ha,239583,
+670,Saint Vincent and the Grenadines,Maize (corn),2014,hg/ha,244857,
+670,Saint Vincent and the Grenadines,Maize (corn),2015,hg/ha,242188,
+670,Saint Vincent and the Grenadines,Maize (corn),2016,hg/ha,247429,
+670,Saint Vincent and the Grenadines,Maize (corn),2017,hg/ha,282250,
+670,Saint Vincent and the Grenadines,Maize (corn),2018,hg/ha,278378,
+670,Saint Vincent and the Grenadines,Maize (corn),2019,hg/ha,281250,
+670,Saint Vincent and the Grenadines,Maize (corn),2020,hg/ha,292414,
+678,Sao Tome and Principe,Maize (corn),2010,hg/ha,16143,
+678,Sao Tome and Principe,Maize (corn),2011,hg/ha,20986,
+678,Sao Tome and Principe,Maize (corn),2012,hg/ha,20984,
+678,Sao Tome and Principe,Maize (corn),2013,hg/ha,20973,
+678,Sao Tome and Principe,Maize (corn),2014,hg/ha,20647,
+678,Sao Tome and Principe,Maize (corn),2015,hg/ha,20321,
+678,Sao Tome and Principe,Maize (corn),2016,hg/ha,20105,
+678,Sao Tome and Principe,Maize (corn),2017,hg/ha,20211,
+678,Sao Tome and Principe,Maize (corn),2018,hg/ha,20280,
+678,Sao Tome and Principe,Maize (corn),2019,hg/ha,20184,
+678,Sao Tome and Principe,Maize (corn),2020,hg/ha,20088,
+682,Saudi Arabia,Maize (corn),2010,hg/ha,53096,Asia
+682,Saudi Arabia,Maize (corn),2011,hg/ha,59958,Asia
+682,Saudi Arabia,Maize (corn),2012,hg/ha,60135,Asia
+682,Saudi Arabia,Maize (corn),2013,hg/ha,61024,Asia
+682,Saudi Arabia,Maize (corn),2014,hg/ha,64133,Asia
+682,Saudi Arabia,Maize (corn),2015,hg/ha,64000,Asia
+682,Saudi Arabia,Maize (corn),2016,hg/ha,64000,Asia
+682,Saudi Arabia,Maize (corn),2017,hg/ha,64000,Asia
+682,Saudi Arabia,Maize (corn),2018,hg/ha,58162,Asia
+682,Saudi Arabia,Maize (corn),2019,hg/ha,65870,Asia
+682,Saudi Arabia,Maize (corn),2020,hg/ha,44707,Asia
+682,Saudi Arabia,Wheat,2010,hg/ha,61474,Asia
+682,Saudi Arabia,Wheat,2011,hg/ha,61429,Asia
+682,Saudi Arabia,Wheat,2012,hg/ha,59254,Asia
+682,Saudi Arabia,Wheat,2013,hg/ha,64333,Asia
+682,Saudi Arabia,Wheat,2014,hg/ha,58800,Asia
+682,Saudi Arabia,Wheat,2015,hg/ha,61420,Asia
+682,Saudi Arabia,Wheat,2016,hg/ha,59250,Asia
+682,Saudi Arabia,Wheat,2017,hg/ha,64333,Asia
+682,Saudi Arabia,Wheat,2018,hg/ha,54640,Asia
+682,Saudi Arabia,Wheat,2019,hg/ha,63019,Asia
+682,Saudi Arabia,Wheat,2020,hg/ha,63755,Asia
+686,Senegal,Maize (corn),2010,hg/ha,15384,Africa
+686,Senegal,Maize (corn),2011,hg/ha,11331,Africa
+686,Senegal,Maize (corn),2012,hg/ha,15465,Africa
+686,Senegal,Maize (corn),2013,hg/ha,14428,Africa
+686,Senegal,Maize (corn),2014,hg/ha,12212,Africa
+686,Senegal,Maize (corn),2015,hg/ha,15253,Africa
+686,Senegal,Maize (corn),2016,hg/ha,14714,Africa
+686,Senegal,Maize (corn),2017,hg/ha,17714,Africa
+686,Senegal,Maize (corn),2018,hg/ha,19358,Africa
+686,Senegal,Maize (corn),2019,hg/ha,20539,Africa
+686,Senegal,Maize (corn),2020,hg/ha,26549,Africa
+688,Serbia,Maize (corn),2010,hg/ha,58903,Europe
+688,Serbia,Maize (corn),2011,hg/ha,51489,Europe
+688,Serbia,Maize (corn),2012,hg/ha,36194,Europe
+688,Serbia,Maize (corn),2013,hg/ha,59821,Europe
+688,Serbia,Maize (corn),2014,hg/ha,75165,Europe
+688,Serbia,Maize (corn),2015,hg/ha,53996,Europe
+688,Serbia,Maize (corn),2016,hg/ha,73030,Europe
+688,Serbia,Maize (corn),2017,hg/ha,40091,Europe
+688,Serbia,Maize (corn),2018,hg/ha,77236,Europe
+688,Serbia,Maize (corn),2019,hg/ha,76340,Europe
+688,Serbia,Maize (corn),2020,hg/ha,79000,Europe
+688,Serbia,Wheat,2010,hg/ha,33672,Europe
+688,Serbia,Wheat,2011,hg/ha,42114,Europe
+688,Serbia,Wheat,2012,hg/ha,39770,Europe
+688,Serbia,Wheat,2013,hg/ha,42592,Europe
+688,Serbia,Wheat,2014,hg/ha,39474,Europe
+688,Serbia,Wheat,2015,hg/ha,41161,Europe
+688,Serbia,Wheat,2016,hg/ha,48470,Europe
+688,Serbia,Wheat,2017,hg/ha,40920,Europe
+688,Serbia,Wheat,2018,hg/ha,45742,Europe
+688,Serbia,Wheat,2019,hg/ha,43890,Europe
+688,Serbia,Wheat,2020,hg/ha,49447,Europe
+694,Sierra Leone,Maize (corn),2010,hg/ha,14500,Africa
+694,Sierra Leone,Maize (corn),2011,hg/ha,15200,Africa
+694,Sierra Leone,Maize (corn),2012,hg/ha,22000,Africa
+694,Sierra Leone,Maize (corn),2013,hg/ha,20999,Africa
+694,Sierra Leone,Maize (corn),2014,hg/ha,6034,Africa
+694,Sierra Leone,Maize (corn),2015,hg/ha,6141,Africa
+694,Sierra Leone,Maize (corn),2016,hg/ha,3332,Africa
+694,Sierra Leone,Maize (corn),2017,hg/ha,21330,Africa
+694,Sierra Leone,Maize (corn),2018,hg/ha,21438,Africa
+694,Sierra Leone,Maize (corn),2019,hg/ha,32991,Africa
+694,Sierra Leone,Maize (corn),2020,hg/ha,16251,Africa
+703,Slovakia,Maize (corn),2010,hg/ha,55306,Europe
+703,Slovakia,Maize (corn),2011,hg/ha,71489,Europe
+703,Slovakia,Maize (corn),2012,hg/ha,55118,Europe
+703,Slovakia,Maize (corn),2013,hg/ha,50704,Europe
+703,Slovakia,Maize (corn),2014,hg/ha,83914,Europe
+703,Slovakia,Maize (corn),2015,hg/ha,48540,Europe
+703,Slovakia,Maize (corn),2016,hg/ha,92537,Europe
+703,Slovakia,Maize (corn),2017,hg/ha,56769,Europe
+703,Slovakia,Maize (corn),2018,hg/ha,83685,Europe
+703,Slovakia,Maize (corn),2019,hg/ha,73251,Europe
+703,Slovakia,Maize (corn),2020,hg/ha,85788,Europe
+703,Slovakia,Wheat,2010,hg/ha,34646,Europe
+703,Slovakia,Wheat,2011,hg/ha,44953,Europe
+703,Slovakia,Wheat,2012,hg/ha,32856,Europe
+703,Slovakia,Wheat,2013,hg/ha,45808,Europe
+703,Slovakia,Wheat,2014,hg/ha,54640,Europe
+703,Slovakia,Wheat,2015,hg/ha,55098,Europe
+703,Slovakia,Wheat,2016,hg/ha,58434,Europe
+703,Slovakia,Wheat,2017,hg/ha,47386,Europe
+703,Slovakia,Wheat,2018,hg/ha,47796,Europe
+703,Slovakia,Wheat,2019,hg/ha,47666,Europe
+703,Slovakia,Wheat,2020,hg/ha,55113,Europe
+705,Slovenia,Maize (corn),2010,hg/ha,85394,Europe
+705,Slovenia,Maize (corn),2011,hg/ha,86856,Europe
+705,Slovenia,Maize (corn),2012,hg/ha,70816,Europe
+705,Slovenia,Maize (corn),2013,hg/ha,54145,Europe
+705,Slovenia,Maize (corn),2014,hg/ha,91462,Europe
+705,Slovenia,Maize (corn),2015,hg/ha,89742,Europe
+705,Slovenia,Maize (corn),2016,hg/ha,95144,Europe
+705,Slovenia,Maize (corn),2017,hg/ha,71083,Europe
+705,Slovenia,Maize (corn),2018,hg/ha,94523,Europe
+705,Slovenia,Maize (corn),2019,hg/ha,92685,Europe
+705,Slovenia,Maize (corn),2020,hg/ha,107914,Europe
+705,Slovenia,Wheat,2010,hg/ha,48044,Europe
+705,Slovenia,Wheat,2011,hg/ha,51770,Europe
+705,Slovenia,Wheat,2012,hg/ha,54376,Europe
+705,Slovenia,Wheat,2013,hg/ha,43528,Europe
+705,Slovenia,Wheat,2014,hg/ha,52302,Europe
+705,Slovenia,Wheat,2015,hg/ha,51102,Europe
+705,Slovenia,Wheat,2016,hg/ha,51863,Europe
+705,Slovenia,Wheat,2017,hg/ha,50314,Europe
+705,Slovenia,Wheat,2018,hg/ha,43817,Europe
+705,Slovenia,Wheat,2019,hg/ha,52305,Europe
+705,Slovenia,Wheat,2020,hg/ha,57966,Europe
+706,Somalia,Maize (corn),2010,hg/ha,15098,Africa
+706,Somalia,Maize (corn),2011,hg/ha,17901,Africa
+706,Somalia,Maize (corn),2012,hg/ha,17662,Africa
+706,Somalia,Maize (corn),2013,hg/ha,12100,Africa
+706,Somalia,Maize (corn),2014,hg/ha,6557,Africa
+706,Somalia,Maize (corn),2015,hg/ha,6111,Africa
+706,Somalia,Maize (corn),2016,hg/ha,5551,Africa
+706,Somalia,Maize (corn),2017,hg/ha,7700,Africa
+706,Somalia,Maize (corn),2018,hg/ha,10968,Africa
+706,Somalia,Maize (corn),2019,hg/ha,5700,Africa
+706,Somalia,Maize (corn),2020,hg/ha,7500,Africa
+706,Somalia,Wheat,2010,hg/ha,3868,Africa
+706,Somalia,Wheat,2011,hg/ha,3902,Africa
+706,Somalia,Wheat,2012,hg/ha,4000,Africa
+706,Somalia,Wheat,2013,hg/ha,4000,Africa
+706,Somalia,Wheat,2014,hg/ha,3950,Africa
+706,Somalia,Wheat,2015,hg/ha,3955,Africa
+706,Somalia,Wheat,2016,hg/ha,3960,Africa
+706,Somalia,Wheat,2017,hg/ha,3963,Africa
+706,Somalia,Wheat,2018,hg/ha,3969,Africa
+706,Somalia,Wheat,2019,hg/ha,3982,Africa
+706,Somalia,Wheat,2020,hg/ha,3989,Africa
+710,South Africa,Maize (corn),2010,hg/ha,46736,Africa
+710,South Africa,Maize (corn),2011,hg/ha,43671,Africa
+710,South Africa,Maize (corn),2012,hg/ha,44905,Africa
+710,South Africa,Maize (corn),2013,hg/ha,42466,Africa
+710,South Africa,Maize (corn),2014,hg/ha,53009,Africa
+710,South Africa,Maize (corn),2015,hg/ha,37526,Africa
+710,South Africa,Maize (corn),2016,hg/ha,39956,Africa
+710,South Africa,Maize (corn),2017,hg/ha,63988,Africa
+710,South Africa,Maize (corn),2018,hg/ha,53949,Africa
+710,South Africa,Maize (corn),2019,hg/ha,49013,Africa
+710,South Africa,Maize (corn),2020,hg/ha,58603,Africa
+710,South Africa,Wheat,2010,hg/ha,25623,Africa
+710,South Africa,Wheat,2011,hg/ha,33157,Africa
+710,South Africa,Wheat,2012,hg/ha,37476,Africa
+710,South Africa,Wheat,2013,hg/ha,36993,Africa
+710,South Africa,Wheat,2014,hg/ha,36721,Africa
+710,South Africa,Wheat,2015,hg/ha,29866,Africa
+710,South Africa,Wheat,2016,hg/ha,37571,Africa
+710,South Africa,Wheat,2017,hg/ha,31225,Africa
+710,South Africa,Wheat,2018,hg/ha,37111,Africa
+710,South Africa,Wheat,2019,hg/ha,28426,Africa
+710,South Africa,Wheat,2020,hg/ha,41371,Africa
+728,South Sudan,Maize (corn),2012,hg/ha,4615,Africa
+728,South Sudan,Maize (corn),2013,hg/ha,5311,Africa
+728,South Sudan,Maize (corn),2014,hg/ha,9640,Africa
+728,South Sudan,Maize (corn),2015,hg/ha,10511,Africa
+728,South Sudan,Maize (corn),2016,hg/ha,8487,Africa
+728,South Sudan,Maize (corn),2017,hg/ha,8487,Africa
+728,South Sudan,Maize (corn),2018,hg/ha,8487,Africa
+728,South Sudan,Maize (corn),2019,hg/ha,8487,Africa
+728,South Sudan,Maize (corn),2020,hg/ha,8487,Africa
+724,Spain,Maize (corn),2010,hg/ha,105553,Europe
+724,Spain,Maize (corn),2011,hg/ha,113738,Europe
+724,Spain,Maize (corn),2012,hg/ha,109164,Europe
+724,Spain,Maize (corn),2013,hg/ha,110445,Europe
+724,Spain,Maize (corn),2014,hg/ha,114114,Europe
+724,Spain,Maize (corn),2015,hg/ha,114610,Europe
+724,Spain,Maize (corn),2016,hg/ha,113270,Europe
+724,Spain,Maize (corn),2017,hg/ha,113169,Europe
+724,Spain,Maize (corn),2018,hg/ha,119196,Europe
+724,Spain,Maize (corn),2019,hg/ha,117268,Europe
+724,Spain,Maize (corn),2020,hg/ha,122581,Europe
+724,Spain,Wheat,2010,hg/ha,30498,Europe
+724,Spain,Wheat,2011,hg/ha,34475,Europe
+724,Spain,Wheat,2012,hg/ha,23718,Europe
+724,Spain,Wheat,2013,hg/ha,36447,Europe
+724,Spain,Wheat,2014,hg/ha,29806,Europe
+724,Spain,Wheat,2015,hg/ha,29236,Europe
+724,Spain,Wheat,2016,hg/ha,34886,Europe
+724,Spain,Wheat,2017,hg/ha,23263,Europe
+724,Spain,Wheat,2018,hg/ha,40328,Europe
+724,Spain,Wheat,2019,hg/ha,31463,Europe
+724,Spain,Wheat,2020,hg/ha,42532,Europe
+144,Sri Lanka,Maize (corn),2010,hg/ha,28061,Asia
+144,Sri Lanka,Maize (corn),2011,hg/ha,27262,Asia
+144,Sri Lanka,Maize (corn),2012,hg/ha,34187,Asia
+144,Sri Lanka,Maize (corn),2013,hg/ha,30868,Asia
+144,Sri Lanka,Maize (corn),2014,hg/ha,35906,Asia
+144,Sri Lanka,Maize (corn),2015,hg/ha,35547,Asia
+144,Sri Lanka,Maize (corn),2016,hg/ha,36073,Asia
+144,Sri Lanka,Maize (corn),2017,hg/ha,37253,Asia
+144,Sri Lanka,Maize (corn),2018,hg/ha,38090,Asia
+144,Sri Lanka,Maize (corn),2019,hg/ha,38716,Asia
+144,Sri Lanka,Maize (corn),2020,hg/ha,40067,Asia
+729,Sudan,Maize (corn),2012,hg/ha,16634,Africa
+729,Sudan,Maize (corn),2013,hg/ha,15997,Africa
+729,Sudan,Maize (corn),2014,hg/ha,10619,Africa
+729,Sudan,Maize (corn),2015,hg/ha,12422,Africa
+729,Sudan,Maize (corn),2016,hg/ha,13843,Africa
+729,Sudan,Maize (corn),2017,hg/ha,12972,Africa
+729,Sudan,Maize (corn),2018,hg/ha,15003,Africa
+729,Sudan,Maize (corn),2019,hg/ha,10263,Africa
+729,Sudan,Maize (corn),2020,hg/ha,7020,Africa
+729,Sudan,Wheat,2012,hg/ha,17297,Africa
+729,Sudan,Wheat,2013,hg/ha,19534,Africa
+729,Sudan,Wheat,2014,hg/ha,21219,Africa
+729,Sudan,Wheat,2015,hg/ha,34393,Africa
+729,Sudan,Wheat,2016,hg/ha,23810,Africa
+729,Sudan,Wheat,2017,hg/ha,26887,Africa
+729,Sudan,Wheat,2018,hg/ha,24472,Africa
+729,Sudan,Wheat,2019,hg/ha,23908,Africa
+729,Sudan,Wheat,2020,hg/ha,23358,Africa
+736,Sudan (former),Maize (corn),2010,hg/ha,13228,
+736,Sudan (former),Maize (corn),2011,hg/ha,13514,
+736,Sudan (former),Wheat,2010,hg/ha,17935,
+736,Sudan (former),Wheat,2011,hg/ha,15982,
+740,Suriname,Maize (corn),2010,hg/ha,23333,South America
+740,Suriname,Maize (corn),2011,hg/ha,22857,South America
+740,Suriname,Maize (corn),2012,hg/ha,26364,South America
+740,Suriname,Maize (corn),2013,hg/ha,24737,South America
+740,Suriname,Maize (corn),2014,hg/ha,24167,South America
+740,Suriname,Maize (corn),2015,hg/ha,23429,South America
+740,Suriname,Maize (corn),2016,hg/ha,24722,South America
+740,Suriname,Maize (corn),2017,hg/ha,23889,South America
+740,Suriname,Maize (corn),2018,hg/ha,25000,South America
+740,Suriname,Maize (corn),2019,hg/ha,26296,South America
+740,Suriname,Maize (corn),2020,hg/ha,25614,South America
+752,Sweden,Maize (corn),2018,hg/ha,41441,Europe
+752,Sweden,Maize (corn),2019,hg/ha,69753,Europe
+752,Sweden,Maize (corn),2020,hg/ha,67568,Europe
+752,Sweden,Wheat,2010,hg/ha,53966,Europe
+752,Sweden,Wheat,2011,hg/ha,53786,Europe
+752,Sweden,Wheat,2012,hg/ha,62379,Europe
+752,Sweden,Wheat,2013,hg/ha,57792,Europe
+752,Sweden,Wheat,2014,hg/ha,68060,Europe
+752,Sweden,Wheat,2015,hg/ha,72132,Europe
+752,Sweden,Wheat,2016,hg/ha,63204,Europe
+752,Sweden,Wheat,2017,hg/ha,69891,Europe
+752,Sweden,Wheat,2018,hg/ha,43498,Europe
+752,Sweden,Wheat,2019,hg/ha,74055,Europe
+752,Sweden,Wheat,2020,hg/ha,71561,Europe
+756,Switzerland,Maize (corn),2010,hg/ha,84922,Europe
+756,Switzerland,Maize (corn),2011,hg/ha,114447,Europe
+756,Switzerland,Maize (corn),2012,hg/ha,108279,Europe
+756,Switzerland,Maize (corn),2013,hg/ha,100837,Europe
+756,Switzerland,Maize (corn),2014,hg/ha,107554,Europe
+756,Switzerland,Maize (corn),2015,hg/ha,89940,Europe
+756,Switzerland,Maize (corn),2016,hg/ha,101938,Europe
+756,Switzerland,Maize (corn),2017,hg/ha,106934,Europe
+756,Switzerland,Maize (corn),2018,hg/ha,97762,Europe
+756,Switzerland,Maize (corn),2019,hg/ha,109040,Europe
+756,Switzerland,Maize (corn),2020,hg/ha,110000,Europe
+756,Switzerland,Wheat,2010,hg/ha,57490,Europe
+756,Switzerland,Wheat,2011,hg/ha,62952,Europe
+756,Switzerland,Wheat,2012,hg/ha,57763,Europe
+756,Switzerland,Wheat,2013,hg/ha,53834,Europe
+756,Switzerland,Wheat,2014,hg/ha,63489,Europe
+756,Switzerland,Wheat,2015,hg/ha,59882,Europe
+756,Switzerland,Wheat,2016,hg/ha,43705,Europe
+756,Switzerland,Wheat,2017,hg/ha,60940,Europe
+756,Switzerland,Wheat,2018,hg/ha,58301,Europe
+756,Switzerland,Wheat,2019,hg/ha,57614,Europe
+756,Switzerland,Wheat,2020,hg/ha,62214,Europe
+760,Syrian Arab Republic,Maize (corn),2010,hg/ha,35102,Asia
+760,Syrian Arab Republic,Maize (corn),2011,hg/ha,50478,Asia
+760,Syrian Arab Republic,Maize (corn),2012,hg/ha,42780,Asia
+760,Syrian Arab Republic,Maize (corn),2013,hg/ha,36470,Asia
+760,Syrian Arab Republic,Maize (corn),2014,hg/ha,27246,Asia
+760,Syrian Arab Republic,Maize (corn),2015,hg/ha,26622,Asia
+760,Syrian Arab Republic,Maize (corn),2016,hg/ha,45224,Asia
+760,Syrian Arab Republic,Maize (corn),2017,hg/ha,33641,Asia
+760,Syrian Arab Republic,Maize (corn),2018,hg/ha,37333,Asia
+760,Syrian Arab Republic,Maize (corn),2019,hg/ha,38290,Asia
+760,Syrian Arab Republic,Maize (corn),2020,hg/ha,45043,Asia
+760,Syrian Arab Republic,Wheat,2010,hg/ha,19280,Asia
+760,Syrian Arab Republic,Wheat,2011,hg/ha,25366,Asia
+760,Syrian Arab Republic,Wheat,2012,hg/ha,22517,Asia
+760,Syrian Arab Republic,Wheat,2013,hg/ha,23158,Asia
+760,Syrian Arab Republic,Wheat,2014,hg/ha,15718,Asia
+760,Syrian Arab Republic,Wheat,2015,hg/ha,23385,Asia
+760,Syrian Arab Republic,Wheat,2016,hg/ha,14299,Asia
+760,Syrian Arab Republic,Wheat,2017,hg/ha,15819,Asia
+760,Syrian Arab Republic,Wheat,2018,hg/ha,11150,Asia
+760,Syrian Arab Republic,Wheat,2019,hg/ha,22927,Asia
+760,Syrian Arab Republic,Wheat,2020,hg/ha,21091,Asia
+762,Tajikistan,Maize (corn),2010,hg/ha,120521,Asia
+762,Tajikistan,Maize (corn),2011,hg/ha,121228,Asia
+762,Tajikistan,Maize (corn),2012,hg/ha,125670,Asia
+762,Tajikistan,Maize (corn),2013,hg/ha,124827,Asia
+762,Tajikistan,Maize (corn),2014,hg/ha,132809,Asia
+762,Tajikistan,Maize (corn),2015,hg/ha,105815,Asia
+762,Tajikistan,Maize (corn),2016,hg/ha,123634,Asia
+762,Tajikistan,Maize (corn),2017,hg/ha,130776,Asia
+762,Tajikistan,Maize (corn),2018,hg/ha,148868,Asia
+762,Tajikistan,Maize (corn),2019,hg/ha,137339,Asia
+762,Tajikistan,Maize (corn),2020,hg/ha,135185,Asia
+762,Tajikistan,Wheat,2010,hg/ha,30159,Asia
+762,Tajikistan,Wheat,2011,hg/ha,23359,Asia
+762,Tajikistan,Wheat,2012,hg/ha,26758,Asia
+762,Tajikistan,Wheat,2013,hg/ha,29735,Asia
+762,Tajikistan,Wheat,2014,hg/ha,29680,Asia
+762,Tajikistan,Wheat,2015,hg/ha,30320,Asia
+762,Tajikistan,Wheat,2016,hg/ha,30828,Asia
+762,Tajikistan,Wheat,2017,hg/ha,31471,Asia
+762,Tajikistan,Wheat,2018,hg/ha,30483,Asia
+762,Tajikistan,Wheat,2019,hg/ha,31705,Asia
+762,Tajikistan,Wheat,2020,hg/ha,31520,Asia
+764,Thailand,Maize (corn),2010,hg/ha,41799,Asia
+764,Thailand,Maize (corn),2011,hg/ha,43297,Asia
+764,Thailand,Maize (corn),2012,hg/ha,43225,Asia
+764,Thailand,Maize (corn),2013,hg/ha,42242,Asia
+764,Thailand,Maize (corn),2014,hg/ha,42454,Asia
+764,Thailand,Maize (corn),2015,hg/ha,41789,Asia
+764,Thailand,Maize (corn),2016,hg/ha,43790,Asia
+764,Thailand,Maize (corn),2017,hg/ha,45981,Asia
+764,Thailand,Maize (corn),2018,hg/ha,45952,Asia
+764,Thailand,Maize (corn),2019,hg/ha,43458,Asia
+764,Thailand,Maize (corn),2020,hg/ha,43653,Asia
+764,Thailand,Wheat,2010,hg/ha,8786,Asia
+764,Thailand,Wheat,2011,hg/ha,9132,Asia
+764,Thailand,Wheat,2012,hg/ha,8696,Asia
+764,Thailand,Wheat,2013,hg/ha,12500,Asia
+764,Thailand,Wheat,2014,hg/ha,10824,Asia
+764,Thailand,Wheat,2015,hg/ha,10048,Asia
+764,Thailand,Wheat,2016,hg/ha,10366,Asia
+764,Thailand,Wheat,2017,hg/ha,10869,Asia
+764,Thailand,Wheat,2018,hg/ha,11178,Asia
+764,Thailand,Wheat,2019,hg/ha,11402,Asia
+764,Thailand,Wheat,2020,hg/ha,11635,Asia
+626,Timor-Leste,Maize (corn),2010,hg/ha,21193,Asia
+626,Timor-Leste,Maize (corn),2011,hg/ha,22943,Asia
+626,Timor-Leste,Maize (corn),2012,hg/ha,13902,Asia
+626,Timor-Leste,Maize (corn),2013,hg/ha,23538,Asia
+626,Timor-Leste,Maize (corn),2014,hg/ha,27725,Asia
+626,Timor-Leste,Maize (corn),2015,hg/ha,23971,Asia
+626,Timor-Leste,Maize (corn),2016,hg/ha,23147,Asia
+626,Timor-Leste,Maize (corn),2017,hg/ha,23327,Asia
+626,Timor-Leste,Maize (corn),2018,hg/ha,24362,Asia
+626,Timor-Leste,Maize (corn),2019,hg/ha,24912,Asia
+626,Timor-Leste,Maize (corn),2020,hg/ha,25463,Asia
+768,Togo,Maize (corn),2010,hg/ha,11937,Africa
+768,Togo,Maize (corn),2011,hg/ha,12453,Africa
+768,Togo,Maize (corn),2012,hg/ha,11914,Africa
+768,Togo,Maize (corn),2013,hg/ha,9244,Africa
+768,Togo,Maize (corn),2014,hg/ha,11959,Africa
+768,Togo,Maize (corn),2015,hg/ha,13895,Africa
+768,Togo,Maize (corn),2016,hg/ha,12235,Africa
+768,Togo,Maize (corn),2017,hg/ha,12308,Africa
+768,Togo,Maize (corn),2018,hg/ha,12396,Africa
+768,Togo,Maize (corn),2019,hg/ha,12271,Africa
+768,Togo,Maize (corn),2020,hg/ha,12395,Africa
+780,Trinidad and Tobago,Maize (corn),2010,hg/ha,24764,North America
+780,Trinidad and Tobago,Maize (corn),2011,hg/ha,24721,North America
+780,Trinidad and Tobago,Maize (corn),2012,hg/ha,25000,North America
+780,Trinidad and Tobago,Maize (corn),2013,hg/ha,24521,North America
+780,Trinidad and Tobago,Maize (corn),2014,hg/ha,23309,North America
+780,Trinidad and Tobago,Maize (corn),2015,hg/ha,22433,North America
+780,Trinidad and Tobago,Maize (corn),2016,hg/ha,21182,North America
+780,Trinidad and Tobago,Maize (corn),2017,hg/ha,19551,North America
+780,Trinidad and Tobago,Maize (corn),2018,hg/ha,18230,North America
+780,Trinidad and Tobago,Maize (corn),2019,hg/ha,16667,North America
+780,Trinidad and Tobago,Maize (corn),2020,hg/ha,16667,North America
+788,Tunisia,Wheat,2010,hg/ha,18923,Africa
+788,Tunisia,Wheat,2011,hg/ha,20791,Africa
+788,Tunisia,Wheat,2012,hg/ha,20203,Africa
+788,Tunisia,Wheat,2013,hg/ha,14614,Africa
+788,Tunisia,Wheat,2014,hg/ha,20930,Africa
+788,Tunisia,Wheat,2015,hg/ha,13985,Africa
+788,Tunisia,Wheat,2016,hg/ha,18227,Africa
+788,Tunisia,Wheat,2017,hg/ha,16360,Africa
+788,Tunisia,Wheat,2018,hg/ha,17345,Africa
+788,Tunisia,Wheat,2019,hg/ha,22628,Africa
+788,Tunisia,Wheat,2020,hg/ha,17195,Africa
+792,Türkiye,Maize (corn),2010,hg/ha,72614,Asia
+792,Türkiye,Maize (corn),2011,hg/ha,71707,Asia
+792,Türkiye,Maize (corn),2012,hg/ha,73884,Asia
+792,Türkiye,Maize (corn),2013,hg/ha,89499,Asia
+792,Türkiye,Maize (corn),2014,hg/ha,90748,Asia
+792,Türkiye,Maize (corn),2015,hg/ha,93271,Asia
+792,Türkiye,Maize (corn),2016,hg/ha,94182,Asia
+792,Türkiye,Maize (corn),2017,hg/ha,92516,Asia
+792,Türkiye,Maize (corn),2018,hg/ha,96358,Asia
+792,Türkiye,Maize (corn),2019,hg/ha,94034,Asia
+792,Türkiye,Maize (corn),2020,hg/ha,94127,Asia
+792,Türkiye,Wheat,2010,hg/ha,24400,Asia
+792,Türkiye,Wheat,2011,hg/ha,27038,Asia
+792,Türkiye,Wheat,2012,hg/ha,26723,Asia
+792,Türkiye,Wheat,2013,hg/ha,28451,Asia
+792,Türkiye,Wheat,2014,hg/ha,24294,Asia
+792,Türkiye,Wheat,2015,hg/ha,28803,Asia
+792,Türkiye,Wheat,2016,hg/ha,27070,Asia
+792,Türkiye,Wheat,2017,hg/ha,28060,Asia
+792,Türkiye,Wheat,2018,hg/ha,27440,Asia
+792,Türkiye,Wheat,2019,hg/ha,27811,Asia
+792,Türkiye,Wheat,2020,hg/ha,29647,Asia
+795,Turkmenistan,Maize (corn),2010,hg/ha,17000,Asia
+795,Turkmenistan,Maize (corn),2011,hg/ha,16206,Asia
+795,Turkmenistan,Maize (corn),2012,hg/ha,15219,Asia
+795,Turkmenistan,Maize (corn),2013,hg/ha,13262,Asia
+795,Turkmenistan,Maize (corn),2014,hg/ha,12464,Asia
+795,Turkmenistan,Maize (corn),2015,hg/ha,12910,Asia
+795,Turkmenistan,Maize (corn),2016,hg/ha,12834,Asia
+795,Turkmenistan,Maize (corn),2017,hg/ha,12821,Asia
+795,Turkmenistan,Maize (corn),2018,hg/ha,12149,Asia
+795,Turkmenistan,Maize (corn),2019,hg/ha,10102,Asia
+795,Turkmenistan,Maize (corn),2020,hg/ha,9027,Asia
+795,Turkmenistan,Wheat,2010,hg/ha,17000,Asia
+795,Turkmenistan,Wheat,2011,hg/ha,13619,Asia
+795,Turkmenistan,Wheat,2012,hg/ha,12563,Asia
+795,Turkmenistan,Wheat,2013,hg/ha,11954,Asia
+795,Turkmenistan,Wheat,2014,hg/ha,12632,Asia
+795,Turkmenistan,Wheat,2015,hg/ha,12206,Asia
+795,Turkmenistan,Wheat,2016,hg/ha,14756,Asia
+795,Turkmenistan,Wheat,2017,hg/ha,11100,Asia
+795,Turkmenistan,Wheat,2018,hg/ha,13957,Asia
+795,Turkmenistan,Wheat,2019,hg/ha,16667,Asia
+795,Turkmenistan,Wheat,2020,hg/ha,16500,Asia
+800,Uganda,Maize (corn),2010,hg/ha,22999,Africa
+800,Uganda,Maize (corn),2011,hg/ha,23999,Africa
+800,Uganda,Maize (corn),2012,hg/ha,24996,Africa
+800,Uganda,Maize (corn),2013,hg/ha,24949,Africa
+800,Uganda,Maize (corn),2014,hg/ha,25997,Africa
+800,Uganda,Maize (corn),2015,hg/ha,25000,Africa
+800,Uganda,Maize (corn),2016,hg/ha,25546,Africa
+800,Uganda,Maize (corn),2017,hg/ha,26088,Africa
+800,Uganda,Maize (corn),2018,hg/ha,26726,Africa
+800,Uganda,Maize (corn),2019,hg/ha,27237,Africa
+800,Uganda,Maize (corn),2020,hg/ha,27748,Africa
+800,Uganda,Wheat,2010,hg/ha,16667,Africa
+800,Uganda,Wheat,2011,hg/ha,17692,Africa
+800,Uganda,Wheat,2012,hg/ha,14286,Africa
+800,Uganda,Wheat,2013,hg/ha,14286,Africa
+800,Uganda,Wheat,2014,hg/ha,15769,Africa
+800,Uganda,Wheat,2015,hg/ha,16000,Africa
+800,Uganda,Wheat,2016,hg/ha,15811,Africa
+800,Uganda,Wheat,2017,hg/ha,15649,Africa
+800,Uganda,Wheat,2018,hg/ha,15584,Africa
+800,Uganda,Wheat,2019,hg/ha,15504,Africa
+800,Uganda,Wheat,2020,hg/ha,15424,Africa
+804,Ukraine,Maize (corn),2010,hg/ha,45147,Europe
+804,Ukraine,Maize (corn),2011,hg/ha,64446,Europe
+804,Ukraine,Maize (corn),2012,hg/ha,47946,Europe
+804,Ukraine,Maize (corn),2013,hg/ha,64119,Europe
+804,Ukraine,Maize (corn),2014,hg/ha,61589,Europe
+804,Ukraine,Maize (corn),2015,hg/ha,57126,Europe
+804,Ukraine,Maize (corn),2016,hg/ha,66024,Europe
+804,Ukraine,Maize (corn),2017,hg/ha,55056,Europe
+804,Ukraine,Maize (corn),2018,hg/ha,78439,Europe
+804,Ukraine,Maize (corn),2019,hg/ha,71949,Europe
+804,Ukraine,Maize (corn),2020,hg/ha,56175,Europe
+804,Ukraine,Wheat,2010,hg/ha,26816,Europe
+804,Ukraine,Wheat,2011,hg/ha,33533,Europe
+804,Ukraine,Wheat,2012,hg/ha,27999,Europe
+804,Ukraine,Wheat,2013,hg/ha,33931,Europe
+804,Ukraine,Wheat,2014,hg/ha,40119,Europe
+804,Ukraine,Wheat,2015,hg/ha,38792,Europe
+804,Ukraine,Wheat,2016,hg/ha,42056,Europe
+804,Ukraine,Wheat,2017,hg/ha,41097,Europe
+804,Ukraine,Wheat,2018,hg/ha,37242,Europe
+804,Ukraine,Wheat,2019,hg/ha,41566,Europe
+804,Ukraine,Wheat,2020,hg/ha,37950,Europe
+784,United Arab Emirates,Maize (corn),2010,hg/ha,185319,Asia
+784,United Arab Emirates,Maize (corn),2011,hg/ha,240314,Asia
+784,United Arab Emirates,Maize (corn),2012,hg/ha,121122,Asia
+784,United Arab Emirates,Maize (corn),2013,hg/ha,367619,Asia
+784,United Arab Emirates,Maize (corn),2014,hg/ha,142541,Asia
+784,United Arab Emirates,Maize (corn),2015,hg/ha,351905,Asia
+784,United Arab Emirates,Maize (corn),2016,hg/ha,334525,Asia
+784,United Arab Emirates,Maize (corn),2017,hg/ha,307774,Asia
+784,United Arab Emirates,Maize (corn),2018,hg/ha,208418,Asia
+784,United Arab Emirates,Maize (corn),2019,hg/ha,238318,Asia
+784,United Arab Emirates,Maize (corn),2020,hg/ha,260228,Asia
+826,United Kingdom of Great Britain and Northern Ireland,Wheat,2010,hg/ha,76746,Europe
+826,United Kingdom of Great Britain and Northern Ireland,Wheat,2011,hg/ha,77471,Europe
+826,United Kingdom of Great Britain and Northern Ireland,Wheat,2012,hg/ha,66571,Europe
+826,United Kingdom of Great Britain and Northern Ireland,Wheat,2013,hg/ha,73838,Europe
+826,United Kingdom of Great Britain and Northern Ireland,Wheat,2014,hg/ha,85786,Europe
+826,United Kingdom of Great Britain and Northern Ireland,Wheat,2015,hg/ha,89760,Europe
+826,United Kingdom of Great Britain and Northern Ireland,Wheat,2016,hg/ha,78897,Europe
+826,United Kingdom of Great Britain and Northern Ireland,Wheat,2017,hg/ha,82796,Europe
+826,United Kingdom of Great Britain and Northern Ireland,Wheat,2018,hg/ha,77546,Europe
+826,United Kingdom of Great Britain and Northern Ireland,Wheat,2019,hg/ha,89345,Europe
+826,United Kingdom of Great Britain and Northern Ireland,Wheat,2020,hg/ha,69632,Europe
+834,United Republic of Tanzania,Maize (corn),2010,hg/ha,15515,Africa
+834,United Republic of Tanzania,Maize (corn),2011,hg/ha,13203,Africa
+834,United Republic of Tanzania,Maize (corn),2012,hg/ha,12395,Africa
+834,United Republic of Tanzania,Maize (corn),2013,hg/ha,13000,Africa
+834,United Republic of Tanzania,Maize (corn),2014,hg/ha,16250,Africa
+834,United Republic of Tanzania,Maize (corn),2015,hg/ha,15584,Africa
+834,United Republic of Tanzania,Maize (corn),2016,hg/ha,15856,Africa
+834,United Republic of Tanzania,Maize (corn),2017,hg/ha,17499,Africa
+834,United Republic of Tanzania,Maize (corn),2018,hg/ha,17689,Africa
+834,United Republic of Tanzania,Maize (corn),2019,hg/ha,16485,Africa
+834,United Republic of Tanzania,Maize (corn),2020,hg/ha,15979,Africa
+834,United Republic of Tanzania,Wheat,2010,hg/ha,11429,Africa
+834,United Republic of Tanzania,Wheat,2011,hg/ha,10404,Africa
+834,United Republic of Tanzania,Wheat,2012,hg/ha,9915,Africa
+834,United Republic of Tanzania,Wheat,2013,hg/ha,9700,Africa
+834,United Republic of Tanzania,Wheat,2014,hg/ha,16573,Africa
+834,United Republic of Tanzania,Wheat,2015,hg/ha,8468,Africa
+834,United Republic of Tanzania,Wheat,2016,hg/ha,11094,Africa
+834,United Republic of Tanzania,Wheat,2017,hg/ha,11839,Africa
+834,United Republic of Tanzania,Wheat,2018,hg/ha,10901,Africa
+834,United Republic of Tanzania,Wheat,2019,hg/ha,15029,Africa
+834,United Republic of Tanzania,Wheat,2020,hg/ha,12833,Africa
+840,United States of America,Maize (corn),2010,hg/ha,95757,North America
+840,United States of America,Maize (corn),2011,hg/ha,92146,North America
+840,United States of America,Maize (corn),2012,hg/ha,77270,North America
+840,United States of America,Maize (corn),2013,hg/ha,99256,North America
+840,United States of America,Maize (corn),2014,hg/ha,107326,North America
+840,United States of America,Maize (corn),2015,hg/ha,105723,North America
+840,United States of America,Maize (corn),2016,hg/ha,117433,North America
+840,United States of America,Maize (corn),2017,hg/ha,110837,North America
+840,United States of America,Maize (corn),2018,hg/ha,110746,North America
+840,United States of America,Maize (corn),2019,hg/ha,105104,North America
+840,United States of America,Maize (corn),2020,hg/ha,107945,North America
+840,United States of America,Wheat,2010,hg/ha,31167,North America
+840,United States of America,Wheat,2011,hg/ha,29422,North America
+840,United States of America,Wheat,2012,hg/ha,31154,North America
+840,United States of America,Wheat,2013,hg/ha,31673,North America
+840,United States of America,Wheat,2014,hg/ha,29378,North America
+840,United States of America,Wheat,2015,hg/ha,29299,North America
+840,United States of America,Wheat,2016,hg/ha,35408,North America
+840,United States of America,Wheat,2017,hg/ha,31175,North America
+840,United States of America,Wheat,2018,hg/ha,32005,North America
+840,United States of America,Wheat,2019,hg/ha,34746,North America
+840,United States of America,Wheat,2020,hg/ha,33415,North America
+858,Uruguay,Maize (corn),2010,hg/ha,55115,South America
+858,Uruguay,Maize (corn),2011,hg/ha,35377,South America
+858,Uruguay,Maize (corn),2012,hg/ha,42615,South America
+858,Uruguay,Maize (corn),2013,hg/ha,56309,South America
+858,Uruguay,Maize (corn),2014,hg/ha,43059,South America
+858,Uruguay,Maize (corn),2015,hg/ha,57711,South America
+858,Uruguay,Maize (corn),2016,hg/ha,58675,South America
+858,Uruguay,Maize (corn),2017,hg/ha,71364,South America
+858,Uruguay,Maize (corn),2018,hg/ha,43399,South America
+858,Uruguay,Maize (corn),2019,hg/ha,76262,South America
+858,Uruguay,Maize (corn),2020,hg/ha,65390,South America
+858,Uruguay,Wheat,2010,hg/ha,33583,South America
+858,Uruguay,Wheat,2011,hg/ha,32196,South America
+858,Uruguay,Wheat,2012,hg/ha,33979,South America
+858,Uruguay,Wheat,2013,hg/ha,21822,South America
+858,Uruguay,Wheat,2014,hg/ha,33177,South America
+858,Uruguay,Wheat,2015,hg/ha,26967,South America
+858,Uruguay,Wheat,2016,hg/ha,36082,South America
+858,Uruguay,Wheat,2017,hg/ha,35209,South America
+858,Uruguay,Wheat,2018,hg/ha,22798,South America
+858,Uruguay,Wheat,2019,hg/ha,36673,South America
+858,Uruguay,Wheat,2020,hg/ha,32686,South America
+860,Uzbekistan,Maize (corn),2010,hg/ha,81837,Asia
+860,Uzbekistan,Maize (corn),2011,hg/ha,96819,Asia
+860,Uzbekistan,Maize (corn),2012,hg/ha,80357,Asia
+860,Uzbekistan,Maize (corn),2013,hg/ha,106190,Asia
+860,Uzbekistan,Maize (corn),2014,hg/ha,115626,Asia
+860,Uzbekistan,Maize (corn),2015,hg/ha,117842,Asia
+860,Uzbekistan,Maize (corn),2016,hg/ha,123607,Asia
+860,Uzbekistan,Maize (corn),2017,hg/ha,104078,Asia
+860,Uzbekistan,Maize (corn),2018,hg/ha,103776,Asia
+860,Uzbekistan,Maize (corn),2019,hg/ha,96996,Asia
+860,Uzbekistan,Maize (corn),2020,hg/ha,97620,Asia
+860,Uzbekistan,Wheat,2010,hg/ha,46000,Asia
+860,Uzbekistan,Wheat,2011,hg/ha,45560,Asia
+860,Uzbekistan,Wheat,2012,hg/ha,47095,Asia
+860,Uzbekistan,Wheat,2013,hg/ha,47393,Asia
+860,Uzbekistan,Wheat,2014,hg/ha,47821,Asia
+860,Uzbekistan,Wheat,2015,hg/ha,48175,Asia
+860,Uzbekistan,Wheat,2016,hg/ha,48023,Asia
+860,Uzbekistan,Wheat,2017,hg/ha,43165,Asia
+860,Uzbekistan,Wheat,2018,hg/ha,41260,Asia
+860,Uzbekistan,Wheat,2019,hg/ha,46493,Asia
+860,Uzbekistan,Wheat,2020,hg/ha,45556,Asia
+548,Vanuatu,Maize (corn),2010,hg/ha,5637,Oceania
+548,Vanuatu,Maize (corn),2011,hg/ha,5711,Oceania
+548,Vanuatu,Maize (corn),2012,hg/ha,5714,Oceania
+548,Vanuatu,Maize (corn),2013,hg/ha,6333,Oceania
+548,Vanuatu,Maize (corn),2014,hg/ha,6155,Oceania
+548,Vanuatu,Maize (corn),2015,hg/ha,6011,Oceania
+548,Vanuatu,Maize (corn),2016,hg/ha,6018,Oceania
+548,Vanuatu,Maize (corn),2017,hg/ha,6121,Oceania
+548,Vanuatu,Maize (corn),2018,hg/ha,6161,Oceania
+548,Vanuatu,Maize (corn),2019,hg/ha,6201,Oceania
+548,Vanuatu,Maize (corn),2020,hg/ha,6241,Oceania
+862,Venezuela (Bolivarian Republic of),Maize (corn),2010,hg/ha,37455,South America
+862,Venezuela (Bolivarian Republic of),Maize (corn),2011,hg/ha,34881,South America
+862,Venezuela (Bolivarian Republic of),Maize (corn),2012,hg/ha,35161,South America
+862,Venezuela (Bolivarian Republic of),Maize (corn),2013,hg/ha,38327,South America
+862,Venezuela (Bolivarian Republic of),Maize (corn),2014,hg/ha,38323,South America
+862,Venezuela (Bolivarian Republic of),Maize (corn),2015,hg/ha,31256,South America
+862,Venezuela (Bolivarian Republic of),Maize (corn),2016,hg/ha,33725,South America
+862,Venezuela (Bolivarian Republic of),Maize (corn),2017,hg/ha,30998,South America
+862,Venezuela (Bolivarian Republic of),Maize (corn),2018,hg/ha,40582,South America
+862,Venezuela (Bolivarian Republic of),Maize (corn),2019,hg/ha,32214,South America
+862,Venezuela (Bolivarian Republic of),Maize (corn),2020,hg/ha,34914,South America
+862,Venezuela (Bolivarian Republic of),Wheat,2010,hg/ha,30000,South America
+862,Venezuela (Bolivarian Republic of),Wheat,2011,hg/ha,30000,South America
+862,Venezuela (Bolivarian Republic of),Wheat,2012,hg/ha,29863,South America
+862,Venezuela (Bolivarian Republic of),Wheat,2013,hg/ha,29815,South America
+862,Venezuela (Bolivarian Republic of),Wheat,2014,hg/ha,29815,South America
+862,Venezuela (Bolivarian Republic of),Wheat,2015,hg/ha,29833,South America
+862,Venezuela (Bolivarian Republic of),Wheat,2016,hg/ha,29787,South America
+862,Venezuela (Bolivarian Republic of),Wheat,2017,hg/ha,27943,South America
+862,Venezuela (Bolivarian Republic of),Wheat,2018,hg/ha,26705,South America
+862,Venezuela (Bolivarian Republic of),Wheat,2019,hg/ha,29468,South America
+862,Venezuela (Bolivarian Republic of),Wheat,2020,hg/ha,30673,South America
+704,Viet Nam,Maize (corn),2010,hg/ha,40899,Asia
+704,Viet Nam,Maize (corn),2011,hg/ha,43128,Asia
+704,Viet Nam,Maize (corn),2012,hg/ha,43019,Asia
+704,Viet Nam,Maize (corn),2013,hg/ha,44354,Asia
+704,Viet Nam,Maize (corn),2014,hg/ha,44140,Asia
+704,Viet Nam,Maize (corn),2015,hg/ha,45394,Asia
+704,Viet Nam,Maize (corn),2016,hg/ha,45529,Asia
+704,Viet Nam,Maize (corn),2017,hg/ha,46483,Asia
+704,Viet Nam,Maize (corn),2018,hg/ha,47202,Asia
+704,Viet Nam,Maize (corn),2019,hg/ha,48034,Asia
+704,Viet Nam,Maize (corn),2020,hg/ha,48529,Asia
+887,Yemen,Maize (corn),2010,hg/ha,16814,Asia
+887,Yemen,Maize (corn),2011,hg/ha,15142,Asia
+887,Yemen,Maize (corn),2012,hg/ha,15799,Asia
+887,Yemen,Maize (corn),2013,hg/ha,15135,Asia
+887,Yemen,Maize (corn),2014,hg/ha,14033,Asia
+887,Yemen,Maize (corn),2015,hg/ha,11402,Asia
+887,Yemen,Maize (corn),2016,hg/ha,10961,Asia
+887,Yemen,Maize (corn),2017,hg/ha,11103,Asia
+887,Yemen,Maize (corn),2018,hg/ha,11122,Asia
+887,Yemen,Maize (corn),2019,hg/ha,13202,Asia
+887,Yemen,Maize (corn),2020,hg/ha,10811,Asia
+887,Yemen,Wheat,2010,hg/ha,17843,Asia
+887,Yemen,Wheat,2011,hg/ha,18667,Asia
+887,Yemen,Wheat,2012,hg/ha,18095,Asia
+887,Yemen,Wheat,2013,hg/ha,16915,Asia
+887,Yemen,Wheat,2014,hg/ha,17206,Asia
+887,Yemen,Wheat,2015,hg/ha,16692,Asia
+887,Yemen,Wheat,2016,hg/ha,15583,Asia
+887,Yemen,Wheat,2017,hg/ha,15588,Asia
+887,Yemen,Wheat,2018,hg/ha,14332,Asia
+887,Yemen,Wheat,2019,hg/ha,17459,Asia
+887,Yemen,Wheat,2020,hg/ha,17627,Asia
+894,Zambia,Maize (corn),2010,hg/ha,25871,Africa
+894,Zambia,Maize (corn),2011,hg/ha,27414,Africa
+894,Zambia,Maize (corn),2012,hg/ha,26545,Africa
+894,Zambia,Maize (corn),2013,hg/ha,25382,Africa
+894,Zambia,Maize (corn),2014,hg/ha,27802,Africa
+894,Zambia,Maize (corn),2015,hg/ha,30310,Africa
+894,Zambia,Maize (corn),2016,hg/ha,24816,Africa
+894,Zambia,Maize (corn),2017,hg/ha,25151,Africa
+894,Zambia,Maize (corn),2018,hg/ha,22052,Africa
+894,Zambia,Maize (corn),2019,hg/ha,23814,Africa
+894,Zambia,Maize (corn),2020,hg/ha,25402,Africa
+894,Zambia,Wheat,2010,hg/ha,63118,Africa
+894,Zambia,Wheat,2011,hg/ha,63068,Africa
+894,Zambia,Wheat,2012,hg/ha,68135,Africa
+894,Zambia,Wheat,2013,hg/ha,65435,Africa
+894,Zambia,Wheat,2014,hg/ha,71559,Africa
+894,Zambia,Wheat,2015,hg/ha,68802,Africa
+894,Zambia,Wheat,2016,hg/ha,66005,Africa
+894,Zambia,Wheat,2017,hg/ha,72440,Africa
+894,Zambia,Wheat,2018,hg/ha,52809,Africa
+894,Zambia,Wheat,2019,hg/ha,66877,Africa
+894,Zambia,Wheat,2020,hg/ha,73680,Africa
+716,Zimbabwe,Maize (corn),2010,hg/ha,8751,Africa
+716,Zimbabwe,Maize (corn),2011,hg/ha,6568,Africa
+716,Zimbabwe,Maize (corn),2012,hg/ha,7912,Africa
+716,Zimbabwe,Maize (corn),2013,hg/ha,7449,Africa
+716,Zimbabwe,Maize (corn),2014,hg/ha,9301,Africa
+716,Zimbabwe,Maize (corn),2015,hg/ha,5803,Africa
+716,Zimbabwe,Maize (corn),2016,hg/ha,4405,Africa
+716,Zimbabwe,Maize (corn),2017,hg/ha,13933,Africa
+716,Zimbabwe,Maize (corn),2018,hg/ha,13506,Africa
+716,Zimbabwe,Maize (corn),2019,hg/ha,11371,Africa
+716,Zimbabwe,Maize (corn),2020,hg/ha,11801,Africa
+716,Zimbabwe,Wheat,2010,hg/ha,27786,Africa
+716,Zimbabwe,Wheat,2011,hg/ha,26605,Africa
+716,Zimbabwe,Wheat,2012,hg/ha,24902,Africa
+716,Zimbabwe,Wheat,2013,hg/ha,23429,Africa
+716,Zimbabwe,Wheat,2014,hg/ha,22150,Africa
+716,Zimbabwe,Wheat,2015,hg/ha,20486,Africa
+716,Zimbabwe,Wheat,2016,hg/ha,19013,Africa
+716,Zimbabwe,Wheat,2017,hg/ha,17542,Africa
+716,Zimbabwe,Wheat,2018,hg/ha,16206,Africa
+716,Zimbabwe,Wheat,2019,hg/ha,18278,Africa
+716,Zimbabwe,Wheat,2020,hg/ha,18278,Africa

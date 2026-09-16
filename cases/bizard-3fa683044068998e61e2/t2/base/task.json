@@ -1,0 +1,76 @@
+{
+  "id": "bizard-3fa683044068998e61e2",
+  "question": "Use the supplied measurements to produce tumor-specific expression half-violin and boxplot. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "17fe90a021696d0f7b7bf54237564e7731574f92045d58129ac6d35d4cbc7f1d",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "tumor",
+            "id": "tumor",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "expression",
+            "id": "expression",
+            "kind": "measure",
+            "concept": "measurement.expression",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "c15ed9821b46a36d82c6",
+      "inputs": [
+        "c15ed9821b46a36d82c6/design.csv",
+        "c15ed9821b46a36d82c6/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "c4f7d77307ecce906778",
+      "inputs": [
+        "c4f7d77307ecce906778/design.csv",
+        "c4f7d77307ecce906778/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

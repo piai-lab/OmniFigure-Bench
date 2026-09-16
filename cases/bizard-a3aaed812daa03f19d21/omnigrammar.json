@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-a3aaed812daa03f19d21",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Category",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Term",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "Count",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "PValue",
+        "concept": "statistics.p_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_enrichment",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "Category",
+            "ref": "Category"
+          },
+          {
+            "id": "Term",
+            "ref": "Term"
+          }
+        ],
+        "measures": [
+          {
+            "id": "Count",
+            "ref": "Count"
+          },
+          {
+            "id": "PValue",
+            "ref": "PValue"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "provided_enrichment",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_enrichment"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "e2754075380c1d0e8b32dcf71e6e41bf2e92458457bdfadccb60934e9ad85236"
+}

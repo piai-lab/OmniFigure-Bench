@@ -1,0 +1,63 @@
+{
+  "id": "figureya-ac943a2e1b57c9075389",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa37correlationV2_update/FigureYa37correlationV2_update.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "expression",
+      "path": "data/expression.parquet"
+    },
+    {
+      "id": "supplied_v2_correlations",
+      "path": "data/supplied_v2_correlations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "expression",
+      "input_id": "expression",
+      "measures": {
+        "expression": {
+          "column": "expression"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "v2_gene": {
+          "column": "Gene_1"
+        },
+        "v2_partner": {
+          "column": "Gene_2"
+        }
+      },
+      "fact": "supplied_v2_correlations",
+      "input_id": "supplied_v2_correlations",
+      "measures": {
+        "v2_correlation": {
+          "column": "Correlation"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

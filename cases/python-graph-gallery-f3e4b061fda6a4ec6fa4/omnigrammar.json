@@ -1,0 +1,122 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-f3e4b061fda6a4ec6fa4",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "from",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "to",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "node",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "node_group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "node_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "connections",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "from",
+            "ref": "from"
+          },
+          {
+            "id": "to",
+            "ref": "to"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "node_attributes",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "node",
+            "ref": "node"
+          },
+          {
+            "id": "node_group",
+            "ref": "node_group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "node_value",
+            "ref": "node_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "connections",
+        "id": "connections_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "node_attributes",
+        "id": "node_attributes_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "connections",
+      "node_attributes"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "dc20cda853e15e4f6551470f16d77b8e2a33723fdfaa4386cbd5d89554060596"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "python-graph-gallery-16ac533870d80966eb26",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-time-series-and-facetting-with-matplotlib.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "rescue_incidents",
+      "path": "data/rescue_incidents.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "animal_group_parent": {
+          "column": "animal_group_parent"
+        },
+        "borough": {
+          "column": "borough"
+        },
+        "borough_code": {
+          "column": "borough_code"
+        },
+        "cal_year": {
+          "column": "cal_year"
+        },
+        "incident_number": {
+          "column": "incident_number"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "rescue_incidents",
+      "input_id": "rescue_incidents",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,82 @@
+{
+  "id": "r-graph-gallery-5ef42fa17557b457e62c",
+  "question": "Reproduce the source program's density estimates for price within cut. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "b3d94fc9a8082bf8ca471856de5dc3ecee0da3430dc215a91859fb5c1d7848a5",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "price",
+            "id": "price",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "color",
+            "id": "color",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "clarity",
+            "id": "clarity",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "cut",
+            "id": "cut",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "cut"
+    ]
+  },
+  "samples": [
+    {
+      "id": "94dd176ab49f859ab43d",
+      "inputs": [
+        "94dd176ab49f859ab43d/measurements.parquet",
+        "94dd176ab49f859ab43d/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "eb1cee3ddc0499876a7e",
+      "inputs": [
+        "eb1cee3ddc0499876a7e/measurements.parquet",
+        "eb1cee3ddc0499876a7e/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

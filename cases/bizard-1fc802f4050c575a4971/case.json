@@ -1,0 +1,78 @@
+{
+  "id": "bizard-1fc802f4050c575a4971",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Correlation/Heatmap.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-mtcars.gz"
+    },
+    {
+      "id": "input_002_002",
+      "path": "data/002-TCGA-CHOL.methylation450.tsv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "model": {
+          "column": "model"
+        },
+        "vs": {
+          "column": "vs"
+        },
+        "am": {
+          "column": "am"
+        }
+      },
+      "measures": {
+        "mpg": {
+          "column": "mpg"
+        },
+        "cyl": {
+          "column": "cyl"
+        },
+        "disp": {
+          "column": "disp"
+        },
+        "hp": {
+          "column": "hp"
+        },
+        "drat": {
+          "column": "drat"
+        },
+        "wt": {
+          "column": "wt"
+        },
+        "qsec": {
+          "column": "qsec"
+        },
+        "gear": {
+          "column": "gear"
+        },
+        "carb": {
+          "column": "carb"
+        }
+      }
+    }
+  ],
+  "tasks": {}
+}

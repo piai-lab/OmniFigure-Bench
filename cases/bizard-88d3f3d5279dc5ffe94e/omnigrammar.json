@@ -1,0 +1,116 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-88d3f3d5279dc5ffe94e",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "sample",
+        "concept": "bio.sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "gender",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "vital_status",
+        "concept": "statistics.event_status",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "stage",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "age",
+        "concept": "temporal.duration",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "years"
+      },
+      {
+        "id": "days_to_death",
+        "concept": "temporal.survival_time",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "days"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "gender",
+            "ref": "gender"
+          },
+          {
+            "id": "vital_status",
+            "ref": "vital_status"
+          },
+          {
+            "id": "stage",
+            "ref": "stage"
+          }
+        ],
+        "measures": [
+          {
+            "id": "age",
+            "ref": "age"
+          },
+          {
+            "id": "days_to_death",
+            "ref": "days_to_death"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "464525d39b49570635a99465436ef9b6e1dabf17604323329d167de3a97d3259"
+}

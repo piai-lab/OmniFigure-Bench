@@ -1,0 +1,46 @@
+{
+  "id": "r-graph-gallery-4c9fec668c37cd1c8ab9",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/285-waffer-map.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_wafer_observations",
+      "path": "data/primary_wafer_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "Group"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "x_axis": {
+          "column": "X.Axis"
+        },
+        "y_axis": {
+          "column": "Y.Axis"
+        }
+      },
+      "fact": "wafer_observations",
+      "input_id": "primary_wafer_observations",
+      "measures": {
+        "randvals": {
+          "column": "randVals"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

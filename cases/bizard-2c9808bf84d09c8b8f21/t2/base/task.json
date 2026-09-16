@@ -1,0 +1,76 @@
+{
+  "id": "bizard-2c9808bf84d09c8b8f21",
+  "question": "Use the supplied measurements to produce class-specific variable-width boxplots and mean markers. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "44fd22c4a02e46a496faf80f4f8aaccad089f9d1adbce7c84e2a3d6f6e04fa7b",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "class",
+            "id": "class",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "hwy",
+            "id": "hwy",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "1e4a980025f0369b4b65",
+      "inputs": [
+        "1e4a980025f0369b4b65/design.csv",
+        "1e4a980025f0369b4b65/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "f56a2496dfb1f91cb0d9",
+      "inputs": [
+        "f56a2496dfb1f91cb0d9/design.csv",
+        "f56a2496dfb1f91cb0d9/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

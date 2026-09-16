@@ -1,0 +1,91 @@
+{
+  "id": "figureya-708b101c37fcace8255f/event_followup_separation",
+  "question": "Fit the source gender-adjusted restricted-cubic-spline Cox analysis of BMI and display the smoothed hazard-ratio curve. lenfol is follow-up duration in days and fstat=1 denotes an event, fstat=0 censoring; all covariates belong to the same patient observation.",
+  "relation": "event_followup_linkage",
+  "intervention": "cohort_split",
+  "family": "fb77d8ea0ba4eb145f8cf775ac8c12033baf0b5c247855508d26a6ec0f1be582",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "followup.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "lenfol",
+            "id": "lenfol",
+            "kind": "measure",
+            "concept": "temporal.survival_time",
+            "value_kind": "number"
+          },
+          {
+            "column": "gender",
+            "id": "gender",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "bmi",
+            "id": "bmi",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "events.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "fstat",
+            "id": "fstat",
+            "kind": "dimension",
+            "concept": "statistics.event_status",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "design": "time_to_event",
+  "samples": [
+    {
+      "id": "4e1e1d04e616ee23e691",
+      "inputs": [
+        "4e1e1d04e616ee23e691/followup.csv",
+        "4e1e1d04e616ee23e691/events.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "5a8e9f43356fa4d49a04",
+      "inputs": [
+        "5a8e9f43356fa4d49a04/followup.csv",
+        "5a8e9f43356fa4d49a04/events.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

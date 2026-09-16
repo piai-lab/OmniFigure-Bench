@@ -1,0 +1,37 @@
+{
+  "id": "vegalite-bar_1d_binned",
+  "source": {
+    "name": "vega-lite",
+    "url": "https://github.com/vega/vega-lite/blob/f4bb2188709204860329aff2aeaf678c0280c315/examples/specs/bar_1d_binned.vl.json"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "query_001_001",
+      "path": "data/query_001_001.json"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.json",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "row_index": true
+        }
+      },
+      "fact": "observations",
+      "input_id": "query_001_001",
+      "measures": {
+        "delay": {
+          "column": "delay"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,6 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import pandas as pd\n# import libraries\nimport seaborn as sns\nimport matplotlib.pyplot as plt\n\n# set plot style: grey grid in the background:\nsns.set_theme(style="darkgrid")\n\n# load dataset\ntips = pd.read_csv("data/001-tips.gz", compression="gzip")\n\n# Set the figure size\nplt.figure(figsize=(8, 8))\n\n# grouped barplot\nsns.barplot(x="day", y="total_bill", hue="smoker", data=tips, ci=None);', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile('sns.catplot(x="sex", y="total_bill",\n                hue="smoker", col="day",\n                data=tips, kind="bar",\n                height=4, aspect=.7);', 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('# Create an array with the colors you want to use\ncolors = ["#69b3a2", "#4374B3"]\nsns.set_palette(sns.color_palette(colors))\n\n# Set the figure size\nplt.figure(figsize=(10, 10))\n\n# grouped barplot\nax = sns.barplot(\n    x="day", \n    y="total_bill", \n    hue="smoker", \n    data=tips, \n    ci=None\n    )\n\n# Customize the axes and title\nax.set_title("Smokers have bigger bills")\nax.set_ylabel("Bill value")\n\n# Remove top and right borders\nax.spines[\'top\'].set_visible(False)\nax.spines[\'right\'].set_visible(False)', 'cell-3', 'exec'), globals(), globals())

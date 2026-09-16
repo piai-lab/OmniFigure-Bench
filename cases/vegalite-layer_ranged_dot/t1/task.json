@@ -1,0 +1,8 @@
+{
+  "id": "t1-vegalite-layer_ranged_dot",
+  "inputs": [
+    "background.csv",
+    "selected-1955.csv",
+    "selected-2000.csv"
+  ]
+}

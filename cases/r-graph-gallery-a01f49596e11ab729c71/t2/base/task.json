@@ -1,0 +1,101 @@
+{
+  "id": "r-graph-gallery-a01f49596e11ab729c71",
+  "question": "Reproduce the source program's vehicle-level fuel-efficiency versus displacement scatterplot using mpg, disp measured on the same observational units. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "81592081000e22c0479b43ac8a004efe1c0ed5c65bd8c26163908798395ba303",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "mpg",
+            "id": "mpg",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "disp",
+            "id": "disp",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": ".row",
+            "id": ".row",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "cyl",
+            "id": "cyl",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "vs",
+            "id": "vs",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "am",
+            "id": "am",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "gear",
+            "id": "gear",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "42ec567e4c6ad07c5aeb",
+      "inputs": [
+        "42ec567e4c6ad07c5aeb/measurements.parquet",
+        "42ec567e4c6ad07c5aeb/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "d483689a37908131b044",
+      "inputs": [
+        "d483689a37908131b044/measurements.parquet",
+        "d483689a37908131b044/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+opaque_id,entity,context,role,value
+13db6ad76cc2c4e9,Company C,"{""year"":""2020""}",revenue,300
+8fe678f363b9b8ca,Company B,"{""year"":""2019""}",revenue,150
+4df756188bb9fbca,Company A,"{""year"":""2021""}",revenue,300
+857382a729c57051,Company B,"{""year"":""2021""}",revenue,100
+655a6b759506d1a4,Company C,"{""year"":""2019""}",revenue,200
+4b1ed8f9a64d8d63,Company A,"{""year"":""2019""}",revenue,100
+0452b8e68cc66512,Company B,"{""year"":""2020""}",revenue,250
+0208ba4044bbd5a0,Company C,"{""year"":""2021""}",revenue,400
+448f7ee21361492b,Company A,"{""year"":""2020""}",revenue,200

@@ -1,0 +1,76 @@
+{
+  "id": "bizard-18fa6ea86e93bcec04d1",
+  "question": "Use the supplied measurements to produce subject-specific total-body-water trajectories across running intervals. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "longitudinal_subject_identity",
+  "intervention": "cohort_split",
+  "family": "25a082ab2790f710caaa70d534c42d36c5db25c36ac89e97ce13a7a48237525f",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "total_body_water_0",
+            "id": "total_body_water_0",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "total_body_water_1",
+            "id": "total_body_water_1",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "2e759634ef95da4bed33",
+      "inputs": [
+        "2e759634ef95da4bed33/design.csv",
+        "2e759634ef95da4bed33/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "cfb016e9e5fffedcbd3d",
+      "inputs": [
+        "cfb016e9e5fffedcbd3d/design.csv",
+        "cfb016e9e5fffedcbd3d/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

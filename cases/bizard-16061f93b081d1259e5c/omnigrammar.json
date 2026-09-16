@@ -1,0 +1,72 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-16061f93b081d1259e5c",
+  "model": {
+    "dimensions": [
+      {
+        "id": "category",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "group",
+        "concept": "structure.group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "effect_estimate",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "category",
+            "ref": "category"
+          },
+          {
+            "id": "group",
+            "ref": "group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "estimate",
+            "ref": "effect_estimate",
+            "role": "estimate"
+          },
+          {
+            "id": "lower",
+            "ref": "effect_estimate",
+            "role": "lower"
+          },
+          {
+            "id": "upper",
+            "ref": "effect_estimate",
+            "role": "upper"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ea014d01ff98b16d97d0a31ea59382ae66fd634fc65979272b9af2d2ae117d15"
+}

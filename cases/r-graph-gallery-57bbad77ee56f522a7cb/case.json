@@ -1,0 +1,45 @@
+{
+  "id": "r-graph-gallery-57bbad77ee56f522a7cb",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/connected_scatterplot_ggplot2.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "baby_name_observations",
+      "path": "data/baby_name_observations.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "name": {
+          "column": "name"
+        },
+        "sex": {
+          "column": "sex"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "series_observations",
+      "input_id": "baby_name_observations",
+      "measures": {
+        "n": {
+          "column": "n"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

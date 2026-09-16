@@ -1,0 +1,76 @@
+{
+  "id": "bizard-7e276a5488e84d0e785e",
+  "question": "Use the supplied measurements to produce group response violin distributions. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "c63c37fb1c0f31345dc5fac1bce4424f61f45e8a40e63a7c2e67dc7d3ae1fd82",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "group",
+            "id": "group",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "value",
+            "id": "value",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "08642d1dc102cc443130",
+      "inputs": [
+        "08642d1dc102cc443130/design.csv",
+        "08642d1dc102cc443130/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "7eec9f9a1c8c41b37844",
+      "inputs": [
+        "7eec9f9a1c8c41b37844/design.csv",
+        "7eec9f9a1c8c41b37844/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

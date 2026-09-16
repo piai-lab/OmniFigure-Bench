@@ -1,0 +1,52 @@
+{
+  "id": "python-graph-gallery-289d6be1f99b5f0b7dbc",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-scatterplot-astronaut.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "astronaut_missions",
+      "path": "data/astronaut_missions.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "name": {
+          "column": "name"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "sex": {
+          "column": "sex"
+        },
+        "year_of_birth": {
+          "column": "year_of_birth"
+        },
+        "year_of_mission": {
+          "column": "year_of_mission"
+        }
+      },
+      "fact": "astronaut_missions",
+      "input_id": "astronaut_missions",
+      "measures": {
+        "hours_mission": {
+          "column": "hours_mission"
+        },
+        "total_number_of_missions": {
+          "column": "total_number_of_missions"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

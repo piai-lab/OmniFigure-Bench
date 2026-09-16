@@ -1,0 +1,111 @@
+{
+  "id": "r-graph-gallery-c6b2d42910b8ae28d783",
+  "question": "Reproduce the source program's sample distances over the five jointly measured genes and annotated hierarchical clustering using gene_1, gene_2, gene_3, gene_4, gene_5 measured on the same observational units within specie, treatment. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "32a8cff858bcc37837fefc6e8c0a10c48704b75bcee253ee0b63d47695e36b60",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "gene_1",
+            "id": "gene_1",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "gene_2",
+            "id": "gene_2",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "gene_3",
+            "id": "gene_3",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "gene_4",
+            "id": "gene_4",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "gene_5",
+            "id": "gene_5",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "sample",
+            "id": "sample",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "specie",
+            "id": "specie",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "treatment",
+            "id": "treatment",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "specie",
+      "treatment"
+    ]
+  },
+  "samples": [
+    {
+      "id": "63188f3fed86eb80f578",
+      "inputs": [
+        "63188f3fed86eb80f578/measurements.parquet",
+        "63188f3fed86eb80f578/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "c4b1605afb3a8a9f015c",
+      "inputs": [
+        "c4b1605afb3a8a9f015c/measurements.parquet",
+        "c4b1605afb3a8a9f015c/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

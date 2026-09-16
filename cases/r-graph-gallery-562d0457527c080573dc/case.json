@@ -1,0 +1,45 @@
+{
+  "id": "r-graph-gallery-562d0457527c080573dc",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/character-interaction-analysis.rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "native_dialogue",
+      "path": "data/native_dialogue.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "character": {
+          "column": "character"
+        },
+        "episode": {
+          "column": "episode"
+        },
+        "index": {
+          "column": "index"
+        },
+        "season": {
+          "column": "season"
+        },
+        "text": {
+          "column": "text"
+        }
+      },
+      "fact": "dialogue",
+      "input_id": "native_dialogue",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

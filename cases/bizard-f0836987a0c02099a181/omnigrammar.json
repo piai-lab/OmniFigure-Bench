@@ -1,0 +1,188 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-f0836987a0c02099a181",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "model",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "vs",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "am",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "mpg",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "mi/US_gal"
+      },
+      {
+        "id": "cyl",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "cylinders"
+      },
+      {
+        "id": "disp",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "cubic_inches"
+      },
+      {
+        "id": "hp",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "gross_horsepower"
+      },
+      {
+        "id": "drat",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "wt",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "1000_lb"
+      },
+      {
+        "id": "qsec",
+        "concept": "temporal.duration",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "s"
+      },
+      {
+        "id": "gear",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "gears"
+      },
+      {
+        "id": "carb",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "carburetors"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "model",
+            "ref": "model"
+          },
+          {
+            "id": "vs",
+            "ref": "vs"
+          },
+          {
+            "id": "am",
+            "ref": "am"
+          }
+        ],
+        "measures": [
+          {
+            "id": "mpg",
+            "ref": "mpg"
+          },
+          {
+            "id": "cyl",
+            "ref": "cyl"
+          },
+          {
+            "id": "disp",
+            "ref": "disp"
+          },
+          {
+            "id": "hp",
+            "ref": "hp"
+          },
+          {
+            "id": "drat",
+            "ref": "drat"
+          },
+          {
+            "id": "wt",
+            "ref": "wt"
+          },
+          {
+            "id": "qsec",
+            "ref": "qsec"
+          },
+          {
+            "id": "gear",
+            "ref": "gear"
+          },
+          {
+            "id": "carb",
+            "ref": "carb"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "152ba036f225a1eb4255a4d454ef84bae3cbac10ce5c5cb38ff238cf3d03cacc"
+}

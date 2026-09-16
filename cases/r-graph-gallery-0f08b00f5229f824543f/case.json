@@ -1,0 +1,61 @@
+{
+  "id": "r-graph-gallery-0f08b00f5229f824543f",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-streamchart-with-ggstream.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "original_character_occurrences",
+      "path": "data/original_character_occurrences.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "appearance_type"
+      },
+      "column_selector": {
+        "include": [
+          "speech",
+          "thought",
+          "narrative",
+          "depicted"
+        ]
+      },
+      "combine": "columns",
+      "dimensions": {
+        "authored_popularity_rank": {
+          "column": "authored_popularity_rank"
+        },
+        "character": {
+          "column": "character"
+        },
+        "character_group": {
+          "column": "character_group"
+        },
+        "costume": {
+          "column": "costume"
+        },
+        "issue": {
+          "column": "issue"
+        },
+        "record": {
+          "row_index": true
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "original_character_occurrences",
+      "measure": "occurrences",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {}
+}

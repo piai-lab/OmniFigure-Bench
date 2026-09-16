@@ -1,0 +1,43 @@
+{
+  "id": "python-graph-gallery-54e22a4c4d39fec9f334",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/132-basic-connected-scatterplot.ipynb"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "income_expenses",
+      "path": "data/income_expenses.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "step": {
+          "column": "step"
+        }
+      },
+      "fact": "income_expenses",
+      "input_id": "income_expenses",
+      "measures": {
+        "expenses": {
+          "column": "expenses"
+        },
+        "income": {
+          "column": "income"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

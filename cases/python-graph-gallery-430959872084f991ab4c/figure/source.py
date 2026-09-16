@@ -1,0 +1,6 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import matplotlib.pyplot as plt\nimport pandas as pd\nimport numpy as np', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile("df = pd.DataFrame({\n    'x_values': range(1,11),\n    'y1_values': np.random.randn(10),\n    'y2_values': np.random.randn(10)+range(1,11),\n    'y3_values': np.random.randn(10)+range(11,21)\n    }\n)", 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('df = pd.read_csv("data/001-python-graph-gallery-430959872084f991ab4c.gz", compression="gzip")\n\nplt.plot(\n    \'x_values\', \'y1_values\', data=df,\n    marker=\'o\', # marker type\n    markerfacecolor=\'blue\', # color of marker\n    markersize=12, # size of marker\n    color=\'skyblue\', # color of line\n    linewidth=4 # change width of line\n)\n\nplt.plot(\n    \'x_values\', \'y2_values\', data=df,\n    marker=\'\', # no marker\n    color=\'olive\', # color of line\n    linewidth=2 # change width of line\n)\n\nplt.plot(\n    \'x_values\', \'y3_values\', data=df,\n    marker=\'\', # no marker\n    color=\'darkred\', # color of line\n    linewidth=3, # change width of line\n    linestyle=\'dashed\', # change type of line\n    label="toto" # label for legend\n)\n\n# show legend\nplt.legend()\n\n# show graph\nplt.show()', 'cell-3', 'exec'), globals(), globals())

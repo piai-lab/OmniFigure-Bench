@@ -1,0 +1,40 @@
+{
+  "id": "python-graph-gallery-956e8852005a896ecf78",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-histogram-with-annotations.ipynb"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/primary_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "range": {
+          "column": "range"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "primary_observations",
+      "measures": {
+        "people": {
+          "column": "people"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

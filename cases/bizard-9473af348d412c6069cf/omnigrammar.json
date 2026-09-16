@@ -1,0 +1,106 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-9473af348d412c6069cf",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "month",
+        "concept": "temporal.timepoint",
+        "value": {
+          "kind": "category",
+          "order": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ]
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "min_temperature",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "max_temperature",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "mean",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "month",
+            "ref": "month"
+          }
+        ],
+        "measures": [
+          {
+            "id": "min_temperature",
+            "ref": "min_temperature"
+          },
+          {
+            "id": "max_temperature",
+            "ref": "max_temperature"
+          },
+          {
+            "id": "mean",
+            "ref": "mean"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "2e7a5fcb444f2c8494dfca4a812196a8634fd64565f37fa1d7c4f4e6905f8413"
+}

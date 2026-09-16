@@ -1,0 +1,93 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-24c0532d9b3eacee577e",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.patient",
+        "id": "bcr_patient_barcode",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "gender",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "statistics.event_status",
+        "id": "dfi",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "temporal.survival_time",
+        "id": "dfi_time",
+        "unit": "day",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "patient_disease_free_survival",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "bcr_patient_barcode",
+            "ref": "bcr_patient_barcode"
+          },
+          {
+            "id": "gender",
+            "ref": "gender"
+          },
+          {
+            "id": "dfi",
+            "ref": "dfi"
+          }
+        ],
+        "measures": [
+          {
+            "id": "dfi_time",
+            "ref": "dfi_time"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "patient_disease_free_survival",
+        "id": "patient_disease_free_survival_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "patient_disease_free_survival"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "92ac66afd1636c022218c46904f4bbdcb31a0034b417eea077426b599194a1d2"
+}

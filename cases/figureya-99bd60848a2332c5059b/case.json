@@ -1,0 +1,65 @@
+{
+  "id": "figureya-99bd60848a2332c5059b",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa181multiCorrelation/FigureYa181multiCorrelation.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_one",
+      "path": "data/input_one.parquet"
+    },
+    {
+      "id": "input_two",
+      "path": "data/input_two.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "timepoint": {
+          "column": "timepoint"
+        }
+      },
+      "fact": "input_one",
+      "input_id": "input_one",
+      "measures": {
+        "input_one_value": {
+          "column": "input_one_value"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "timepoint": {
+          "column": "timepoint"
+        }
+      },
+      "fact": "input_two",
+      "input_id": "input_two",
+      "measures": {
+        "input_two_value": {
+          "column": "input_two_value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

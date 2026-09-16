@@ -1,0 +1,89 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-dc943ac1be4443c2289f",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "node",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "leaf_connections_record",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "hierarchy",
+        "dimensions": [
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "parent"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "child"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "leaf_connections",
+        "dimensions": [
+          {
+            "id": "leaf_connections_record",
+            "ref": "leaf_connections_record"
+          },
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "source"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "target"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "source",
+          "target"
+        ],
+        "fact": "hierarchy",
+        "id": "hierarchy_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "leaf_connections_record"
+        ],
+        "fact": "leaf_connections",
+        "id": "leaf_connections_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "hierarchy",
+      "leaf_connections"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "769dfa2f73501aa17dc929a268e28ff883b6d2fd7a52776ac1270e176f7992b4"
+}

@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-4c9fec668c37cd1c8ab9",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "x_axis",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "y_axis",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "randvals",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "wafer_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "x_axis",
+            "ref": "x_axis"
+          },
+          {
+            "id": "y_axis",
+            "ref": "y_axis"
+          },
+          {
+            "id": "group",
+            "ref": "group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "randvals",
+            "ref": "randvals"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "wafer_observations",
+        "id": "wafer_observations_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "wafer_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "66d8b56bab41a6396a42b546d519455551082332f0ea5232d94cec058ae33cd8"
+}

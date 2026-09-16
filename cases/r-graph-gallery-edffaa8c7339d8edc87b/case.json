@@ -1,0 +1,40 @@
+{
+  "id": "r-graph-gallery-edffaa8c7339d8edc87b",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/package/ggtext.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "literal_bar_values",
+      "path": "data/literal_bar_values.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "item_name": {
+          "column": "item_name"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "literal_bar_values",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

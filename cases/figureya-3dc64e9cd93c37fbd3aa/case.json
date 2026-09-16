@@ -1,0 +1,87 @@
+{
+  "id": "figureya-3dc64e9cd93c37fbd3aa",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa230immunelandscape/FigureYa230immunelandscape.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "immune_estimates",
+      "path": "data/immune_estimates.parquet"
+    },
+    {
+      "id": "risk_annotations",
+      "path": "data/risk_annotations.parquet"
+    },
+    {
+      "id": "immune_methods",
+      "path": "data/immune_methods.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "immune_feature": {
+          "column": "immune_feature"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "immune_estimates",
+      "input_id": "immune_estimates",
+      "measures": {
+        "immune_estimate": {
+          "column": "immune_estimate"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "risk_group": {
+          "column": "risk"
+        },
+        "sample": {
+          "column": "id"
+        }
+      },
+      "fact": "risk_annotations",
+      "input_id": "risk_annotations",
+      "measures": {
+        "risk_score": {
+          "column": "riskScore"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "cell_type": {
+          "column": "cell_type"
+        },
+        "immune_feature": {
+          "column": "Unnamed: 0"
+        },
+        "method": {
+          "column": "Methods"
+        }
+      },
+      "fact": "immune_methods",
+      "input_id": "immune_methods",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

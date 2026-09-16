@@ -1,0 +1,49 @@
+{
+  "id": "bizard-e9267fb32cc5d4a58a36",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Clinics/LollipopPlot.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "gene_cell_association",
+      "path": "data/semantic/gene_cell_association.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-lollipop_1.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "gene_cell_association",
+      "fact": "gene_cell_association",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        },
+        "cell_type": {
+          "column": "cell_type"
+        }
+      },
+      "measures": {
+        "correlation": {
+          "column": "correlation"
+        },
+        "p_value": {
+          "column": "p_value"
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

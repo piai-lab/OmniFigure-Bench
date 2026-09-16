@@ -1,0 +1,59 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-5e3cccfdfcaef5da7432",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "magnitude",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "group_magnitudes",
+        "dimensions": [
+          {
+            "id": "group",
+            "ref": "group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "magnitude",
+            "ref": "magnitude"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "group"
+        ],
+        "fact": "group_magnitudes",
+        "id": "group_magnitudes_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "group_magnitudes"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "da7fbd9b94b257cc29ba1ee242bf207d59b823b7fdafc6c7bc58d9369f4e4cdf"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "r-graph-gallery-012b5148592819f0324a",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/123-circular-plot-circlize-package-2.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "bipartite_weights",
+      "path": "data/bipartite_weights.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "fact": "bipartite_weights",
+      "input_id": "bipartite_weights",
+      "measures": {
+        "weight": {
+          "column": "weight"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

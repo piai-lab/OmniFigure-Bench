@@ -1,0 +1,77 @@
+{
+  "id": "figureya-94a36f0c8ee74bbfe69e",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa145target/FigureYa145target.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "glycans",
+      "path": "data/glycans.parquet"
+    },
+    {
+      "id": "proteins",
+      "path": "data/proteins.parquet"
+    },
+    {
+      "id": "glycan_protein_links",
+      "path": "data/glycan_protein_links.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "glycan": {
+          "column": "Glycan"
+        },
+        "glycan_class": {
+          "column": "Gly.clu"
+        }
+      },
+      "fact": "glycans",
+      "input_id": "glycans",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "protein": {
+          "column": "Protein"
+        }
+      },
+      "fact": "proteins",
+      "input_id": "proteins",
+      "measures": {
+        "glycan_count": {
+          "column": "Count"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "glycan": {
+          "column": "Glycan"
+        },
+        "protein": {
+          "column": "Protein"
+        }
+      },
+      "fact": "glycan_protein_links",
+      "input_id": "glycan_protein_links",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

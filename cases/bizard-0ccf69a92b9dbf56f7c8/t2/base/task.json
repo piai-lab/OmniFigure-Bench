@@ -1,0 +1,97 @@
+{
+  "id": "bizard-0ccf69a92b9dbf56f7c8",
+  "question": "Use the supplied measurements to produce species-specific mean morphology grouped bars. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_summary",
+  "intervention": "cohort_split",
+  "family": "25189408b9afbc7b3f9f072421bec8f9a53956e4798e9f4308882bf747b1650a",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Species",
+            "id": "Species",
+            "kind": "dimension",
+            "concept": "bio.taxon",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "Sepal_Length",
+            "id": "Sepal_Length",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "Sepal_Width",
+            "id": "Sepal_Width",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "Petal_Length",
+            "id": "Petal_Length",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "Petal_Width",
+            "id": "Petal_Width",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "5078d0b9c1eb8c079c72",
+      "inputs": [
+        "5078d0b9c1eb8c079c72/design.csv",
+        "5078d0b9c1eb8c079c72/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "5c6b3e50a8a89e3322a8",
+      "inputs": [
+        "5c6b3e50a8a89e3322a8/design.csv",
+        "5c6b3e50a8a89e3322a8/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

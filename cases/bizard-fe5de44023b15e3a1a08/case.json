@@ -1,0 +1,49 @@
+{
+  "id": "bizard-fe5de44023b15e3a1a08",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Ranking/BarPlot.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-TCGA-BRCA.htseq_counts_processed.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "group": {
+          "column": "group"
+        }
+      },
+      "measures": {
+        "value": {
+          "column": "value"
+        },
+        "number_of_obs": {
+          "column": "number_of_obs"
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

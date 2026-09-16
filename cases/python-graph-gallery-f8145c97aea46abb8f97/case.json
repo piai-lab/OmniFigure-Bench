@@ -1,0 +1,46 @@
+{
+  "id": "python-graph-gallery-f8145c97aea46abb8f97",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/592-non-contiguous-cartogram-in-python.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "country_population_area",
+      "path": "data/country_population_area.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "country": {
+          "column": "Country"
+        },
+        "geometry": {
+          "column": "geometry"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "country_population_area",
+      "input_id": "country_population_area",
+      "measures": {
+        "surface_area_sq_km": {
+          "column": "Surface Area (sq. km)"
+        },
+        "total_population": {
+          "column": "Total Population"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

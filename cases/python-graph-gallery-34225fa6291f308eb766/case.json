@@ -1,0 +1,40 @@
+{
+  "id": "python-graph-gallery-34225fa6291f308eb766",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/524-area-chart-over-flexible-baseline.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "daily_temperature",
+      "path": "data/daily_temperature.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "date": {
+          "column": "date"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "daily_temperature",
+      "input_id": "daily_temperature",
+      "measures": {
+        "temperature": {
+          "column": "temperature"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

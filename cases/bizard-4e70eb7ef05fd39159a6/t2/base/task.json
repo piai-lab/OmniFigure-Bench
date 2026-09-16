@@ -1,0 +1,125 @@
+{
+  "id": "bizard-4e70eb7ef05fd39159a6",
+  "question": "Use the supplied measurements to produce a lognormal survival-model nomogram using the joint survival outcomes and supplied patient predictors. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "survival_outcome_joint_grain",
+  "intervention": "cohort_split",
+  "family": "6e181a6425ccbc92313d960486ba4874b60fdcbd724638977fbe38fe38db5b56",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "time",
+            "id": "time",
+            "kind": "measure",
+            "concept": "temporal.survival_time",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "status",
+            "id": "status",
+            "kind": "dimension",
+            "concept": "statistics.event_status",
+            "value_kind": "category"
+          },
+          {
+            "column": "age",
+            "id": "age",
+            "kind": "measure",
+            "concept": "temporal.duration",
+            "value_kind": "number"
+          },
+          {
+            "column": "sex",
+            "id": "sex",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          },
+          {
+            "column": "ph_ecog",
+            "id": "ph_ecog",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          },
+          {
+            "column": "ph_karno",
+            "id": "ph_karno",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "pat_karno",
+            "id": "pat_karno",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "meal_cal",
+            "id": "meal_cal",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "wt_loss",
+            "id": "wt_loss",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "a6c2ab0799e60d878584",
+      "inputs": [
+        "a6c2ab0799e60d878584/design.csv",
+        "a6c2ab0799e60d878584/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "ce557fee386e7225ebe3",
+      "inputs": [
+        "ce557fee386e7225ebe3/design.csv",
+        "ce557fee386e7225ebe3/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "r-graph-gallery-5b09ed628e9c7f606cfd",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/248-igraph-plotting-parameters.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "adjacency",
+      "path": "data/adjacency.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "fact": "adjacency",
+      "input_id": "adjacency",
+      "measures": {
+        "multiplicity": {
+          "column": "multiplicity"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

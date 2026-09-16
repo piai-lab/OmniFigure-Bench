@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-908762c20d29b9662991",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "stationid",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "date",
+        "value": {
+          "kind": "datetime"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "hour",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "temp",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "temperature_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "stationid",
+            "ref": "stationid"
+          },
+          {
+            "id": "date",
+            "ref": "date"
+          },
+          {
+            "id": "hour",
+            "ref": "hour"
+          }
+        ],
+        "measures": [
+          {
+            "id": "temp",
+            "ref": "temp"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "temperature_observations",
+        "id": "temperature_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "temperature_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "d6306cdfffd86d3df8ee95180a7d9bf712309ace5604bd1f0b2477b24238da6e"
+}

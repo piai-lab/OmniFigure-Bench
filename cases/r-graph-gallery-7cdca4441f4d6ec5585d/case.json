@@ -1,0 +1,44 @@
+{
+  "id": "r-graph-gallery-7cdca4441f4d6ec5585d",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/294-basic-ridgeline-plot.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "lincoln_daily_weather",
+      "path": "data/lincoln_daily_weather.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "Month": {
+          "column": "Month"
+        },
+        "day": {
+          "column": "CST"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "lincoln_daily_weather",
+      "measures": {
+        "daily_mean_temperature": {
+          "column": "Mean Temperature [F]"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

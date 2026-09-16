@@ -1,0 +1,112 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-eb25db0736035f12da31",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.expression",
+        "id": "initial_mir_508",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.expression",
+        "id": "initial_fap",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.expression",
+        "id": "simulated_mir_508",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.expression",
+        "id": "simulated_fap",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_initial_assay_pairs",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "initial_mir_508",
+            "ref": "initial_mir_508"
+          },
+          {
+            "id": "initial_fap",
+            "ref": "initial_fap"
+          }
+        ]
+      },
+      {
+        "id": "author_simulated_assay_pairs",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "simulated_mir_508",
+            "ref": "simulated_mir_508"
+          },
+          {
+            "id": "simulated_fap",
+            "ref": "simulated_fap"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "provided_initial_assay_pairs",
+        "id": "provided_initial_assay_pairs_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "author_simulated_assay_pairs",
+        "id": "author_simulated_assay_pairs_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_initial_assay_pairs",
+      "author_simulated_assay_pairs"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "e9f0e53d126ba2427d070eb8e2119e630033a523149d64fb9670bc745e6979a5"
+}

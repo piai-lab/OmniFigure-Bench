@@ -1,0 +1,75 @@
+{
+  "id": "figureya-b48139eccbf87727e3e3",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa43ManhattanV2/FigureYa43ManhattanV2.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_provided_variant_associations",
+      "path": "data/primary_provided_variant_associations.parquet"
+    },
+    {
+      "id": "primary_chromosome_lengths",
+      "path": "data/primary_chromosome_lengths.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "chr": {
+          "column": "CHR"
+        },
+        "gene": {
+          "column": "gene"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "pos": {
+          "column": "POS"
+        },
+        "snp": {
+          "column": "SNP"
+        },
+        "type": {
+          "column": "type"
+        }
+      },
+      "fact": "provided_variant_associations",
+      "input_id": "primary_provided_variant_associations",
+      "measures": {
+        "p_value": {
+          "column": "P_value"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "chromosome": {
+          "column": "chr"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "chromosome_lengths",
+      "input_id": "primary_chromosome_lengths",
+      "measures": {
+        "chromosome_length": {
+          "column": "chr_len"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

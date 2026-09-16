@@ -1,0 +1,68 @@
+{
+  "id": "python-graph-gallery-26817b8c3d2539e6105a",
+  "question": "Reproduce the source program's group distributions and statistical comparison for value within category. grain identifies observation values, variable-value frequencies or arithmetic means; n is the number of observations represented. Preserve the source observation unit when computing the displayed distributions.",
+  "relation": "observation_distribution",
+  "intervention": "summarization",
+  "family": "d8fd8060eaa307fecfa679f4e9efa6eea027ef0a5c3e927ae3dffffa601f6189",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "value",
+            "id": "value",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "category",
+            "id": "category",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "category"
+    ]
+  },
+  "samples": [
+    {
+      "id": "55c3849a78e47135986b",
+      "inputs": [
+        "55c3849a78e47135986b/measurements.parquet",
+        "55c3849a78e47135986b/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "86df7e5b68be09e59c85",
+      "inputs": [
+        "86df7e5b68be09e59c85/measurements.parquet",
+        "86df7e5b68be09e59c85/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

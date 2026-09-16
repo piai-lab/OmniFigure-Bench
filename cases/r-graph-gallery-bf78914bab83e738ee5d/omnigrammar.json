@@ -1,0 +1,156 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-bf78914bab83e738ee5d",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "area_code_iso3",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "area",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "item",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "unit",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "iso_a3",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "geometry",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "value",
+        "unit": "1000 hectare",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "country_land_use",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "area_code_iso3",
+            "ref": "area_code_iso3"
+          },
+          {
+            "id": "area",
+            "ref": "area"
+          },
+          {
+            "id": "item",
+            "ref": "item"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          },
+          {
+            "id": "unit",
+            "ref": "unit"
+          }
+        ],
+        "measures": [
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ]
+      },
+      {
+        "id": "world_boundaries",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "iso_a3",
+            "ref": "iso_a3"
+          },
+          {
+            "id": "geometry",
+            "ref": "geometry"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "country_land_use",
+        "id": "country_land_use_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "world_boundaries",
+        "id": "world_boundaries_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "country_land_use",
+      "world_boundaries"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "34073d4322e9bf411ccceca043bbc34dec99af51999ee5cc895b34870ba08158"
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-b5e819bd25590051e886",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "network_edges_record",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "node",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "network_edges",
+        "dimensions": [
+          {
+            "id": "network_edges_record",
+            "ref": "network_edges_record"
+          },
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "source"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "target"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "network_edges_record"
+        ],
+        "fact": "network_edges",
+        "id": "network_edges_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "network_edges"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "f5c75fb4d1b99eb09144bec3cc129afa3857bd73563efd866407a1b8c8446efc"
+}

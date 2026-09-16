@@ -1,0 +1,143 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-f635e852bd6e27f3cac3",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "methylation_probe",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "sample",
+        "concept": "bio.sample",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "methylation_value",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "illustrative_sample_value",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "illustrative_probe_value",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "methylation_probe",
+            "ref": "methylation_probe"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          }
+        ],
+        "measures": [
+          {
+            "id": "methylation_value",
+            "ref": "methylation_value"
+          }
+        ]
+      },
+      {
+        "id": "sample_annotations",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          }
+        ],
+        "measures": [
+          {
+            "id": "illustrative_sample_value",
+            "ref": "illustrative_sample_value"
+          }
+        ]
+      },
+      {
+        "id": "probe_annotations",
+        "dimensions": [
+          {
+            "id": "methylation_probe",
+            "ref": "methylation_probe"
+          }
+        ],
+        "measures": [
+          {
+            "id": "illustrative_probe_value",
+            "ref": "illustrative_probe_value"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      },
+      {
+        "id": "sample_annotations_key",
+        "op": "key",
+        "fact": "sample_annotations",
+        "dimensions": [
+          "sample"
+        ]
+      },
+      {
+        "id": "probe_annotations_key",
+        "op": "key",
+        "fact": "probe_annotations",
+        "dimensions": [
+          "methylation_probe"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations",
+      "sample_annotations",
+      "probe_annotations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "fddb3cd1409470110812239ec70492ad68f56f5c8bc35252b66692403965fd9d"
+}

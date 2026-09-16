@@ -1,0 +1,37 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-126f0ffccdd9bee40038",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "categorical",
+        "id": "value",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [
+          {
+            "id": "value",
+            "ref": "value"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "313a7b5230389468940558cbb58237cdf78970e1e5c70cb919e96e8d72e123b8"
+}

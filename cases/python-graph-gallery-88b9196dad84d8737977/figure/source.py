@@ -1,0 +1,18 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import pandas as pd\n# For the data\nimport palmerpenguins\nimport matplotlib.pyplot as plt\nimport numpy as np\nimport ptitprince as pt', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile('penguins = palmerpenguins.load_penguins().dropna()', 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('pt.half_violinplot(x="bill_length_mm", y="species", data=penguins);', 'cell-3', 'exec'), globals(), globals())
+
+exec(compile('pt.half_violinplot(x="species", y="bill_length_mm", data=penguins);', 'cell-4', 'exec'), globals(), globals())
+
+exec(compile('SPECIES = ["Adelie", "Gentoo", "Chinstrap"]\nCOLORS = ["#FF5A5F", "#FFB400", "#007A87"]\n\n# Create our own Axes with custom size\n\npenguins = pd.read_csv("data/001-python-graph-gallery-88b9196dad84d8737977.gz", compression="gzip")\n\nfig, ax = plt.subplots(figsize=(7, 6))\n\n# inner=None removes the default boxplot\n# The \'width\' argument allows us to scale the density\n# We pass our color palette in the \'palette\' argument\n\npt.half_violinplot(\n    x="bill_length_mm", y="species", palette=COLORS, \n    inner=None, data=penguins, width=0.6, ax=ax\n);', 'cell-5', 'exec'), globals(), globals())
+
+exec(compile('fig, ax = plt.subplots(figsize=(7, 6))\n\n# Half-violin plot as above\npt.half_violinplot(\n    x="bill_length_mm", y="species", palette=COLORS, \n    inner=None, data=penguins, width=1, ax=ax\n)\n\n# Iterate over the species\nfor i, species in enumerate(SPECIES):\n    # Subset the data\n    data = penguins[penguins["species"] == species]\n\n    # Jitter the values on the vertical axis\n    y = i + np.random.uniform(high=0.2, size=len(data))\n\n    # Select the values of the horizontal axis\n    x = data["bill_length_mm"]\n\n    # Add the rain using the scatter method.\n    ax.scatter(x, y, color=COLORS[i], alpha=0.6)', 'cell-6', 'exec'), globals(), globals())
+
+exec(compile('# Generate list of arrays\nboxplot_data = [\n    penguins[penguins["species"] == species]["bill_length_mm"].values \n    for species in SPECIES\n]\n\n# Vertical positions for the boxplots\nPOSITIONS = [0, 1, 2]\n\nax.boxplot(boxplot_data, vert=False, positions=POSITIONS, manage_ticks=False)\n\nfig', 'cell-7', 'exec'), globals(), globals())
+
+exec(compile('# The style of the line that represents the median.\nmedianprops = {"linewidth": 1.5, "color": "#a9a9a9", "solid_capstyle": "butt"}\n# The style of the box ... This is also used for the whiskers\nboxprops = {"linewidth": 1.5, "color": "#a9a9a9"}', 'cell-8', 'exec'), globals(), globals())
+
+exec(compile('fig, ax = plt.subplots(figsize=(7, 6))\n\npt.half_violinplot(\n    x="bill_length_mm", y="species", scale = "area", \n    palette=COLORS, inner=None, data=penguins, width=1,\n    ax=ax\n)\n\nfor i, species in enumerate(SPECIES):\n    data = penguins[penguins["species"] == species]\n    y = i + np.random.uniform(high=0.2, size=len(data))\n    x = data["bill_length_mm"]\n    ax.scatter(x, y, color=COLORS[i], alpha=0.6)\n\n# Positions are shifted now\nSHIFT = 0.1\nPOSITIONS = [0 + SHIFT, 1 + SHIFT, 2 + SHIFT]\n\nax.boxplot(\n    boxplot_data, \n    vert=False, \n    positions=POSITIONS, \n    manage_ticks=False,\n    showfliers = False, # Do not show the outliers beyond the caps.\n    showcaps = False,   # Do not show the caps\n    medianprops = medianprops,\n    whiskerprops = boxprops,\n    boxprops = boxprops\n)\n\n# Finally, add labels and a title\nax.set_xlabel("Bill length (mm)", fontsize=15)\nax.set_ylabel("Species", fontsize=15)\nax.set_title("Bill length by Species", fontsize=18)\n\n# Change size of tick labels\nax.tick_params(labelsize=13)', 'cell-9', 'exec'), globals(), globals())

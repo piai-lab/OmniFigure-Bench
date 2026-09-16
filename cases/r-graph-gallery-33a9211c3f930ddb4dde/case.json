@@ -1,0 +1,51 @@
+{
+  "id": "r-graph-gallery-33a9211c3f930ddb4dde",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/271-ggplot2-animated-gif-chart-with-gganimate.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_002_002",
+      "path": "data/input_002_002.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "continent": {
+          "column": "continent"
+        },
+        "country": {
+          "column": "country"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "input_002_002",
+      "measures": {
+        "gdpPercap": {
+          "column": "gdpPercap"
+        },
+        "lifeExp": {
+          "column": "lifeExp"
+        },
+        "pop": {
+          "column": "pop"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

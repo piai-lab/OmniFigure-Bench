@@ -1,0 +1,114 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-6fe2d04ac1dbdb041dc2",
+  "model": {
+    "dimensions": [
+      {
+        "id": "term_id",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "term",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "category",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "subcategory",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "pvalue",
+        "concept": "statistics.p_value",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "NES",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_enrichment",
+        "dimensions": [
+          {
+            "id": "term_id",
+            "ref": "term_id"
+          },
+          {
+            "id": "term",
+            "ref": "term"
+          },
+          {
+            "id": "category",
+            "ref": "category"
+          },
+          {
+            "id": "subcategory",
+            "ref": "subcategory"
+          }
+        ],
+        "measures": [
+          {
+            "id": "pvalue",
+            "ref": "pvalue"
+          },
+          {
+            "id": "NES",
+            "ref": "NES"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "term_key",
+        "op": "key",
+        "fact": "provided_enrichment",
+        "dimensions": [
+          "term_id"
+        ]
+      },
+      {
+        "id": "subcategory_parent",
+        "op": "functional_dependency",
+        "fact": "provided_enrichment",
+        "from": [
+          "subcategory"
+        ],
+        "to": [
+          "category"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_enrichment"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "12ccbb7dfcdd22014a80308aed7cd25cc93093c8de9602ed041f8505ce496eec"
+}

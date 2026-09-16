@@ -1,0 +1,66 @@
+{
+  "id": "python-graph-gallery-a7abe91e5ba33548f9e7",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/140-basic-pieplot-with-panda.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "paired_group_values",
+      "path": "data/paired_group_values.parquet"
+    },
+    {
+      "id": "initial_group_values",
+      "path": "data/initial_group_values.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "paired_group_values",
+      "input_id": "paired_group_values",
+      "measures": {
+        "var1": {
+          "column": "var1"
+        },
+        "var2": {
+          "column": "var2"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "initial_group_values",
+      "input_id": "initial_group_values",
+      "measures": {
+        "x": {
+          "column": "x"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

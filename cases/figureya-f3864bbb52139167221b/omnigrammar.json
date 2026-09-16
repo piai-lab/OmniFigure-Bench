@@ -1,0 +1,68 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-f3864bbb52139167221b",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "entrezid",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "symbol",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "gene_identifiers",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "entrezid",
+            "ref": "entrezid"
+          },
+          {
+            "id": "symbol",
+            "ref": "symbol"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "gene_identifiers",
+        "id": "gene_identifiers_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "gene_identifiers"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "199bb7eff792091729d55487c4490dd85222ba6e95e352321e47c60b8aee74c7"
+}

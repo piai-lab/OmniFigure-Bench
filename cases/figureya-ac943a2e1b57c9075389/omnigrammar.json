@@ -1,0 +1,120 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-ac943a2e1b57c9075389",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "v2_gene",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.expression",
+        "id": "expression",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.correlation",
+        "id": "v2_correlation",
+        "value": {
+          "domain": [
+            -1,
+            1
+          ],
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "expression",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": [
+          {
+            "id": "expression",
+            "ref": "expression"
+          }
+        ]
+      },
+      {
+        "id": "supplied_v2_correlations",
+        "dimensions": [
+          {
+            "id": "v2_gene",
+            "ref": "v2_gene",
+            "role": "source"
+          },
+          {
+            "id": "v2_partner",
+            "ref": "v2_gene",
+            "role": "target"
+          }
+        ],
+        "measures": [
+          {
+            "id": "v2_correlation",
+            "ref": "v2_correlation"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "sample",
+          "gene"
+        ],
+        "fact": "expression",
+        "id": "expression_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "v2_gene",
+          "v2_partner"
+        ],
+        "fact": "supplied_v2_correlations",
+        "id": "supplied_v2_correlations_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "expression",
+      "supplied_v2_correlations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "9b47f4079903db525743f09d696fd743f45bf3508904d7df2f3f14f6a0a2c0e9"
+}

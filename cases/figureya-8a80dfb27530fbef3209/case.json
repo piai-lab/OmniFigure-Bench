@@ -1,0 +1,147 @@
+{
+  "id": "figureya-8a80dfb27530fbef3209",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa248MutLandscape/FigureYa248MutLandscape.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "mutations",
+      "path": "data/mutations.parquet"
+    },
+    {
+      "id": "supplied_tmb",
+      "path": "data/supplied_tmb.parquet"
+    },
+    {
+      "id": "supplied_signatures",
+      "path": "data/supplied_signatures.parquet"
+    },
+    {
+      "id": "sample_subtypes",
+      "path": "data/sample_subtypes.parquet"
+    },
+    {
+      "id": "gene_cna",
+      "path": "data/gene_cna.parquet"
+    },
+    {
+      "id": "regional_cna",
+      "path": "data/regional_cna.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        },
+        "mutation_state": {
+          "column": "mutation_state"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "mutations",
+      "input_id": "mutations",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "sample": {
+          "column": "Unnamed: 0"
+        }
+      },
+      "fact": "supplied_tmb",
+      "input_id": "supplied_tmb",
+      "measures": {
+        "log10_tmb": {
+          "column": "log10TMB"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "sample": {
+          "column": "sample"
+        },
+        "signature": {
+          "column": "signature"
+        }
+      },
+      "fact": "supplied_signatures",
+      "input_id": "supplied_signatures",
+      "measures": {
+        "signature_fraction": {
+          "column": "signature_fraction"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "sample": {
+          "column": "Unnamed: 0"
+        },
+        "subtype": {
+          "column": "CMOIC"
+        }
+      },
+      "fact": "sample_subtypes",
+      "input_id": "sample_subtypes",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        },
+        "gene_cna_state": {
+          "column": "gene_cna_state"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "gene_cna",
+      "input_id": "gene_cna",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "lesion": {
+          "column": "lesion"
+        },
+        "regional_cna_state": {
+          "column": "regional_cna_state"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "regional_cna",
+      "input_id": "regional_cna",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "figureya-ad8b20cd264d83f293a0",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa35batch_bestSeparationV3_update/FigureYa35batch_bestSeparationV3_update.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_patient_survival",
+      "path": "data/primary_patient_survival.parquet"
+    },
+    {
+      "id": "primary_patient_gene_expression",
+      "path": "data/primary_patient_gene_expression.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "fustat": {
+          "column": "fustat"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "patient": {
+          "column": "patient"
+        }
+      },
+      "fact": "patient_survival",
+      "input_id": "primary_patient_survival",
+      "measures": {
+        "futime": {
+          "column": "futime"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "gene"
+      },
+      "column_selector": {
+        "include": [
+          "AKAP12",
+          "THBS1",
+          "PAPPA",
+          "ANKRD33B",
+          "AKT3",
+          "ZFPM2",
+          "LRRK2",
+          "CCNB1",
+          "FOXF2",
+          "PAX9",
+          "ABRACL",
+          "CLSPN",
+          "HMGB3",
+          "CCNE1",
+          "NR3C1",
+          "FLI1",
+          "S1PR1",
+          "MAP2K6"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "patient": {
+          "column": "patient"
+        }
+      },
+      "fact": "patient_gene_expression",
+      "input_id": "primary_patient_gene_expression",
+      "measure": "expression",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

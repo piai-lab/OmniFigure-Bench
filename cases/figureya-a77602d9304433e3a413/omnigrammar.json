@@ -1,0 +1,145 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-a77602d9304433e3a413",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.patient",
+        "id": "patient",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "group",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "dataset_split",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.expression",
+        "id": "gene_expression",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "predictors_train",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "patient",
+            "ref": "patient"
+          },
+          {
+            "id": "group",
+            "ref": "group"
+          },
+          {
+            "id": "dataset_split",
+            "ref": "dataset_split"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": [
+          {
+            "id": "gene_expression",
+            "ref": "gene_expression"
+          }
+        ]
+      },
+      {
+        "id": "predictors_test",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "patient",
+            "ref": "patient"
+          },
+          {
+            "id": "group",
+            "ref": "group"
+          },
+          {
+            "id": "dataset_split",
+            "ref": "dataset_split"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": [
+          {
+            "id": "gene_expression",
+            "ref": "gene_expression"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation",
+          "gene"
+        ],
+        "fact": "predictors_train",
+        "id": "predictors_train_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation",
+          "gene"
+        ],
+        "fact": "predictors_test",
+        "id": "predictors_test_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "predictors_train",
+      "predictors_test"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "883e984c40cd25f68bc1e49637c5bcb9fce2c13fc967294a1ee9cd3e83037828"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "python-graph-gallery-dbd6f2b3573eef75440d",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/40-basic-scatterplot-seaborn.ipynb"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "iris_observations",
+      "path": "data/iris_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "iris_observations",
+      "input_id": "iris_observations",
+      "measures": {
+        "sepal_length": {
+          "column": "sepal_length"
+        },
+        "sepal_width": {
+          "column": "sepal_width"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

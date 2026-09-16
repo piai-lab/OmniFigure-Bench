@@ -1,0 +1,81 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-6dced5815848e3ba00b8",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "SNP",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "CHR",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "coordinate",
+        "id": "BP",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "statistics.p_value",
+        "id": "P",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "SNP",
+            "ref": "SNP"
+          },
+          {
+            "id": "CHR",
+            "ref": "CHR"
+          },
+          {
+            "id": "BP",
+            "ref": "BP"
+          }
+        ],
+        "measures": [
+          {
+            "id": "P",
+            "ref": "P"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "SNP"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "b83b8c4c2c353d01c4ac5f8186b69f70373551353c45c62ea49146d4ab5f77ef"
+}

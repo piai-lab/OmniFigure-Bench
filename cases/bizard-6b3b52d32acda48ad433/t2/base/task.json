@@ -1,0 +1,83 @@
+{
+  "id": "bizard-6b3b52d32acda48ad433",
+  "question": "Use the supplied measurements to produce sex-stratified flipper-length violins within species. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "7cfa3479da86f6dedfa166e5d703705b0d16c128e672d48cbc9cdec2e58970a8",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "species",
+            "id": "species",
+            "kind": "dimension",
+            "concept": "bio.taxon",
+            "value_kind": "category"
+          },
+          {
+            "column": "sex",
+            "id": "sex",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "flipper_length_mm",
+            "id": "flipper_length_mm",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "8de70ed7730d5e88fe2a",
+      "inputs": [
+        "8de70ed7730d5e88fe2a/design.csv",
+        "8de70ed7730d5e88fe2a/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "b674a180cc5de784616a",
+      "inputs": [
+        "b674a180cc5de784616a/design.csv",
+        "b674a180cc5de784616a/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "python-graph-gallery-16d7783271adc3c8b0df",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-bubble-plot-with-annotations-and-custom-features.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "country_observations",
+      "path": "data/country_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "name": {
+          "column": "Name"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "country_observations",
+      "input_id": "country_observations",
+      "measures": {
+        "co2_per_capita": {
+          "column": "CO2 per Capita"
+        },
+        "readiness": {
+          "column": "readiness"
+        },
+        "vulnerability": {
+          "column": "vulnerability"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

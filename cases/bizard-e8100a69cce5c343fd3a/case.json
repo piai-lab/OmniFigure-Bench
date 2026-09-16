@@ -1,0 +1,51 @@
+{
+  "id": "bizard-e8100a69cce5c343fd3a",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/DataOverTime/Streamgraph.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-covid_all.csv.gz"
+    },
+    {
+      "id": "input_002_002",
+      "path": "data/002-covid_month.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "location": {
+          "column": "location"
+        },
+        "time": {
+          "column": "time"
+        }
+      },
+      "measures": {
+        "count": {
+          "column": "count"
+        }
+      }
+    }
+  ],
+  "tasks": {}
+}

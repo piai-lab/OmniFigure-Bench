@@ -1,0 +1,79 @@
+{
+  "id": "bizard-1baf95e7204b6a1ba13f",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Proportion/ArcDiagram.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/001-Arc.txt.gz"
+    },
+    {
+      "id": "input_002_002",
+      "path": "data/002-string_interactions_short.tsv_1-20default-20edge.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "column_level"
+      },
+      "column_selector": {},
+      "combine": "columns",
+      "dimensions": {
+        "from": {
+          "column": "from"
+        }
+      },
+      "fact": "fact_input_001_001",
+      "input_id": "input_001_001",
+      "measure": "matrix_value",
+      "measures": {},
+      "mode": "matrix"
+    },
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "column_level_2"
+      },
+      "column_selector": {},
+      "combine": "columns",
+      "dimensions": {
+        "interaction": {
+          "column": "interaction"
+        },
+        "name": {
+          "column": "name"
+        },
+        "node1_string_id": {
+          "column": "node1_string_id"
+        },
+        "node2_string_id": {
+          "column": "node2_string_id"
+        },
+        "selected": {
+          "column": "selected"
+        },
+        "shared_interaction": {
+          "column": "shared interaction"
+        },
+        "shared_name": {
+          "column": "shared name"
+        }
+      },
+      "fact": "fact_input_002_002",
+      "input_id": "input_002_002",
+      "measure": "matrix_value_2",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {}
+}

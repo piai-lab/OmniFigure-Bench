@@ -1,0 +1,44 @@
+{
+  "id": "bizard-cc01ad770d2c7f344f9e",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Ranking/CircularBarplot.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-tcga_circle.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "gene": {
+          "column": "gene"
+        }
+      },
+      "measures": {
+        "expression": {
+          "column": "expression"
+        }
+      }
+    }
+  ],
+  "tasks": {}
+}

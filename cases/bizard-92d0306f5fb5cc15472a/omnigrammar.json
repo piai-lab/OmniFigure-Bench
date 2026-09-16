@@ -1,0 +1,97 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-92d0306f5fb5cc15472a",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Term",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "Count",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "count"
+      },
+      {
+        "id": "Ratio",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "PValue",
+        "concept": "statistics.p_value",
+        "value": {
+          "kind": "number",
+          "domain": [
+            0,
+            1
+          ]
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "Term",
+            "ref": "Term"
+          }
+        ],
+        "measures": [
+          {
+            "id": "Count",
+            "ref": "Count"
+          },
+          {
+            "id": "Ratio",
+            "ref": "Ratio"
+          },
+          {
+            "id": "PValue",
+            "ref": "PValue"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "4c9dc3a6c682d4a5cfea1c8cd9d9d0b26626b4c527365db34218a00e6bab4a11"
+}

@@ -1,0 +1,122 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-6014aeeccbdb01d7bba6",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "customer",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "good",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "true",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "predicted",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "revenue",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "customer",
+            "ref": "customer"
+          },
+          {
+            "id": "good",
+            "ref": "good"
+          }
+        ],
+        "measures": [
+          {
+            "id": "revenue",
+            "ref": "revenue"
+          }
+        ]
+      },
+      {
+        "id": "fruit_predictions",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "true",
+            "ref": "true"
+          },
+          {
+            "id": "predicted",
+            "ref": "predicted"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "primary_observations",
+        "id": "primary_observations_row_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "fruit_predictions",
+        "id": "fruit_predictions_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations",
+      "fruit_predictions"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "dc20cda853e15e4f6551470f16d77b8e2a33723fdfaa4386cbd5d89554060596"
+}

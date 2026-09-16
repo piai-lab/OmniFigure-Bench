@@ -1,0 +1,125 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-76474dee8ec87a4482e1",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "intersection_record",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "boolean",
+        "id": "m_acuminata",
+        "value": {
+          "kind": "boolean"
+        }
+      },
+      {
+        "concept": "boolean",
+        "id": "p_dactylifera",
+        "value": {
+          "kind": "boolean"
+        }
+      },
+      {
+        "concept": "boolean",
+        "id": "a_thaliana",
+        "value": {
+          "kind": "boolean"
+        }
+      },
+      {
+        "concept": "boolean",
+        "id": "o_sativa",
+        "value": {
+          "kind": "boolean"
+        }
+      },
+      {
+        "concept": "boolean",
+        "id": "s_bicolor",
+        "value": {
+          "kind": "boolean"
+        }
+      },
+      {
+        "concept": "boolean",
+        "id": "b_distachyon",
+        "value": {
+          "kind": "boolean"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "count",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "supplied_intersection_counts",
+        "dimensions": [
+          {
+            "id": "intersection_record",
+            "ref": "intersection_record"
+          },
+          {
+            "id": "m_acuminata",
+            "ref": "m_acuminata"
+          },
+          {
+            "id": "p_dactylifera",
+            "ref": "p_dactylifera"
+          },
+          {
+            "id": "a_thaliana",
+            "ref": "a_thaliana"
+          },
+          {
+            "id": "o_sativa",
+            "ref": "o_sativa"
+          },
+          {
+            "id": "s_bicolor",
+            "ref": "s_bicolor"
+          },
+          {
+            "id": "b_distachyon",
+            "ref": "b_distachyon"
+          }
+        ],
+        "measures": [
+          {
+            "id": "count",
+            "ref": "count"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "intersection_record"
+        ],
+        "fact": "supplied_intersection_counts",
+        "id": "supplied_intersection_counts_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "supplied_intersection_counts"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "32eb645f98f71439af089c04c6811cb1eed58d3769bb9e3d337d5031b136677c"
+}

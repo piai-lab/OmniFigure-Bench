@@ -1,0 +1,83 @@
+{
+  "id": "figureya-8b9f059ddef1700e3ba7",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa113MutSigCV/FigureYa113MutSigCV.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "mutation_records",
+      "path": "data/mutation_records.parquet"
+    },
+    {
+      "id": "sample_status",
+      "path": "data/sample_status.parquet"
+    },
+    {
+      "id": "supplied_mutsigcv",
+      "path": "data/supplied_mutsigcv.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "Hugo_Symbol"
+        },
+        "mutation_record": {
+          "row_index": true
+        },
+        "sample": {
+          "column": "Tumor_Sample_Barcode"
+        },
+        "variant_class": {
+          "column": "Variant_Classification"
+        }
+      },
+      "fact": "mutation_records",
+      "input_id": "mutation_records",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "metastasis_status": {
+          "column": "metastasis_status"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "sample_status",
+      "input_id": "sample_status",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        }
+      },
+      "fact": "supplied_mutsigcv",
+      "input_id": "supplied_mutsigcv",
+      "measures": {
+        "q_value": {
+          "column": "q"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

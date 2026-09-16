@@ -1,0 +1,39 @@
+{
+  "id": "python-graph-gallery-4519ecd3e8c7d651e3ac",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/321-custom-networkx-graph-appearance.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "connections",
+      "path": "data/connections.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "from": {
+          "column": "from"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "to": {
+          "column": "to"
+        }
+      },
+      "fact": "connections",
+      "input_id": "connections",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

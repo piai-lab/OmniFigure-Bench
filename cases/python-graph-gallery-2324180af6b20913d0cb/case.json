@@ -1,0 +1,51 @@
+{
+  "id": "python-graph-gallery-2324180af6b20913d0cb",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-choropleth-map-with-barplot.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "municipality_observations",
+      "path": "data/municipality_observations.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "gemeente": {
+          "column": "Gemeente"
+        },
+        "geometry": {
+          "column": "geometry"
+        },
+        "name_fr": {
+          "column": "name_fr"
+        },
+        "name_nl": {
+          "column": "name_nl"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "municipality_observations",
+      "input_id": "municipality_observations",
+      "measures": {
+        "werkloosheidsgraad": {
+          "column": "Werkloosheidsgraad"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

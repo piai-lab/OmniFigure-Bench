@@ -1,0 +1,7 @@
+{
+  "id": "t1-r-graph-gallery-170d72bf796dae0a2840",
+  "inputs": [
+    "trajectory_context.csv",
+    "trajectory_values.csv"
+  ]
+}

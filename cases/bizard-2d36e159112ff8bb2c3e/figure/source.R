@@ -1,0 +1,71 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+sessioninfo::session_info("attached")
+
+# 1.Load iris data
+iris <- read.csv(gzfile("data/001-iris.gz"), check.names=FALSE)
+data <- iris
+
+# 2. Load and filter time series data
+# To simplify the plotting process, only the data from December is selected to represent the entire year
+data_economics <- economics %>%
+  select(date, psavert, uempmed) %>%
+  filter(str_detect(date, "-12-01")) %>%
+  slice_head(n = 25) %>%
+  mutate(date = str_extract(date, "^\\d{4}")) %>% #extracts the 4-digit year from the beginning of each date string.
+  select(date, psavert, uempmed)
+
+# 3.Load gene expression data (first two rows)
+data_counts <- read.csv("data/002-GSE243555_all_genes_with_counts.txt.gz", sep = "\t", header = TRUE, nrows = 10)
+
+axis_names <- data_counts[c(1, 2), 1]        # Save names
+
+data_counts <- data_counts %>%      
+  select(-1) %>%               # Remove first column
+  slice(1:2) %>%               # remain the first two rows
+  t()  %>%                     # Transpose
+  as.data.frame() %>%
+  setNames(c("V1", "V2"))      # Set column names
+
+head(data_counts)
+
+#| label: fig-BasicHist
+#| fig-cap: "Basic Plotting"
+#| out.width: "95%"
+#| warning: false
+
+# Basic plotting, only adding `geom_line`
+p <- ggplot(data[data$Species == "setosa", ], aes(x = Sepal.Width, y = Sepal.Length)) +
+  geom_point(shape = 17, size = 1.5, color = "blue") +
+  geom_line()
+
+p
+
+#| label: fig-LineStyle
+#| fig-cap: "Set Line Styles"
+#| out.width: "95%"
+#| warning: false
+
+## Set line styles
+p <- ggplot(data[data$Species == "setosa", ], aes(x = Sepal.Width, y = Sepal.Length)) +
+  geom_point(shape = 17, size = 1.5, color = "blue") +
+  geom_line(orientation = "x", linetype = 1, color = "red", linewidth = 0.1)
+
+p
+
+#| label: fig-Multi-classData_plot
+#| fig-cap: "Multiclass Data Plotting"
+#| out.width: "95%"
+#| warning: false
+
+## Multiclass Data Plotting
+## Use `color=Species`,`shape=Species`,`linetype=Species` to map categorical variables to multiple features
+p <- ggplot(
+  data[data$Species == "setosa" | data$Species == "virginica", ],
+  aes(x = Sepal.Width, y = Sepal.Length)
+) +
+  geom_point(aes(color = Species, shape = Species), size = 1.5) +
+  geom_line(aes(linetype = Species)) +
+  # Change the position of the legend
+  theme(legend.position = "inside", legend.position.inside = c(0.85, 0.8))
+
+p

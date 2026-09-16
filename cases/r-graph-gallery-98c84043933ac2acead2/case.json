@@ -1,0 +1,76 @@
+{
+  "id": "r-graph-gallery-98c84043933ac2acead2",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/329-hexbin-map-for-distribution.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_tweet_locations",
+      "path": "data/primary_tweet_locations.parquet"
+    },
+    {
+      "id": "primary_world_polygon_vertices",
+      "path": "data/primary_world_polygon_vertices.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "homecontinent": {
+          "column": "homecontinent"
+        },
+        "homelat": {
+          "column": "homelat"
+        },
+        "homelon": {
+          "column": "homelon"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "tweet_locations",
+      "input_id": "primary_tweet_locations",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "group": {
+          "column": "group"
+        },
+        "lat": {
+          "column": "lat"
+        },
+        "long": {
+          "column": "long"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "order": {
+          "column": "order"
+        },
+        "region": {
+          "column": "region"
+        },
+        "subregion": {
+          "column": "subregion"
+        }
+      },
+      "fact": "world_polygon_vertices",
+      "input_id": "primary_world_polygon_vertices",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

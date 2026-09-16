@@ -1,0 +1,114 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-0ec8cf12e2a132a170fa",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.patient",
+        "id": "participant",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "immune_subtype",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "ifn_gamma_response",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "tgf_beta_response",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "macrophages",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "lymphocytes",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "wound_healing",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "immune_phenotypes",
+        "dimensions": [
+          {
+            "id": "participant",
+            "ref": "participant"
+          },
+          {
+            "id": "immune_subtype",
+            "ref": "immune_subtype"
+          }
+        ],
+        "measures": [
+          {
+            "id": "ifn_gamma_response",
+            "ref": "ifn_gamma_response"
+          },
+          {
+            "id": "tgf_beta_response",
+            "ref": "tgf_beta_response"
+          },
+          {
+            "id": "macrophages",
+            "ref": "macrophages"
+          },
+          {
+            "id": "lymphocytes",
+            "ref": "lymphocytes"
+          },
+          {
+            "id": "wound_healing",
+            "ref": "wound_healing"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "participant"
+        ],
+        "fact": "immune_phenotypes",
+        "id": "immune_phenotypes_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "immune_phenotypes"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "a6778fde7a812ff3e8b22181e88acafa5d82e0e0667cf9c5a39f34b11d4143f2"
+}

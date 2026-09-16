@@ -1,0 +1,83 @@
+{
+  "id": "bizard-e1a6abbca52ba5ca6af2",
+  "question": "Use the supplied measurements to produce group-specific regression estimates from paired measurements. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "21d0cd98891dae240652536baa4f2cf0efa46df04001562ca484efb9bd4d811f",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "value1",
+            "id": "value1",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "value2",
+            "id": "value2",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "group",
+            "id": "group",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "43f1fd76e3b45cddde5e",
+      "inputs": [
+        "43f1fd76e3b45cddde5e/design.csv",
+        "43f1fd76e3b45cddde5e/measurements.csv"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "4792d0d4cc0f8494e7fa",
+      "inputs": [
+        "4792d0d4cc0f8494e7fa/design.csv",
+        "4792d0d4cc0f8494e7fa/measurements.csv"
+      ],
+      "compatible": false
+    }
+  ]
+}

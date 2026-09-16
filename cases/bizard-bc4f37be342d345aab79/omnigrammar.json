@@ -1,0 +1,117 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-bc4f37be342d345aab79",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "country",
+        "concept": "geo.country",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "continent",
+        "concept": "geo.region",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "year",
+        "concept": "temporal.timepoint",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "lifeExp",
+        "concept": "temporal.duration",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "years"
+      },
+      {
+        "id": "pop",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "persons"
+      },
+      {
+        "id": "gdpPercap",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "inflation_adjusted_USD/person"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "continent",
+            "ref": "continent"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          }
+        ],
+        "measures": [
+          {
+            "id": "lifeExp",
+            "ref": "lifeExp"
+          },
+          {
+            "id": "pop",
+            "ref": "pop"
+          },
+          {
+            "id": "gdpPercap",
+            "ref": "gdpPercap"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "6654ad20b0004f48b95947ed9b0b25e942a8e7d738c3ef26d0e5a14330ab0207"
+}

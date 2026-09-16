@@ -1,0 +1,75 @@
+{
+  "id": "r-graph-gallery-a75204c087ca3898ae3a",
+  "question": "Reproduce the source program's same-flower sepal versus petal measurements and smooth curves using Sepal.Length, Petal.Length measured on the same observational units within Species. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "b028b1cd0b54fed17da3832cd6028611dc682a58456a723aaf3b5cf5751e2059",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "Sepal.Length",
+            "id": "Sepal.Length",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "Petal.Length",
+            "id": "Petal.Length",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "Species",
+            "id": "Species",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      "Species"
+    ]
+  },
+  "samples": [
+    {
+      "id": "caf45caa3c166985b1b0",
+      "inputs": [
+        "caf45caa3c166985b1b0/measurements.parquet",
+        "caf45caa3c166985b1b0/metadata.parquet"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "dede11f9956ece10c943",
+      "inputs": [
+        "dede11f9956ece10c943/measurements.parquet",
+        "dede11f9956ece10c943/metadata.parquet"
+      ],
+      "compatible": true
+    }
+  ]
+}

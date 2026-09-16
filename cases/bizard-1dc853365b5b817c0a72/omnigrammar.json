@@ -1,0 +1,114 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-1dc853365b5b817c0a72",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Category",
+        "concept": "categorical",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Term",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "Count",
+        "concept": "measurement.count",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "PValue",
+        "concept": "statistics.p_value",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "FDR",
+        "concept": "statistics.adjusted_p_value",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "id": "FoldEnrichment",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_enrichment",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "Category",
+            "ref": "Category"
+          },
+          {
+            "id": "Term",
+            "ref": "Term"
+          }
+        ],
+        "measures": [
+          {
+            "id": "Count",
+            "ref": "Count"
+          },
+          {
+            "id": "PValue",
+            "ref": "PValue"
+          },
+          {
+            "id": "FDR",
+            "ref": "FDR"
+          },
+          {
+            "id": "FoldEnrichment",
+            "ref": "FoldEnrichment"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "provided_enrichment",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_enrichment"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ae77bc175de88971dcc741aaed706edb442eb7cd01cc0626f175fffddcec6cd7"
+}

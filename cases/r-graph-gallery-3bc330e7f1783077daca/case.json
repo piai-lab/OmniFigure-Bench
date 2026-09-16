@@ -1,0 +1,68 @@
+{
+  "id": "r-graph-gallery-3bc330e7f1783077daca",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/330-bubble-map-with-ggplot2.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_uk_cities",
+      "path": "data/primary_uk_cities.parquet"
+    },
+    {
+      "id": "primary_uk_boundary",
+      "path": "data/primary_uk_boundary.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "lat": {
+          "column": "lat"
+        },
+        "long": {
+          "column": "long"
+        },
+        "name": {
+          "column": "name"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "uk_cities",
+      "input_id": "primary_uk_cities",
+      "measures": {
+        "pop": {
+          "column": "pop"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "cntr_id": {
+          "column": "CNTR_ID"
+        },
+        "geometry": {
+          "column": "geometry"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "uk_boundary",
+      "input_id": "primary_uk_boundary",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,76 @@
+{
+  "id": "bizard-a0aac0efac0b018cf44c",
+  "question": "Use the supplied measurements to produce group-specific ridgeline density distributions. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "6e46292236849991ccff11ecfc236953a58c3307a30dbce6db8a40638953366e",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "group",
+            "id": "group",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "value",
+            "id": "value",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "e7546143f69bbe636c4e",
+      "inputs": [
+        "e7546143f69bbe636c4e/design.csv",
+        "e7546143f69bbe636c4e/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "f8521620460f79958343",
+      "inputs": [
+        "f8521620460f79958343/design.csv",
+        "f8521620460f79958343/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

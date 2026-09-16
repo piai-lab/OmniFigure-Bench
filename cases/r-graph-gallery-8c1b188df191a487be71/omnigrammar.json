@@ -1,0 +1,168 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-8c1b188df191a487be71",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.latitude",
+        "id": "homelat",
+        "unit": "degree",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.longitude",
+        "id": "homelon",
+        "unit": "degree",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "homecontinent",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "region",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "subregion",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "group",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.region",
+        "id": "order",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.longitude",
+        "id": "long",
+        "unit": "degree",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.latitude",
+        "id": "lat",
+        "unit": "degree",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "tweet_locations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "homelat",
+            "ref": "homelat"
+          },
+          {
+            "id": "homelon",
+            "ref": "homelon"
+          },
+          {
+            "id": "homecontinent",
+            "ref": "homecontinent"
+          }
+        ],
+        "measures": []
+      },
+      {
+        "id": "world_polygon_vertices",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "region",
+            "ref": "region"
+          },
+          {
+            "id": "subregion",
+            "ref": "subregion"
+          },
+          {
+            "id": "group",
+            "ref": "group"
+          },
+          {
+            "id": "order",
+            "ref": "order"
+          },
+          {
+            "id": "long",
+            "ref": "long"
+          },
+          {
+            "id": "lat",
+            "ref": "lat"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "tweet_locations",
+        "id": "tweet_locations_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "world_polygon_vertices",
+        "id": "world_polygon_vertices_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "tweet_locations",
+      "world_polygon_vertices"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "596feb3f9ed869a2046d3d804278856707e77e59d1f6987e8e113b37fd817a12"
+}

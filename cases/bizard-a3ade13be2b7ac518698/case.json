@@ -1,0 +1,423 @@
+{
+  "id": "bizard-a3ade13be2b7ac518698",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Omics/PopulationMapPlot.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/001-grid.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "column_level"
+      },
+      "column_selector": {},
+      "combine": "columns",
+      "dimensions": {
+        "abbrev_len": {
+          "column": "abbrev_len"
+        },
+        "adm0_a3": {
+          "column": "adm0_a3"
+        },
+        "adm0_a3_ar": {
+          "column": "adm0_a3_ar"
+        },
+        "adm0_a3_br": {
+          "column": "adm0_a3_br"
+        },
+        "adm0_a3_cn": {
+          "column": "adm0_a3_cn"
+        },
+        "adm0_a3_de": {
+          "column": "adm0_a3_de"
+        },
+        "adm0_a3_eg": {
+          "column": "adm0_a3_eg"
+        },
+        "adm0_a3_es": {
+          "column": "adm0_a3_es"
+        },
+        "adm0_a3_fr": {
+          "column": "adm0_a3_fr"
+        },
+        "adm0_a3_gb": {
+          "column": "adm0_a3_gb"
+        },
+        "adm0_a3_gr": {
+          "column": "adm0_a3_gr"
+        },
+        "adm0_a3_il": {
+          "column": "adm0_a3_il"
+        },
+        "adm0_a3_in": {
+          "column": "adm0_a3_in"
+        },
+        "adm0_a3_it": {
+          "column": "adm0_a3_it"
+        },
+        "adm0_a3_jp": {
+          "column": "adm0_a3_jp"
+        },
+        "adm0_a3_ko": {
+          "column": "adm0_a3_ko"
+        },
+        "adm0_a3_ma": {
+          "column": "adm0_a3_ma"
+        },
+        "adm0_a3_nl": {
+          "column": "adm0_a3_nl"
+        },
+        "adm0_a3_np": {
+          "column": "adm0_a3_np"
+        },
+        "adm0_a3_pk": {
+          "column": "adm0_a3_pk"
+        },
+        "adm0_a3_pl": {
+          "column": "adm0_a3_pl"
+        },
+        "adm0_a3_ps": {
+          "column": "adm0_a3_ps"
+        },
+        "adm0_a3_pt": {
+          "column": "adm0_a3_pt"
+        },
+        "adm0_a3_ru": {
+          "column": "adm0_a3_ru"
+        },
+        "adm0_a3_sa": {
+          "column": "adm0_a3_sa"
+        },
+        "adm0_a3_tw": {
+          "column": "adm0_a3_tw"
+        },
+        "adm0_a3_us": {
+          "column": "adm0_a3_us"
+        },
+        "adm0_a3_vn": {
+          "column": "adm0_a3_vn"
+        },
+        "adm0_diff": {
+          "column": "adm0_diff"
+        },
+        "adm0_iso": {
+          "column": "adm0_iso"
+        },
+        "adm0_tlc": {
+          "column": "adm0_tlc"
+        },
+        "admin": {
+          "column": "admin"
+        },
+        "brk_a3": {
+          "column": "brk_a3"
+        },
+        "brk_diff": {
+          "column": "brk_diff"
+        },
+        "brk_group": {
+          "column": "brk_group"
+        },
+        "brk_name": {
+          "column": "brk_name"
+        },
+        "fclass_ar": {
+          "column": "fclass_ar"
+        },
+        "fclass_br": {
+          "column": "fclass_br"
+        },
+        "fclass_cn": {
+          "column": "fclass_cn"
+        },
+        "fclass_de": {
+          "column": "fclass_de"
+        },
+        "fclass_eg": {
+          "column": "fclass_eg"
+        },
+        "fclass_es": {
+          "column": "fclass_es"
+        },
+        "fclass_fr": {
+          "column": "fclass_fr"
+        },
+        "fclass_gb": {
+          "column": "fclass_gb"
+        },
+        "fclass_id": {
+          "column": "fclass_id"
+        },
+        "fclass_il": {
+          "column": "fclass_il"
+        },
+        "fclass_in": {
+          "column": "fclass_in"
+        },
+        "fclass_iso": {
+          "column": "fclass_iso"
+        },
+        "fclass_jp": {
+          "column": "fclass_jp"
+        },
+        "fclass_ko": {
+          "column": "fclass_ko"
+        },
+        "fclass_ma": {
+          "column": "fclass_ma"
+        },
+        "fclass_np": {
+          "column": "fclass_np"
+        },
+        "fclass_pk": {
+          "column": "fclass_pk"
+        },
+        "fclass_ps": {
+          "column": "fclass_ps"
+        },
+        "fclass_pt": {
+          "column": "fclass_pt"
+        },
+        "fclass_ru": {
+          "column": "fclass_ru"
+        },
+        "fclass_sa": {
+          "column": "fclass_sa"
+        },
+        "fclass_tlc": {
+          "column": "fclass_tlc"
+        },
+        "fclass_tw": {
+          "column": "fclass_tw"
+        },
+        "fclass_us": {
+          "column": "fclass_us"
+        },
+        "fclass_vn": {
+          "column": "fclass_vn"
+        },
+        "featurecla": {
+          "column": "featurecla"
+        },
+        "fips_10": {
+          "column": "fips_10"
+        },
+        "geou_dif": {
+          "column": "geou_dif"
+        },
+        "geounit": {
+          "column": "geounit"
+        },
+        "gu_a3": {
+          "column": "gu_a3"
+        },
+        "homepart": {
+          "column": "homepart"
+        },
+        "income_grp": {
+          "column": "income_grp"
+        },
+        "iso_a3": {
+          "column": "iso_a3"
+        },
+        "iso_a3_eh": {
+          "column": "iso_a3_eh"
+        },
+        "iso_n3_eh": {
+          "column": "iso_n3_eh"
+        },
+        "label_x": {
+          "column": "label_x"
+        },
+        "label_y": {
+          "column": "label_y"
+        },
+        "level": {
+          "column": "level"
+        },
+        "mapcolor13": {
+          "column": "mapcolor13"
+        },
+        "mapcolor7": {
+          "column": "mapcolor7"
+        },
+        "mapcolor8": {
+          "column": "mapcolor8"
+        },
+        "mapcolor9": {
+          "column": "mapcolor9"
+        },
+        "max_label": {
+          "column": "max_label"
+        },
+        "min_label": {
+          "column": "min_label"
+        },
+        "min_zoom": {
+          "column": "min_zoom"
+        },
+        "name": {
+          "column": "name"
+        },
+        "name_ar": {
+          "column": "name_ar"
+        },
+        "name_bn": {
+          "column": "name_bn"
+        },
+        "name_de": {
+          "column": "name_de"
+        },
+        "name_el": {
+          "column": "name_el"
+        },
+        "name_en": {
+          "column": "name_en"
+        },
+        "name_es": {
+          "column": "name_es"
+        },
+        "name_fa": {
+          "column": "name_fa"
+        },
+        "name_fr": {
+          "column": "name_fr"
+        },
+        "name_he": {
+          "column": "name_he"
+        },
+        "name_hi": {
+          "column": "name_hi"
+        },
+        "name_hu": {
+          "column": "name_hu"
+        },
+        "name_id": {
+          "column": "name_id"
+        },
+        "name_it": {
+          "column": "name_it"
+        },
+        "name_ja": {
+          "column": "name_ja"
+        },
+        "name_ko": {
+          "column": "name_ko"
+        },
+        "name_long": {
+          "column": "name_long"
+        },
+        "name_nl": {
+          "column": "name_nl"
+        },
+        "name_pl": {
+          "column": "name_pl"
+        },
+        "name_pt": {
+          "column": "name_pt"
+        },
+        "name_sv": {
+          "column": "name_sv"
+        },
+        "name_tr": {
+          "column": "name_tr"
+        },
+        "name_uk": {
+          "column": "name_uk"
+        },
+        "name_ur": {
+          "column": "name_ur"
+        },
+        "name_vi": {
+          "column": "name_vi"
+        },
+        "name_zh": {
+          "column": "name_zh"
+        },
+        "name_zht": {
+          "column": "name_zht"
+        },
+        "ne_id": {
+          "column": "ne_id"
+        },
+        "pop_est": {
+          "column": "pop_est"
+        },
+        "pop_rank": {
+          "column": "pop_rank"
+        },
+        "pop_year": {
+          "column": "pop_year"
+        },
+        "scalerank": {
+          "column": "scalerank"
+        },
+        "sov_a3": {
+          "column": "sov_a3"
+        },
+        "sovereignt": {
+          "column": "sovereignt"
+        },
+        "su_a3": {
+          "column": "su_a3"
+        },
+        "su_dif": {
+          "column": "su_dif"
+        },
+        "subunit": {
+          "column": "subunit"
+        },
+        "tiny": {
+          "column": "tiny"
+        },
+        "tlc_diff": {
+          "column": "tlc_diff"
+        },
+        "type": {
+          "column": "type"
+        },
+        "un_a3": {
+          "column": "un_a3"
+        },
+        "wb_a2": {
+          "column": "wb_a2"
+        },
+        "wb_a3": {
+          "column": "wb_a3"
+        },
+        "wikidataid": {
+          "column": "wikidataid"
+        },
+        "woe_id": {
+          "column": "woe_id"
+        },
+        "woe_id_eh": {
+          "column": "woe_id_eh"
+        },
+        "woe_note": {
+          "column": "woe_note"
+        },
+        "x": {
+          "column": "x"
+        }
+      },
+      "fact": "fact_input_001_001",
+      "input_id": "input_001_001",
+      "measure": "matrix_value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {}
+}

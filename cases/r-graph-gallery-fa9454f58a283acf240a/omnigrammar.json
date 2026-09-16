@@ -1,0 +1,140 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-fa9454f58a283acf240a",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "node",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "class",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "sex",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "age",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "categorical",
+        "id": "survived",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "weight",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "passengers",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "group_connections",
+        "dimensions": [
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "source"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "target"
+          }
+        ],
+        "measures": [
+          {
+            "id": "weight",
+            "ref": "weight"
+          }
+        ]
+      },
+      {
+        "id": "titanic_counts",
+        "dimensions": [
+          {
+            "id": "class",
+            "ref": "class"
+          },
+          {
+            "id": "sex",
+            "ref": "sex"
+          },
+          {
+            "id": "age",
+            "ref": "age"
+          },
+          {
+            "id": "survived",
+            "ref": "survived"
+          }
+        ],
+        "measures": [
+          {
+            "id": "passengers",
+            "ref": "passengers"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "source",
+          "target"
+        ],
+        "fact": "group_connections",
+        "id": "group_connections_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "class",
+          "sex",
+          "age",
+          "survived"
+        ],
+        "fact": "titanic_counts",
+        "id": "titanic_counts_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "group_connections",
+      "titanic_counts"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ce637cdeaeb4b328328d9f4e9451274be7f8af856d5b02815cd16c498375c92c"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "r-graph-gallery-6cf5d3a94e94418acadb",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/257-input-formats-for-network-charts.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "literal_edges",
+      "path": "data/literal_edges.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "fact": "literal_edges",
+      "input_id": "literal_edges",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

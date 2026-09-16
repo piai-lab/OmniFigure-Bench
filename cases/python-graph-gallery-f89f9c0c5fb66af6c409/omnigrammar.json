@@ -1,0 +1,68 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-f89f9c0c5fb66af6c409",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "country_name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "install_year",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "water_installations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "country_name",
+            "ref": "country_name"
+          },
+          {
+            "id": "install_year",
+            "ref": "install_year"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "water_installations",
+        "id": "water_installations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "water_installations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "311c67341d0c05b24b494d860a862a6b415e728750318656f82c096b5abd2776"
+}

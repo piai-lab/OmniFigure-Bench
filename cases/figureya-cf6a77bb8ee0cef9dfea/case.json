@@ -1,0 +1,122 @@
+{
+  "id": "figureya-cf6a77bb8ee0cef9dfea",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa48Adonis/FigureYa48Adonis.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_sample_taxon_abundance",
+      "path": "data/primary_sample_taxon_abundance.parquet"
+    },
+    {
+      "id": "primary_sample_environment",
+      "path": "data/primary_sample_environment.parquet"
+    },
+    {
+      "id": "primary_factor_groups",
+      "path": "data/primary_factor_groups.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "sample"
+      },
+      "column_selector": {
+        "include": [
+          "sample1",
+          "sample2",
+          "sample3",
+          "sample4",
+          "sample5",
+          "sample6",
+          "sample7",
+          "sample8",
+          "sample9",
+          "sample10",
+          "sample11",
+          "sample12",
+          "sample13",
+          "sample14",
+          "sample15",
+          "sample16",
+          "sample17",
+          "sample18",
+          "sample19",
+          "sample20"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "taxon": {
+          "column": "tax"
+        }
+      },
+      "fact": "sample_taxon_abundance",
+      "input_id": "primary_sample_taxon_abundance",
+      "measure": "abundance",
+      "measures": {},
+      "mode": "matrix"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "management": {
+          "column": "Management"
+        },
+        "manure": {
+          "column": "Manure"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "sample": {
+          "column": "sample"
+        },
+        "use": {
+          "column": "Use"
+        }
+      },
+      "fact": "sample_environment",
+      "input_id": "primary_sample_environment",
+      "measures": {
+        "a1": {
+          "column": "A1"
+        },
+        "moisture": {
+          "column": "Moisture"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "factor": {
+          "column": "factor"
+        },
+        "factor_group": {
+          "column": "factor_group"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "factor_groups",
+      "input_id": "primary_factor_groups",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

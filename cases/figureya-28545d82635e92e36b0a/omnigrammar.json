@@ -1,0 +1,96 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-28545d82635e92e36b0a",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "evidence_record",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.protein",
+        "id": "protein",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.label",
+        "id": "canonical_name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "location",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.proportion",
+        "id": "localization_score",
+        "value": {
+          "domain": [
+            0,
+            1
+          ],
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "protein_localization_evidence",
+        "dimensions": [
+          {
+            "id": "evidence_record",
+            "ref": "evidence_record"
+          },
+          {
+            "id": "protein",
+            "ref": "protein"
+          },
+          {
+            "id": "canonical_name",
+            "ref": "canonical_name"
+          },
+          {
+            "id": "location",
+            "ref": "location"
+          }
+        ],
+        "measures": [
+          {
+            "id": "localization_score",
+            "ref": "localization_score"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "evidence_record"
+        ],
+        "fact": "protein_localization_evidence",
+        "id": "protein_localization_evidence_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "protein_localization_evidence"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "9733a9c3c7d376f6f8e8b7a42b52dbcc86343b1e33398c30ec1ef97f3075b18f"
+}

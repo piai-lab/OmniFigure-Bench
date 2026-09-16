@@ -1,0 +1,8 @@
+{
+  "id": "t1-bizard-ebea9cbadd3fc871ae3c",
+  "inputs": [
+    "gene-registry.csv",
+    "gene-scores.csv",
+    "pathway-membership.csv"
+  ]
+}

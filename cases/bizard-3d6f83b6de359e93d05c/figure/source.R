@@ -1,0 +1,85 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+sessioninfo::session_info("attached")
+
+#| message: false
+
+# TCGA-BRCA.survival.tsv
+tcga_brca_survival <- readr::read_tsv("data/001-TCGA-BRCA.survival.tsv.gz")
+
+tcga_brca_filtered <- tcga_brca_survival %>%
+  filter(OS.time <= 2000) %>%
+  mutate(month = floor(OS.time / 30))
+
+monthly_death_counts <- tcga_brca_filtered %>%
+  filter(OS == 1) %>%
+  group_by(month) %>%
+  summarise(deaths = n())
+
+# AirPassengers
+AirPassengers <- read.csv(gzfile("data/002-AirPassengers.gz"), check.names=FALSE)
+air_passenger_data <- as.data.frame(AirPassengers)
+
+air_passenger_data$Month <- rep(month.name, 12)
+air_passenger_data$Year <- rep(1949:1960, each=12)
+air_passenger_data$x <- as.numeric(air_passenger_data$x)
+
+air_passenger_long <- air_passenger_data %>%
+  gather(key = "Variable", value = "Value", -Year, -Month)
+
+air_passenger_percentage <- air_passenger_long %>%
+  group_by(Year) %>%
+  mutate(Percentage = Value / sum(Value) * 100) # Calculate the percentage for each month
+
+air_passenger_time_series <- data.frame(datetime = time(AirPassengers), count = as.vector(AirPassengers))
+
+air_passenger_time_series$datetime <- as.Date(air_passenger_time_series$datetime)
+air_passenger_xts <- xts(x = air_passenger_time_series$count, order.by = air_passenger_time_series$datetime) # Creating an XTS object
+
+#| label: fig1BasicPlot
+#| fig-cap: "Basic area plot"
+#| out.width: "95%"
+#| warning: false
+
+# Basic area plot
+p <- ggplot(monthly_death_counts, aes(x = month, y = deaths)) +
+  geom_area() +
+  labs(title = "Cumulative Deaths Over Time",
+       x = "Months",
+       y = "Number of Deaths")
+
+p
+
+#| label: fig2Custom
+#| fig-cap: "Custom area plot"
+#| out.width: "95%"
+#| warning: false
+
+# Custom area plot
+p <- ggplot(monthly_death_counts, aes(x = month, y = deaths)) +
+  geom_area(fill="#69b3a2", alpha=0.4) +
+  geom_line(color="#69b3a2", size=1.2) +
+  geom_point(size=3, color="#69b3a2") +
+  theme_ipsum() +
+  labs(title = "Cumulative Deaths Over Time",
+       x = "Months",
+       y = "Number of Deaths")
+
+p
+
+#| label: fig3Color
+#| fig-cap: "Add gradient colors"
+#| out.width: "95%"
+#| warning: false
+
+# Add gradient colors
+p <- ggplot(monthly_death_counts, aes(x = month, y = deaths)) +  
+  geom_area() +  
+  labs(title = "Cumulative Deaths Over Time",       
+      x = "Months",       
+      y = "Number of Deaths") +  
+  geom_area_pattern(data = monthly_death_counts, 
+                    pattern = "gradient", 
+                    pattern_fill = "white",
+                    pattern_fill2 = "red")
+
+p

@@ -1,0 +1,74 @@
+{
+  "id": "python-graph-gallery-379b4100e7d5643bd085",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-bubble-map-with-arrows.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "earthquake_observations",
+      "path": "data/earthquake_observations.parquet"
+    },
+    {
+      "id": "world_boundaries",
+      "path": "data/world_boundaries.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "date": {
+          "column": "Date"
+        },
+        "latitude": {
+          "column": "Latitude"
+        },
+        "longitude": {
+          "column": "Longitude"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "region": {
+          "column": "Region"
+        },
+        "time_utc": {
+          "column": "Time (utc)"
+        }
+      },
+      "fact": "earthquake_observations",
+      "input_id": "earthquake_observations",
+      "measures": {
+        "depth_km": {
+          "column": "Depth (km)"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "rows",
+      "dimensions": {
+        "geometry": {
+          "column": "geometry"
+        },
+        "name": {
+          "column": "name"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "world_boundaries",
+      "input_id": "world_boundaries",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,37 @@
+{
+  "id": "r-graph-gallery-3676defdb4ddbc42cfe5",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/209-the-options-of-barplot.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "recovered_bar_values",
+      "path": "data/recovered_bar_values.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "category": {
+          "column": "name"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "recovered_bar_values",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

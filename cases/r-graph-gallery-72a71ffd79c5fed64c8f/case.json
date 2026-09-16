@@ -1,0 +1,42 @@
+{
+  "id": "r-graph-gallery-72a71ffd79c5fed64c8f",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/package/chorddiag.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "group_connections",
+      "path": "data/group_connections.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "fact": "group_connections",
+      "input_id": "group_connections",
+      "measures": {
+        "weight": {
+          "column": "weight"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

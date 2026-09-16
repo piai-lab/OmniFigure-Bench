@@ -1,0 +1,64 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-39d440a32e5b4ed343b9",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "structure.category",
+        "id": "category",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "count",
+        "unit": "count",
+        "value": {
+          "domain": [
+            0,
+            null
+          ],
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "category_counts",
+        "dimensions": [
+          {
+            "id": "category",
+            "ref": "category"
+          }
+        ],
+        "measures": [
+          {
+            "id": "count",
+            "ref": "count"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "category"
+        ],
+        "fact": "category_counts",
+        "id": "category_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "category_counts"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "8e63a9d0914491db9390b026dfa6b71194e50625391701e7a31679278bf1efe4"
+}

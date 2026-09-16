@@ -1,0 +1,83 @@
+{
+  "id": "bizard-bc5a580572e1f2bf2a3e",
+  "question": "Use the supplied measurements to produce weight-fuel-economy regression with equation and significance. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "joint_measurements",
+  "intervention": "cohort_split",
+  "family": "71ea933ce9e3d9990ec32143f714c0c7775481e716ce8441daeaf13b5ea8b569",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "wt",
+            "id": "wt",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "mpg",
+            "id": "mpg",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          },
+          {
+            "column": "cyl",
+            "id": "cyl",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "1c4ad12c3d7d0c3c9ead",
+      "inputs": [
+        "1c4ad12c3d7d0c3c9ead/design.csv",
+        "1c4ad12c3d7d0c3c9ead/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "da79136f82f4759eefce",
+      "inputs": [
+        "da79136f82f4759eefce/design.csv",
+        "da79136f82f4759eefce/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

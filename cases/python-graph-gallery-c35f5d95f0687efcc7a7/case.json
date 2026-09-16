@@ -1,0 +1,46 @@
+{
+  "id": "python-graph-gallery-c35f5d95f0687efcc7a7",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/325-map-colour-to-the-edges-of-a-network.ipynb"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "connections",
+      "path": "data/connections.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "edge_type": {
+          "column": "edge_type"
+        },
+        "from": {
+          "column": "from"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "to": {
+          "column": "to"
+        }
+      },
+      "fact": "connections",
+      "input_id": "connections",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

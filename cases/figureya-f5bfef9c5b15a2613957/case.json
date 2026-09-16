@@ -1,0 +1,43 @@
+{
+  "id": "figureya-f5bfef9c5b15a2613957",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa175quadrant/FigureYa175quadrant.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "primary_paired_rna_protein_contrasts",
+      "path": "data/primary_paired_rna_protein_contrasts.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "gene": {
+          "column": "gene"
+        },
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "paired_rna_protein_contrasts",
+      "input_id": "primary_paired_rna_protein_contrasts",
+      "measures": {
+        "mrna_log2_ratio": {
+          "column": "x"
+        },
+        "protein_log2_ratio": {
+          "column": "y"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

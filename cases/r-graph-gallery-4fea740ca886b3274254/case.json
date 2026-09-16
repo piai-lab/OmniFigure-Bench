@@ -1,0 +1,51 @@
+{
+  "id": "r-graph-gallery-4fea740ca886b3274254",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-waffle-for-time-evolution.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "native_storm_observations",
+      "path": "data/native_storm_observations.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "day": {
+          "column": "day"
+        },
+        "hour": {
+          "column": "hour"
+        },
+        "month": {
+          "column": "month"
+        },
+        "name": {
+          "column": "name"
+        },
+        "observation": {
+          "row_index": true
+        },
+        "status": {
+          "column": "status"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "native_storm_observations",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

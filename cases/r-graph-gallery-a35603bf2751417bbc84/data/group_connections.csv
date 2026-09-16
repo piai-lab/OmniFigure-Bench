@@ -1,0 +1,17 @@
+source,target,weight
+black,black,11975
+black,blonde,5871
+black,brown,8916
+black,red,2868
+blonde,black,1951
+blonde,blonde,10048
+blonde,brown,2060
+blonde,red,6171
+brown,black,8010
+brown,blonde,16145
+brown,brown,8090
+brown,red,8045
+red,black,1013
+red,blonde,990
+red,brown,940
+red,red,6907

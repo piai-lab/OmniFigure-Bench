@@ -1,0 +1,11 @@
+type,percent,region,year
+feed,21,Africa,2021
+other,79,Africa,2021
+feed,53,Americas,2021
+other,47,Americas,2021
+feed,32,Asia,2021
+other,68,Asia,2021
+feed,66,Europe,2021
+other,34,Europe,2021
+feed,59,Oceania,2021
+other,41,Oceania,2021

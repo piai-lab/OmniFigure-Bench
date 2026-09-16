@@ -1,0 +1,40 @@
+{
+  "id": "r-graph-gallery-83eba2f083d8102cae32",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/247-network-chart-layouts.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "adjacency",
+      "path": "data/adjacency.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "fact": "adjacency",
+      "input_id": "adjacency",
+      "measures": {
+        "multiplicity": {
+          "column": "multiplicity"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

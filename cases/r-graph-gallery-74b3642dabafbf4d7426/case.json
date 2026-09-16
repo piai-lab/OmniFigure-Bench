@@ -1,0 +1,36 @@
+{
+  "id": "r-graph-gallery-74b3642dabafbf4d7426",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/package/igraph.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "network_edges",
+      "path": "data/network_edges.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "fact": "network_edges",
+      "input_id": "network_edges",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

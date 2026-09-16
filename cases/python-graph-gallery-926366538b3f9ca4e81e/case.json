@@ -1,0 +1,75 @@
+{
+  "id": "python-graph-gallery-926366538b3f9ca4e81e",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/90-heatmaps-with-various-input-format.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "people_feature_values",
+      "path": "data/people_feature_values.parquet"
+    },
+    {
+      "id": "original_square_samples",
+      "path": "data/original_square_samples.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "feature": {
+          "column": "feature"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "people": {
+          "column": "people"
+        }
+      },
+      "fact": "people_feature_values",
+      "input_id": "people_feature_values",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "square_feature"
+      },
+      "column_selector": {
+        "include": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        }
+      },
+      "fact": "original_square_samples",
+      "input_id": "original_square_samples",
+      "measure": "original_square_samples_value",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

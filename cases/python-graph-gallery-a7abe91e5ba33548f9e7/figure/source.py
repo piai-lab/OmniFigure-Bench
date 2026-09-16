@@ -1,0 +1,4 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('# library\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\n# --- dataset 1: just 4 values for 4 groups:\ndf = pd.DataFrame([8,8,1,2], index=[\'a\', \'b\', \'c\', \'d\'], columns=[\'x\'])\n\n# make the plot\ndf.plot(kind=\'pie\', subplots=True, figsize=(8, 8))\n\n# show the plot\n\ndf = pd.read_csv("data/001-python-graph-gallery-a7abe91e5ba33548f9e7.gz", compression="gzip")\n\nplt.show()', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile("# library\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\n# --- dataset 2: 3 columns and rownames\ndf = pd.DataFrame({'var1':[8,3,4,2], 'var2':[1,3,4,1]}, index=['a', 'b', 'c', 'd'] )\n\n# make the multiple plot\ndf.plot(kind='pie', subplots=True, figsize=(16,8))\n\n# show the plot\nplt.show()", 'cell-2', 'exec'), globals(), globals())

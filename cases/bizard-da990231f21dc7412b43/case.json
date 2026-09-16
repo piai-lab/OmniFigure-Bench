@@ -1,0 +1,46 @@
+{
+  "id": "bizard-da990231f21dc7412b43",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Proportion/DicePlot.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "regulation",
+      "path": "data/semantic/regulation.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-sample_dice_miRNA.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "regulation",
+      "fact": "regulation",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "miRNA": {
+          "column": "miRNA"
+        },
+        "compound": {
+          "column": "compound"
+        },
+        "organ": {
+          "column": "organ"
+        },
+        "direction": {
+          "column": "direction"
+        }
+      },
+      "measures": {}
+    }
+  ],
+  "tasks": {}
+}

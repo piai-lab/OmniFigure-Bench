@@ -1,0 +1,6 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import pandas as pd\n# library & dataset\nimport matplotlib.pyplot as plt\nimport seaborn as sns\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\n# with regression\nsns.pairplot(df, kind="reg")\nplt.show()\n\n# without regression\nsns.pairplot(df, kind="scatter")\nplt.show()', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile('# library & dataset\nimport matplotlib.pyplot as plt\nimport seaborn as sns\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\n# left\nsns.pairplot(df, kind="scatter", hue="species", markers=["o", "s", "D"], palette="Set2")\nplt.show()\n\n# right: you can give other arguments with plot_kws.\nsns.pairplot(df, kind="scatter", hue="species", plot_kws=dict(s=80, edgecolor="white", linewidth=2.5))\nplt.show()', 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('# library & dataset\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.read_csv("data/001-iris.gz", compression="gzip")\n\n# Density\nsns.pairplot(df, diag_kind="kde")\n\n# Histogram\nsns.pairplot(df, diag_kind="hist")\n\n# You can custom it as a density plot or histogram so see the related sections\nsns.pairplot(df, diag_kind="kde", diag_kws=dict(shade=True, bw_adjust=.05, vertical=False) )\n\nplt.show()', 'cell-3', 'exec'), globals(), globals())

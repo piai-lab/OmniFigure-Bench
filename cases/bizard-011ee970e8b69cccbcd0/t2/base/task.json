@@ -1,0 +1,83 @@
+{
+  "id": "bizard-011ee970e8b69cccbcd0",
+  "question": "Use the supplied measurements to produce faceted variety-by-treatment boxplots. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "61175e6d7e260154ef3404bdb16a36e87ed76777172fee3d1792767127d197b9",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "variety",
+            "id": "variety",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "treatment",
+            "id": "treatment",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "note",
+            "id": "note",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "a714d8006d1bbc6f2dd4",
+      "inputs": [
+        "a714d8006d1bbc6f2dd4/design.csv",
+        "a714d8006d1bbc6f2dd4/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "d55afeeb0aa907b239ad",
+      "inputs": [
+        "d55afeeb0aa907b239ad/design.csv",
+        "d55afeeb0aa907b239ad/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

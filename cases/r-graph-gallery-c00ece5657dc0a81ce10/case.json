@@ -1,0 +1,47 @@
+{
+  "id": "r-graph-gallery-c00ece5657dc0a81ce10",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/package/ggrepel.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "input_002_002",
+      "path": "data/input_002_002.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "Species": {
+          "column": "Species"
+        },
+        "flower": {
+          "row_index": true
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "input_002_002",
+      "measures": {
+        "Sepal.Length": {
+          "column": "Sepal.Length"
+        },
+        "Sepal.Width": {
+          "column": "Sepal.Width"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

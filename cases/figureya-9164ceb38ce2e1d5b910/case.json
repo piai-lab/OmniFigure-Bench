@@ -1,0 +1,46 @@
+{
+  "id": "figureya-9164ceb38ce2e1d5b910",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa55plus_pancancer_boxplot/FigureYa55plus_pancancer_boxplot.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "primary_pancancer_tp53",
+      "path": "data/primary_pancancer_tp53.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "source_row": {
+          "column": "source_row"
+        },
+        "tissue": {
+          "column": "tissue"
+        },
+        "type2": {
+          "column": "type2"
+        }
+      },
+      "fact": "pancancer_tp53",
+      "input_id": "primary_pancancer_tp53",
+      "measures": {
+        "tp53_expression": {
+          "column": "tpm"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,52 @@
+{
+  "id": "python-graph-gallery-6031595df23588d68bd7",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/252-baseline-options-for-stacked-area-chart.ipynb"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "raw_series",
+      "path": "data/raw_series.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "step": {
+          "column": "step"
+        }
+      },
+      "fact": "raw_series",
+      "input_id": "raw_series",
+      "measures": {
+        "series_0": {
+          "column": "series_0"
+        },
+        "series_1": {
+          "column": "series_1"
+        },
+        "series_2": {
+          "column": "series_2"
+        },
+        "series_3": {
+          "column": "series_3"
+        },
+        "series_4": {
+          "column": "series_4"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

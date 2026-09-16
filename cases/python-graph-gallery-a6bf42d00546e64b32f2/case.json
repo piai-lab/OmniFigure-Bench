@@ -1,0 +1,49 @@
+{
+  "id": "python-graph-gallery-a6bf42d00546e64b32f2",
+  "source": {
+    "name": "python-graph-gallery",
+    "url": "https://github.com/holtzy/The-Python-Graph-Gallery/blob/64424bccec3d0340a6dcf7763b37a78e468d45c9/src/notebooks/web-circular-lollipop-plot-with-matplotlib.ipynb"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "password_cracking_values",
+      "path": "data/password_cracking_values.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.py",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "category": {
+          "column": "category"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "password": {
+          "column": "password"
+        },
+        "time_unit": {
+          "column": "time_unit"
+        }
+      },
+      "fact": "password_cracking_values",
+      "input_id": "password_cracking_values",
+      "measures": {
+        "rank": {
+          "column": "rank"
+        },
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,117 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-1939ecf2f92a0dffa73b",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.cell_type",
+        "id": "cell_type",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "immune_score",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.hazard_ratio",
+        "id": "hazard_ratio",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.p_value",
+        "id": "logrank_p",
+        "value": {
+          "domain": [
+            0,
+            1
+          ],
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "immune_profiles",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "cell_type",
+            "ref": "cell_type"
+          }
+        ],
+        "measures": [
+          {
+            "id": "immune_score",
+            "ref": "immune_score"
+          }
+        ]
+      },
+      {
+        "id": "supplied_survival_results",
+        "dimensions": [
+          {
+            "id": "cell_type",
+            "ref": "cell_type"
+          }
+        ],
+        "measures": [
+          {
+            "id": "hazard_ratio",
+            "ref": "hazard_ratio"
+          },
+          {
+            "id": "logrank_p",
+            "ref": "logrank_p"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "sample",
+          "cell_type"
+        ],
+        "fact": "immune_profiles",
+        "id": "immune_profiles_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "cell_type"
+        ],
+        "fact": "supplied_survival_results",
+        "id": "supplied_survival_results_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "immune_profiles",
+      "supplied_survival_results"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "178bdbad23901642e0db1bcc2f74277d17298dba1ca98cec5d592e6cb72b8df1"
+}

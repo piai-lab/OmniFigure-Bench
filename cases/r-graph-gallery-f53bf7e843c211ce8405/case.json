@@ -1,0 +1,40 @@
+{
+  "id": "r-graph-gallery-f53bf7e843c211ce8405",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/257-input-formats-for-network-charts.Rmd"
+  },
+  "level": "general",
+  "inputs": [
+    {
+      "id": "bipartite_incidence",
+      "path": "data/bipartite_incidence.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "fact": "bipartite_incidence",
+      "input_id": "bipartite_incidence",
+      "measures": {
+        "multiplicity": {
+          "column": "multiplicity"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

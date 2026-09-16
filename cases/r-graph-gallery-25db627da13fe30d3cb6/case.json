@@ -1,0 +1,73 @@
+{
+  "id": "r-graph-gallery-25db627da13fe30d3cb6",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/package/geomtextpath.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "input_002_002",
+      "path": "data/input_002_002.csv"
+    },
+    {
+      "id": "authored_reference_values",
+      "path": "data/authored_reference_values.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "vehicle": {
+          "column": ".row"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "input_002_002",
+      "measures": {
+        "disp": {
+          "column": "disp"
+        },
+        "mpg": {
+          "column": "mpg"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "reference": {
+          "column": "reference"
+        }
+      },
+      "fact": "authored_reference_values",
+      "input_id": "authored_reference_values",
+      "measures": {
+        "displacement_threshold": {
+          "column": "displacement_threshold"
+        },
+        "mpg_threshold": {
+          "column": "mpg_threshold"
+        },
+        "partition_intercept": {
+          "column": "partition_intercept"
+        },
+        "partition_slope": {
+          "column": "partition_slope"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

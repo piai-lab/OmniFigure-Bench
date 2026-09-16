@@ -1,0 +1,7 @@
+opaque_id,entity,context,role,value
+f0932f4cb9017949,B,"{""frame"":""a""}",values,2
+25dc228e26328822,A,"{""frame"":""a""}",values,3
+e8535443500034de,A,"{""frame"":""b""}",values,5
+bb42a8d877f84a1b,C,"{""frame"":""b""}",values,7
+1dcb049290c8e7c6,C,"{""frame"":""a""}",values,4
+ca1d10335b726cfb,B,"{""frame"":""b""}",values,3

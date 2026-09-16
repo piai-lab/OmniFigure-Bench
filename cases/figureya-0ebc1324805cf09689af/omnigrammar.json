@@ -1,0 +1,147 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-0ebc1324805cf09689af",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "survival_reduction",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.log_fold_change",
+        "id": "log2_fold_change",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.p_value",
+        "id": "p_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "gbm_provided_expression_statistics",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": [
+          {
+            "id": "log2_fold_change",
+            "ref": "log2_fold_change"
+          },
+          {
+            "id": "p_value",
+            "ref": "p_value"
+          }
+        ]
+      },
+      {
+        "id": "gsc_provided_expression_statistics",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          }
+        ],
+        "measures": [
+          {
+            "id": "log2_fold_change",
+            "ref": "log2_fold_change"
+          },
+          {
+            "id": "p_value",
+            "ref": "p_value"
+          }
+        ]
+      },
+      {
+        "id": "gene_survival_annotation",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "survival_reduction",
+            "ref": "survival_reduction"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "gbm_provided_expression_statistics",
+        "id": "gbm_provided_expression_statistics_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "gsc_provided_expression_statistics",
+        "id": "gsc_provided_expression_statistics_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "gene_survival_annotation",
+        "id": "gene_survival_annotation_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "gbm_provided_expression_statistics",
+      "gsc_provided_expression_statistics",
+      "gene_survival_annotation"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "d1b7c0ad28b6aea9267d7c7106c1fb574f0f0f4258a7e8e5249f1ed2469f4307"
+}

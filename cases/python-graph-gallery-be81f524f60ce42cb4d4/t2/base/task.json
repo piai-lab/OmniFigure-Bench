@@ -1,0 +1,87 @@
+{
+  "id": "python-graph-gallery-be81f524f60ce42cb4d4",
+  "question": "Reproduce the source program's pairwise feature scatter and regression panels using sepal_length, sepal_width, petal_length, petal_width measured on the same observational units. grain identifies observation values or separate variable-value frequencies; n is the number of observations represented. unit identifies a record at its stated grain, not a matching rank across marginal distributions.",
+  "relation": "joint_observation_incidence",
+  "intervention": "marginalization",
+  "family": "7f4a400e943a882c47f2a3d22071d564f0efaddb3b9700008b8b89adf8d0110c",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "measurements.parquet",
+        "key": [
+          "unit",
+          "variable"
+        ],
+        "fields": [
+          {
+            "column": "sepal_length",
+            "id": "sepal_length",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "sepal_width",
+            "id": "sepal_width",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "petal_length",
+            "id": "petal_length",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          },
+          {
+            "column": "petal_width",
+            "id": "petal_width",
+            "kind": "measure",
+            "concept": "measure",
+            "value_kind": "number"
+          }
+        ],
+        "layout": "long",
+        "variable_column": "variable",
+        "value_column": "value",
+        "grain_column": "grain",
+        "count_column": "n"
+      },
+      {
+        "file": "metadata.parquet",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "species",
+            "id": "species",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      }
+    ],
+    "groups": []
+  },
+  "samples": [
+    {
+      "id": "5bbd3edee720e2df12c8",
+      "inputs": [
+        "5bbd3edee720e2df12c8/measurements.parquet",
+        "5bbd3edee720e2df12c8/metadata.parquet"
+      ],
+      "compatible": true
+    },
+    {
+      "id": "b7e170fce55925b9e0c6",
+      "inputs": [
+        "b7e170fce55925b9e0c6/measurements.parquet",
+        "b7e170fce55925b9e0c6/metadata.parquet"
+      ],
+      "compatible": false
+    }
+  ]
+}

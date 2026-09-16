@@ -1,0 +1,50 @@
+{
+  "id": "r-graph-gallery-9b8c0e3ac3cbd46b1df6",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/95-violin-plot-with-ggplot2.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "iris_observations",
+      "path": "data/iris_observations.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "column_dimension": {
+        "from": "header",
+        "ref": "feature"
+      },
+      "column_selector": {
+        "include": [
+          "Sepal.Length",
+          "Sepal.Width",
+          "Petal.Length",
+          "Petal.Width"
+        ]
+      },
+      "combine": "columns",
+      "dimensions": {
+        "flower": {
+          "column": "sample"
+        }
+      },
+      "fact": "primary_observations",
+      "input_id": "iris_observations",
+      "measure": "length",
+      "measures": {},
+      "mode": "matrix"
+    }
+  ],
+  "tasks": {
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

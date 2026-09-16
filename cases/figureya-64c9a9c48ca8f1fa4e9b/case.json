@@ -1,0 +1,40 @@
+{
+  "id": "figureya-64c9a9c48ca8f1fa4e9b",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa103coAbundant/FigureYa103coAbundant.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "expression",
+      "path": "data/expression.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "feature": {
+          "column": "feature"
+        },
+        "sample": {
+          "column": "sample"
+        }
+      },
+      "fact": "expression",
+      "input_id": "expression",
+      "measures": {
+        "expression": {
+          "column": "expression"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

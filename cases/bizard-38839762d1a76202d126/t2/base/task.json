@@ -1,0 +1,83 @@
+{
+  "id": "bizard-38839762d1a76202d126",
+  "question": "Use the supplied measurements to produce treatment-faceted variety response distributions. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_distribution",
+  "intervention": "cohort_split",
+  "family": "9c5dba41fe7c94e0a8c86e094cd2f605552d8a51f8fb94fe95aad83c86b06d89",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "variety",
+            "id": "variety",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          },
+          {
+            "column": "treatment",
+            "id": "treatment",
+            "kind": "dimension",
+            "concept": "structure.group",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "note",
+            "id": "note",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "4d4792d139047a14028b",
+      "inputs": [
+        "4d4792d139047a14028b/design.csv",
+        "4d4792d139047a14028b/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "b4ec2c4aeb7afb83bfd8",
+      "inputs": [
+        "b4ec2c4aeb7afb83bfd8/design.csv",
+        "b4ec2c4aeb7afb83bfd8/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

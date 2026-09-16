@@ -1,0 +1,42 @@
+{
+  "id": "r-graph-gallery-a922fd9081f808ffa75a",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-dumbbell-chart-with-a-gap-column.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "party_percentages",
+      "path": "data/party_percentages.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "labels": {
+          "column": "labels"
+        },
+        "name": {
+          "column": "name"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "party_percentages",
+      "measures": {
+        "value": {
+          "column": "value"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

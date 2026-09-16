@@ -1,0 +1,62 @@
+{
+  "id": "bizard-1485b168c74c1a5a25dc",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Clinics/MetaForestPlot.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "primary_observations",
+      "path": "data/semantic/primary_observations.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-dataset.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "primary_observations",
+      "fact": "primary_observations",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "study": {
+          "column": "study"
+        },
+        "effect_type": {
+          "column": "effect_type"
+        },
+        "event_pair_label": {
+          "column": "event_pair_label"
+        },
+        "p_comparator": {
+          "column": "p_comparator"
+        }
+      },
+      "measures": {
+        "estimate": {
+          "column": "estimate"
+        },
+        "lower": {
+          "column": "lower"
+        },
+        "upper": {
+          "column": "upper"
+        },
+        "sample_size": {
+          "column": "sample_size"
+        },
+        "reported_p_value": {
+          "column": "reported_p_value"
+        }
+      }
+    }
+  ],
+  "tasks": {}
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-6af603aa78263c05e052",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "friendship_record",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "node",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "unit": "year",
+        "value": {
+          "kind": "ordinal"
+        }
+      }
+    ],
+    "measures": [],
+    "facts": [
+      {
+        "id": "friendship",
+        "dimensions": [
+          {
+            "id": "friendship_record",
+            "ref": "friendship_record"
+          },
+          {
+            "id": "source",
+            "ref": "node",
+            "role": "source"
+          },
+          {
+            "id": "target",
+            "ref": "node",
+            "role": "target"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "friendship_record"
+        ],
+        "fact": "friendship",
+        "id": "friendship_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "friendship"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "3817b9764269349337aae25389e711ecb1d0e8d80e6672c1c6d7a99aec032769"
+}

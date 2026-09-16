@@ -1,0 +1,92 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-9164ceb38ce2e1d5b910",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "source_row",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "tissue",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "type2",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.expression",
+        "id": "tp53_expression",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "pancancer_tp53",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "source_row",
+            "ref": "source_row"
+          },
+          {
+            "id": "tissue",
+            "ref": "tissue"
+          },
+          {
+            "id": "type2",
+            "ref": "type2"
+          }
+        ],
+        "measures": [
+          {
+            "id": "tp53_expression",
+            "ref": "tp53_expression"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "pancancer_tp53",
+        "id": "pancancer_tp53_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "pancancer_tp53"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "e507796c7493da3db069556b2d9e9387292d386825297f023d62e50e2fd989cc"
+}

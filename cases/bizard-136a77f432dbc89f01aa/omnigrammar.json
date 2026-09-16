@@ -1,0 +1,72 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-136a77f432dbc89f01aa",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "carat",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "carat"
+      },
+      {
+        "id": "price",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number"
+        },
+        "unit": "USD"
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          }
+        ],
+        "measures": [
+          {
+            "id": "carat",
+            "ref": "carat"
+          },
+          {
+            "id": "price",
+            "ref": "price"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "primary_observations",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "ebe3e7d0f8390fcfa98ba9484b3d1f7a5e16f0c50b4bf4b60229071f4acbf860"
+}

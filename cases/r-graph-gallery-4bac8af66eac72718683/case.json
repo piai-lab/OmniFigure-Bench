@@ -1,0 +1,48 @@
+{
+  "id": "r-graph-gallery-4bac8af66eac72718683",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/340-custom-your-dendrogram-with-dendextend.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "vehicle_observations",
+      "path": "data/vehicle_observations.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "vehicle": {
+          "column": "vehicle"
+        }
+      },
+      "fact": "vehicle_observations",
+      "input_id": "vehicle_observations",
+      "measures": {
+        "cyl": {
+          "column": "cyl"
+        },
+        "disp": {
+          "column": "disp"
+        },
+        "mpg": {
+          "column": "mpg"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json",
+    "t2": [
+      "t2/base/task.json"
+    ]
+  }
+}

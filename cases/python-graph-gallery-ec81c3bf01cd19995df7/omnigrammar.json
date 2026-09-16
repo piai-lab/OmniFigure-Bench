@@ -1,0 +1,169 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-ec81c3bf01cd19995df7",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "country",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "parent_company",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "empty",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "hdpe",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "ldpe",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "o",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "pet",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "pp",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "ps",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "pvc",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "plastic_audit_observations",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          },
+          {
+            "id": "parent_company",
+            "ref": "parent_company"
+          }
+        ],
+        "measures": [
+          {
+            "id": "empty",
+            "ref": "empty"
+          },
+          {
+            "id": "hdpe",
+            "ref": "hdpe"
+          },
+          {
+            "id": "ldpe",
+            "ref": "ldpe"
+          },
+          {
+            "id": "o",
+            "ref": "o"
+          },
+          {
+            "id": "pet",
+            "ref": "pet"
+          },
+          {
+            "id": "pp",
+            "ref": "pp"
+          },
+          {
+            "id": "ps",
+            "ref": "ps"
+          },
+          {
+            "id": "pvc",
+            "ref": "pvc"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "plastic_audit_observations",
+        "id": "plastic_audit_observations_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "plastic_audit_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "61ccf9eeffeea6ed9d0827a804f80c3567a6296262769bd01e6c914d737355a8"
+}

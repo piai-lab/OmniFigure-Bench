@@ -1,0 +1,83 @@
+{
+  "id": "bizard-681131a161fd93e82f92",
+  "question": "Use the supplied measurements to produce species-specific male-female mean flipper-length dumbbells. Each unit denotes one source observation; files can be combined by unit.",
+  "relation": "conditional_summary",
+  "intervention": "cohort_split",
+  "family": "7cfa3479da86f6dedfa166e5d703705b0d16c128e672d48cbc9cdec2e58970a8",
+  "semantics": {
+    "inputs": [
+      {
+        "file": "design.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "species",
+            "id": "species",
+            "kind": "dimension",
+            "concept": "bio.taxon",
+            "value_kind": "category"
+          },
+          {
+            "column": "sex",
+            "id": "sex",
+            "kind": "dimension",
+            "concept": "categorical",
+            "value_kind": "category"
+          }
+        ]
+      },
+      {
+        "file": "measurements.csv",
+        "key": [
+          "unit"
+        ],
+        "fields": [
+          {
+            "column": "unit",
+            "id": "unit",
+            "kind": "dimension",
+            "concept": "entity",
+            "value_kind": "category"
+          },
+          {
+            "column": "flipper_length_mm",
+            "id": "flipper_length_mm",
+            "kind": "measure",
+            "concept": "quantitative",
+            "value_kind": "number"
+          }
+        ]
+      }
+    ],
+    "join_keys": [
+      "unit"
+    ]
+  },
+  "samples": [
+    {
+      "id": "e9979cf54219f82f0633",
+      "inputs": [
+        "e9979cf54219f82f0633/design.csv",
+        "e9979cf54219f82f0633/measurements.csv"
+      ],
+      "compatible": false
+    },
+    {
+      "id": "f39336cfe21498f63076",
+      "inputs": [
+        "f39336cfe21498f63076/design.csv",
+        "f39336cfe21498f63076/measurements.csv"
+      ],
+      "compatible": true
+    }
+  ]
+}

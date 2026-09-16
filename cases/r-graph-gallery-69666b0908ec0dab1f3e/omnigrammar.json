@@ -1,0 +1,141 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-69666b0908ec0dab1f3e",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "player",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "geo.country",
+        "id": "country_code",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "first_title_year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "last_title_year",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "australian_open",
+        "unit": "titles",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "french_open",
+        "unit": "titles",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "us_open",
+        "unit": "titles",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "wimbledon",
+        "unit": "titles",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "titles",
+        "unit": "titles",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "player",
+            "ref": "player"
+          },
+          {
+            "id": "country_code",
+            "ref": "country_code"
+          },
+          {
+            "id": "first_title_year",
+            "ref": "first_title_year"
+          },
+          {
+            "id": "last_title_year",
+            "ref": "last_title_year"
+          }
+        ],
+        "measures": [
+          {
+            "id": "australian_open",
+            "ref": "australian_open"
+          },
+          {
+            "id": "french_open",
+            "ref": "french_open"
+          },
+          {
+            "id": "us_open",
+            "ref": "us_open"
+          },
+          {
+            "id": "wimbledon",
+            "ref": "wimbledon"
+          },
+          {
+            "id": "titles",
+            "ref": "titles"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "player"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "0b5fefd21bea15f37b559ed3f4c8bf33dc8f2d9c4ed6fb27eaae768257c6718b"
+}

@@ -1,0 +1,10 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('import pandas as pd\nimport matplotlib.pyplot as plt', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile("url = 'https://raw.githubusercontent.com/holtzy/The-Python-Graph-Gallery/master/static/data/gapminderData.csv'\ndf = pd.read_csv(url)", 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('df.plot.scatter(\'lifeExp\', # x-axis\n                \'gdpPercap\', # y-axis\n                grid=True, # Add a grid in the background\n               )\n\ndf = pd.read_csv("data/001-python-graph-gallery-efd51f81a3941a6d99b1.gz", compression="gzip")\n\nplt.show()', 'cell-3', 'exec'), globals(), globals())
+
+exec(compile("ax = df.plot.scatter('lifeExp', # x-axis\n                     'gdpPercap', # y-axis\n                     figsize=(7,6)\n                    )\n\n# Add title and labels ('\\n' allow us to jump rows)\nax.set_title('Scatter plot\\nwith pandas',\n             weight='bold')\nax.set_xlabel('Life Expectancy')\nax.set_ylabel('GDP per capita',\n              rotation=45) # rotate 45°\n\n# Show the plot\nplt.show()", 'cell-4', 'exec'), globals(), globals())
+
+exec(compile("# Create the scatter plot with custom markers\nax = df.plot.scatter('lifeExp', # x-axis\n                     'gdpPercap', # y-axis\n                     figsize=(7,6),\n                     marker=',',  # Use circles as markers\n                     color='orange',  # Marker color\n                     edgecolor='black',  # Marker edge color\n                     s=40,  # Marker size\n                     alpha=0.6,  # Marker transparency\n                     linewidth=0.7, # Width of the edges\n                     grid=True\n                    )\n\n# Add title and labels ('\\n' allows us to jump rows)\nax.set_title('Customized Scatter Plot\\nwith pandas', weight='bold')\nax.set_xlabel('Life Expectancy')\nax.set_ylabel('GDP per capita', rotation=45)\n\n# Show the plot\nplt.show()", 'cell-5', 'exec'), globals(), globals())

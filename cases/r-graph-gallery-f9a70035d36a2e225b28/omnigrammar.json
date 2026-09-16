@@ -1,0 +1,140 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-f9a70035d36a2e225b28",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "geo.country",
+        "id": "country",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "energy_source",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "reference",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "reference_year",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "consumption",
+        "unit": "TWh",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.proportion",
+        "id": "share",
+        "unit": "percent",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_values",
+        "dimensions": [
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "year",
+            "ref": "year"
+          },
+          {
+            "id": "energy_source",
+            "ref": "energy_source"
+          }
+        ],
+        "measures": [
+          {
+            "id": "consumption",
+            "ref": "consumption"
+          }
+        ]
+      },
+      {
+        "id": "authored_reference",
+        "dimensions": [
+          {
+            "id": "country",
+            "ref": "country"
+          },
+          {
+            "id": "reference",
+            "ref": "reference"
+          },
+          {
+            "id": "reference_year",
+            "ref": "reference_year"
+          }
+        ],
+        "measures": [
+          {
+            "id": "share",
+            "ref": "share"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "country",
+          "year",
+          "energy_source"
+        ],
+        "fact": "primary_values",
+        "id": "primary_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "country",
+          "reference",
+          "reference_year"
+        ],
+        "fact": "authored_reference",
+        "id": "reference_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_values",
+      "authored_reference"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "f5d4ab36f4287a97e65f91cd3885d448b4386834d49b83ab9e540f5961fa4117"
+}

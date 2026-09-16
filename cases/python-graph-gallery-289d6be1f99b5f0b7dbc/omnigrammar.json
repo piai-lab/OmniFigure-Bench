@@ -1,0 +1,114 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "python-graph-gallery-289d6be1f99b5f0b7dbc",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "name",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "sex",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "year_of_mission",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "structure.category",
+        "id": "year_of_birth",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "hours_mission",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "total_number_of_missions",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "astronaut_missions",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "name",
+            "ref": "name"
+          },
+          {
+            "id": "sex",
+            "ref": "sex"
+          },
+          {
+            "id": "year_of_mission",
+            "ref": "year_of_mission"
+          },
+          {
+            "id": "year_of_birth",
+            "ref": "year_of_birth"
+          }
+        ],
+        "measures": [
+          {
+            "id": "hours_mission",
+            "ref": "hours_mission"
+          },
+          {
+            "id": "total_number_of_missions",
+            "ref": "total_number_of_missions"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "astronaut_missions",
+        "id": "astronaut_missions_row_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "astronaut_missions"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "44d32a4fb09b13f628731ecec4d6949a0e362da75b525b3d39f24dd828121f4b"
+}

@@ -1,0 +1,112 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-5753dabf1c90fef8d804",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "pam50",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "cohort",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.expression",
+        "id": "expression",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "expression",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          }
+        ],
+        "measures": [
+          {
+            "id": "expression",
+            "ref": "expression"
+          }
+        ]
+      },
+      {
+        "id": "sample_metadata",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "pam50",
+            "ref": "pam50"
+          },
+          {
+            "id": "cohort",
+            "ref": "cohort"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "gene",
+          "sample"
+        ],
+        "fact": "expression",
+        "id": "expression_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "sample"
+        ],
+        "fact": "sample_metadata",
+        "id": "sample_metadata_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "expression",
+      "sample_metadata"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "64e7d4d108e7dd5c3dc2b307b79d366c730e629b7075704504edad4b57d0c38e"
+}

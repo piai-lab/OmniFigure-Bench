@@ -1,0 +1,114 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-7666b619bcf60e7646eb",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "module",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.feature",
+        "id": "transcript",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.order",
+        "id": "source_block",
+        "value": {
+          "kind": "ordinal"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.expression",
+        "id": "tpm",
+        "unit": "TPM",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "module_expression",
+        "dimensions": [
+          {
+            "id": "module",
+            "ref": "module"
+          },
+          {
+            "id": "transcript",
+            "ref": "transcript"
+          },
+          {
+            "id": "sample",
+            "ref": "sample"
+          }
+        ],
+        "measures": [
+          {
+            "id": "tpm",
+            "ref": "tpm"
+          }
+        ]
+      },
+      {
+        "id": "source_sample_blocks",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "source_block",
+            "ref": "source_block"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "module",
+          "transcript",
+          "sample"
+        ],
+        "fact": "module_expression",
+        "id": "module_expression_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "sample"
+        ],
+        "fact": "source_sample_blocks",
+        "id": "source_sample_blocks_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "module_expression",
+      "source_sample_blocks"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "81311f7b7de6e8cffbb66c4d4f779254b16a01f27b3f8283189cf838d71130d5"
+}

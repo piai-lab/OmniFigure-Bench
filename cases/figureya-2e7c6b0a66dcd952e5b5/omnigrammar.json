@@ -1,0 +1,125 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-2e7c6b0a66dcd952e5b5",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "entity",
+        "id": "observation",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "structure.group",
+        "id": "gene_group",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "n_ilc",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "total_ilc",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "n_idc",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measurement.count",
+        "id": "total_idc",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "statistics.p_value",
+        "id": "pvalue",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "provided_subtype_alteration_counts",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "gene_group",
+            "ref": "gene_group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "n_ilc",
+            "ref": "n_ilc"
+          },
+          {
+            "id": "total_ilc",
+            "ref": "total_ilc"
+          },
+          {
+            "id": "n_idc",
+            "ref": "n_idc"
+          },
+          {
+            "id": "total_idc",
+            "ref": "total_idc"
+          },
+          {
+            "id": "pvalue",
+            "ref": "pvalue"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "observation"
+        ],
+        "fact": "provided_subtype_alteration_counts",
+        "id": "provided_subtype_alteration_counts_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "provided_subtype_alteration_counts"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "b7e8a219a106decb7df8164b65657606667db60e1856e642c42e8e1468a00b0d"
+}

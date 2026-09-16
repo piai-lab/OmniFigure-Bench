@@ -1,0 +1,79 @@
+{
+  "id": "bizard-ce299a4cefe2141eace5",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Animation/Interactivity.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "input_001_001",
+      "path": "data/001-data.csv.gz"
+    },
+    {
+      "id": "input_002_002",
+      "path": "data/002-covid_all.csv.gz"
+    },
+    {
+      "id": "input_003_003",
+      "path": "data/003-covid_China.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "sample": {
+          "column": "Sample"
+        }
+      },
+      "fact": "fact_input_001_001",
+      "input_id": "input_001_001",
+      "measures": {
+        "composite": {
+          "column": "Composite"
+        },
+        "standardized_level": {
+          "column": "Standardized_Level"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {},
+      "fact": "fact_input_002_002",
+      "input_id": "input_002_002",
+      "measures": {
+        "x": {
+          "column": "X"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "time_2": {
+          "column": "time"
+        }
+      },
+      "fact": "fact_input_003_003",
+      "input_id": "input_003_003",
+      "measures": {
+        "count_2": {
+          "column": "count"
+        },
+        "item_3": {
+          "column_index": 0
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

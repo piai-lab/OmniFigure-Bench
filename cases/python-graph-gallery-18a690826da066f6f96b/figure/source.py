@@ -1,0 +1,8 @@
+# Standard inputs materialized by OmniFigure Corpus 1.13.0.
+exec(compile('# import libraries\nimport seaborn as sns\nimport matplotlib.pyplot as plt\n\n# set plot style: grey grid in the background:\nsns.set_theme(style="darkgrid")\n\n# load dataset\ntips = pd.read_csv("data/001-tips.gz", compression="gzip")\n\n# Set the figure size\nplt.figure(figsize=(10, 7))\n\n# plot a bar chart\nsns.barplot(\n    x="total_bill", \n    y="day", \n    data=tips, \n    estimator=sum, \n    ci=None, \n    color=\'#69b3a2\');', 'cell-1', 'exec'), globals(), globals())
+
+exec(compile('# Set the figure size\nplt.figure(figsize=(14, 10))\n\n# plot a bar chart\nsns.barplot(\n    y="total_bill", \n    x="day", \n    data=tips, \n    estimator=sum, \n    ci=None, \n    color=\'#69b3a2\');', 'cell-2', 'exec'), globals(), globals())
+
+exec(compile('# Set the figure size\nplt.figure(figsize=(14, 10))\n\n# plot a bar chart with given order of bars ["Fri","Thur","Sun","Sat"]\nsns.barplot(\n    x="total_bill", \n    y="day", \n    data=tips, \n    estimator=sum, \n    ci=None, \n    order=["Fri","Thur","Sun","Sat"], \n    color=\'#69b3a2\'\n);', 'cell-3', 'exec'), globals(), globals())
+
+exec(compile('# Create a dataframe\nimport pandas as pd\ndf = pd.DataFrame({\n        \'group\': [\'A\', \'B\', \'C\', \'D\', \'E\', \'F\', \'G\'],\n        \'value\': [1, 10, 39, 23, 3, 42, 12]\n})\n\n# Set the figure size\nplt.figure(figsize=(14, 10))\n\n# Reorder this data frame\ndf = df.sort_values([\'value\'], ascending=False).reset_index(drop=True)\n\n# Make a barplot\nsns.barplot(\n    x="value", \n    y="group", \n    data=df, \n    estimator=sum, \n    ci=None, \n    color=\'#69b3a2\'\n);', 'cell-4', 'exec'), globals(), globals())

@@ -1,0 +1,48 @@
+{
+  "id": "r-graph-gallery-0a77f216c71dbcd4d6a5",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/web-line-chart-with-labels-at-end-of-line.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "raw_big_mac_prices",
+      "path": "data/raw_big_mac_prices.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "date": {
+          "column": "date"
+        },
+        "iso_a3": {
+          "column": "iso_a3"
+        },
+        "name": {
+          "column": "name"
+        },
+        "reference_year": {
+          "column": "reference_year"
+        }
+      },
+      "fact": "primary_values",
+      "input_id": "raw_big_mac_prices",
+      "measures": {
+        "dollar_price": {
+          "column": "dollar_price"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

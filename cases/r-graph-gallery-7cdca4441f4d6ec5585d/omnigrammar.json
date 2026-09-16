@@ -1,0 +1,71 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "r-graph-gallery-7cdca4441f4d6ec5585d",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "temporal.timepoint",
+        "id": "day",
+        "value": {
+          "kind": "datetime"
+        }
+      },
+      {
+        "concept": "temporal.timepoint",
+        "id": "Month",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "daily_mean_temperature",
+        "unit": "degF",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "primary_observations",
+        "dimensions": [
+          {
+            "id": "day",
+            "ref": "day"
+          },
+          {
+            "id": "Month",
+            "ref": "Month"
+          }
+        ],
+        "measures": [
+          {
+            "id": "daily_mean_temperature",
+            "ref": "daily_mean_temperature"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "day"
+        ],
+        "fact": "primary_observations",
+        "id": "primary_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "primary_observations"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "81d8c9ca5f66147599136044aab6dd9460e800be2644f9213db9fb446b4b91ab"
+}

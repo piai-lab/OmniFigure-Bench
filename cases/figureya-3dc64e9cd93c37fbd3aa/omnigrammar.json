@@ -1,0 +1,154 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-3dc64e9cd93c37fbd3aa",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.sample",
+        "id": "sample",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.feature",
+        "id": "immune_feature",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "risk_group",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "method",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "bio.cell_type",
+        "id": "cell_type",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measure",
+        "id": "immune_estimate",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "risk_score",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "immune_estimates",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "immune_feature",
+            "ref": "immune_feature"
+          }
+        ],
+        "measures": [
+          {
+            "id": "immune_estimate",
+            "ref": "immune_estimate"
+          }
+        ]
+      },
+      {
+        "id": "risk_annotations",
+        "dimensions": [
+          {
+            "id": "sample",
+            "ref": "sample"
+          },
+          {
+            "id": "risk_group",
+            "ref": "risk_group"
+          }
+        ],
+        "measures": [
+          {
+            "id": "risk_score",
+            "ref": "risk_score"
+          }
+        ]
+      },
+      {
+        "id": "immune_methods",
+        "dimensions": [
+          {
+            "id": "immune_feature",
+            "ref": "immune_feature"
+          },
+          {
+            "id": "method",
+            "ref": "method"
+          },
+          {
+            "id": "cell_type",
+            "ref": "cell_type"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "sample",
+          "immune_feature"
+        ],
+        "fact": "immune_estimates",
+        "id": "immune_estimates_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "sample"
+        ],
+        "fact": "risk_annotations",
+        "id": "risk_annotations_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "immune_feature"
+        ],
+        "fact": "immune_methods",
+        "id": "immune_methods_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "immune_estimates",
+      "risk_annotations",
+      "immune_methods"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "c1afef8644ed714b8ee087af2b76b6771d1d9a7554ee5a39c9da00f8e1e68673"
+}

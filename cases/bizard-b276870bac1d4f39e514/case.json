@@ -1,0 +1,71 @@
+{
+  "id": "bizard-b276870bac1d4f39e514",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Hiplot/127-network-igraph.qmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "nodes",
+      "path": "data/semantic/nodes.parquet"
+    },
+    {
+      "id": "edges",
+      "path": "data/semantic/edges.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-data.json"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "nodes",
+      "fact": "nodes",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "node": {
+          "column": "node"
+        },
+        "media": {
+          "column": "media"
+        },
+        "media_type": {
+          "column": "media_type"
+        }
+      },
+      "measures": {}
+    },
+    {
+      "input_id": "edges",
+      "fact": "edges",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "edge": {
+          "column": "edge"
+        },
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "measures": {
+        "weight": {
+          "column": "weight"
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

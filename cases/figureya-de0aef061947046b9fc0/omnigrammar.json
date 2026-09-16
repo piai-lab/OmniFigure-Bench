@@ -1,0 +1,137 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "figureya-de0aef061947046b9fc0",
+  "model": {
+    "dimensions": [
+      {
+        "concept": "bio.gene",
+        "id": "gene",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "cancer",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "concept": "entity",
+        "id": "mmp_subtype",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "concept": "measurement.log_fold_change",
+        "id": "log_fold_change",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "measure",
+        "id": "supplied_p_value",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "supplied_logfc",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "cancer",
+            "ref": "cancer"
+          }
+        ],
+        "measures": [
+          {
+            "id": "log_fold_change",
+            "ref": "log_fold_change"
+          }
+        ]
+      },
+      {
+        "id": "supplied_pvalues",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "cancer",
+            "ref": "cancer"
+          }
+        ],
+        "measures": [
+          {
+            "id": "supplied_p_value",
+            "ref": "supplied_p_value"
+          }
+        ]
+      },
+      {
+        "id": "gene_types",
+        "dimensions": [
+          {
+            "id": "gene",
+            "ref": "gene"
+          },
+          {
+            "id": "mmp_subtype",
+            "ref": "mmp_subtype"
+          }
+        ],
+        "measures": []
+      }
+    ],
+    "constraints": [
+      {
+        "dimensions": [
+          "gene",
+          "cancer"
+        ],
+        "fact": "supplied_logfc",
+        "id": "supplied_logfc_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "gene",
+          "cancer"
+        ],
+        "fact": "supplied_pvalues",
+        "id": "supplied_pvalues_key",
+        "op": "key"
+      },
+      {
+        "dimensions": [
+          "gene"
+        ],
+        "fact": "gene_types",
+        "id": "gene_types_key",
+        "op": "key"
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "supplied_logfc",
+      "supplied_pvalues",
+      "gene_types"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "5dece8cbcfb742347bd485125eafc70a722a9a5361c278571feffa68f7f73aaa"
+}

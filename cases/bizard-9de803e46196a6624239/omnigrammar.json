@@ -1,0 +1,85 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-9de803e46196a6624239",
+  "model": {
+    "dimensions": [
+      {
+        "id": "observation",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "Restaurant",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      },
+      {
+        "id": "attribute",
+        "concept": "entity",
+        "value": {
+          "kind": "category"
+        }
+      }
+    ],
+    "measures": [
+      {
+        "id": "score",
+        "concept": "quantitative",
+        "value": {
+          "kind": "number",
+          "domain": [
+            1,
+            5
+          ]
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "source_subject",
+        "dimensions": [
+          {
+            "id": "observation",
+            "ref": "observation"
+          },
+          {
+            "id": "Restaurant",
+            "ref": "Restaurant"
+          },
+          {
+            "id": "attribute",
+            "ref": "attribute"
+          }
+        ],
+        "measures": [
+          {
+            "id": "score",
+            "ref": "score"
+          }
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "id": "observation_key",
+        "op": "key",
+        "fact": "source_subject",
+        "dimensions": [
+          "observation"
+        ]
+      }
+    ],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "source_subject"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "46acc226b2e316f92548dc31ba293440d7feeea5531223d2fd078ac3772bcb89"
+}

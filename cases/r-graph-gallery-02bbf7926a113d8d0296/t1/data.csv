@@ -1,0 +1,65 @@
+opaque_id,entity,occasion,context,role,value
+755adb57d116f8c1,Fiat 128,,,qsec,19.47
+f255395970a47e46,Merc 450SLC,,,disp,275.8
+ca8f597b9f34419a,Datsun 710,,,qsec,18.61
+9c73ec4da0605171,Lincoln Continental,,,disp,460
+4e93994f20048676,Merc 450SLC,,,qsec,18
+9a61635a09d73901,Duster 360,,,disp,360
+6344c9585be9e99b,Ferrari Dino,,,qsec,15.5
+15ee7c221436a8c4,Fiat X1-9,,,qsec,18.9
+835cd5489b5a9091,Hornet 4 Drive,,,disp,258
+7645693b80cf23e3,Merc 450SL,,,disp,275.8
+b483a3c1544b0766,Valiant,,,disp,225
+6e003d2e20a4aafb,Toyota Corolla,,,disp,71.1
+3acc7d57c59c3411,Camaro Z28,,,disp,350
+43abc1293f2e54c4,Mazda RX4 Wag,,,qsec,17.02
+f380bc89eac05fec,Toyota Corona,,,disp,120.1
+5b9e016f09d67e07,Toyota Corona,,,qsec,20.01
+e351c8fef6072061,Merc 450SE,,,qsec,17.4
+193ad081415e092e,AMC Javelin,,,disp,304
+09f5e9c568096833,Lincoln Continental,,,qsec,17.82
+43221b86ed7a0704,Mazda RX4 Wag,,,disp,160
+ee4c48588e6f01b9,Lotus Europa,,,qsec,16.9
+b52cdc4cb8bada33,Ferrari Dino,,,disp,145
+04a91f228e7d863a,Camaro Z28,,,qsec,15.41
+002ec57bc5cfcac2,Porsche 914-2,,,disp,120.3
+390e884f4b4cfc15,Chrysler Imperial,,,disp,440
+8c4d5675ca1f3f3c,Merc 280C,,,qsec,18.9
+916673ff7205710c,Volvo 142E,,,disp,121
+fb9cf9382d0b239d,Pontiac Firebird,,,disp,400
+2865159c147a6b97,Honda Civic,,,disp,75.7
+ec75164c3778fed1,Hornet Sportabout,,,disp,360
+c8f7bef62e3e9ff8,Merc 450SL,,,qsec,17.6
+871194a34ec9bd06,Merc 240D,,,qsec,20
+4173318c2f11b87d,Ford Pantera L,,,disp,351
+c34545231417c4f9,Merc 240D,,,disp,146.7
+09520359505f5e29,Merc 230,,,qsec,22.9
+3aeb6f12da68a899,Dodge Challenger,,,disp,318
+622975f74a876380,Duster 360,,,qsec,15.84
+6b1d2d849ff2af42,Chrysler Imperial,,,qsec,17.42
+19fbdca07b5c489f,Hornet 4 Drive,,,qsec,19.44
+ac235d622124fe45,Maserati Bora,,,qsec,14.6
+b66abccadd8cf1e2,Merc 280,,,qsec,18.3
+9f26e2bfb1d55a9f,Lotus Europa,,,disp,95.1
+50cf761658f38789,Dodge Challenger,,,qsec,16.87
+6574fc4e7bb5bd6d,Pontiac Firebird,,,qsec,17.05
+7e190deb91529da0,Merc 280C,,,disp,167.6
+868a53f47ff60541,Ford Pantera L,,,qsec,14.5
+c108538f0eb3bdb0,Toyota Corolla,,,qsec,19.9
+5dfd5a7aeb4770da,Honda Civic,,,qsec,18.52
+7d4bca05c594a742,Fiat X1-9,,,disp,79
+dffc738da0e702ae,Porsche 914-2,,,qsec,16.7
+f9b61b43a5a86c13,Hornet Sportabout,,,qsec,17.02
+ac3ea1e51e60e49c,Datsun 710,,,disp,108
+fc9f6b07e71fc4fe,Merc 450SE,,,disp,275.8
+67854089c3bbfee1,AMC Javelin,,,qsec,17.3
+3ad43281867c3abf,Merc 230,,,disp,140.8
+f9f3f6e2a1373060,Volvo 142E,,,qsec,18.6
+9c80f032c5e46465,Mazda RX4,,,disp,160
+c03921aefbea6354,Fiat 128,,,disp,78.7
+6523dccacd6c380c,Valiant,,,qsec,20.22
+30b0b86a63b6864b,Cadillac Fleetwood,,,qsec,17.98
+2322f0a8d4ad390f,Merc 280,,,disp,167.6
+106b019c0a8699b0,Cadillac Fleetwood,,,disp,472
+46f826bca7c2fc0e,Mazda RX4,,,qsec,16.46
+c5d93261dd9ff12b,Maserati Bora,,,disp,301

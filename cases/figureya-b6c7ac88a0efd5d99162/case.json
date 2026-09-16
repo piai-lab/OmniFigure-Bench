@@ -1,0 +1,43 @@
+{
+  "id": "figureya-b6c7ac88a0efd5d99162",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa163twoVarCor_update/FigureYa163twoVarCor_update.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_paired_patient_ages",
+      "path": "data/primary_paired_patient_ages.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "observation": {
+          "column": "observation"
+        },
+        "tissue_class": {
+          "column": "class"
+        }
+      },
+      "fact": "paired_patient_ages",
+      "input_id": "primary_paired_patient_ages",
+      "measures": {
+        "chronological_age": {
+          "column": "age"
+        },
+        "methylation_age": {
+          "column": "dnamage"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

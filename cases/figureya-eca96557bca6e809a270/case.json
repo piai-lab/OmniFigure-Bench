@@ -1,0 +1,48 @@
+{
+  "id": "figureya-eca96557bca6e809a270",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa251NPHSurv/FigureYa251NPHSurv.Rmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "primary_patient_survival_subtype",
+      "path": "data/primary_patient_survival_subtype.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "rows",
+      "dimensions": {
+        "censos": {
+          "column": "censOS"
+        },
+        "cmoic": {
+          "column": "CMOIC"
+        },
+        "observation": {
+          "column": "observation"
+        },
+        "patient": {
+          "column": "patient"
+        }
+      },
+      "fact": "patient_survival_subtype",
+      "input_id": "primary_patient_survival_subtype",
+      "measures": {
+        "os": {
+          "column": "os"
+        }
+      },
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}

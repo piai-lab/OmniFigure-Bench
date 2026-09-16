@@ -1,0 +1,67 @@
+{
+  "id": "bizard-fa4f1c7a5f6809336fd9",
+  "source": {
+    "name": "bizard",
+    "url": "https://github.com/openbiox/Bizard/blob/26ca37f2967142e05701bb88e84662fefaae04a1/Proportion/ArcDiagram.qmd"
+  },
+  "level": "medium",
+  "inputs": [
+    {
+      "id": "nodes",
+      "path": "data/semantic/nodes.parquet"
+    },
+    {
+      "id": "edges",
+      "path": "data/semantic/edges.parquet"
+    },
+    {
+      "id": "input_001_001",
+      "path": "data/001-Arc.txt.gz"
+    },
+    {
+      "id": "input_002_002",
+      "path": "data/002-string_interactions_short.tsv_1-20default-20edge.csv.gz"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.png"
+  },
+  "bindings": [
+    {
+      "input_id": "nodes",
+      "fact": "nodes",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "node": {
+          "column": "node"
+        }
+      },
+      "measures": {}
+    },
+    {
+      "input_id": "edges",
+      "fact": "edges",
+      "mode": "columns",
+      "combine": "columns",
+      "dimensions": {
+        "edge": {
+          "column": "edge"
+        },
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        }
+      },
+      "measures": {
+        "association_value": {
+          "column": "association_value"
+        }
+      }
+    }
+  ],
+  "tasks": {}
+}

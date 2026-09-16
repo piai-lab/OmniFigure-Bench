@@ -1,0 +1,48 @@
+{
+  "schema": "omnifigure.omnigrammar-index/v2",
+  "case_id": "bizard-ec8d95cc38eef9a12d43",
+  "model": {
+    "dimensions": [],
+    "measures": [
+      {
+        "concept": "measurement.count",
+        "id": "n",
+        "value": {
+          "kind": "number"
+        }
+      },
+      {
+        "concept": "quantitative",
+        "id": "t",
+        "value": {
+          "kind": "number"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_input_001_001",
+        "dimensions": [],
+        "measures": [
+          {
+            "id": "n",
+            "ref": "n"
+          },
+          {
+            "id": "t",
+            "ref": "t"
+          }
+        ]
+      }
+    ],
+    "constraints": [],
+    "derivations": []
+  },
+  "requirements": {
+    "required": [
+      "fact_input_001_001"
+    ],
+    "optional": []
+  },
+  "data_fingerprint": "6834bf7364c44199ee144c2821872cce9bf16931b306493680c3546bf1e13b85"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "figureya-1efa0530bd3db1811bd1",
+  "source": {
+    "name": "figureya",
+    "url": "https://github.com/ying-ge/FigureYa/blob/f627917b79f28558779fb2e3ea2014cede41b89e/FigureYa172ggplot2Gviz/FigureYa172ggplot2Gviz.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "signal_tracks",
+      "path": "data/signal_tracks.parquet"
+    },
+    {
+      "id": "exons",
+      "path": "data/exons.parquet"
+    },
+    {
+      "id": "transcript",
+      "path": "data/transcript.parquet"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "assay": {
+          "column": "assay"
+        },
+        "chromosome": {
+          "column": "chromosome"
+        },
+        "gene": {
+          "column": "gene"
+        },
+        "interval_end": {
+          "column": "interval_end"
+        },
+        "interval_start": {
+          "column": "interval_start"
+        },
+        "stage": {
+          "column": "stage"
+        }
+      },
+      "fact": "signal_tracks",
+      "input_id": "signal_tracks",
+      "measures": {
+        "signal": {
+          "column": "signal"
+        }
+      },
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "chromosome": {
+          "column": "chromosome"
+        },
+        "feature_type": {
+          "column": "feature_type"
+        },
+        "gene": {
+          "column": "gene"
+        },
+        "interval_end": {
+          "column": "interval_end"
+        },
+        "interval_start": {
+          "column": "interval_start"
+        }
+      },
+      "fact": "exons",
+      "input_id": "exons",
+      "measures": {},
+      "mode": "columns"
+    },
+    {
+      "combine": "columns",
+      "dimensions": {
+        "chromosome": {
+          "column": "chromosome"
+        },
+        "gene": {
+          "column": "gene"
+        },
+        "interval_end": {
+          "column": "interval_end"
+        },
+        "interval_start": {
+          "column": "interval_start"
+        },
+        "strand": {
+          "column": "strand"
+        }
+      },
+      "fact": "transcript",
+      "input_id": "transcript",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {}
+}

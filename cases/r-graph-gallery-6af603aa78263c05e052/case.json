@@ -1,0 +1,44 @@
+{
+  "id": "r-graph-gallery-6af603aa78263c05e052",
+  "source": {
+    "name": "r-graph-gallery",
+    "url": "https://github.com/holtzy/R-graph-gallery/blob/35d47a244a169ca7bd8434bb0db7850c27f1d720/package/ggraph.Rmd"
+  },
+  "level": "high",
+  "inputs": [
+    {
+      "id": "friendship",
+      "path": "data/friendship.csv"
+    }
+  ],
+  "figure": {
+    "source": "figure/source.R",
+    "preview": "figure/preview.webp"
+  },
+  "bindings": [
+    {
+      "combine": "columns",
+      "dimensions": {
+        "friendship_record": {
+          "row_index": true
+        },
+        "source": {
+          "column": "source"
+        },
+        "target": {
+          "column": "target"
+        },
+        "year": {
+          "column": "year"
+        }
+      },
+      "fact": "friendship",
+      "input_id": "friendship",
+      "measures": {},
+      "mode": "columns"
+    }
+  ],
+  "tasks": {
+    "t1": "t1/task.json"
+  }
+}
