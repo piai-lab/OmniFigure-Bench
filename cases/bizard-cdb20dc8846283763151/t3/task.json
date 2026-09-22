@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-cdb20dc8846283763151",
+  "prompt": "Prioritize how base composition and conservation vary across ordered positions within the DNA motif, highlighting dominant bases and positions with greater or lesser sequence specificity. Consider a sequence-logo representation that stacks A, C, G, and T at each motif position, with total stack height expressing information in bits.",
+  "data_ids": [
+    "sequence_bases"
+  ]
+}

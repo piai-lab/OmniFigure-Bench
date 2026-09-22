@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-2ebe99d7737405dc1f05",
+  "prompt": "Prioritize comparison of amount sold between products within each segment, while also revealing how each product varies across segments. Consider grouped bars by segment to make product differences and segment-level sales patterns easy to assess, with clear identification of product categories and amount sold.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

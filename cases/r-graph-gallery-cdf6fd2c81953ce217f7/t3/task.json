@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-cdf6fd2c81953ce217f7",
+  "prompt": "Prioritize the relative contribution of categories A, B, and C to the total count, highlighting that B has the largest share, followed by C and then A. Consider a part-to-whole display based on counts, with category labels or proportions included to support comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

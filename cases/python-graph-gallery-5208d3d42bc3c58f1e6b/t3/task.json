@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-5208d3d42bc3c58f1e6b",
+  "prompt": "Prioritize the joint distribution of x and y across observations, especially the concentration of points where both measures exceed 0.6. Consider a scatter plot that distinguishes this upper-right subset from the remaining observations while preserving the overall spread and any clustering.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

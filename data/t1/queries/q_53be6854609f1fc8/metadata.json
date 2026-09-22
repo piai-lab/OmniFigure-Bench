@@ -1,0 +1,83 @@
+{
+  "schema": "omnifigurebench.t1-metadata/v2",
+  "tables": [
+    {
+      "id": "t000",
+      "file": "data/data_000.parquet",
+      "row_count": 9,
+      "columns": [
+        {
+          "id": "f000",
+          "name": "field_000",
+          "physical_type": "integer",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v000",
+          "variable_class": "dimension",
+          "levels": [
+            57,
+            157,
+            107
+          ],
+          "distribution": {
+            "state": "known",
+            "class": "symmetric"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f001",
+          "name": "field_001",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v001",
+          "variable_class": "dimension",
+          "levels": [
+            "value_531522080",
+            "value_997059622",
+            "value_868252112"
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f002",
+          "name": "field_002",
+          "physical_type": "integer",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v002",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "unknown",
+            "class": "unspecified"
+          },
+          "numeric_semantics": "count",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          },
+          "unit_id": "u001"
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "c000",
+      "kind": "key",
+      "fields": [
+        "t000.f000",
+        "t000.f001"
+      ]
+    }
+  ]
+}

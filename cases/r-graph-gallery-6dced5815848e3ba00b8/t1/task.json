@@ -1,7 +1,0 @@
-{
-  "id": "t1-r-graph-gallery-6dced5815848e3ba00b8",
-  "inputs": [
-    "coordinates.csv",
-    "statistics.csv"
-  ]
-}

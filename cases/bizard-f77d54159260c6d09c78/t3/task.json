@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f77d54159260c6d09c78",
+  "prompt": "Prioritize how height varies jointly across row and column positions, emphasizing the broad central elevated region, neighboring peaks, slopes, and lower edges. Consider a perspective surface or similarly continuous representation that preserves the matrix structure and makes local height variation across observations easy to compare.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

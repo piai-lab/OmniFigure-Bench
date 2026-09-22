@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-16061f93b081d1259e5c",
+  "prompt": "Prioritize comparison of effect estimates and their lower–upper intervals between groups across categories, including the reference status of the first category and the relative pattern in subsequent categories. Consider a grouped forest-style display that aligns estimates and uncertainty intervals by category, with concise category-level summaries where helpful.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

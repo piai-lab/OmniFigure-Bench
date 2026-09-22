@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-e54aeb9b48e3c27e6337",
+  "prompt": "Prioritize the relationship between sepal length and sepal width across individual flower observations, including their spread, clustering, and any unusual combinations. Consider a scatter-based view that preserves each flower as a separate observation and makes overlapping measurements discernible.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

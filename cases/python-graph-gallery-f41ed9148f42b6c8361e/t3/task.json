@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-f41ed9148f42b6c8361e",
+  "prompt": "Prioritize comparison of the percent of cereals used as animal feed across the lab categories Africa, Americas, Asia, Europe, and Oceania. Consider a part-to-whole display for each category, with direct percentage labels and the complementary share providing context.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

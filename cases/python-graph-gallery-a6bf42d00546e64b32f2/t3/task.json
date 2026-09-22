@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-a6bf42d00546e64b32f2",
+  "prompt": "Prioritize how estimated online-guessing cracking time varies across the 500 common passwords, ordered by rank and distinguished by password category. Consider a logarithmic time representation that accommodates values reported in different time units, with selected password labels and category-specific views helping reveal unusually fast or slow cases.",
+  "data_ids": [
+    "password_cracking_values"
+  ]
+}

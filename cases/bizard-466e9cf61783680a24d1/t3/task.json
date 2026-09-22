@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-466e9cf61783680a24d1",
+  "prompt": "Prioritize comparison of the sales distributions across regions, including GuangXi, GuangDong, and FuJian, while preserving individual observations and revealing concentration, spread, overlap, and unusual values. Consider a barcode- or rug-like display with sales positioned quantitatively within each regional category.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

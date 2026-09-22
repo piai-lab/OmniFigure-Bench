@@ -1,0 +1,151 @@
+{
+  "schema": "omnifigurebench.t1-metadata/v2",
+  "tables": [
+    {
+      "id": "t000",
+      "file": "data/data_000.parquet",
+      "row_count": 56,
+      "columns": [
+        {
+          "id": "f000",
+          "name": "field_000",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v000",
+          "variable_class": "dimension",
+          "levels": [
+            "value_763591003",
+            "value_110055392",
+            "value_138251535",
+            "value_116102050",
+            "value_831382219",
+            "value_804646385",
+            "value_571133123",
+            "value_930408958",
+            "value_275120272",
+            "value_851046411",
+            "value_699256327",
+            "value_989505965",
+            "value_609184217",
+            "value_795369065",
+            "value_751739797",
+            "value_933945280",
+            "value_222680660",
+            "value_639193166",
+            "value_459944318",
+            "value_701374809",
+            "value_839525057",
+            "value_511400525",
+            "value_079235583",
+            "value_157566755",
+            "value_541585277",
+            "value_574869611",
+            "value_924202659",
+            "value_704281087",
+            "value_770904417",
+            "value_225235769",
+            "value_452085694",
+            "value_993287790",
+            "value_055334476",
+            "value_511325784",
+            "value_536875505",
+            "value_769680928",
+            "value_936485623",
+            "value_890719215",
+            "value_888884444",
+            "value_980050813",
+            "value_087453547",
+            "value_643879943",
+            "value_964543793",
+            "value_587088379",
+            "value_331928980",
+            "value_590855796",
+            "value_495536543",
+            "value_791778017",
+            "value_821495393",
+            "value_071911636",
+            "value_083002056",
+            "value_705669793",
+            "value_621678034",
+            "value_042109897",
+            "value_202149729",
+            "value_283931848"
+          ],
+          "categorical_semantics": "identifier"
+        },
+        {
+          "id": "f001",
+          "name": "field_001",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v001",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "known",
+            "class": "right_skewed"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          },
+          "unit_id": "u001"
+        },
+        {
+          "id": "f002",
+          "name": "field_002",
+          "physical_type": "integer",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v002",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "unknown",
+            "class": "unspecified"
+          },
+          "numeric_semantics": "count",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f003",
+          "name": "field_003",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v003",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "unknown",
+            "class": "unspecified"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          },
+          "unit_id": "u002"
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "c000",
+      "kind": "key",
+      "fields": [
+        "t000.f000"
+      ]
+    }
+  ]
+}

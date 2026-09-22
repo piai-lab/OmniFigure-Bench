@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-31b85de9b0ea93f44abc",
+  "prompt": "Prioritize the joint distribution of x and y across observations, emphasizing where observations are most densely concentrated and how density tapers toward the extremes. Consider aggregating nearby x–y values into binned regions with density encoding, while retaining the overall spread, central concentration, and any visible asymmetry or outlying regions.",
+  "data_ids": [
+    "complete_points"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-42c8e61f2d88a9cb8f2c",
+  "prompt": "Prioritize the cross-country relationship between GDP per capita and life expectancy, while showing how population varies among observations. Consider a bubble scatterplot with GDP per capita and life expectancy on the axes and population represented by marker size; year may be included if it supports the comparison.",
+  "data_ids": [
+    "gapminder_context"
+  ]
+}

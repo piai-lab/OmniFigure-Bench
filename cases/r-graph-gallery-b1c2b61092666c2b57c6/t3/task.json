@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-b1c2b61092666c2b57c6",
+  "prompt": "Prioritize the geographic variation in total agricultural land value across countries for the recorded year. Consider a world map joining country boundaries to ISO3-coded land-use observations, with a continuous visual encoding of total values; crop and grass categories may be included only if they reinforce the same spatial comparison.",
+  "data_ids": [
+    "primary_country_land_use",
+    "primary_world_boundaries"
+  ]
+}

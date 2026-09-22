@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-d458f9757fe8ace500b0",
+  "prompt": "Prioritize how glucose values in mg/dL change across observation time within three sequential stages, emphasizing the stage whose peak exceeds 125 mg/dL while retaining the others for comparison. Consider overlaid time-series lines with selective highlighting and a direct stage label to clarify the contrasting trajectories.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

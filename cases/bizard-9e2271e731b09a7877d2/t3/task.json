@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-9e2271e731b09a7877d2",
+  "prompt": "Prioritize the relationship between TP53 and MDM2 expression across samples, including the concentration of observations and overall association. Consider a binned two-dimensional density display that reveals the central cluster, sparse regions, and potential outlying expression combinations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

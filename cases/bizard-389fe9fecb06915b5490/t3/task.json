@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-389fe9fecb06915b5490",
+  "prompt": "Prioritize comparison of Sepal_Length distributions across iris Species, highlighting differences in range, concentration, peak location, and overlap among setosa, versicolor, and virginica observations. Consider layered density ridges or another distribution-focused approach, with the Sepal_Length value optionally reinforcing position through a continuous visual encoding.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

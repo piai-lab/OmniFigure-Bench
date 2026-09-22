@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-6cce04224ab23baf81bb",
+  "prompt": "Prioritize the taxon-level comparison of maximum observed age in years between female and male lemurs, highlighting both the direction and magnitude of each sex difference. Consider paired points connected within each taxon, with point size indicating the corresponding number of animals; common or Latin names may provide useful identification.",
+  "data_ids": [
+    "individual_lemurs",
+    "input_002_002"
+  ]
+}

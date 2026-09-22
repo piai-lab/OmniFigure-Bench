@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-layer_ranged_dot",
+  "prompt": "Prioritize the change in life expectancy, measured in years, from 1955 to 2000 for Brazil, China, India, Indonesia, and the United States, while supporting comparison of change magnitude and endpoints across countries. Consider paired year markers connected within each country to make direction and range readily visible.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

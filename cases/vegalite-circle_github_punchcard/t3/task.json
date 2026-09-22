@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-circle_github_punchcard",
+  "prompt": "Prioritize the variation in summed observation counts across hours of the day and days of the week, ordered Monday through Sunday. Consider a punch-card-style display using circles positioned by weekday and hour, with circle size representing the aggregated count to reveal recurring periods of high and low activity.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

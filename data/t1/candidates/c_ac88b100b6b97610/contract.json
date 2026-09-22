@@ -1,0 +1,108 @@
+{
+  "constraints": [
+    {
+      "fields": [
+        "table_001.field_001"
+      ],
+      "id": "constraint_001",
+      "kind": "key"
+    }
+  ],
+  "schema": "omnifigurebench.t1-candidate-contract/v1",
+  "tables": [
+    {
+      "columns": [
+        {
+          "categorical_semantics": "identifier",
+          "id": "field_001",
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "integer",
+          "variable_class": "dimension",
+          "variable_id": "variable_003"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_002",
+          "levels_count": 16,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_007"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_003",
+          "levels_count": 1,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_008"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_004",
+          "levels_count": 2,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_004"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_005",
+          "levels_count": 60,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_002"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_006",
+          "levels_count": 2,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_005"
+        },
+        {
+          "format": "iso-date",
+          "id": "field_007",
+          "logical_kind": "datetime",
+          "nullable": false,
+          "physical_type": "string",
+          "temporal_spacing": "irregular",
+          "variable_class": "dimension",
+          "variable_id": "variable_001"
+        },
+        {
+          "distribution": {
+            "class": "right_skewed",
+            "state": "known"
+          },
+          "domain": {
+            "maximum": null,
+            "maximum_inclusive": true,
+            "minimum": 0,
+            "minimum_inclusive": true
+          },
+          "id": "field_008",
+          "logical_kind": "number",
+          "nullable": false,
+          "numeric_semantics": "nonnegative",
+          "physical_type": "real",
+          "unit_id": "unit_001",
+          "variable_class": "measure",
+          "variable_id": "variable_006"
+        }
+      ],
+      "id": "table_001"
+    }
+  ]
+}

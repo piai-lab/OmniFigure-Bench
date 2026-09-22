@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-fe7c0765d95bc575b768",
+  "prompt": "Prioritize comparison of numeric value across named individuals while preserving their membership in groups A–D and revealing within-group variation. Consider a circular bar representation with individuals arranged by group and subtle spacing between groups, while retaining readable individual labels and allowing notable high or low values to stand out.",
+  "data_ids": [
+    "named_magnitudes"
+  ]
+}

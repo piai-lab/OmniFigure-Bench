@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-e7f202dc1cb40791224d",
+  "prompt": "Prioritize the pattern and relative strength of weighted connections between source and target node categories, highlighting which entities account for larger or smaller link weights. Consider a chord-style network with connection widths representing weight and clearly distinguish the two node roles.",
+  "data_ids": [
+    "bipartite_weights"
+  ]
+}

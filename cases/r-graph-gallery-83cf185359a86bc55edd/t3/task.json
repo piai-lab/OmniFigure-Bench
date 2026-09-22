@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-83cf185359a86bc55edd",
+  "prompt": "Prioritize the joint distribution of x and y across observations, emphasizing regions of high and low observation density and the visible cluster structure. Consider a two-dimensional binned density view with bin counts encoded visually, while retaining enough range to show sparse observations around the main concentrations.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

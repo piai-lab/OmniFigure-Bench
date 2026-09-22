@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-abef5bba1302e9cdaf1b",
+  "prompt": "Prioritize the relationship between Sepal Length and Sepal Width across individual observations, emphasizing how the distribution and clustering differ among Species. Consider a scatter-based display that distinguishes Species and varies point size by Petal Width, allowing notable overlap, separation, and within-species variation to remain visible.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

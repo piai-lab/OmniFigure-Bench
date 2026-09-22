@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-22cbe8639cfda29855e0",
+  "prompt": "Prioritize comparison of signed stat values across genes and between the categorical directions “down” and “up,” highlighting their mirrored magnitudes and variation through the gene sequence. Consider a diverging bar representation centered at zero, with gene labels and direction encoding supporting direct comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

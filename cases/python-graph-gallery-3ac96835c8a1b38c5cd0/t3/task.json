@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-3ac96835c8a1b38c5cd0",
+  "prompt": "Prioritize the country-by-country comparison between numbers of Spanish students and native Spanish speakers, revealing differences in scale and notable contrasts across countries. Consider a radial or other comparative display with distinct marks for the two measures, while using continent categories to reinforce geographic structure.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

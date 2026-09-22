@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-a62da590686a1dedb94b",
+  "prompt": "Prioritize the change in annual disaster counts from 1960 through 2023, showing both the overall total and how different disaster entities contribute to it, especially the sustained high frequency during the 21st century. Consider a stacked time-series display with endpoint observations to support comparison among entities.",
+  "data_ids": [
+    "disaster_type_year"
+  ]
+}

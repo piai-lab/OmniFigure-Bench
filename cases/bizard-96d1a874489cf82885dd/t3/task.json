@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-96d1a874489cf82885dd",
+  "prompt": "Prioritize the network structure among nodes, emphasizing how connections vary in importance and how nodes belong to different node groups. Consider a node-link representation that distinguishes groups and conveys edge importance through visual weight, while preserving repeated or parallel connections when they occur.",
+  "data_ids": [
+    "nodes",
+    "edges"
+  ]
+}

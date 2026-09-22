@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-a3ade13be2b7ac518698",
+  "prompt": "Prioritize the global spatial variation in disease incidence, comparing country-level values with the broader interpolated surface to reveal geographic concentrations and contrasts. Consider a world map using matrix_value across country entities and spatial grid positions, with selective country labels where they clarify prominent high-incidence areas.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

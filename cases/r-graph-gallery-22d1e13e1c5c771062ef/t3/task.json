@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-22d1e13e1c5c771062ef",
+  "prompt": "Prioritize comparison of the numeric value across named entities while showing the entity-specific variability represented by sd. Consider horizontal bars for values with overlaid intervals extending from value − sd to value + sd, allowing differences in both magnitude and uncertainty to remain prominent.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-cb6f39192a8aee3da013",
+  "prompt": "Prioritize variation in methylation values across methylation probes and biological samples, highlighting groups of probes and samples with similar profiles. Consider a clustered heatmap that displays the continuous values and associated hierarchical structure, while retaining probe and sample identities where they aid interpretation.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

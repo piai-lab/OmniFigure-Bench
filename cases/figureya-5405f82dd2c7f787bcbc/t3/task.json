@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-5405f82dd2c7f787bcbc",
+  "prompt": "Prioritize the structure and frequency of observed pathways linking gene categories to mutation categories and then to subtypes. Consider an alluvial-style representation in which stratum and flow widths reflect record counts, while labels distinguish each gene, mutation, and subtype; other observations may be included if they clarify dominant or shared pathways.",
+  "data_ids": [
+    "primary_joint_categorical_records"
+  ]
+}

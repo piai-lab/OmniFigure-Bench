@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-df53f56d48474ee76ab9",
+  "prompt": "Prioritize the interaction structure linking FOXP3 with its protein partners and the cellular locations assigned to those interactions. Consider a hub-centered network in which connections distinguish cytoplasm, extracellular, nucleus, and plasma membrane locations, while interaction scores may provide additional emphasis where informative.",
+  "data_ids": [
+    "protein_interactions"
+  ]
+}

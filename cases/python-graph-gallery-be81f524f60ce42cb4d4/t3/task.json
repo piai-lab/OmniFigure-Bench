@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-be81f524f60ce42cb4d4",
+  "prompt": "Prioritize the distributions and pairwise relationships among sepal length, sepal width, petal length, and petal width across iris observations, especially the strong association between petal dimensions and visible clustering. Consider a scatterplot matrix with marginal distributions, optionally distinguishing species where it clarifies the observed structure.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

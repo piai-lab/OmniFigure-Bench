@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-e4002507146c81d27db7",
+  "prompt": "Prioritize how the number of observed death events varies across months of survival time, emphasizing recurring low counts and occasional peaks. Consider a continuous time-series display of monthly event counts, with points or a filled trend helping reveal the timing and magnitude of fluctuations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

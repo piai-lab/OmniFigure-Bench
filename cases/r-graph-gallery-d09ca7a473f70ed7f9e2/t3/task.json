@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-d09ca7a473f70ed7f9e2",
+  "prompt": "Prioritize the geographic structure of U.S. states as a schematic hexagonal grid, emphasizing their relative arrangement and the separated positions of noncontiguous states. Consider an outline map derived from state geometry, with state or ISO 3166-2 identities and population values included only if they reinforce the spatial comparison.",
+  "data_ids": [
+    "primary_state_population",
+    "primary_state_hex_boundaries"
+  ]
+}

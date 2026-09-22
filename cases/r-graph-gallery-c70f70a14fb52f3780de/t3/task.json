@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c70f70a14fb52f3780de",
+  "prompt": "Prioritize comparing the distribution of note values between high and low treatments within each group, while also showing how note levels vary across groups. Consider grouped boxplots to convey medians, spread, and potential outlying observations, with other distributional details included if they reinforce these comparisons.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

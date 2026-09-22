@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-eefbd53a79c1fd4b91c5",
+  "prompt": "Prioritize the joint distribution of TP53 and MDM2 expression across samples, emphasizing where observations concentrate and how the two genes covary. Consider a two-dimensional density representation with expression for each gene on an axis, while allowing complementary observations that clarify the distribution’s shape.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

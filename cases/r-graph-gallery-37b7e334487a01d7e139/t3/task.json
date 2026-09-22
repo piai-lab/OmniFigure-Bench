@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-37b7e334487a01d7e139",
+  "prompt": "Prioritize comparison of the numeric value across all individuals, making differences in magnitude and the highest and lowest observations easy to discern. Consider a circular bar display with direct individual labels and a visual gap for orientation, while allowing annotations that reinforce the same ranking and variation.",
+  "data_ids": [
+    "named_magnitudes"
+  ]
+}

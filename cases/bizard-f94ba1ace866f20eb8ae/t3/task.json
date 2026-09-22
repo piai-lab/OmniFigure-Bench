@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f94ba1ace866f20eb8ae",
+  "prompt": "Prioritize the distribution of enrichment significance across terms, emphasizing which entities have smaller p-values relative to the rest. Consider a compact circle-packing view with labeled terms, where circle area reflects −log10(p-value), while term IDs or other observations may be included when they support identification and comparison.",
+  "data_ids": [
+    "provided_enrichment"
+  ]
+}

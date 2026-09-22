@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-faf7d98782d80d589458",
+  "prompt": "Prioritize how subjects transition among glucose categories across occasions, while comparing the aggregate glucose_value associated with each category at each occasion. Consider an alluvial or flow-based depiction linking subjects over time, with category strata sized by glucose_value; additional observations may reinforce the dominant transitions and changes in category composition.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-808341a5572a09eeff2c",
+  "prompt": "Prioritize similarities and contrasts among vehicle models across mpg, cyl, disp, hp, drat, wt, qsec, gear, carb, vs, and am. Consider a standardized heatmap with hierarchical clustering to reveal groups of models with related multivariate profiles and associations among the measured and categorical attributes.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

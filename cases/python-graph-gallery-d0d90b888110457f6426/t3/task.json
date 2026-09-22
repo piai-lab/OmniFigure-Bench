@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-d0d90b888110457f6426",
+  "prompt": "Prioritize the ranking of fiscal sponsor names by number of sponsored projects, emphasizing the large lead of New Horizons Foundation Inc and the concentration among the highest-ranked organizations. Consider a sorted bar chart with project-type categories distinguished to show the prominence of arts and culture alongside faith-based/religious, health, bill paying, and other fields.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

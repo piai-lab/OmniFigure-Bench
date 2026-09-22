@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-48ea91400a1d98161408",
+  "prompt": "Prioritize how password-cracking duration varies across password rank and category, revealing the wide spread from quickly to slowly cracked entries. Consider a radial or linear stem-and-point display with a logarithmic duration scale, using category distinctions and selected password labels to clarify notable observations.",
+  "data_ids": [
+    "password_durations"
+  ]
+}

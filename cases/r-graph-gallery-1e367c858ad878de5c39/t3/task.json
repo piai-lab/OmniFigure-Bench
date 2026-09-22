@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-1e367c858ad878de5c39",
+  "prompt": "Prioritize comparison of the augmented sepal-length distributions across Species, emphasizing individual flower observations, within-species spread, clustering, overlap, and differences in typical values. Consider a beeswarm-like grouped point display, with replica or original sepal length included only if it reinforces the species-level distributional comparison.",
+  "data_ids": [
+    "augmented_primary_iris"
+  ]
+}

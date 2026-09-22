@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-8803548415169d393373",
+  "prompt": "Prioritize the distribution of observations after reducing variable1, variable2, variable3, and variable4 to the first two principal components, emphasizing clustering, spread, and potential outliers. Consider a two-dimensional score plot with observation identifiers, allowing annotations or contextual cues that strengthen interpretation of unusual or closely grouped observations.",
+  "data_ids": [
+    "unscaled_primary_samples"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-a784e6908097b68d1136",
+  "prompt": "Prioritize how the distribution of tip percentage varies across Thursday, Friday, Saturday, and Sunday, while comparing female and male observations within each day. Consider paired violin-style distributions to convey differences in range, concentration, and shape, with tip percentage derived from tip relative to total bill.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

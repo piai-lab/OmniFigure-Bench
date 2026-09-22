@@ -1,0 +1,76 @@
+{
+  "schema": "omnifigurebench.t1-metadata/v2",
+  "tables": [
+    {
+      "id": "t000",
+      "file": "data/data_000.parquet",
+      "row_count": 14,
+      "columns": [
+        {
+          "id": "f000",
+          "name": "field_000",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v000",
+          "variable_class": "dimension",
+          "levels": [
+            "value_580857536",
+            "value_428130348",
+            "value_312033838",
+            "value_042929823",
+            "value_768066045",
+            "value_067086342",
+            "value_361419057"
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f001",
+          "name": "field_001",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v001",
+          "variable_class": "dimension",
+          "levels": [
+            "value_103139866",
+            "value_275238487"
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f002",
+          "name": "field_002",
+          "physical_type": "integer",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v002",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "known",
+            "class": "right_skewed"
+          },
+          "numeric_semantics": "percentage",
+          "domain": {
+            "minimum": 0,
+            "maximum": 100,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          },
+          "unit_id": "u001"
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "c000",
+      "kind": "key",
+      "fields": [
+        "t000.f000",
+        "t000.f001"
+      ]
+    }
+  ]
+}

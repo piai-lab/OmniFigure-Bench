@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-f851924c5195f2d90b54",
+  "prompt": "Prioritize the distribution of numeric values across observations, emphasizing its overall shape, central concentration, spread, and tails. Consider a histogram showing observation counts over value intervals, with alternative visual treatments included only if they reinforce interpretation of the same distribution.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

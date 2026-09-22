@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-b5e819bd25590051e886",
+  "prompt": "Prioritize the undirected connectivity structure among nodes A–J, emphasizing differences in node degree and the prominent hub role of A. Consider a node-link diagram with node size reflecting total degree, while retaining repeated connections and self-loops where present to convey the full edge structure.",
+  "data_ids": [
+    "network_edges"
+  ]
+}

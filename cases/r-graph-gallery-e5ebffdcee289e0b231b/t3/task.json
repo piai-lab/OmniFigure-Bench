@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-e5ebffdcee289e0b231b",
+  "prompt": "Prioritize the global variation in total agricultural land among countries in 2020, preserving geographic context while making differences in reported value visually prominent. Consider a world map overlaid with country-centered, nonoverlapping symbols scaled by agricultural-land value; arable land or permanent meadows and pastures may be included only if they reinforce this comparison.",
+  "data_ids": [
+    "primary_country_land_use",
+    "primary_world_boundaries"
+  ]
+}

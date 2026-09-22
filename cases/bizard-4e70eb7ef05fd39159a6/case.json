@@ -64,6 +64,7 @@
   "tasks": {
     "t2": [
       "t2/base/task.json"
-    ]
+    ],
+    "t3": "t3/task.json"
   }
 }

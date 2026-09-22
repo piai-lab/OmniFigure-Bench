@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3de4bf48d948ed210bee",
+  "prompt": "Prioritize how the relative distribution of cut categories changes across the observed price range. Consider a normalized stacked density view that emphasizes shifts in the proportional composition of Fair, Good, Very Good, Premium, and Ideal observations while preserving smooth variation along price.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

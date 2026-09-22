@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-48123c0f8b8bd0b65f9a",
+  "prompt": "Prioritize variation and similarity structure in matrix values across row categories and ordered column levels, alongside the corresponding matrix values for composite categories and their ordered column levels. Consider clustered heatmap representations with dendrograms to reveal groups of categories sharing similar quantitative profiles.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

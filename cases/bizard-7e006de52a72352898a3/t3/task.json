@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-7e006de52a72352898a3",
+  "prompt": "Prioritize comparison of the value distributions across the six series, highlighting differences in central location, spread, shape, and overlap among observations. Consider mirrored density-scaled histograms, with selected series extending above or below a shared zero baseline, while retaining series identities and any distributional features that strengthen the comparison.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

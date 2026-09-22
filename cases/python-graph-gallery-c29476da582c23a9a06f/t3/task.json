@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-c29476da582c23a9a06f",
+  "prompt": "Prioritize comparing average total_bill across days for smoker and non-smoker observations, highlighting how the smoker-group difference varies by day and reverses on Friday. Consider grouped bars or another direct categorical comparison, with sex included only if it strengthens this same pattern.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

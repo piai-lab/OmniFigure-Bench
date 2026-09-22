@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-41afb955006a6260cb73",
+  "prompt": "Prioritize comparison of mean expression across genes, aggregated from sample-level observations, with particular emphasis on A4GALT and A1CF and their values relative to the broader gene set. Consider a lollipop-style display with labeled highlights while retaining the remaining genes as context for the expression range.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-1a189dbd244793b33d3a",
+  "prompt": "Prioritize the relationship between sepal length and sepal width across individual flower observations, revealing their overall association, spread, clusters, and possible outliers. Consider a scatter plot with one mark per flower, using transparency or outlined markers to preserve visibility where observations overlap.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

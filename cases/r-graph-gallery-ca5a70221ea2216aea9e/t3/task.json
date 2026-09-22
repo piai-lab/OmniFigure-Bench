@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-ca5a70221ea2216aea9e",
+  "prompt": "Prioritize how the combined value and each group’s contribution change across timepoints 1–7, highlighting shared rises and declines as well as shifts in composition among groups A–G. Consider a stacked area representation that preserves raw values and makes both the overall trajectory and group-specific patterns visible.",
+  "data_ids": [
+    "original_area_values"
+  ]
+}

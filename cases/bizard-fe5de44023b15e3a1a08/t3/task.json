@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-fe5de44023b15e3a1a08",
+  "prompt": "Prioritize comparison of each group’s quantitative value alongside its number of observations, revealing both differences in magnitude and sample count. Consider variable-width bars or rectangles, with height representing value and width representing number_of_obs, while retaining group identity and observation ordering where informative.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

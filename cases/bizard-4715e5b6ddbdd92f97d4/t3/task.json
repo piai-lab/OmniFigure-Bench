@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-4715e5b6ddbdd92f97d4",
+  "prompt": "Prioritize the relative sizes of individual and overlapping memberships among Action, Adventure, Children, War, and Noir, while also conveying each category’s total size. Consider an intersection matrix paired with quantitative bars, using the second matrix values as an overlay where they clarify how that subset contributes to each intersection.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

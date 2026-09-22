@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-655253ba4dfac0a156f3",
+  "prompt": "Prioritize the relationship between vehicle weight (wt) and fuel economy (mpg), highlighting the overall association and variation among vehicles. Consider pairing a point-based comparison of wt versus mpg with an ordered vehicle-level view of mpg, allowing vehicle identifiers or notable observations to support interpretation.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

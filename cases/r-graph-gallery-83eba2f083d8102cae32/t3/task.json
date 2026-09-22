@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-83eba2f083d8102cae32",
+  "prompt": "Prioritize comparison of how alternative node arrangements reveal the structure and connectivity of the same adjacency network while preserving identical source–target relationships. Consider showing several layout approaches, such as spherical, circular, random, and force-directed placement, with edges optionally reflecting multiplicity where it strengthens interpretation.",
+  "data_ids": [
+    "adjacency"
+  ]
+}

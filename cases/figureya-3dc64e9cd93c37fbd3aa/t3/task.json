@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-3dc64e9cd93c37fbd3aa",
+  "prompt": "Prioritize variation in immune estimates across samples ordered by risk score, highlighting differences between risk groups and patterns shared across immune features. Consider a heatmap with sample annotations for risk score and risk group, while grouping immune features by estimation method and identifying their associated cell types.",
+  "data_ids": [
+    "immune_estimates",
+    "risk_annotations",
+    "immune_methods"
+  ]
+}

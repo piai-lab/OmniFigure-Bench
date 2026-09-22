@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-708b101c37fcace8255f",
+  "prompt": "Prioritize the nonlinear relationship between BMI and the hazard of the recorded event over follow-up, accounting for gender. Consider showing the estimated hazard-ratio curve with 95% confidence limits, an HR=1 reference at BMI 21.75, and the BMI density to convey where observations are concentrated.",
+  "data_ids": [
+    "primary_patient_heart_disease"
+  ]
+}

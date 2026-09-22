@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-8656908427afac5a23e4",
+  "prompt": "Prioritize multivariate similarities among vehicles across mpg, cyl, disp, hp, drat, wt, qsec, gear, carb, and coded am and vs values. Consider a column-scaled heatmap with hierarchical clustering of vehicles and variables to reveal groups with similar profiles, while retaining vehicle labels for interpretation.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

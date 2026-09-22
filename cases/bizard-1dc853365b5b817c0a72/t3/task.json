@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-1dc853365b5b817c0a72",
+  "prompt": "Prioritize comparison of enriched terms by log2(FoldEnrichment), while conveying observation Count and statistical significance through −log10(FDR). Consider a term-level bubble plot with positional guides, allowing Category groupings or ordering to clarify patterns among GO and KEGG terms when they reinforce the enrichment story.",
+  "data_ids": [
+    "provided_enrichment"
+  ]
+}

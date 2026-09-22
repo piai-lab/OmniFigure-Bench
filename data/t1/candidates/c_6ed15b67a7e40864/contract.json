@@ -1,0 +1,150 @@
+{
+  "constraints": [
+    {
+      "fields": [
+        "table_001.field_001",
+        "table_001.field_003"
+      ],
+      "id": "constraint_001",
+      "kind": "key"
+    },
+    {
+      "fields": [
+        "table_002.field_001",
+        "table_002.field_003"
+      ],
+      "id": "constraint_002",
+      "kind": "key"
+    }
+  ],
+  "schema": "omnifigurebench.t1-candidate-contract/v1",
+  "tables": [
+    {
+      "columns": [
+        {
+          "distribution": {
+            "class": "symmetric",
+            "state": "known"
+          },
+          "domain": {
+            "maximum": null,
+            "maximum_inclusive": true,
+            "minimum": 0,
+            "minimum_inclusive": true
+          },
+          "id": "field_001",
+          "logical_kind": "number",
+          "nullable": false,
+          "numeric_semantics": "nonnegative",
+          "physical_type": "integer",
+          "variable_class": "dimension",
+          "variable_id": "variable_005"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_002",
+          "levels_count": 644,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_006"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_003",
+          "levels_count": 24,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_004"
+        },
+        {
+          "distribution": {
+            "class": "symmetric",
+            "state": "known"
+          },
+          "domain": {
+            "maximum": null,
+            "maximum_inclusive": true,
+            "minimum": null,
+            "minimum_inclusive": true
+          },
+          "id": "field_004",
+          "logical_kind": "number",
+          "nullable": false,
+          "numeric_semantics": "generic",
+          "physical_type": "real",
+          "variable_class": "measure",
+          "variable_id": "variable_001"
+        }
+      ],
+      "id": "table_001"
+    },
+    {
+      "columns": [
+        {
+          "distribution": {
+            "class": "symmetric",
+            "state": "known"
+          },
+          "domain": {
+            "maximum": null,
+            "maximum_inclusive": true,
+            "minimum": 0,
+            "minimum_inclusive": true
+          },
+          "id": "field_001",
+          "levels_count": 3,
+          "logical_kind": "number",
+          "nullable": false,
+          "numeric_semantics": "nonnegative",
+          "physical_type": "integer",
+          "variable_class": "dimension",
+          "variable_id": "variable_005"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_002",
+          "levels_count": 3,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_003"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_003",
+          "levels_count": 644,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_006"
+        },
+        {
+          "distribution": {
+            "class": "right_skewed",
+            "state": "known"
+          },
+          "domain": {
+            "maximum": null,
+            "maximum_inclusive": true,
+            "minimum": 0,
+            "minimum_inclusive": true
+          },
+          "id": "field_004",
+          "logical_kind": "number",
+          "nullable": false,
+          "numeric_semantics": "nonnegative",
+          "physical_type": "integer",
+          "variable_class": "measure",
+          "variable_id": "variable_002"
+        }
+      ],
+      "id": "table_002"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-909438079738855f644b",
+  "prompt": "Prioritize the positive linear relationship between precipitation and temperature across observations, including the variation around the trend. Consider a scatterplot with a fitted regression line and concise annotations for the estimated intercept, slope, and R² to communicate both effect direction and model fit.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-f1867a6a7d2742ce2f67",
+  "prompt": "Prioritize comparing the patterns and clustered structure of matrix_value across row and column_level with matrix_value_2 across composite and column_level_2. Consider heatmap representations with hierarchical ordering and continuous diverging encodings, allowing differences between LAB and RGB color interpolation to reveal how rendering affects perceived variation.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

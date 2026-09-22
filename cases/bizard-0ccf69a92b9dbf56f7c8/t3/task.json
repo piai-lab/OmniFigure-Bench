@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-0ccf69a92b9dbf56f7c8",
+  "prompt": "Prioritize comparison of mean Sepal_Length, Sepal_Width, Petal_Length, and Petal_Width across Species, highlighting how measurement profiles differ among setosa, versicolor, and virginica. Consider grouped bars or aligned points for each measurement, with species distinguished consistently to make both large and subtle differences easy to assess.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-da990231f21dc7412b43",
+  "prompt": "Prioritize comparison of regulation direction—Up, Down, or Unchanged—across miRNA and compound combinations, while retaining the organ-specific observations for Lung, Liver, Brain, and Kidney. Consider a matrix of miRNAs by compounds in which each cell groups organ markers and distinguishes their regulation categories.",
+  "data_ids": [
+    "regulation"
+  ]
+}

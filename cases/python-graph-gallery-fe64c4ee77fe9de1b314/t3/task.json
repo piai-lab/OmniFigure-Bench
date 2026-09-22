@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-fe64c4ee77fe9de1b314",
+  "prompt": "Prioritize the pairwise relationships among sepal length, sepal width, petal length, and petal width across iris observations, alongside each measure’s distribution. Consider coordinated scatterplots with diagonal density summaries to reveal strong petal-length–petal-width association, broader sepal relationships, clusters, and unusual observations.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

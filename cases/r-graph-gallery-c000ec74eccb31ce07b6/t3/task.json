@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c000ec74eccb31ce07b6",
+  "prompt": "Highlight the distribution of prominent terms shared across document classes, emphasizing which words recur most strongly throughout the text collection. Consider a word cloud or another frequency-based text summary, with visual prominence reflecting term occurrence while allowing less frequent shared vocabulary to provide context.",
+  "data_ids": [
+    "original_documents"
+  ]
+}

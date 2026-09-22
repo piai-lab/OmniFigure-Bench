@@ -1,0 +1,9 @@
+{
+  "id": "t3-bizard-ce299a4cefe2141eace5",
+  "prompt": "Prioritize variation in standardized_level across samples and composite values, highlighting recurring patterns, contrasts, and unusually high or low observations. Consider a heatmap-like representation in which sample and composite define positions and standardized_level is encoded continuously, with supporting observations included only when they reinforce this comparison.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002",
+    "input_003_003"
+  ]
+}

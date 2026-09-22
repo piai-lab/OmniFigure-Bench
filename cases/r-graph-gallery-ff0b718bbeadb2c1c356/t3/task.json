@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-ff0b718bbeadb2c1c356",
+  "prompt": "Prioritize the distribution of recurring terms across document texts and classes, emphasizing the most prominent shared vocabulary while retaining less frequent contextual words; consider a commonality word cloud in which term size reflects occurrence after excluding punctuation, numbers, stopwords, selected uninformative words, and terms shorter than four characters.",
+  "data_ids": [
+    "original_documents"
+  ]
+}

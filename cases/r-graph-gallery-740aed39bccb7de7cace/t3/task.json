@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-740aed39bccb7de7cace",
+  "prompt": "Prioritize the variation of numeric measure Z across the two-dimensional coordinate grid defined by X and Y, emphasizing localized highs, lows, and broader spatial patterns. Consider a level or tile-based representation with a continuous value scale, while allowing annotations or summaries that clarify the same spatial distribution.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

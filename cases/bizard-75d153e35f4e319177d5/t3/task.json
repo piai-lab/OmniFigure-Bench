@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-75d153e35f4e319177d5",
+  "prompt": "Prioritize how patients transition between Low, Normal, Slightly High, and High categories from before to after measurement, emphasizing both dominant flows and less common shifts. Consider a chord or flow-based visualization in which connection widths represent patient counts, while category totals provide context for the overall distribution.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

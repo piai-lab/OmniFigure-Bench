@@ -1,0 +1,9 @@
+{
+  "id": "t3-python-graph-gallery-1dd5d44d9d309a8dfef8",
+  "prompt": "Prioritize comparison of how continuous and discretized value scales represent the analytic sine measure y and the normal_matrix_value distribution, alongside the geographic structure of world regions defined by name and geometry. Consider maps and scale guides that clarify regional boundaries and differences between smooth versus stepped encodings.",
+  "data_ids": [
+    "analytic_sine",
+    "normal_matrix",
+    "world_boundaries"
+  ]
+}

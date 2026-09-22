@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-082ce307e40265fc0577",
+  "prompt": "Prioritize comparison of the proportional distribution of status categories within each observed MPAA rating and genre combination. Consider a matrix of compact composition marks or another small-multiple approach that makes similarities and differences across combinations easy to assess, with titles or observation counts included only when they reinforce this comparison.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-9cb10603ae4d144e892e",
+  "prompt": "Prioritize clustered variation in matrix_value_2 across composite categories and ordered column_level_2 categories, considering a heatmap with row and column grouping to reveal coherent blocks and outliers. Matrix_value across row and column_level may provide a supporting comparison when it strengthens the same structural story.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

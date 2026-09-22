@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-9b8c0e3ac3cbd46b1df6",
+  "prompt": "Prioritize comparison of the length distributions across flower features, revealing differences in typical values, spread, density, and possible multimodality among observations. Consider a distribution-focused display such as violins by feature, with individual flower measurements or summary markers included where they reinforce the comparison.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

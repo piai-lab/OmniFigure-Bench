@@ -1,0 +1,9 @@
+{
+  "id": "t3-bizard-b66dbc67cb7f10bc4582",
+  "prompt": "Prioritize the relationship between vehicle displacement (disp) and quarter-mile time (qsec), including the overall spread, apparent trend, and unusual observations across cars. Consider a scatter plot in which individual vehicles can be identified by car name, with selective highlighting or interactive labels supporting comparison.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002",
+    "input_003_003"
+  ]
+}

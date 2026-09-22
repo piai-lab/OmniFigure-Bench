@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-8a024a39d6237ff7a76e",
+  "prompt": "Prioritize comparison of the sepal-length distributions across setosa, versicolor, and virginica observations. Consider grouped boxplots or another distribution-focused display that reveals each species’ median, spread, range, overlap, and potential outlying observations.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

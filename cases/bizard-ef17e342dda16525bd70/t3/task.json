@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-ef17e342dda16525bd70",
+  "prompt": "Prioritize variation in probe-wise standardized methylation values across samples and methylation probes, highlighting sample–probe combinations with relatively high or low levels and any recurring patterns. Consider a heatmap that supports inspection of individual observations while preserving the overall matrix structure.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-d0a67d4936cc81108039",
+  "prompt": "Prioritize geographic variation in 2015 marriage rates across U.S. states, measured as weddings per 1,000 people. Consider a state hexagon map using ISO 3166-2 abbreviations and binned rate shading to make regional contrasts and unusually high or low state values easy to compare.",
+  "data_ids": [
+    "primary_state_marriage_rates",
+    "primary_state_hex_boundaries"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-ebea9cbadd3fc871ae3c",
+  "prompt": "Prioritize how enrichment for a selected term accumulates and declines across genes ranked by decreasing score, emphasizing the position and magnitude of the peak running enrichment score. Consider a continuous enrichment curve with gene-membership positions indicated along the ranked list, while allowing annotations that clarify the leading enriched region.",
+  "data_ids": [
+    "gene_scores",
+    "membership"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "t3-bizard-14be1d91bb991c347f6a",
+  "prompt": "Prioritize the position-by-position relationship among motif base composition and information content in bits, aligned sequence bases, marked mutations, and illustrative conservation values. Consider a coordinated sequence logo, alignment view, and conservation display sharing positional order so agreement, variation, and conserved motif structure can be compared.",
+  "data_ids": [
+    "sequence_bases",
+    "alignment",
+    "conservation"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-6f82e49562616d3132e5",
+  "prompt": "Prioritize comparison of values across observations and the ten numeric columns, highlighting how a strongly shifted column can dominate the raw matrix while column-standardized values reveal relative variation within each feature. Consider paired heatmap-like views of the stored raw matrix and column-shifted samples, with scales that clarify their differing ranges.",
+  "data_ids": [
+    "stored_raw_matrix",
+    "column_shifted_samples"
+  ]
+}

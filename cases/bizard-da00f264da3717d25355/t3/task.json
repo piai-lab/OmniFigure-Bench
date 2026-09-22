@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-da00f264da3717d25355",
+  "prompt": "Prioritize how the relative order of groups A, B, C, and D changes across x, highlighting rank reversals, crossings, and stable positions. Consider connected trajectories with observations marked at each x value and group labels near the trajectory endpoints to clarify movement in y order.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-e0fe92c9c9285e2569a8",
+  "prompt": "Prioritize geographic variation in population density across raster coordinates x and y, especially the contrast between broad low-density areas and localized high-density hotspots. Consider a continuous raster map keyed to population_density, with raster rows or columns included only if they help clarify the spatial structure.",
+  "data_ids": [
+    "primary_population_raster"
+  ]
+}

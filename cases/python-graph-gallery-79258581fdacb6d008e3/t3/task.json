@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-79258581fdacb6d008e3",
+  "prompt": "Prioritize the joint distribution of x and y in the multivariate samples, including their positive association, concentration, spread, and overlapping observations. Consider comparing point-based views with binned and smoothed density representations, such as hexagonal bins, a two-dimensional histogram, Gaussian kernel density, shading, or contours.",
+  "data_ids": [
+    "normal_samples",
+    "multivariate_samples"
+  ]
+}

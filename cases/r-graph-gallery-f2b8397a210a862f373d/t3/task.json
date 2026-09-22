@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-f2b8397a210a862f373d",
+  "prompt": "Prioritize the joint distribution of numeric x and y observations, emphasizing where observations concentrate and how density changes across the plane. Consider labeled two-dimensional density contours to reveal central peaks, secondary concentrations, spread, and the overall shape of the distribution.",
+  "data_ids": [
+    "new_primary_points"
+  ]
+}

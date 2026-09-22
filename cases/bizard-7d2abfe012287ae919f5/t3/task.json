@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-7d2abfe012287ae919f5",
+  "prompt": "Prioritize the weighted connection structure between source and target entities, emphasizing how link weights are distributed across the E1–E5 and S1–S20 groups. Consider a chord-style network in which band width represents weight, allowing dominant connections, group totals, and broader connectivity patterns to be compared.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

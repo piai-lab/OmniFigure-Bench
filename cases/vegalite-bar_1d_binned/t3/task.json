@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-bar_1d_binned",
+  "prompt": "Prioritize the distribution of observed delay values, especially the dense coverage across lower and middle ranges, gaps between occupied intervals, and isolated high-delay observations. Consider a one-dimensional binned display that reveals which delay ranges contain observations while preserving the full quantitative span and notable extremes.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

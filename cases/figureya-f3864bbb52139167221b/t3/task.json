@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-f3864bbb52139167221b",
+  "prompt": "Prioritize comparison of the distributions of gene semantic similarity scores across gene symbols, highlighting differences in central tendency, spread, and extremes. Consider boxplot-like summaries for each symbol and a reference at similarity 0.75, while retaining observations that clarify within-gene variability.",
+  "data_ids": [
+    "primary_gene_identifiers"
+  ]
+}

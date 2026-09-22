@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-2d36e159112ff8bb2c3e",
+  "prompt": "Prioritize the relationship between Sepal_Width and Sepal_Length and how it differs between setosa and virginica observations. Consider a species-differentiated point plot, with connecting lines as a secondary cue, to reveal each group’s range, clustering, and separation while retaining individual observations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

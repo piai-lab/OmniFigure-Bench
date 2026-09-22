@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-53ca9974577e877cf508",
+  "prompt": "Prioritize the connected structure represented by the two quantitative row-by-column matrices, emphasizing dense clusters, peripheral categories, and prominent links across ordinal column levels. Consider a network-like view that distinguishes the two matrix-value sets while allowing category and magnitude cues to reinforce the same structural comparison.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

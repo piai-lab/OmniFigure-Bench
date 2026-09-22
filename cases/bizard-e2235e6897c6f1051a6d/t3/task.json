@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-e2235e6897c6f1051a6d",
+  "prompt": "Prioritize variation in standardized methylation levels across Composite loci and ordered samples, highlighting groups of loci and samples with similar high, low, or near-average profiles. Consider a clustered heatmap with dendrograms; raw matrix values may be included only if they reinforce the same cross-matrix patterns.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

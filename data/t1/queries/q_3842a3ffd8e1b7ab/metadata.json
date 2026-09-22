@@ -1,0 +1,52 @@
+{
+  "schema": "omnifigurebench.t1-metadata/v2",
+  "tables": [
+    {
+      "id": "t000",
+      "file": "data/data_000.parquet",
+      "row_count": 67,
+      "columns": [
+        {
+          "id": "f000",
+          "name": "field_000",
+          "physical_type": "string",
+          "logical_kind": "datetime",
+          "nullable": false,
+          "variable_id": "v000",
+          "variable_class": "dimension",
+          "format": "iso-date",
+          "temporal_spacing": "regular"
+        },
+        {
+          "id": "f001",
+          "name": "field_001",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v001",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "known",
+            "class": "zero_inflated"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "c000",
+      "kind": "key",
+      "fields": [
+        "t000.f000"
+      ]
+    }
+  ]
+}

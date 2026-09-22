@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-dc57ca86d84ad451f358",
+  "prompt": "Prioritize comparison of total value across taxa while also showing how stress, normal, and Nitrogen conditions contribute to each taxon’s total. Consider stacked bars or a similar composition-focused display, retaining the shared value scale so differences in both overall magnitude and condition-specific contributions remain visible.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

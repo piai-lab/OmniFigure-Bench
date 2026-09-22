@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-812ab7fde89aff12d7c1",
+  "prompt": "Prioritize how Value changes over Date for each Type, emphasizing the series whose minimum falls below -15 while retaining the other series for temporal context. Consider overlaid time-series lines with the qualifying Type highlighted so its pronounced late-year decline and relative trajectory are clear.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

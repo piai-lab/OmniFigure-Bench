@@ -48,10 +48,10 @@
     }
   ],
   "tasks": {
-    "t1": "t1/task.json",
     "t2": [
       "t2/base/task.json",
       "t2/follow-up-loss/task.json"
-    ]
+    ],
+    "t3": "t3/task.json"
   }
 }

@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-d7a0458c9761d289ed71",
+  "prompt": "Prioritize the global spatial distribution of earthquake observations by latitude and longitude, highlighting geographic concentrations and belts relative to world boundaries. Consider a world map with point size representing depth in kilometers, while allowing region or date information to support interpretation of the same spatial pattern.",
+  "data_ids": [
+    "earthquake_observations",
+    "world_boundaries"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-fed2a9bac49f02cc0548",
+  "prompt": "Prioritize how Value changes across Date and how the temporal trajectories compare among Types a, b, and c. Consider showing each Type as a distinct continuous series over time, with clear date handling that preserves chronological progression and makes overlaps, divergences, and relative trends interpretable.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

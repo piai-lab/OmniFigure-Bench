@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-b9acfbe2e43c0d94602c",
+  "prompt": "Prioritize the directed connectivity structure among entities, including reciprocal relationships, self-links, and differences in adjacency multiplicity. Consider a node-link network with arrowheads to convey source-to-target direction and repeated or weighted connections where multiplicity strengthens the same structural story.",
+  "data_ids": [
+    "adjacency"
+  ]
+}

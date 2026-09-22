@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-2d30a0afeb44bfae88f7",
+  "prompt": "Prioritize comparison of value across conditions within each taxon, while also revealing how condition profiles differ among taxa. Consider grouped bars or taxon-based small multiples with a shared value scale, and include clear condition labels so both within-taxon contrasts and cross-taxon magnitude differences remain visible.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

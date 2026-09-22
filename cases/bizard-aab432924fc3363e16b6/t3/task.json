@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-aab432924fc3363e16b6",
+  "prompt": "Prioritize the timing, duration, and sequence of item-specific intervals for each patient sample, highlighting overlaps, gaps, and transitions across start and end timepoints. Consider a timeline-style display with intervals grouped by sample and distinguished by item, while retaining observation-level detail where it strengthens comparisons.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

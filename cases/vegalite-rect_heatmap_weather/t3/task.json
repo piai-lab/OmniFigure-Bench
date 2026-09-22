@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-rect_heatmap_weather",
+  "prompt": "Prioritize the seasonal distribution of Seattle’s daily maximum temperatures in degrees Celsius across months and days of the month, highlighting warmer and cooler periods and day-to-day variation. Consider a calendar-like heatmap using date position and temperature intensity, while retaining missing or nonexistent dates where relevant.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

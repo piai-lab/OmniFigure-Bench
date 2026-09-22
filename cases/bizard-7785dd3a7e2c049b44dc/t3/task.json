@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-7785dd3a7e2c049b44dc",
+  "prompt": "Prioritize the change in psavert across dated observations, emphasizing the decline into 1969, subsequent rise, and later retreat. Consider a connected time series with observation markers, a horizontal reference at 13.5, and an annotation identifying the highest observed psavert value around June 1971.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

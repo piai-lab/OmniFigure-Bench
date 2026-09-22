@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-c8871e85bdaed9cdf8c0",
+  "prompt": "Prioritize the relationship between x and y across observations while showing how z varies at each coordinate. Consider a bubble scatterplot with position encoding x and y and marker size representing z, allowing overlapping observations or varied marker treatments where they help reveal the distribution.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

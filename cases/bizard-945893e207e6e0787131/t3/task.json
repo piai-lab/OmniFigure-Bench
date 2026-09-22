@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-945893e207e6e0787131",
+  "prompt": "Prioritize the distribution of observed quantitative t values, emphasizing how frequently each distinct value occurs and the relative contribution of common versus rare values. Consider a unit-grid or waffle-style frequency display grouped by t value, with totals or proportions included when they strengthen the same distributional comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

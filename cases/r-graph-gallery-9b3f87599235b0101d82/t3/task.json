@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-9b3f87599235b0101d82",
+  "prompt": "Prioritize the weighted connection structure among the black, blonde, brown, and red nodes, emphasizing which source–target relationships are strongest and how each node’s total connectivity compares. Consider a chord-style network with band widths representing weight and peripheral scales supporting quantitative comparison.",
+  "data_ids": [
+    "group_connections",
+    "titanic_counts"
+  ]
+}

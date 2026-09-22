@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-85a8827a68d28a45922b",
+  "prompt": "Prioritize comparison of the sepal_length distributions across iris species, highlighting differences in medians, spread, range, and potential outlying observations. Consider grouped boxplots with species ordered by median sepal_length, while allowing individual observations or complementary distribution cues when they reinforce the comparison.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

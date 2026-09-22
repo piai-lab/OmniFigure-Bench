@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-b6f27b7424fddfbf9fc5",
+  "prompt": "Prioritize the change in y_axis across ordered x_axis timepoints, highlighting the overall upward trend alongside substantial point-to-point variability and occasional peaks or dips. Consider a connected sequence with visible observations to show both temporal progression and the measured value at each observation.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

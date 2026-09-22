@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-6cf5d3a94e94418acadb",
+  "prompt": "Prioritize the network structure formed by the observed source–target relationships among entities A–E, especially A’s central connectivity and the linked A–B–C–D cluster contrasted with E’s peripheral attachment. Consider a node-link representation that makes direct connections and overall topology easy to compare.",
+  "data_ids": [
+    "literal_edges"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-56cceba2905e2974415b",
+  "prompt": "Prioritize the distribution of samples across tumor T categories, emphasizing differences in category frequency and relative share. Consider a proportional circular chart or another part-to-whole display with category labels and sample counts, allowing percentages to be included when they reinforce the comparison.",
+  "data_ids": [
+    "clinical_t"
+  ]
+}

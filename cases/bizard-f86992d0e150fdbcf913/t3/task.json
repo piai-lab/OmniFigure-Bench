@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f86992d0e150fdbcf913",
+  "prompt": "Prioritize comparison of the mpg distributions across the categorical cyl groups, emphasizing differences in median, spread, and unusual observations. Consider grouped boxplots with individual outliers indicated; model labels or observation-level details may be included when they clarify variation within each cyl category.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

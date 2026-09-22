@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-ccaae7967aa33a3fa76b",
+  "prompt": "Prioritize the joint distribution and relationship between sepal width and sepal length across iris observations, emphasizing major concentration regions, their shape, and any separated sparse areas. Consider a filled two-dimensional density representation with nested contours to convey both high-density clusters and the broader distribution.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

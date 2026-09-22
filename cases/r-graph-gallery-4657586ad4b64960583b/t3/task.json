@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-4657586ad4b64960583b",
+  "prompt": "Prioritize the variation in numeric Z values across every X–Y category combination, making broad patterns, contrasts, and localized high or low values easy to compare. Consider a matrix-like heatmap in which each categorical intersection is represented by a cell whose shading reflects Z.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

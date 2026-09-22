@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-bbba9e47bb009c23e100",
+  "prompt": "Prioritize comparison of total value and subgroup composition across the First, Second, and Third groups, including which subgroups contribute to each group and their relative magnitudes. Consider a segmented unit-grid or waffle-style display, with consistent encoding for subgroup categories to support comparisons.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

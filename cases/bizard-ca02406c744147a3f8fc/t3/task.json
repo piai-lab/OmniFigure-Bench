@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-ca02406c744147a3f8fc",
+  "prompt": "Prioritize comparison of position-specific base composition across motifs, revealing conserved bases, variable positions, and differences in motif length. Consider sequence-logo representations in which A, C, G, and T prominence at each motif position summarizes their distribution across the associated sequences.",
+  "data_ids": [
+    "sequence_bases"
+  ]
+}

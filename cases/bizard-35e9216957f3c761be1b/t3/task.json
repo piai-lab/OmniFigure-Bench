@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-35e9216957f3c761be1b",
+  "prompt": "Prioritize the structure of gene overlap among sets, comparing both the total number of genes in each set and the sizes of distinct set intersections. Consider an UpSet-style display that links intersection counts to membership combinations, while allowing notable shared or set-specific observations to reinforce the same comparison.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

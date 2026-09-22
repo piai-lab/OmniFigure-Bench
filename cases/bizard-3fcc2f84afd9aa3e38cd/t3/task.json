@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3fcc2f84afd9aa3e38cd",
+  "prompt": "Prioritize how the percentage distribution of COVID-19 infections across Africa, Asia, Europe, North America, Oceania, and South America changes by month during the second half of 2020; consider a proportional area display that emphasizes shifts in each region’s share over time.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

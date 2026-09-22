@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-73843d3f91e0622ddb43",
+  "prompt": "Prioritize how the number of death events varies across months derived from survival time, emphasizing fluctuations and prominent peaks rather than implying a cumulative total. Consider a connected time-series or filled area display, with other patient or sample observations included only if they clarify the same temporal pattern.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

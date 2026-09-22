@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-1eadf263b43c47773e72",
+  "prompt": "Prioritize the parent–child structure linking a single origin node to seven group nodes, each branching to seven subgroup entities. Consider a dendrogram or similarly clear hierarchical network that makes the repeated branching pattern and paths from root to leaves easy to compare.",
+  "data_ids": [
+    "hierarchy"
+  ]
+}

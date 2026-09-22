@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-6f5ae3b73e516fbd8c4f",
+  "prompt": "Prioritize the relationship between vehicle weight (wt) and fuel economy (mpg), highlighting how observations and the overall inverse pattern differ across cylinder categories (cyl). Consider a scatterplot with cylinder groups visually distinguished, while allowing vehicle-level observations or labels where they strengthen interpretation.",
+  "data_ids": [
+    "mtcars_observations"
+  ]
+}

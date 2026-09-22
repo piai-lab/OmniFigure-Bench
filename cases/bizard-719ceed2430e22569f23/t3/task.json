@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-719ceed2430e22569f23",
+  "prompt": "Prioritize the concurrent change in psavert and median unemployment duration (uempmed) across dated observations, making their differing numeric scales clear without implying causation. Consider combining bars for psavert with a time-series line for uempmed and separate axis labeling, while retaining temporal fluctuations that strengthen the comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

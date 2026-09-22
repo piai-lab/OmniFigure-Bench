@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c6b2d42910b8ae28d783",
+  "prompt": "Prioritize the hierarchical similarity structure among samples based on Euclidean distances across gene_1 through gene_5, while showing how nitrogen treatment and taxon correspond to the resulting clusters. Consider a dendrogram with sample-level annotations for High or Low treatment and for dicoccoides, dicoccum, or durum.",
+  "data_ids": [
+    "sample_features"
+  ]
+}

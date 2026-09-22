@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-a75204c087ca3898ae3a",
+  "prompt": "Prioritize the relationship between Sepal.Length and Petal.Length across individual flowers, emphasizing how the association and value ranges differ among Species. Consider a scatterplot with species-specific fitted trends and direct labels, while retaining observations that reveal clustering, overlap, and within-species variation.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

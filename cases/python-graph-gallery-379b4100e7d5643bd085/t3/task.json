@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-379b4100e7d5643bd085",
+  "prompt": "Prioritize the global spatial distribution of earthquake observations and how depth in kilometers varies across geographic clusters. Consider a world map using latitude and longitude for location and proportionally sized points for depth_km, allowing region, date, or time_utc details where they reinforce the geographic pattern.",
+  "data_ids": [
+    "earthquake_observations",
+    "world_boundaries"
+  ]
+}

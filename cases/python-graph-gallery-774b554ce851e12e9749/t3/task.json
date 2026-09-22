@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-774b554ce851e12e9749",
+  "prompt": "Prioritize the changing pattern of y_values across ordered x_values while comparing how alternative line treatments affect its visual emphasis. Consider showing the same sequence with solid, dashed, dash-dot, or dotted strokes and varying line weight, without introducing additional data relationships.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

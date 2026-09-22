@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-ecc79c678b02cfccb6ce",
+  "prompt": "Prioritize the geographic structure of Africa through country geometries and their shared boundaries, preserving recognizable continental and island outlines. Consider a clean political map, with country names or ISO3 identifiers and 2005 population values included only if they strengthen interpretation of the spatial pattern.",
+  "data_ids": [
+    "primary_africa_population_2005"
+  ]
+}

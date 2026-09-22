@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-26eb129837d2c45fcec0",
+  "prompt": "Prioritize the spatial variation in elevation across grid rows and grid columns, emphasizing broad high- and low-elevation regions, gradients, and localized peaks or depressions. Consider a continuous heatmap or surface-like representation that preserves the grid structure and may include annotations or contours when they clarify the same terrain pattern.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

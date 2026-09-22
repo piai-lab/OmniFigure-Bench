@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-circle_bubble_health_income",
+  "prompt": "Prioritize the relationship between income and health across countries, while revealing how population varies among observations. Consider a bubble scatterplot with income on a logarithmic scale, health on the other axis, and marker size representing population; country-level outliers and clusters may also be highlighted.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

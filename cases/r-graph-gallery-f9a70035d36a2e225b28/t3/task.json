@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-f9a70035d36a2e225b28",
+  "prompt": "Prioritize how France’s primary energy mix changes across decades from the 1960s through the 2020s, comparing each energy source’s share of total consumption. Consider proportional block displays for each decade, with an authored country-and-year reference share included as a focused annotation when it clarifies the transition.",
+  "data_ids": [
+    "france_annual_energy",
+    "source_nuclear_reference"
+  ]
+}

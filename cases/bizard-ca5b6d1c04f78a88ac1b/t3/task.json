@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-ca5b6d1c04f78a88ac1b",
+  "prompt": "Prioritize comparison of Value distributions among Group1 categories within each Group2 category, while revealing individual observations, medians, spread, and potential outliers. Consider grouped boxplots with overlaid points and pairwise t-test p-values to show how low, mid, and high groups differ across treat1 and treat2.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

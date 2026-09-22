@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b2a6912e64af4b0c8ff1",
+  "prompt": "Prioritize comparison of enrichment-term significance across BP, CC, MF, and KEGG categories, emphasizing how terms rank by −log10 adjusted p-value within each group. Consider grouped horizontal bars with direct term labels; associated genes or ordinal column levels may be included when they clarify the same enrichment structure.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

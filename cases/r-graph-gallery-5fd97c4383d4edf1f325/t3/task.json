@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-5fd97c4383d4edf1f325",
+  "prompt": "Prioritize comparison of the hwy distributions across vehicle classes, emphasizing differences in median, spread, and outlying observations. Consider grouped boxplots by vehicle_class, while allowing individual observations or distribution details to be included when they clarify within-class variability.",
+  "data_ids": [
+    "input_002_002"
+  ]
+}

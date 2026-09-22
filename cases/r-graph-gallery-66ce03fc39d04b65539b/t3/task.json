@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-66ce03fc39d04b65539b",
+  "prompt": "Prioritize how Three Lap record times changed from the first to the most recent record for each track, comparing runs with and without shortcuts. Consider interval or connected-point marks to show each time span, the gap between shortcut categories, and record year where it reinforces the progression.",
+  "data_ids": [
+    "three_lap_record_history"
+  ]
+}

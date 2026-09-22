@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-2e7c6b0a66dcd952e5b5",
+  "prompt": "Prioritize the gene-level comparison of altered-sample percentages in ILC versus IDC, derived from n_ilc/total_ilc and n_idc/total_idc. Consider a scatter-based overview with a parity reference and a closer view of dense low-percentage observations, while using gene groups and p-values to clarify notable differences.",
+  "data_ids": [
+    "primary_provided_subtype_alteration_counts"
+  ]
+}

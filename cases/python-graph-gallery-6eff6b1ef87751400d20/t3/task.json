@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-6eff6b1ef87751400d20",
+  "prompt": "Prioritize how series_0 through series_4 vary and combine across year, highlighting changes in each series’ contribution and in the overall envelope. Consider a smoothed, symmetrically centered stacked-area or streamgraph treatment that preserves temporal peaks, troughs, and transitions among the five measures.",
+  "data_ids": [
+    "yearly_series"
+  ]
+}

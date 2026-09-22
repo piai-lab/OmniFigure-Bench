@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-f7d697a62903e75ab2fb",
+  "prompt": "Prioritize the variation of value across observations alongside the comparison of group_value among labeled groups, emphasizing relative magnitudes and group ordering. Consider stem or lollipop-style marks from a common zero baseline, with clear group labels, while including observation-level patterns that reinforce the overall distribution.",
+  "data_ids": [
+    "stem_samples",
+    "labeled_samples"
+  ]
+}

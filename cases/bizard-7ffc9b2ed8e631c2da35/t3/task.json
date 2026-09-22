@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-7ffc9b2ed8e631c2da35",
+  "prompt": "Prioritize the relationship between expression values for genes NM_000016 and NM_000017 across shared samples or observations. Consider a point-based comparison using one gene’s expression on each axis, with subtle connections where observation order is meaningful, while retaining notable variation and potential outlying samples.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

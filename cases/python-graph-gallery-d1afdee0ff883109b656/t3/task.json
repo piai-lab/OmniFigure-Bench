@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-d1afdee0ff883109b656",
+  "prompt": "Prioritize the comparison between each team’s share of matches won and lost, highlighting the gap between these rates and FC Bayern München’s notably high win rate and low loss rate. Consider paired percentage markers connected within each team, while match totals may provide relevant ranking context.",
+  "data_ids": [
+    "team_match_counts"
+  ]
+}

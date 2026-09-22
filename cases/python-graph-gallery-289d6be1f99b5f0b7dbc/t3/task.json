@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-289d6be1f99b5f0b7dbc",
+  "prompt": "Prioritize how astronaut age at mission, derived from mission year minus birth year, changes across mission years, including the comparable patterns for male and female astronauts. Consider a point-based view where mission hours and total number of missions add context, while notable ages, years, or individuals may highlight exceptions.",
+  "data_ids": [
+    "astronaut_missions"
+  ]
+}

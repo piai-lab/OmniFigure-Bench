@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-cf77a0a72d4a42160917",
+  "prompt": "Prioritize how the total value and each group’s contribution change across timepoints, highlighting peaks, troughs, and shifts in composition. Consider a stacked area representation with a consistent group order so both aggregate variation and the relative contributions of groups A–G remain interpretable.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

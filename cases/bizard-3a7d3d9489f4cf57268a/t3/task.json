@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3a7d3d9489f4cf57268a",
+  "prompt": "Prioritize the percentage distribution across the four classes—1st (14.8%), 2nd (12.9%), 3rd (32.1%), and Crew (40.2%)—highlighting Crew as the largest share and 2nd as the smallest. Consider a donut or other part-to-whole display with clear class labels and percentage annotations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

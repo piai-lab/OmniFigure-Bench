@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-f8b05cd4e7fd8dbc1056",
+  "prompt": "Prioritize the variation of numeric measure Z across every intersection of categorical X and Y, making clusters, contrasts, and unusually high or low combinations easy to identify. Consider a heatmap-like encoding of Z while retaining clear labels for both category dimensions.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

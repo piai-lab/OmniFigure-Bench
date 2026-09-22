@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-517de5f9f7941f9fac00",
+  "prompt": "Prioritize variation and localized high or low patterns in matrix_value across row categories and column_level, alongside the corresponding matrix_value_2 structure across composite categories and column_level_2. Consider a heatmap-like encoding that supports comparison across the ordered levels and reveals recurring or contrasting profiles.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

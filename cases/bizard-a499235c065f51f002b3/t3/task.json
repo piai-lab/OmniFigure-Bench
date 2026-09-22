@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-a499235c065f51f002b3",
+  "prompt": "Prioritize patterns of high and low matrix values across rows or composites and their ordered column levels, especially groups with similar profiles and unusually large deviations. Consider clustered heatmap-like encodings for matrix_value and matrix_value_2, with hierarchical structure and restrained annotations that highlight notable cells.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

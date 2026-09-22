@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-a0aac0efac0b018cf44c",
+  "prompt": "Prioritize comparison of the value distributions across groups G1, G2, and G3, emphasizing differences in location, spread, shape, and overlap among observations. Consider overlapping ridgeline density curves by group, while allowing notable secondary peaks or tails to reinforce the distributional comparison.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-8df6a2c99fecde21b8b8",
+  "prompt": "Prioritize the connection structure among entities A–J, highlighting A’s links to B, C, D, and F, B’s link to E, and G’s links to F, H, I, and J. Consider a labeled node-link or arc representation that makes shared connections and prominent source nodes easy to compare.",
+  "data_ids": [
+    "nodes",
+    "edges"
+  ]
+}

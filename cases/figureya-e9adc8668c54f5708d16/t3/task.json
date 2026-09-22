@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-e9adc8668c54f5708d16",
+  "prompt": "Prioritize comparison of enrichment score distributions across Blue-TGFB, Grey-TGFB, Pink-TGFB, and Red-TGFB clusters, including overall and pairwise group differences. Consider showing individual observations alongside distribution summaries so variation, overlap, central tendency, and statistically assessed contrasts among TGFB clusters remain visible.",
+  "data_ids": [
+    "primary_provided_drug_sensitivity",
+    "primary_provided_tgfb_enrichment"
+  ]
+}

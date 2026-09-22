@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-6eb2e9985c5f157de99b",
+  "prompt": "Prioritize comparison of flipper-length distributions, measured in millimeters, across penguin species and between sexes within each species. Consider paired half-violin distributions to reveal differences in range, concentration, and overlap, while allowing individual observations or summary statistics if they reinforce the comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

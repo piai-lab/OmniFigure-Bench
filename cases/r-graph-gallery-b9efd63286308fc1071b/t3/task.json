@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-b9efd63286308fc1071b",
+  "prompt": "Prioritize the relationship between y1 and y2 across states, including the overall pattern, spread, and any observations that stand apart. Consider a scatter plot with each state represented as a point, using selective state labels or subtle emphasis to identify especially notable observations without obscuring the broader distribution.",
+  "data_ids": [
+    "new_primary_state_pairs"
+  ]
+}

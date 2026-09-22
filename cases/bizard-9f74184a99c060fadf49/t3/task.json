@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-9f74184a99c060fadf49",
+  "prompt": "Prioritize comparison of the survival_time distributions across categories 1 through 4 of T, highlighting differences in concentration, spread, and longer-time observations. Consider overlapping histogram-style ridgelines or another distribution-focused approach, with individual observations or sample information included only if they reinforce this comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

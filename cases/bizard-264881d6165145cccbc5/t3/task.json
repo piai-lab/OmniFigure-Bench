@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-264881d6165145cccbc5",
+  "prompt": "Prioritize variation in standardized methylation values across methylation probes and samples, revealing shared patterns, localized extremes, and sample-to-sample differences. Consider a probe-by-sample heatmap, with alternative continuous color mappings shown only if they help assess how clearly the same methylation structure is conveyed.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

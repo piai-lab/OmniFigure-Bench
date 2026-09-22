@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-5ad0d4fcef4843e9fe5c",
+  "prompt": "Prioritize comparison of the hwy distributions across vehicle_class categories, highlighting differences in central tendency, spread, and unusual observations. Consider grouped boxplots by vehicle class, with individual outliers or other relevant distributional details included when they reinforce the comparison.",
+  "data_ids": [
+    "input_002_002"
+  ]
+}

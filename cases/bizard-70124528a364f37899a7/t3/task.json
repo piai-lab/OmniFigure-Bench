@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-70124528a364f37899a7",
+  "prompt": "Prioritize comparison of the Sepal_Length distributions across setosa, versicolor, and virginica observations, emphasizing differences in central tendency, spread, shape, and overlap among Species. Consider layered or vertically offset density curves to reveal how the three distributions separate while retaining visible areas of overlap.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

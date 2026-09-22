@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-0ec8cf12e2a132a170fa",
+  "prompt": "Prioritize participant-level variation in IFN-gamma response and its distribution across immune subtypes. Consider a compact heat-strip representation that groups participants by subtype and maps response values continuously, while allowing the other immune phenotype measures to be included only if they reinforce subtype-level comparisons.",
+  "data_ids": [
+    "immune_phenotypes"
+  ]
+}

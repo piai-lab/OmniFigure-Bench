@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-d2cf3f5a645983e43fad",
+  "prompt": "Prioritize comparison of the numeric note distributions between high and low treatment categories across groups, while revealing how overall note levels vary among groups. Consider paired boxplots for each group, ordering groups by their combined mean note and including individual observations or distribution details when they reinforce the comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

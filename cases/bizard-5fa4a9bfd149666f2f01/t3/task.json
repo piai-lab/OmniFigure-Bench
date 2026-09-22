@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-5fa4a9bfd149666f2f01",
+  "prompt": "Prioritize variation in standardized methylation levels across Composite identifiers and ordered samples, highlighting contrasting high and low values and recurring sample-wise patterns. Consider a heatmap structure with accessible cell-level values, while including additional observations only when they clarify the same matrix pattern.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

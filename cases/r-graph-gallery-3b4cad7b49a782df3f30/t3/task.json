@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-3b4cad7b49a782df3f30",
+  "prompt": "Prioritize the strong near-diagonal relationship between x and y across observations, while revealing the direction and magnitude of departures from equality using the derived value sqrt(abs(x−y)) × sign(x−y). Consider a dense scatter display with a continuous encoding of this signed difference to expose central concentration and outliers.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-4c1a4006abf58a648d2c",
+  "prompt": "Prioritize how total issues are distributed among X-Men members and how their combined volume changes across the 1960s, 1970s, 1980s, and 1990s. Consider a flowing stacked-area view ordered by each member’s overall issue total, allowing dominant contributors and shifts in composition over time to stand out.",
+  "data_ids": [
+    "member_decade_issues"
+  ]
+}

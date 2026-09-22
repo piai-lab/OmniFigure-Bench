@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-430959872084f991ab4c",
+  "prompt": "Prioritize how value changes across x_values for the three series, emphasizing their contrasting trajectories, relative separation, and local rises or declines. Consider connected lines with distinguishable treatments and optional observation markers, while allowing labels or annotations that clarify series identity and notable variation.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

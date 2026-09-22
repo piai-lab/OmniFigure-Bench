@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-62a29a96dc16dab3d2ed",
+  "prompt": "Prioritize comparison of average values across the named structural categories, preserving the visible grouping by observation and distinctions among alone, with himself, and with another category. Consider a grouped bar display with each measurement count shown alongside its corresponding average, allowing related observations to reinforce the comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-912059a2519e3a685771",
+  "prompt": "Prioritize comparison of the value distributions for GroupA and GroupB, emphasizing their differing centers, spreads, and outliers. Consider category-wise boxplots with mean annotations and the reported Student t-test statistics to summarize the strength and direction of the group difference.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-a1930dfbc8734488f5af",
+  "prompt": "Prioritize the network structure among labeled nodes, showing how connections link age classes and how edge importance varies across relationships. Consider a node-link diagram with age class distinguished categorically and connection prominence scaled by importance, while retaining repeated or self-referential links where present.",
+  "data_ids": [
+    "network_edges",
+    "node_classes"
+  ]
+}

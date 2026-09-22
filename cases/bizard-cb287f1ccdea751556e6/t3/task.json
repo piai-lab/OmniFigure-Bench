@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-cb287f1ccdea751556e6",
+  "prompt": "Prioritize the joint distribution and relationship of TP53 and MDM2 expression across samples, emphasizing where observations concentrate and whether distinct expression clusters appear. Consider a two-dimensional density representation with TP53 and MDM2 expression on the axes, while allowing individual observations or density contours if they clarify the same pattern.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

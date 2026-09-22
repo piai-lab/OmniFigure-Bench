@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-bf78914bab83e738ee5d",
+  "prompt": "Prioritize the geographic variation in total agricultural land across countries and the composition of that land into arable land and permanent meadows and pastures. Consider a world-based cartogram with country symbols scaled by total value, while highlighting crop and grass proportions within a prominent country.",
+  "data_ids": [
+    "primary_country_land_use",
+    "primary_world_boundaries"
+  ]
+}

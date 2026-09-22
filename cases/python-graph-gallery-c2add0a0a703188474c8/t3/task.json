@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-c2add0a0a703188474c8",
+  "prompt": "Prioritize the relationship between x and y across observations while encoding the continuous z measure for each point. Consider juxtaposing alternative continuous color mappings of the same scatter distribution to compare how clearly they reveal variation in z without changing point positions.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

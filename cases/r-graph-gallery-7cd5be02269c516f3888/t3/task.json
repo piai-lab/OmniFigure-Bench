@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-7cd5be02269c516f3888",
+  "prompt": "Prioritize the relationship between vehicle fuel economy (mpg) and displacement (disp), emphasizing their apparent inverse association and the variation among individual vehicles. Consider a scatter-based view with one observation per vehicle, while allowing notable clusters or outlying combinations to be highlighted if they reinforce the same relationship.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

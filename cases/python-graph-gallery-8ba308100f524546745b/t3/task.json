@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-8ba308100f524546745b",
+  "prompt": "Prioritize the geographic variation in 2021 CO2 emissions per capita across European countries, measured in metric tons, highlighting countries with comparatively high or low totals. Consider a choropleth map using country geometry, with selected country names and values annotated to support regional comparison.",
+  "data_ids": [
+    "country_emissions"
+  ]
+}

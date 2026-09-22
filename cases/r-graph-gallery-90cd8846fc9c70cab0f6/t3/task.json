@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-90cd8846fc9c70cab0f6",
+  "prompt": "Prioritize comparison of laboratory-acquired infection counts among named categories over the 1970–2021 period, especially the pronounced differences between categories. Consider a ranked bar-based display with direct category labels, while incorporating period start and end values if they clarify the observation window.",
+  "data_ids": [
+    "literal_infection_counts"
+  ]
+}

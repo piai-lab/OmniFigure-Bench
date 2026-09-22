@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-6dd31104cecc78c5c689",
+  "prompt": "Prioritize how cell types differ across patient groups in both mean relative abundance, derived from specimen-level cell counts, and mean enrichment residual versus Normal. Consider a cell-type-by-group matrix combining bubble size for immune-cell proportion with a diverging intensity scale for enrichment, allowing coordinated patterns across the two measures to stand out.",
+  "data_ids": [
+    "cell_counts",
+    "supplied_enrichment",
+    "specimen_groups"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-52d6ea82db8722efbbbf",
+  "prompt": "Prioritize the relationship between personal saving rate (psavert) and median unemployment duration (uempmed) across yearly observations, highlighting how their combinations vary over time. Consider a labeled point-and-line plot using year annotations to reveal the sequence, clusters, and unusually high or low values.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

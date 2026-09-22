@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-98c84043933ac2acead2",
+  "prompt": "Prioritize the geographic concentration and dispersion of #Surf tweet locations across Europe using home longitude and latitude. Consider aggregating nearby observations into spatial bins whose shading represents tweet counts recorded over eight months, allowing dense clusters, sparse outliers, and broader regional patterns to emerge.",
+  "data_ids": [
+    "primary_tweet_locations",
+    "primary_world_polygon_vertices"
+  ]
+}

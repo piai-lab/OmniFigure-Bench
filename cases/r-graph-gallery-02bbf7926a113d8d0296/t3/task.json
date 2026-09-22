@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-02bbf7926a113d8d0296",
+  "prompt": "Prioritize the relationship between disp and qsec across vehicles, including the overall direction, spread, and any notable observations. Consider a scatter plot with one point per vehicle; vehicle identifiers may be included to help distinguish or inspect individual cases.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

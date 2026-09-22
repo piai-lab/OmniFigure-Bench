@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-3eeaf02bc1380c8e1edb",
+  "prompt": "Prioritize the country-by-country comparison between participants_x and participants_y, while showing how observations vary across academic years. Consider a mirrored display centered on country names, with opposing marks for the two participant measures and individual year-level points distinguished by academic year to reveal ranking, magnitude, and temporal spread.",
+  "data_ids": [
+    "country_year_mobility"
+  ]
+}

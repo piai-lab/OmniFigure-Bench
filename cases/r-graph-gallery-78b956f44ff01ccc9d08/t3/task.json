@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-78b956f44ff01ccc9d08",
+  "prompt": "Prioritize the network structure among vehicles, linking pairs whose profiles across mpg, displacement, horsepower, rear axle ratio, and weight have correlations of at least 0.995. Consider a node-link view that reveals dense vehicle clusters, small connected groups, and isolated models, with cylinder category optionally distinguishing nodes.",
+  "data_ids": [
+    "vehicle_observations"
+  ]
+}

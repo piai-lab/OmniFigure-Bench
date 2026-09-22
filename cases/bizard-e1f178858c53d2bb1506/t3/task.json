@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-e1f178858c53d2bb1506",
+  "prompt": "Prioritize the distribution of observation-level Sepal_Length values within and across Species, revealing both individual variation and differences among setosa, versicolor, and virginica. Consider grouped radial bars or another compact arrangement that keeps each observation visible while clearly separating the three species.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

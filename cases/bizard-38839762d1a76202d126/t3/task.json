@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-38839762d1a76202d126",
+  "prompt": "Prioritize how the distribution of note varies across varieties A–G and how those variety-level patterns compare between high and low treatment groups. Consider grouped or treatment-separated boxplots to show medians, spread, and the overall increase in note across varieties, while retaining individual observations if useful.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

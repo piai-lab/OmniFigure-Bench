@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-9de803e46196a6624239",
+  "prompt": "Prioritize comparison of 1–5 scores across restaurants for each attribute, including Food, Decor, Service, and Price. Consider a restaurant-by-attribute matrix of proportional glyphs, where the filled share represents the score’s position within the 1–5 range, making strengths and weaknesses easy to compare.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

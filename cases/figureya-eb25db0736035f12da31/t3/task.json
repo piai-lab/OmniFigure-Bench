@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-eb25db0736035f12da31",
+  "prompt": "Prioritize the inverse relationship between FAP and miR-508 expression across observations, while comparing the provided initial assay pairs with the author-simulated pairs. Consider summarizing joint expression categories in a count-based matrix and including correlation or distribution-comparison statistics when they strengthen the same association story.",
+  "data_ids": [
+    "primary_provided_initial_assay_pairs",
+    "primary_author_simulated_assay_pairs"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-4596769d1811c1b7fd96",
+  "prompt": "Prioritize the global distribution and cross-country differences in total agricultural land in 2020, while preserving enough geographic context to recognize countries and regions. Consider a world map with country-representing symbols scaled by the reported value, allowing arable land or permanent meadows and pastures to be included only if they reinforce the land-use comparison.",
+  "data_ids": [
+    "primary_country_land_use",
+    "primary_world_boundaries"
+  ]
+}

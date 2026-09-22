@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-a47c9c404840b1badfdb",
+  "prompt": "Prioritize the network structure formed by connections between the categorical “from” and “to” entities, emphasizing which categories are linked and which act as more connected intermediaries. Consider an undirected node-link diagram with labeled categories, while retaining repeated observations if they clarify connection frequency.",
+  "data_ids": [
+    "connections"
+  ]
+}

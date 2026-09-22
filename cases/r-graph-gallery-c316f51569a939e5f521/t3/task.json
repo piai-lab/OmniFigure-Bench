@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c316f51569a939e5f521",
+  "prompt": "Prioritize comparison of miles per gallon across vehicles, emphasizing the ranking from highest to lowest and the magnitude of differences among models. Consider a sorted bar chart with clear vehicle labels, while allowing displacement or quarter-mile values only if they help contextualize fuel-economy variation.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

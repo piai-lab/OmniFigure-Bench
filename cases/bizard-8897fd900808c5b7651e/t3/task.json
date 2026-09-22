@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-8897fd900808c5b7651e",
+  "prompt": "Prioritize the separation and within-group variation of samples based on gene-expression profiles, especially the distinction between sample groups along the first two principal components. Consider a labeled PCA scatterplot showing sample identity, sample-group membership, and the percentage of variance explained by each component.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

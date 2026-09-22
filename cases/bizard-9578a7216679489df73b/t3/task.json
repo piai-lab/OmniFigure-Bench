@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-9578a7216679489df73b",
+  "prompt": "Prioritize the distribution of passenger counts across Sex and Class, emphasizing how Female and Male frequencies contribute to 1st, 2nd, 3rd, and Crew categories. Consider a flow-based visualization with band widths representing Freq, while allowing additional observations only if they reinforce this categorical comparison.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

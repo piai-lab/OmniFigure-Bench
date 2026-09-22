@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-7b21c8e59313ef88ab44",
+  "prompt": "Prioritize how the relative ranking of series A, B, and C changes across the 2020–2023 timepoints, highlighting overtakes, reversals, and stable positions. Consider smooth connected trajectories with marked observations to make each series’ movement among ranks 1 through 3 easy to follow.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

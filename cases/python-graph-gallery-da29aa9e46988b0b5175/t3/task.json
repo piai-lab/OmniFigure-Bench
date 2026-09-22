@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-da29aa9e46988b0b5175",
+  "prompt": "Prioritize the relationship between age and net worth in billion USD among leading billionaire observations, comparing how their ranges and outliers differ across Technology, Fashion & Retail, Sports, Finance & Investments, and Automotive. Consider an overview scatterplot with industry-focused views, optionally labeling notable individuals by name.",
+  "data_ids": [
+    "billionaire_observations"
+  ]
+}

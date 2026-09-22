@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-b4cbcaf5d7b70eb10ce6",
+  "prompt": "Prioritize how child labour changed from 2008 to 2020 across Sub-Saharan Africa, Asia and the Pacific, and Latin America and the Caribbean, comparing each region’s share of the child population with its contribution to the number of children in millions. Consider trend lines for percentages alongside a stacked view of regional counts and the rest of the world.",
+  "data_ids": [
+    "regional_child_labour_shares",
+    "regional_child_labour_counts"
+  ]
+}

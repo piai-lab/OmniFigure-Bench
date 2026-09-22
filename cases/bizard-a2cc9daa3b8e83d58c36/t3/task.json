@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-a2cc9daa3b8e83d58c36",
+  "prompt": "Prioritize how age, gender, and pathologic stage contribute to a combined survival prediction and the resulting median survival time in days. Consider a nomogram-style set of aligned scales that translates each patient characteristic into points, total points, and a linear predictor, while retaining relevant stage categories.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-layer_line_rolling_mean_point_raw",
+  "prompt": "Prioritize how maximum temperature changes over date, emphasizing the recurring long-term pattern while preserving the spread and short-term variability of individual observations. Consider showing raw temperature points behind a prominent rolling mean derived from neighboring dates so viewers can compare local fluctuations with the smoothed temporal trend.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-0d886a4db3576c8a0485",
+  "prompt": "Prioritize the pattern and relative strength of directed communication from sender cell types to receiver cell types, emphasizing dominant and broadly connected relationships. Consider a chord-style network in which connection width reflects weight, with count or sender group size included only when they clarify the same communication structure.",
+  "data_ids": [
+    "communication_edges"
+  ]
+}

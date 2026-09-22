@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3d6f83b6de359e93d05c",
+  "prompt": "Prioritize how the number of observed deaths varies by month of survival follow-up, emphasizing fluctuations and prominent peaks across the displayed period. Consider an area-based time-series view of monthly death counts, with a line or markers if they help clarify month-to-month changes.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

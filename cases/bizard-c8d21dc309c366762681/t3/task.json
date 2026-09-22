@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-c8d21dc309c366762681",
+  "prompt": "Prioritize similarities and contrasts in multivariate vehicle profiles across models, spanning mpg, cyl, disp, hp, drat, wt, qsec, gear, carb, vs, and am. Consider a heatmap with reordered models and appropriately standardized quantitative measures to reveal clusters and unusually high or low relative values.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

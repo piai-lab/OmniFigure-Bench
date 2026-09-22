@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-a15678ab75de9370b9e6",
+  "prompt": "Prioritize how value changes across date, emphasizing the sequence’s fluctuations and its highest observation relative to the overall median. Consider a connected trend display with a median reference and a clearly distinguished maximum, while retaining other observations that support the temporal pattern.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

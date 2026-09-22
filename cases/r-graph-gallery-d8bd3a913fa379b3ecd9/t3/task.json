@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-d8bd3a913fa379b3ecd9",
+  "prompt": "Prioritize the weighted relationships between source and target entities, revealing how each source distributes its total weight across multiple targets and which connections dominate. Consider a chord-style network in which sector extent reflects aggregate weight and ribbon width represents the weight for each source–target pair.",
+  "data_ids": [
+    "bipartite_weights"
+  ]
+}

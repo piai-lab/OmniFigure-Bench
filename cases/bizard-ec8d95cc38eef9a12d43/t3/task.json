@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-ec8d95cc38eef9a12d43",
+  "prompt": "Prioritize the distribution of measurement count n across the observed t values, emphasizing the relative dominance of t = 2 and the smaller contributions from t = 1, 3, and 4. Consider a proportional circular display with direct count labels to support comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

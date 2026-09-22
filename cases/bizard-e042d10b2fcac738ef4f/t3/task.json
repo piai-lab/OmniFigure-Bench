@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-e042d10b2fcac738ef4f",
+  "prompt": "Prioritize the distribution of intersection sizes across combinations of the named categories Romance, Thriller, Action, Comedy, and Drama, while also comparing each category’s total set size. Consider an intersection matrix paired with quantitative bars, ordered to make the largest single-category and multi-category memberships readily comparable.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

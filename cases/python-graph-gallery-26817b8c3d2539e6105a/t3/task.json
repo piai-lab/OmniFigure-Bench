@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-26817b8c3d2539e6105a",
+  "prompt": "Prioritize comparison of the value distributions across categories Group A, Group B, and Group C, including their distinct centers and spreads. Consider violin-style distribution summaries with mean annotations, while optionally reporting the one-way ANOVA F-value and p-value to convey the overall evidence of differences among categories.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

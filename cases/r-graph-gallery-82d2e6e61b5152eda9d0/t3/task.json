@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-82d2e6e61b5152eda9d0",
+  "prompt": "Prioritize the pattern of connections among leaf entities while preserving the parent–child hierarchy that organizes them into groups. Consider a circular hierarchical network with leaves around the perimeter and curved, bundled source-to-target links through the interior, allowing dense cross-group and within-group connection structure to remain visible.",
+  "data_ids": [
+    "hierarchy",
+    "leaf_connections"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-c411efcace8ab182d5b0",
+  "prompt": "Prioritize variation in participant-level IFN-gamma response across immune subtypes, revealing both within-subtype heterogeneity and differences among subtype groups. Consider a compact continuous-value tile or barcode representation grouped by immune subtype, with participant observations retained to show the full response distribution.",
+  "data_ids": [
+    "immune_phenotypes"
+  ]
+}

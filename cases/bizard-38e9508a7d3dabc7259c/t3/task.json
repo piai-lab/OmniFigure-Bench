@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-38e9508a7d3dabc7259c",
+  "prompt": "Prioritize how the distribution of note differs across varieties A–D and between high and low treatment within each variety. Consider grouped boxplots that reveal medians, spread, and overlap, with significance annotations for supported within-variety treatment tests and between-variety comparisons.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

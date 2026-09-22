@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-66ea7eef01e154d6e68a",
+  "prompt": "Prioritize comparison of gene order, genomic interval positions and lengths, and directional orientation across genomes, highlighting conserved or rearranged neighborhood structure. Consider aligned genome tracks with labeled directional gene segments, while allowing authored direction flags and strand information to reinforce orientation patterns.",
+  "data_ids": [
+    "genes"
+  ]
+}

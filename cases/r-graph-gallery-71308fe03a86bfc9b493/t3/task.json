@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-71308fe03a86bfc9b493",
+  "prompt": "Prioritize the joint distribution of x and y across observations, emphasizing distinct concentration regions, their relative density, spread, and overlap. Consider a continuous two-dimensional density field or heatmap that reveals the prominent clusters while retaining the numeric x and y axes.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-f69e7e33f50e4e78fe3a",
+  "prompt": "Prioritize how value changes across x for each student, emphasizing differences in trajectory, relative level, fluctuations, and crossings among the student series. Consider connected lines to preserve observation order and support comparison, while allowing annotations or summaries that clarify especially distinctive trends.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

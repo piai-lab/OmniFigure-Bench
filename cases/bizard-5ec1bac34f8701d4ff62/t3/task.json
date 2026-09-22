@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-5ec1bac34f8701d4ff62",
+  "prompt": "Prioritize the relationship between Sepal_Width and Sepal_Length among setosa observations, while making individual observations identifiable. Consider a scatter-based view with observation labels to reveal the overall positive association, clustering, and potentially unusual combinations of the two measurements.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

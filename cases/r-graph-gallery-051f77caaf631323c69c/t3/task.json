@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-051f77caaf631323c69c",
+  "prompt": "Prioritize the distribution of restaurant counts (nb_equip) across district observations, emphasizing its strong right skew and sparse high-count tail. Consider a binned frequency view with a logarithmic horizontal scale, while allowing relevant geographic or temporal context to reinforce the same pattern.",
+  "data_ids": [
+    "primary_district_restaurant_counts",
+    "primary_southern_commune_boundaries"
+  ]
+}

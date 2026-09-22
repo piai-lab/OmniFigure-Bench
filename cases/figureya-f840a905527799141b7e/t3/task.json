@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-f840a905527799141b7e",
+  "prompt": "Prioritize comparing survival probability over follow-up time in days between risk groups within age (<60, >=60), Gleason (<=7, >7), PSA (<=10, >10), and stage (T1+T2, T3+T4) subgroups. Consider Kaplan–Meier curves with event-status-based estimates and subgroup-specific significance summaries to reveal where risk-group survival differs.",
+  "data_ids": [
+    "primary_patient_subgroup_survival"
+  ]
+}

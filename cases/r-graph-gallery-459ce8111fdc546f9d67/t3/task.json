@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-459ce8111fdc546f9d67",
+  "prompt": "Prioritize the contrasting changes in temperature and price over day, highlighting how one series rises while the other declines and where their displayed trajectories converge or cross. Consider overlaid time-series lines with appropriately related primary and secondary scales so both differently ranged measures remain legible.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-d35ed64ec8294f601851",
+  "prompt": "Prioritize comparison of the value distributions across treatments A through E, including differences in medians, spread, and range. Consider boxplots with treatment-level letter annotations to indicate groups not distinguished by pairwise post-hoc comparisons, while retaining observations that clarify within-treatment variability.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-d43ec0704c8f01dd32c7",
+  "prompt": "Prioritize similarities and differences among vehicles across column-standardized mpg, cyl, disp, hp, drat, wt, qsec, gear, carb, vs, and am values. Consider a clustered heatmap with dendrograms to reveal groups of vehicles and variables sharing comparable profiles, while retaining vehicle identities for interpretation.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

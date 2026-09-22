@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-4a5415d87935f23a77f2",
+  "prompt": "Prioritize comparison of multivariate vehicle profiles across mpg, cyl, disp, hp, drat, wt, qsec, vs, am, gear, and carb, highlighting relative highs, lows, and recurring patterns. Consider a column-standardized heatmap with vehicles as rows, optionally including row grouping annotations when they reinforce similarities among vehicles.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

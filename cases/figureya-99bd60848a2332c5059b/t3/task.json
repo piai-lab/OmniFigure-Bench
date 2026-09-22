@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-99bd60848a2332c5059b",
+  "prompt": "Prioritize the association between log(input_one_value + 1) and log(input_two_value + 1) across timepoints, while revealing how this relationship varies among groups. Consider a scatterplot with group-specific fitted trends and an annotation of the overall FDR-adjusted q-value; additional observations may support the same comparison.",
+  "data_ids": [
+    "input_one",
+    "input_two"
+  ]
+}

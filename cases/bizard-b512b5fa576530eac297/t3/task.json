@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b512b5fa576530eac297",
+  "prompt": "Prioritize comparing Freq across tissue Samples while showing how the Upregulated and Downregulated Groups contribute to each sample’s total. Consider a rose-style radial bar display with group segments, allowing the especially large totals and differing group compositions among Colon, Pancreas, Skin, Brain, Testis, and Kidney to stand out.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

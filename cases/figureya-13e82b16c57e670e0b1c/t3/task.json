@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-13e82b16c57e670e0b1c",
+  "prompt": "Prioritize how samples separate or overlap in gene-expression space across PAM50 categories and cohorts. Consider a PCoA scatterplot derived from Euclidean distances between sample expression profiles, with axes reporting explained variation and visual encodings that distinguish PAM50–cohort combinations while preserving comparison of corresponding categories across cohorts.",
+  "data_ids": [
+    "expression",
+    "sample_metadata"
+  ]
+}

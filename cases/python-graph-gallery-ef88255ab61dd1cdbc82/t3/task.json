@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-ef88255ab61dd1cdbc82",
+  "prompt": "Prioritize comparison of value distributions across groups A–D, emphasizing differences in central tendency, spread, shape, outliers, and observation counts. Consider combining distribution envelopes with box summaries and individual observations, while annotating each group’s sample size to clarify the differing amounts of data.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

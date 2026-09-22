@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-repeat_splom",
+  "prompt": "Prioritize pairwise relationships among beak length (mm), beak depth (mm), flipper length (mm), and body mass (g), while revealing how observations cluster or overlap by species. Consider a scatterplot matrix with species distinguished across all measure combinations, allowing correlations, distributions, and unusual observations to reinforce the comparison.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

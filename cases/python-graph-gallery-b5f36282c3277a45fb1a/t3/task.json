@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-b5f36282c3277a45fb1a",
+  "prompt": "Prioritize the network structure among named nodes, showing how source–target connections vary in value and how nodes relate across groups. A chord-style or other weighted network representation could emphasize stronger links while retaining node names and group membership to clarify the overall connectivity pattern.",
+  "data_ids": [
+    "links",
+    "nodes"
+  ]
+}

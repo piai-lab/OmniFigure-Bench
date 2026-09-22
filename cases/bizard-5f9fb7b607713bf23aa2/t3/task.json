@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-5f9fb7b607713bf23aa2",
+  "prompt": "Prioritize the country-level change in value between 1952 and 2007, while preserving the distinction between groups A and B and making differences in change magnitude easy to compare. Consider paired points connected across the two years, with countries ordered to clarify patterns within and between groups.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

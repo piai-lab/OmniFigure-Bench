@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-88d3f3d5279dc5ffe94e",
+  "prompt": "Prioritize how age, gender, and stage jointly translate into a prognostic score and corresponding 3-year and 5-year survival probabilities and median survival time in days. Consider a nomogram-like scale linking predictor-specific points, total points, and survival estimates, with vital status and days to death informing the model.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

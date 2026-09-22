@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-493782149aadebb9fe2f",
+  "prompt": "Prioritize patterns of gene expression across samples, especially clusters of genes and samples with similar profiles and their alignment with sample Group and Age. Consider a clustered heatmap with gene Pathway and sample annotations, allowing additional observations that clarify the same expression structure.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

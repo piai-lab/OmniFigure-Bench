@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-8b9f059ddef1700e3ba7",
+  "prompt": "Prioritize the distribution of mutation classes across samples and genes identified by supplied adjusted q-values, emphasizing gene-level mutation prevalence and differences between metastasis-status groups. Consider an oncoprint-like matrix with sample mutation burdens and gene frequencies, allowing variant classes and metastasis status to clarify recurring alteration patterns.",
+  "data_ids": [
+    "mutation_records",
+    "sample_status",
+    "supplied_mutsigcv"
+  ]
+}

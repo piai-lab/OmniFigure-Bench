@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-2d3ebef43036a5ae2813",
+  "prompt": "Prioritize participant-level variation in IFN-gamma response across immune subtypes, revealing within-subtype heterogeneity and differences in score patterns among subtype groups. Consider a compact barcode-like heatmap grouped by immune subtype, with participants represented individually; related immune phenotype measures may be included if they reinforce the same comparison.",
+  "data_ids": [
+    "immune_phenotypes"
+  ]
+}

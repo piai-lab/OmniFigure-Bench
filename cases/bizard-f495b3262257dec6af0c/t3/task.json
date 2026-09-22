@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-f495b3262257dec6af0c",
+  "prompt": "Prioritize the hierarchical similarity among ensembl_id entities from matrix_value profiles across ordinal column_level, emphasizing major clusters and their relative merge separation; consider a dendrogram-like representation. The wool and tension categories with associated breaks may provide a secondary comparison of nested grouping structure without distracting from the primary clustering.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

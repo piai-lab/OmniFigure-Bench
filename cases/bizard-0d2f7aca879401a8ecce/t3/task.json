@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-0d2f7aca879401a8ecce",
+  "prompt": "Prioritize the distribution of intersection sizes across combinations of the six entities FLG, MUC16, EGFR, TP53, PTEN, and TTN, alongside their overall set sizes. Consider an UpSet-style view linking quantitative intersection values to a membership matrix, with set-size values providing context for relative prevalence.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

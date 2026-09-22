@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-666fc6111fefc505845e",
+  "prompt": "Prioritize how assigned probability distributions differ and overlap across the phrases “Almost No Chance,” “About Even,” “Probable,” and “Almost Certainly.” Consider density curves along the 0–100% probability scale, with direct phrase identification, to emphasize each phrase’s typical range, concentration, spread, and ambiguity relative to the others.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

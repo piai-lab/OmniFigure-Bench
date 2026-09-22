@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-9b18e4e3b979f0129e5c",
+  "prompt": "Prioritize comparison of Score, Value, Metric, and KPI across observations, emphasizing their shared percentage-scaled values and the ranking from low to high. Consider a table-like presentation with compact bars, star indicators, circular progress marks, or filled tracks to make each observation’s magnitude readily comparable across measures.",
+  "data_ids": [
+    "source_scores"
+  ]
+}

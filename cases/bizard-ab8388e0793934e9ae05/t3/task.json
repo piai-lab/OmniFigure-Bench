@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-ab8388e0793934e9ae05",
+  "prompt": "Prioritize differences in mean expression among genes across the observed samples, highlighting genes with notably high or low values. Consider a categorical point-and-stem display by gene name, while allowing sample-level expression observations or variability to be included if they reinforce the comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

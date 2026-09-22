@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-ed315a50ceed12093c48",
+  "prompt": "Prioritize comparison of the height distributions for the Ixos and Primadur durum wheat varieties, emphasizing their distinct centers, spreads, and region of overlap. Consider overlaid frequency histograms showing the number of plants across height intervals, with clear series identification.",
+  "data_ids": [
+    "complete_primary_samples"
+  ]
+}

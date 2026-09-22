@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-6fb75ad78172192046a4",
+  "prompt": "Prioritize differences in mean expression among the genes A1BG, A1CF, and A2M across samples, including the variability of expression and pairwise statistical comparisons. Consider bars or points with uncertainty intervals and significance annotations to emphasize the substantially different expression levels.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

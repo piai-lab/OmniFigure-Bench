@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-b8642edf055e6effe1d8",
+  "prompt": "Prioritize the pathways connecting education categories to fields and then job categories, emphasizing the relative frequency of records following each transition. Consider a flow-based visualization with band widths representing record counts, while including category labels to clarify how pathways split, merge, and continue across the three stages.",
+  "data_ids": [
+    "career_records"
+  ]
+}

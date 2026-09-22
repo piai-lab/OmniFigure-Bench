@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-3348d5d55d281ccbcf06",
+  "prompt": "Prioritize comparison of the augmented sepal-length distributions across Species, showing the spread, concentration, overlap, and unusual observations within each taxon. Consider a beeswarm-like display of individual flower replicas, with original sepal length included only if it strengthens interpretation of the augmentation.",
+  "data_ids": [
+    "augmented_primary_iris"
+  ]
+}

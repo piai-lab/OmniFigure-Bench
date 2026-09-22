@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-40003ad29e52342f82ae",
+  "prompt": "Prioritize how observations from different cell types separate or overlap according to their multicomponent profile values, which range from 0 to 1 and are comparable across observations. Consider a radial component projection with labeled profile-component directions and grouped points, while retaining observations that reveal within-type variation or transitional structure.",
+  "data_ids": [
+    "primary_cell_profile"
+  ]
+}

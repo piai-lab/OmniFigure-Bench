@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-9aecd8fd4932f9bc611a",
+  "prompt": "Prioritize comparison of the group_value distributions across groups, revealing differences in location, spread, density, and extreme observations. Consider an observation-level swarm or similarly non-overlapping point display by group; the normal_samples value distribution may be included as supporting context when it strengthens this distributional comparison.",
+  "data_ids": [
+    "normal_samples",
+    "grouped_samples"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema": "omnifigurebench.t1-metadata/v2",
+  "tables": [
+    {
+      "id": "t000",
+      "file": "data/data_000.parquet",
+      "row_count": 31,
+      "columns": [
+        {
+          "id": "f000",
+          "name": "field_000",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v000",
+          "variable_class": "dimension",
+          "levels": [
+            "value_800416084",
+            "value_785102005",
+            "value_047595633",
+            "value_173424523",
+            "value_595322366",
+            "value_342918510",
+            "value_392505109",
+            "value_468768738",
+            "value_008413347",
+            "value_364599028",
+            "value_559358701",
+            "value_222265360",
+            "value_364347258",
+            "value_963005912",
+            "value_020337393",
+            "value_785068470",
+            "value_053256727",
+            "value_893746888",
+            "value_367624663",
+            "value_899435386",
+            "value_042928442",
+            "value_251780406",
+            "value_038917797",
+            "value_174770070",
+            "value_666533772",
+            "value_652385736",
+            "value_099687332",
+            "value_490825458",
+            "value_240180790",
+            "value_144802450",
+            "value_608435512"
+          ],
+          "categorical_semantics": "identifier"
+        },
+        {
+          "id": "f001",
+          "name": "field_001",
+          "physical_type": "integer",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v001",
+          "variable_class": "dimension",
+          "levels": [
+            10858,
+            4379,
+            1750,
+            1215,
+            2845,
+            3101,
+            3348,
+            4613,
+            8371,
+            8501,
+            7021,
+            9752,
+            7220,
+            3220,
+            8704,
+            4843,
+            4181,
+            5230,
+            4955,
+            8544,
+            7479,
+            7000
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f002",
+          "name": "field_002",
+          "physical_type": "integer",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v002",
+          "variable_class": "dimension",
+          "distribution": {
+            "state": "known",
+            "class": "right_skewed"
+          },
+          "numeric_semantics": "coordinate",
+          "domain": {
+            "minimum": null,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f003",
+          "name": "field_003",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v003",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "known",
+            "class": "symmetric"
+          },
+          "numeric_semantics": "probability",
+          "domain": {
+            "minimum": 0,
+            "maximum": 1,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "c000",
+      "kind": "key",
+      "fields": [
+        "t000.f000"
+      ]
+    }
+  ]
+}

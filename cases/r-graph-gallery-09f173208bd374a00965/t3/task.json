@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-09f173208bd374a00965",
+  "prompt": "Prioritize how the values for categories A and D compare with the values across all other categories. Consider an ordered point-and-stem display that emphasizes A and D and may include concise annotations of their observed values or relative standing within the full category distribution.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

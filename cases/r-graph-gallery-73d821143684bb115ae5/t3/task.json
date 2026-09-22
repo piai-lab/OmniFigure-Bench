@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-73d821143684bb115ae5",
+  "prompt": "Prioritize how Value changes over Date for each Type, emphasizing the series whose minimum falls below -15 while retaining the other trajectories for temporal comparison. Consider differentiated time-series lines that visually foreground the qualifying Type and keep the remaining groups subdued but visible.",
+  "data_ids": [
+    "author_seed1_series"
+  ]
+}

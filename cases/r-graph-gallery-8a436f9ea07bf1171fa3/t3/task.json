@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-8a436f9ea07bf1171fa3",
+  "prompt": "Prioritize how individual career records flow from education level through field of study to job category, emphasizing the relative frequency of each pathway and where trajectories converge or diverge. Consider an alluvial or Sankey-style visualization with band widths reflecting record counts and clearly identified categories at each stage.",
+  "data_ids": [
+    "career_records"
+  ]
+}

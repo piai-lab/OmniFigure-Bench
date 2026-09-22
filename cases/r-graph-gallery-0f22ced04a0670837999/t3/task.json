@@ -1,0 +1,9 @@
+{
+  "id": "t3-r-graph-gallery-0f22ced04a0670837999",
+  "prompt": "Prioritize the pattern of connections among leaf nodes within a hierarchy, highlighting dense cross-group link bundles and variation in leaf values. Consider a circular hierarchical arrangement with curved bundled links, while using node grouping and relative size to clarify structural membership and measured value.",
+  "data_ids": [
+    "hierarchy",
+    "leaf_connections",
+    "leaf_values"
+  ]
+}

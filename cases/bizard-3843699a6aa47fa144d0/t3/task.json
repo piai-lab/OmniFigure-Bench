@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3843699a6aa47fa144d0",
+  "prompt": "Prioritize comparison of gene-expression distributions across RAB4B, RNF44, and TIGAR, preserving the spread and density of individual observations and the higher central expression of RNF44. Consider a grouped beeswarm-style display with summary values, variability, and pairwise statistical-comparison annotations to reinforce differences among genes.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

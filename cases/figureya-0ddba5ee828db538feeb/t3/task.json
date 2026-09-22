@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-0ddba5ee828db538feeb",
+  "prompt": "Prioritize how random-forest classification error changes as the number of trees increases, especially the early decline, later fluctuations, and eventual stabilization. Consider overlaid trajectories for overall and group-specific error so differences in convergence are visible, while retaining observations that reinforce the same model-performance story.",
+  "data_ids": [
+    "primary_patient_probe_predictors"
+  ]
+}

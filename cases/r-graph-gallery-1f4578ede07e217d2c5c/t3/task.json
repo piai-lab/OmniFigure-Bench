@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-1f4578ede07e217d2c5c",
+  "prompt": "Prioritize comparison of the distributions of var1 and var2, emphasizing differences in their central locations, spread, shape, and overlap across observed values. Consider mirrored density curves around a shared baseline, with clear identification of each measure; entity categories may be included when they strengthen interpretation.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

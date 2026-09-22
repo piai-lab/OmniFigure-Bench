@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-853f642eeed8127cce11",
+  "prompt": "Prioritize the relationship between expression counts for the two selected genes across samples, highlighting the apparent overall association and sample-to-sample dispersion. Consider a scatterplot with one gene’s count against the other and a fitted linear trend with uncertainty, while retaining unusual observations that clarify variability.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

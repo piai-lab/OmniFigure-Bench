@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-cc6fbcdd2a2755507944",
+  "prompt": "Prioritize comparison of the quantitative tcga_circle values across entity ids, highlighting variation, ranking, and unusually high or low observations. Consider a circular bar representation with clearly associated entity labels, while allowing ordering or spacing that makes the overall distribution easier to interpret.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

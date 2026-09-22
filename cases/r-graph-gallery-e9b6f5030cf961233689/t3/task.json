@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-e9b6f5030cf961233689",
+  "prompt": "Prioritize the overlap structure of word membership across Set 1, Set 2, and Set 3, distinguishing words unique to each set from those shared by each pair or all three. Consider a three-set intersection diagram with region counts to communicate the relative sizes of these membership groups.",
+  "data_ids": [
+    "set_membership"
+  ]
+}

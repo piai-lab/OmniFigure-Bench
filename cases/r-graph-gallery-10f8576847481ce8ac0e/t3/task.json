@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-10f8576847481ce8ac0e",
+  "prompt": "Prioritize the distribution of vehicles across cylinder categories, highlighting differences in category frequency and the relative prevalence of 4-, 6-, and 8-cylinder vehicles. Consider a categorical count display that makes the most and least common cylinder groups easy to compare.",
+  "data_ids": [
+    "mtcars_observations"
+  ]
+}

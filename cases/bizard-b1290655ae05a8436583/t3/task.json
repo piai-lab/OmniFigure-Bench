@@ -1,0 +1,9 @@
+{
+  "id": "t3-bizard-b1290655ae05a8436583",
+  "prompt": "Prioritize how count changes across ordinal time points and compare trajectories among locations, highlighting differences in growth, peaks, declines, and late-period levels. Consider a multi-series line chart, with additional observations included only when they clarify the same temporal comparison.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002",
+    "input_003_003"
+  ]
+}

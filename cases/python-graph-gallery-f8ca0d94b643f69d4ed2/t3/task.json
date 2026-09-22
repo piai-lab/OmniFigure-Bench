@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-f8ca0d94b643f69d4ed2",
+  "prompt": "Prioritize the 2007 relationship between GDP per capita and life expectancy across countries, while revealing how population and continent distinguish observations. Consider a bubble scatterplot with gdppercap and lifeexp as position, pop reflected through marker size, and continent indicated by grouping, allowing notable clusters and outliers to remain visible.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

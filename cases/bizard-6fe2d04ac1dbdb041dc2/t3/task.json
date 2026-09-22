@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-6fe2d04ac1dbdb041dc2",
+  "prompt": "Prioritize the hierarchical structure of enriched terms within subcategories and their parent categories, while comparing statistical significance and NES across terms. Consider a nested packing approach in which term prominence reflects p-value strength and a continuous encoding shows NES, with labels supporting identification of notable terms.",
+  "data_ids": [
+    "provided_enrichment"
+  ]
+}

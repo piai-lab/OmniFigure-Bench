@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-75638aa1fd924919b770",
+  "prompt": "Prioritize the relationship between rear axle ratio (drat) and quarter-mile time (qsec), distinguishing vehicles by cylinder category. Consider a scatterplot supported by qsec distributions within each cylinder group and cylinder-group counts, allowing vehicle-level observations to clarify variation and group composition.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

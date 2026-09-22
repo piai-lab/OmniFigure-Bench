@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-16d7783271adc3c8b0df",
+  "prompt": "Prioritize the relationship between countries’ climate-change vulnerability and readiness, emphasizing how CO2 emissions per capita vary across that distribution, especially among highly vulnerable, low-readiness countries. Consider a country-level scatter or bubble plot using marker size for CO2 per capita and selective name labels to clarify notable observations.",
+  "data_ids": [
+    "country_observations"
+  ]
+}

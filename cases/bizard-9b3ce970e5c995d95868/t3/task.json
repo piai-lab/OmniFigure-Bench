@@ -1,0 +1,9 @@
+{
+  "id": "t3-bizard-9b3ce970e5c995d95868",
+  "prompt": "Prioritize the relationship between item and composite across samples, while revealing how methylation_level and standardized_level vary among observations. Consider a scatter-based view with one measure represented by marker size or grouping, and include location- or time-based count observations only if they clarify the same pattern.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002",
+    "input_003_003"
+  ]
+}

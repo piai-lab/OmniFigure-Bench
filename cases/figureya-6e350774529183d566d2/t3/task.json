@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-6e350774529183d566d2",
+  "prompt": "Prioritize differences in overall survival over time among PAM50 groups A–E, using patient survival time in months and event status. Consider Kaplan–Meier curves supported by numbers at risk, an overall log-rank comparison, and pairwise group comparisons to clarify where survival distributions differ.",
+  "data_ids": [
+    "primary_patient_pam50_survival"
+  ]
+}

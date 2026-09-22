@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-7165a7e6053f5db41d1c",
+  "prompt": "Prioritize comparison of mean Sepal_Length, Sepal_Width, Petal_Length, and Petal_Width across Species, highlighting both trait profiles within each species and differences among species. Consider faceted or grouped bars based on observation-level averages, with a shared quantitative scale to support direct comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

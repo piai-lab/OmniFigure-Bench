@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-2f79d4750926354d4fb6",
+  "prompt": "Prioritize how the relative distribution of diamond observations across cut categories changes over price. Consider a normalized, smoothly stacked density representation that compares Fair, Good, Very Good, Premium, and Ideal cuts across the price range while preserving their combined proportion at each price.",
+  "data_ids": [
+    "probability_responses",
+    "diamond_observations"
+  ]
+}

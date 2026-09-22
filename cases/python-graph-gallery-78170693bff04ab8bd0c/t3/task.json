@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-78170693bff04ab8bd0c",
+  "prompt": "Prioritize the clustered structure of car observations and measured attributes, revealing groups with similar standardized profiles across mpg, cyl, disp, hp, drat, wt, qsec, vs, am, gear, and carb. Consider a hierarchically reordered heatmap with dendrograms, while model labels or cylinder values may help interpret observation clusters.",
+  "data_ids": [
+    "car_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-0d261bc0223b75c23717",
+  "prompt": "Prioritize comparison of each taxon’s proportional composition across the normal, stress, and Nitrogen conditions, based on the value recorded for every taxon–condition combination. Consider normalized stacked bars or another part-to-whole display that highlights differences in condition shares among banana, poacee, sorgho, and triticum.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-5efdf65060b8e2fff554",
+  "prompt": "Prioritize how height, weight, math, biology, English, and Chinese values change and differ across observed ages. Consider using distinct connected series with visible observations to reveal overall trends, turning points, plateaus, and crossings, while retaining age as a numeric duration and the original measurement values.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

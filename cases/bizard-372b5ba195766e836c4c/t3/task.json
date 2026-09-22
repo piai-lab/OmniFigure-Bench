@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-372b5ba195766e836c4c",
+  "prompt": "Prioritize the relationship between expression counts for two genes across shared samples, emphasizing the observed negative association and its uncertainty. Consider a sample-level scatterplot with a fitted linear trend, confidence interval, and Pearson correlation statistics, while retaining notable observations that clarify the distribution.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

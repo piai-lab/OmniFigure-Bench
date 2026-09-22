@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-6dc4e8303116709ade75",
+  "prompt": "Prioritize the relationship between expression counts for two genes across samples, highlighting the apparent negative association and the spread of individual observations. Consider a scatterplot with a fitted linear trend and uncertainty interval; gene or sample identifiers may be included when they clarify unusual observations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

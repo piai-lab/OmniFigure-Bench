@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-8cfe025783e73d750cbe",
+  "prompt": "Prioritize patterns of standardized methylation levels across composite loci and ordered samples, including clusters of similar rows and columns and the distribution of missing observations. Consider a clustered heatmap with missing values distinguished, while corresponding raw matrix values may be included when they clarify the same structure.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

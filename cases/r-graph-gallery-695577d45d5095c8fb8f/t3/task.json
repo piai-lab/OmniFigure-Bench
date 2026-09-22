@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-695577d45d5095c8fb8f",
+  "prompt": "Prioritize comparison of the value distributions across groups A, B, C, and D, including differences in center, spread, sample density, and potential multimodality or outlying observations. Consider combining distribution summaries with individually offset observation points so both group-level structure and the underlying values remain visible.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

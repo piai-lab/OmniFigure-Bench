@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-repeat_line_weather",
+  "prompt": "Prioritize comparing monthly mean temp_max, precipitation, and wind across locations, emphasizing seasonal changes and where location trends converge or diverge. Consider separate time-series views for each measure with location-distinguishing lines, while allowing notable peaks, troughs, and cross-location differences to reinforce the comparison.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

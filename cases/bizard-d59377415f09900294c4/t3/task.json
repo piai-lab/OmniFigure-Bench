@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-d59377415f09900294c4",
+  "prompt": "Prioritize the country-by-country change in life expectancy, measured in years, between 1952 and 2007, while making the magnitude and direction of each change easy to compare. Consider paired timepoint markers connected across a shared life-expectancy scale, with countries ordered to clarify overall patterns and contrasts.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-33e072eabea9acb83e2b",
+  "prompt": "Prioritize comparison of the numeric value across categories A–E, emphasizing the pronounced rise for E relative to A–D and the intermediate ordering among the remaining categories. Consider a categorical bar chart with distinct fills or patterns to keep each named category identifiable.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

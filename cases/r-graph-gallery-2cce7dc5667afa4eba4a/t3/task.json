@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-2cce7dc5667afa4eba4a",
+  "prompt": "Prioritize comparison of the numeric value across all individuals, making differences in magnitude and the overall variation easy to perceive while retaining each individual’s label. Consider a circular bar display with outward-extending bars and readable perimeter labels, or another compact approach that supports comparison across the full set.",
+  "data_ids": [
+    "named_magnitudes"
+  ]
+}

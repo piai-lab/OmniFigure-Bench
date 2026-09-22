@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-75aa2b404278cc87eee4",
+  "prompt": "Prioritize the change in France’s lifeexp across recorded years, showing how values rise from the earliest to latest observations. Consider a connected line over year, with observation order optionally included as a secondary view of the same sequence when it reinforces the temporal progression.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

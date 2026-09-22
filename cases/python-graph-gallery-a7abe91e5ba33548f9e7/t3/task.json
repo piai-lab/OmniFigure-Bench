@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-a7abe91e5ba33548f9e7",
+  "prompt": "Prioritize how the relative contributions of groups a, b, c, and d differ between the paired numeric measures var1 and var2 across observations. Consider composition-based views that support direct comparison of group shares between measures, while including values or annotations when they clarify the shifts.",
+  "data_ids": [
+    "paired_group_values",
+    "initial_group_values"
+  ]
+}

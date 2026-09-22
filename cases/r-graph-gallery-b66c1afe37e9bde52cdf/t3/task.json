@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-b66c1afe37e9bde52cdf",
+  "prompt": "Prioritize the relationship between fuel economy (mpg) and displacement (disp), including how observations separate across cylinder-count categories (cyl). Consider a scatterplot with mpg and disp on continuous axes and cylinder groups visually distinguished, while allowing vehicle-level observations or labels when they clarify the pattern.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

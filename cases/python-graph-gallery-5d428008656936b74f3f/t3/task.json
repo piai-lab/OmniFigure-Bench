@@ -1,0 +1,9 @@
+{
+  "id": "t3-python-graph-gallery-5d428008656936b74f3f",
+  "prompt": "Prioritize how changing color normalization alters the visual interpretation of the same normalized_color_points, where x and y locate each observation and color also represents y. Consider comparing normalization over the observed y range of 70–100 with normalization over 0–100, retaining color scales to clarify the mapping.",
+  "data_ids": [
+    "legacy_matrix",
+    "categorical_points",
+    "normalized_color_points"
+  ]
+}

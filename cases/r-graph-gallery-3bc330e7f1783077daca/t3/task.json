@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-3bc330e7f1783077daca",
+  "prompt": "Prioritize the geographic distribution and population variation of the 1,000 largest UK cities using their longitude and latitude within the UK boundary. Consider a proportional-symbol map in which city markers vary by population, potentially with logarithmic scaling to keep both smaller and larger urban concentrations visible.",
+  "data_ids": [
+    "primary_uk_cities",
+    "primary_uk_boundary"
+  ]
+}

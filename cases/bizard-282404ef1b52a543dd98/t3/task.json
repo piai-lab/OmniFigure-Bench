@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-282404ef1b52a543dd98",
+  "prompt": "Prioritize the structure of the multi-omics network, highlighting how microbiome, metabolome, and transcriptome entities connect and how positive versus negative associations differ within and across these groups. Consider a node-link representation that distinguishes omics categories and association signs while preserving densely connected regions, peripheral nodes, and broader connectivity patterns.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

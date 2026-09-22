@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-9df6834563978a933946",
+  "prompt": "Prioritize comparison of total value and observation-level composition across individuals, while preserving their membership in groups A–D. Consider a circular stacked-bar representation that clusters individuals by group, distinguishes observation categories within each total, and includes value guides to support comparisons of magnitude and composition.",
+  "data_ids": [
+    "named_magnitudes"
+  ]
+}

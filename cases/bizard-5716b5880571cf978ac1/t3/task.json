@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-5716b5880571cf978ac1",
+  "prompt": "Prioritize the joint distribution and association of TP53 and MDM2 expression across samples, highlighting where observations concentrate and how density changes across their value ranges. Consider a two-dimensional density representation using contours, filled regions, or both, with density level indicated where helpful.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

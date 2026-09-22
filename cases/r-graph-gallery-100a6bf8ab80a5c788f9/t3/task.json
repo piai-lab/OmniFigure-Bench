@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-100a6bf8ab80a5c788f9",
+  "prompt": "Prioritize the relationship between numeric measures a and b across observations, emphasizing how b changes as a increases and whether the pattern is nonlinear. Consider a scatter-based view, with marginal distributions or observation-level detail included only if they strengthen interpretation of the association.",
+  "data_ids": [
+    "complete_primary_vectors"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-b9776a5bde3e8dfd3178",
+  "prompt": "Prioritize how the relationship between sepal length and sepal width varies among species and across demonstration groups. Consider grouped scatterplots with species-specific trend estimates and uncertainty, separated by demonstration group, while retaining individual observations to reveal spread, overlap, and differences in association.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

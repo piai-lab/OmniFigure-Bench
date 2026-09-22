@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-dae2158d20e64d6bd41f",
+  "prompt": "Prioritize comparison of mean sepal length, sepal width, petal length, and petal width across iris species, while also conveying each species’ contribution to the combined mean for every measurement. Consider stacked bars by measurement, with species distinguished within each bar.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

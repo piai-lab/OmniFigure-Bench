@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-e3d0d8f1a57871b2b03a",
+  "prompt": "Prioritize the relationship between GDP per capita and life expectancy across countries in 2007, while revealing differences among continents and the relative population of each country. Consider a bubble scatterplot with position encoding GDP per capita and life expectancy, bubble size representing population, and continent distinguishing regional groupings.",
+  "data_ids": [
+    "country_observations_2007"
+  ]
+}

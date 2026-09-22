@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-51b754afe1ac0ea7174d",
+  "prompt": "Prioritize comparison of magnitude across the categorical groups, highlighting the largest, smallest, and intermediate values. Consider an area-scaled packed-circle display with group labels, while allowing ordering or other annotations that strengthen interpretation of the overall magnitude distribution.",
+  "data_ids": [
+    "group_magnitudes"
+  ]
+}

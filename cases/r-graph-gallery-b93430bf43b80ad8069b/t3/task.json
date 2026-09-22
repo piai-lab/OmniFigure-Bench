@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-b93430bf43b80ad8069b",
+  "prompt": "Prioritize the membership structure of words across the three categorical sets, comparing words unique to each set with those shared by each pair and by all three sets. Consider an overlap-based set visualization with counts for each membership region, while allowing labels or annotations that clarify the same intersection pattern.",
+  "data_ids": [
+    "set_membership"
+  ]
+}

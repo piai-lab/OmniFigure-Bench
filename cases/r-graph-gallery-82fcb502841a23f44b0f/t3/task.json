@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-82fcb502841a23f44b0f",
+  "prompt": "Prioritize comparison of the numeric value across all individual entities, emphasizing the overall variation and the individuals with relatively larger or smaller values. Consider a circular bar representation in which radial extent conveys value, while preserving a distinct mark for every individual.",
+  "data_ids": [
+    "named_magnitudes"
+  ]
+}

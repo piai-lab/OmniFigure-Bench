@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-272d144863a30607c201",
+  "prompt": "Prioritize the value profile of group A across features var1 through var5, highlighting its high var1 and var2 values, intermediate var5 value, and lower var3 and var4 values. Consider a radial profile that supports direct comparison across features, with other observations included only if they reinforce this pattern.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

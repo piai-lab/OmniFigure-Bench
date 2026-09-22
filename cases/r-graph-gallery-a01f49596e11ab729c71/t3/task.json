@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-a01f49596e11ab729c71",
+  "prompt": "Prioritize the relationship between vehicle mpg and displacement (disp), highlighting the pronounced inverse pattern and the spread of observations across both measures. Consider a scatterplot with one point per vehicle, while allowing labels or other relevant observations if they clarify unusual values or strengthen the comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

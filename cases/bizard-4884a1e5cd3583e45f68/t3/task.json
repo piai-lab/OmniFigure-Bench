@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-4884a1e5cd3583e45f68",
+  "prompt": "Prioritize comparing the network structures produced from adjacency-matrix, incidence-matrix, edge-list, and linked-text representations, emphasizing how nodes connect within each graph. Consider node-link diagrams that preserve source–target relationships and visibly distinguish repeated edges or self-links where edge multiplicity supports the comparison.",
+  "data_ids": [
+    "nodes",
+    "edges"
+  ]
+}

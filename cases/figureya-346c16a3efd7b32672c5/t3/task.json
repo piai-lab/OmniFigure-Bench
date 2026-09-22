@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-346c16a3efd7b32672c5",
+  "prompt": "Prioritize how relative gene expression (log2) varies across stage 1, stage 2, and stage 3 for each gene, while preserving the distinction between the two selection groups. Consider grouped boxplots to show sample-level distributions and outliers, with per-gene stage-comparison p-values included where they support the comparison.",
+  "data_ids": [
+    "primary_sample_gene_expression"
+  ]
+}

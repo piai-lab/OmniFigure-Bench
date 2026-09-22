@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-59c5dc2d1684a6421d4f",
+  "prompt": "Prioritize the relationship between Sepal_Width and Sepal_Length among setosa observations, emphasizing the apparent positive linear association and the spread of individual measurements around it. Consider a scatterplot with a fitted linear trend and a direct setosa annotation; other species may be included only if they strengthen the comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

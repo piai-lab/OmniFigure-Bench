@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-5e3cccfdfcaef5da7432",
+  "prompt": "Prioritize comparison of magnitude across the categorical groups, emphasizing the overall distribution and the contrast between larger and smaller values. Consider a compact circle-packing display in which each labeled group is represented by a circle whose area corresponds to its magnitude.",
+  "data_ids": [
+    "group_magnitudes"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-1e5e7b5668326de905f8",
+  "prompt": "Prioritize comparison of the numeric y values across the categorical x levels, making the variation, highest categories, and lower-value categories easy to discern. Consider a lollipop-style display with each category’s value connected to a zero baseline, while preserving all observations to show the overall distribution across categories.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

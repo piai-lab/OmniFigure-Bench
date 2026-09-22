@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b9e0ec3e35d02269ea96",
+  "prompt": "Prioritize the direction and strength of pairwise associations among mpg, cyl, disp, hp, drat, wt, qsec, vs, am, gear, and carb across vehicle observations. Consider a symmetric correlation matrix using marker size and a diverging scale to reveal strong positive, strong negative, and weak relationships.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

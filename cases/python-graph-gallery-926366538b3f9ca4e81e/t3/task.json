@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-926366538b3f9ca4e81e",
+  "prompt": "Prioritize variation in value across people A–E and features 1–5, highlighting relatively high and low cells and any row- or column-level patterns. Consider a matrix-style intensity display, with original_square_samples values included as a supporting square-matrix comparison where they strengthen interpretation of the observed structure.",
+  "data_ids": [
+    "people_feature_values",
+    "original_square_samples"
+  ]
+}

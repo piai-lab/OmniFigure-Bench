@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-c7cf46271f57ace049b0",
+  "prompt": "Prioritize how the total value and the contributions of the three series change across x, highlighting the high combined value at x=1, the decline at x=2, partial recovery, and final drop. Consider a stacked area representation to show both cumulative magnitude and series composition.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

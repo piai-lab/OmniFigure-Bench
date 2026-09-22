@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-1b624f56a896e853f51e",
+  "prompt": "Prioritize comparison of vehicle production across cars, trucks, and motorcycles within Factories A, B, and C, while also revealing the large differences in overall output among factories. Consider proportional block-based displays or another part-to-whole approach, with production values reported in vehicles and a clear scale such as 1 block per 1,000 vehicles.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

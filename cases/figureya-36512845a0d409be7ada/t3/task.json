@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-36512845a0d409be7ada",
+  "prompt": "Prioritize how IFN-gamma response varies among participants and across immune subtypes. Consider a participant-level barcode or heat-strip representation grouped by immune subtype, using a continuous scale to reveal relative response patterns and within-subtype heterogeneity; other immune phenotype measures may be included only if they reinforce this comparison.",
+  "data_ids": [
+    "immune_phenotypes"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-e3481d7cf572d82784b9",
+  "prompt": "Prioritize the distribution of prominent words shared across document classes, emphasizing terms that occur most frequently throughout the text collection. Consider a commonality word cloud with word size reflecting overall occurrence after text cleaning, while allowing additional widely shared terms to reinforce the corpus-wide vocabulary structure.",
+  "data_ids": [
+    "original_documents"
+  ]
+}

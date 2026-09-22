@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-306f9908ae2a53193456",
+  "prompt": "Prioritize the relationship between paired mRNA and protein log2 ratios across observations, showing how genes cluster into regions defined by mRNA cutoffs at −1 and 1 and protein cutoffs at −0.25 and 0.25. Consider a scatterplot with marginal distributions and selective gene labels to highlight concordant, discordant, and extreme observations.",
+  "data_ids": [
+    "primary_paired_rna_protein_contrasts"
+  ]
+}

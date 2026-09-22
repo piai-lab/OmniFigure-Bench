@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-1b15114017db4189f216",
+  "prompt": "Prioritize the evolving relationship between Alice and Anna across years, highlighting the trajectory, direction, reversals, and notable turning points in their paired values. Consider a connected scatterplot with year annotations on selected observations, while including additional labels where they clarify the temporal sequence.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

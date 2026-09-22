@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-7044d74828e6f4ce3325",
+  "prompt": "Prioritize how age, gender, and AJCC pathologic stage contribute to a Cox survival model for liver cancer, culminating in an individual total score and estimated mortality probabilities by 1095 and 1825 days. Consider a nomogram-like display that connects predictor values, model contributions, score distributions, and confidence intervals for the selected observation.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

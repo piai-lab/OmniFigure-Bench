@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-d2472d059981da8a0a6f",
+  "prompt": "Prioritize the frequency distribution of life expectancy across all observations, revealing where values concentrate and how frequencies vary across the range. Consider a histogram, potentially with complementary bin resolutions and a horizontal reference at frequency 100; country, year, or continent may be incorporated only if they clarify the same distributional story.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

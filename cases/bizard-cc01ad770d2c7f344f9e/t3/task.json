@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-cc01ad770d2c7f344f9e",
+  "prompt": "Prioritize differences in expression magnitude across labeled genes, highlighting the strongest and weakest observations. Consider a circular bar representation with gene labels arranged around the perimeter and a deliberate gap to improve readability while preserving the overall expression pattern.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

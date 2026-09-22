@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-e5152fc261a23e7aed31",
+  "prompt": "Prioritize comparison of hazard ratios and their confidence intervals across clinical subgroups, alongside patient counts, percentages, and available p-values. Consider a forest-style display centered on the hazard-ratio reference value of 1, with subgroup structure and estimate precision clearly conveyed.",
+  "data_ids": [
+    "primary_provided_subgroup_estimates"
+  ]
+}

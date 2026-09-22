@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-animated_hop",
+  "prompt": "Prioritize how precipitation changes across successive dates, emphasizing the value observed at each individual timepoint. Consider presenting one date’s precipitation at a time as a quantitative tick or marker, with temporal progression revealing variation across the full observation sequence.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

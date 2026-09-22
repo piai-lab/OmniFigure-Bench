@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-4fd580c5d1d945dbf4b5",
+  "prompt": "Prioritize how the numeric measure y changes across coordinate x, especially the transition between positive and negative values and the varying magnitudes around zero. Consider showing each observation as a vertical segment extending from a zero baseline, with sign-based visual distinction to clarify the alternating structure.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-52fe871c3238d2b95414",
+  "prompt": "Prioritize the relationship between expression values for the two genes across samples, and compare how that association varies among species. Consider grouped or faceted scatterplots that preserve sample-level observations, allowing differences in trend, spread, and possible outliers within each species to remain visible.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

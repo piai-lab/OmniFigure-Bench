@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-stacked_area_normalize",
+  "prompt": "Prioritize how each categorical series’ share of the total count changes across monthly dates, revealing shifts in composition and the relative persistence or variability of series over time. Consider a normalized stacked area representation, while allowing annotations or summaries that strengthen interpretation of major proportional changes.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

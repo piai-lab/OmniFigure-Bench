@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-de3e27ca82c49184be91",
+  "prompt": "Prioritize the distribution of samples across tumor T categories 1 through 4, emphasizing each category’s share of the full sample cohort and the relative predominance of categories. Consider a proportional composition display, such as a segmented ring, with clear category identification and optional sample counts or fractions.",
+  "data_ids": [
+    "clinical_t"
+  ]
+}

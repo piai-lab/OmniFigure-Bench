@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-e00f8351ebdbc7d47237",
+  "prompt": "Prioritize comparing the distribution of Sepal.Length across Species, revealing differences in range, concentration, and frequency among flower observations. Consider separate species views with histograms that foreground each taxon’s distribution while retaining the broader Sepal.Length distribution as contextual background.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

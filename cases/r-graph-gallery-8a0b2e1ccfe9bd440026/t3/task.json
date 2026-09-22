@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-8a0b2e1ccfe9bd440026",
+  "prompt": "Prioritize similarities and differences among vehicle profiles across mpg, cyl, disp, hp, drat, wt, qsec, gear, carb, vs, and am. Consider a heatmap with hierarchical clustering of both vehicles and variables to reveal groups of cars and measures that share related value patterns.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

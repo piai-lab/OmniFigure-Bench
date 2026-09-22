@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-919f1b8015350d34d294",
+  "prompt": "Prioritize comparison of the numeric value across categories A through E, emphasizing the strong variation and especially E’s substantially larger value. Consider a bar-based display with clearly distinguishable category encodings, potentially including patterns, while retaining readable name and value axes.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

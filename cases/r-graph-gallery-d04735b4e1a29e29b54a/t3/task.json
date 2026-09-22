@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-d04735b4e1a29e29b54a",
+  "prompt": "Prioritize the relationship between vehicle weight (wt) and fuel economy (mpg), while revealing how observations differ across cylinder category (cyl) and coded vs category. Consider a scatterplot with distinct point encodings for cyl and vs, allowing vehicle-level patterns and group overlap to remain visible.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

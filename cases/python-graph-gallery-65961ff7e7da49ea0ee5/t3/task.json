@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-65961ff7e7da49ea0ee5",
+  "prompt": "Prioritize the joint relationship among x, y, and z across observations, emphasizing their broadly increasing association and the spread around that trend. Consider a three-dimensional scatter representation where each observation is positioned by its x coordinate and measured y and z values, retaining visible outliers and variability.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

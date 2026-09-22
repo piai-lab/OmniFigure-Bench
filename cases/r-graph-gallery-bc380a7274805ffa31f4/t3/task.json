@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-bc380a7274805ffa31f4",
+  "prompt": "Prioritize comparison of the numeric value across categories A through E, emphasizing the substantial differences in magnitude, especially category E’s dominant value. Consider a horizontal bar chart with one bar per category so values remain easy to compare.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

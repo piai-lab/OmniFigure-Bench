@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-d2e0e24fca8278632b6e",
+  "prompt": "Prioritize the geographic variation in sport-association membership across French departments, expressed as percentages. Consider a choropleth using department geometry and ordered value classes spanning below 18% through 26% or higher, while preserving regional boundaries and including Corsica to reveal broad spatial patterns and local contrasts.",
+  "data_ids": [
+    "primary_department_sport_membership"
+  ]
+}

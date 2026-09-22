@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-a7ecc4a788ada7fed954",
+  "prompt": "Prioritize the structure of parent–child relationships among entities while highlighting source–target connections between leaves across different branches. Consider a circular dendrogram with subdued hierarchy edges and prominent curved or bundled leaf connections to clarify how selected links traverse the shared hierarchy.",
+  "data_ids": [
+    "hierarchy",
+    "leaf_connections"
+  ]
+}

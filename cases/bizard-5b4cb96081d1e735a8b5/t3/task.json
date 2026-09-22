@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-5b4cb96081d1e735a8b5",
+  "prompt": "Prioritize how base composition and information content vary across motif positions, revealing dominant and minor bases in each stacked sequence-logo column. Consider highlighting the first three positions and annotating a selected span to emphasize notable structural regions while retaining all position-specific base observations measured in bits.",
+  "data_ids": [
+    "sequence_bases"
+  ]
+}

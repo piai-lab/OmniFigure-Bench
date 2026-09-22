@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-6f0fa2f8929916fbddbc",
+  "prompt": "Prioritize the composition of the total value across groups I, II, III, IV, and NA, emphasizing that NA and IV contribute the largest shares while I contributes the smallest. Consider a part-to-whole display with percentage annotations, while retaining group values when they reinforce the comparison.",
+  "data_ids": [
+    "group_values"
+  ]
+}

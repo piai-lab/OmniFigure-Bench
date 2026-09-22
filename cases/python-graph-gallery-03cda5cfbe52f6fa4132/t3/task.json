@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-03cda5cfbe52f6fa4132",
+  "prompt": "Prioritize comparison of continent-level average GDP per capita, life expectancy, and population, emphasizing each continent’s relative profile across the three differently scaled measures. Consider a parallel-coordinate-style display of standardized averages, with connected observations helping reveal contrasts such as comparatively high or low values and shifts in rank between measures.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

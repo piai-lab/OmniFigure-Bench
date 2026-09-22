@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-27597e17895c01e0f6e4",
+  "prompt": "Prioritize comparison of each group’s value profile across the five features, highlighting where groups show distinct peaks, troughs, or similar patterns. Consider separate radial profiles on a shared value scale, while allowing annotations or other observations that clarify contrasts among groups A, B, C, and D.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

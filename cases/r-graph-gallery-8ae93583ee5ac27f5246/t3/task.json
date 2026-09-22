@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-8ae93583ee5ac27f5246",
+  "prompt": "Prioritize comparison of magnitude across the categorical groups, making the largest and smallest groups readily distinguishable. Consider a compact circle-packing display in which circle area represents magnitude and each circle is labeled by group, while preserving visibility of intermediate values and the overall distribution.",
+  "data_ids": [
+    "group_magnitudes"
+  ]
+}

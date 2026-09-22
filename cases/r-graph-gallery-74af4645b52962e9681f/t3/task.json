@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-74af4645b52962e9681f",
+  "prompt": "Prioritize how the total value and each group’s contribution change across numeric timepoints, highlighting peaks, troughs, and shifts in composition among groups A–G. Consider a stacked area representation to show both the aggregate temporal pattern and the layered group contributions, while allowing annotations or observations that reinforce these changes.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

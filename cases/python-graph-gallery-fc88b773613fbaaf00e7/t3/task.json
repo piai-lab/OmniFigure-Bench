@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-fc88b773613fbaaf00e7",
+  "prompt": "Prioritize comparison of the sepal-length distributions across iris species, highlighting differences in central tendency, spread, range, and distribution shape among setosa, versicolor, and virginica. Consider a violin-style distribution display with embedded summary statistics to reveal both density and species-level contrasts.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

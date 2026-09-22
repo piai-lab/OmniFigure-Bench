@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-757aa37c0b933f9d3bbe",
+  "prompt": "Prioritize how IMDb ratings vary across episodes and seasons, emphasizing each episode’s deviation from its season’s average and the changing seasonal averages over the ordered series. Consider showing episode-level marks grouped by season, with connecting segments or summary lines to clarify within-season spread and between-season differences.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

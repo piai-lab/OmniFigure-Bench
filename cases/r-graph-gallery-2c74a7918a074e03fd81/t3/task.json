@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-2c74a7918a074e03fd81",
+  "prompt": "Prioritize the relationship between x_values and y_values across observations, including their overall positive association, spread, and areas where observations concentrate. Consider combining individual points with a two-dimensional density field so clusters, sparse regions, and possible outlying observations remain visible.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

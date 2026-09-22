@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-aa657cf02736449487e2",
+  "prompt": "Prioritize how survival-group hazard ratios and statistical significance vary across candidate expression-ranked split points, highlighting the split with the minimum P value. Consider a scatter plot of log2(HR) against −log10(P value), with split-order Tag encoded and reference lines corresponding to P=0.05 and log2(HR)=−1 and 1.",
+  "data_ids": [
+    "primary_patient_survival_expression"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-9877393207b457a6c909",
+  "prompt": "Prioritize the relationship between bill length and bill depth across individual observations, preserving both measurements in millimeters and revealing clustering, spread, and possible structure. Consider a point-based display with horizontal segments extending from a common zero baseline to each bill-length value, while allowing supplementary observations that reinforce the same association.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

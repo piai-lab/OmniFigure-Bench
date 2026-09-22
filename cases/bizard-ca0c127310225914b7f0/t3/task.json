@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-ca0c127310225914b7f0",
+  "prompt": "Prioritize patterns of high and low quantitative matrix values across categorical rows and ordered column levels, especially groups of rows and columns with similar profiles. Consider a clustered heatmap structure, with the second composite-by-column-level matrix included as a companion comparison when it reinforces the same pattern.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

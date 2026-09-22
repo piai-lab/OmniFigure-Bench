@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-4439f6b89f910e882298",
+  "prompt": "Prioritize the paired relationships of mRNA expression with miRNA expression and cg10586317 across observations, emphasizing the strong negative associations in both comparisons. Consider overlaid scatter distributions with separate fitted trends and clearly distinguished measurement scales, while including correlation summaries or additional observations that reinforce the shared inverse pattern.",
+  "data_ids": [
+    "primary_paired_molecular_assays"
+  ]
+}

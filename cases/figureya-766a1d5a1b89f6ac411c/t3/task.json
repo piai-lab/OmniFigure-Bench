@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-766a1d5a1b89f6ac411c",
+  "prompt": "Prioritize comparison of the categorical distributions of patient status, stage, M, N, and T between high- and low-risk groups, retaining group sample sizes. Consider proportional summaries such as donut charts for each clinical variable, with category labels and Fisher test p-values to convey differences between risk groups.",
+  "data_ids": [
+    "primary_patient_clinical_categories"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-0f9d483017bb7e863009",
+  "prompt": "Prioritize the variation of value across ordered observations, highlighting the broad distribution from low to high values and each observation’s distance from a common baseline or midrange reference. A stem-style display could emphasize individual magnitudes while retaining the overall spread and sequence.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-1485b168c74c1a5a25dc",
+  "prompt": "Prioritize comparison of each study’s effect estimate and confidence interval against the null value, while distinguishing effect types and showing how precision relates to sample size. Consider a forest-style display supplemented by event-pair labels, reported p-values with their comparators, and numeric estimate intervals to support study-level interpretation.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

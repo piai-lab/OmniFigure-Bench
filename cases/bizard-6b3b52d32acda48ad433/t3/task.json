@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-6b3b52d32acda48ad433",
+  "prompt": "Prioritize the distribution of flipper length in millimeters across penguin species and the comparison between sexes within each species. Consider grouped violin shapes to reveal density, range, and overlap, while preserving individual species and sex categories and optionally adding concise distribution summaries that reinforce these comparisons.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

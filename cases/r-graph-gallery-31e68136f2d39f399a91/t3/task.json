@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-31e68136f2d39f399a91",
+  "prompt": "Prioritize the relationship between GDP per capita and life expectancy across countries in 2007, while showing how population varies among those observations. Consider a scatterplot with population reflected through point size, allowing notable clusters, outliers, and the apparent leveling of life expectancy at higher GDP per capita to remain visible.",
+  "data_ids": [
+    "gapminder_context"
+  ]
+}

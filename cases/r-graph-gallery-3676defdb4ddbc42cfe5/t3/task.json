@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-3676defdb4ddbc42cfe5",
+  "prompt": "Prioritize comparison of the numeric value across the five categories, making differences in magnitude and category ranking easy to discern. Consider a bar-based display with distinct hatch patterns or textures for categories, while preserving a common quantitative baseline and clear category labels.",
+  "data_ids": [
+    "recovered_bar_values"
+  ]
+}

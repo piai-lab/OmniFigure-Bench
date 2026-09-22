@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c00ece5657dc0a81ce10",
+  "prompt": "Prioritize the relationship between Sepal.Width and Sepal.Length across individual flowers, emphasizing how observations cluster and overlap by Species. Consider a scatter-based display with species-identifying labels or encodings, while allowing additional observations that clarify within-species variation and separation among taxa.",
+  "data_ids": [
+    "input_002_002"
+  ]
+}

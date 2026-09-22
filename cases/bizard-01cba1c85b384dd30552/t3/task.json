@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-01cba1c85b384dd30552",
+  "prompt": "Prioritize the variation in observed death-event counts across months of survival time, highlighting peaks, troughs, and irregular temporal patterns rather than implying a cumulative total. Consider a connected area or line representation of monthly counts, with point markers to emphasize individual month values.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

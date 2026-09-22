@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-eca96557bca6e809a270",
+  "prompt": "Prioritize differences in overall survival over time among patients grouped by CMOIC subtype, including CS1, CS2, CS3, and CS4. Consider Kaplan–Meier curves using OS in months and event-status censoring, with censoring observations indicated and the 3-month time point marked to support comparison of early and longer-term survival patterns.",
+  "data_ids": [
+    "primary_patient_survival_subtype"
+  ]
+}

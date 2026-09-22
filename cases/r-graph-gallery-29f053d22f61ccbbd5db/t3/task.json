@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-29f053d22f61ccbbd5db",
+  "prompt": "Prioritize how products sold change from 2019 to 2021 for Store A, Store B, and Store C, emphasizing their contrasting trajectories and shifts in relative performance. Consider connected time-series curves that make increases, declines, and crossings between stores easy to compare while preserving the yearly product counts.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-c45aa4148cc82f10d1ab",
+  "prompt": "Prioritize the paired comparison of value1 and value2 for each group, emphasizing both their relative positions and the size of the within-group difference. Consider connected point pairs arranged by value1 to make group-level gaps and the overall progression easy to assess.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

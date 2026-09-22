@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-a3b7539fd70dfbc131c3",
+  "prompt": "Prioritize how the number of words varies across Anakin’s sequential dialogue lines in Episode I and whom each line addresses. Consider a circular sequence of bars sized by word count and distinguished by recipient category, while allowing line text or identifiers to support notable observations.",
+  "data_ids": [
+    "dialog_lines"
+  ]
+}

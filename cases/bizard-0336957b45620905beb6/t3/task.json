@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-0336957b45620905beb6",
+  "prompt": "Prioritize the relationship between TP53 and MDM2 expression across samples, emphasizing where observations concentrate and how their joint distribution varies. Consider a two-dimensional binned density view with bin intensity representing the number of observations, while retaining sparse regions and outliers that clarify the overall expression pattern in STAR counts.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

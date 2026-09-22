@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-33a9211c3f930ddb4dde",
+  "prompt": "Prioritize how the relationship between GDP per capita and life expectancy varies across continents and changes by year, while preserving individual country observations. Consider a time-evolving, continent-separated scatter display with GDP per capita on a logarithmic scale and population represented through point size.",
+  "data_ids": [
+    "input_002_002"
+  ]
+}

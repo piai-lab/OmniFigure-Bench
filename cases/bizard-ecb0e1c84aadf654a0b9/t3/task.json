@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-ecb0e1c84aadf654a0b9",
+  "prompt": "Prioritize the distribution and variation of survival time across T categories, while showing how patient Age relates to individual observations. Consider a grouped scatter or bubble representation in which Age may influence marker size or tone, preserving visibility of overlapping samples and unusually long survival times.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

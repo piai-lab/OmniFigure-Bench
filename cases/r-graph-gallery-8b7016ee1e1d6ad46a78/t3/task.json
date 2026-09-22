@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-8b7016ee1e1d6ad46a78",
+  "prompt": "Prioritize the structure of the friendship network, showing each node as an entity and each friendship record as a source-to-target connection. Consider a node-link visualization that reveals dense clusters, highly connected nodes, bridging relationships, and peripheral nodes while retaining the full set of observed friendships.",
+  "data_ids": [
+    "friendship"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-e7043d260499d063b689",
+  "prompt": "Prioritize how movie counts vary across intersections of Action, Adventure, Children, War, and Noir, while retaining the overall size of each genre set. Consider an intersection-focused display that also compares the distributions of AvgRating and ReleaseDate for each membership combination, highlighting queried War and Noir observations where relevant.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

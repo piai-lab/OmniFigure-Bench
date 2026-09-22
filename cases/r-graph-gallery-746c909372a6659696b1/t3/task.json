@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-746c909372a6659696b1",
+  "prompt": "Prioritize the hierarchical structure connecting a root to parent groups and their child leaf nodes, while comparing the numeric values assigned to leaves. Consider a circular dendrogram with labeled leaves and value-scaled markers, using visual grouping to clarify which leaves share the same parent.",
+  "data_ids": [
+    "hierarchy",
+    "leaf_values"
+  ]
+}

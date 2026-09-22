@@ -1,0 +1,12 @@
+{
+  "id": "t3-figureya-669c1e8803b1286a5da0",
+  "prompt": "Prioritize variation in RTK–RAS pathway gene alterations across disease subtypes, showing the number of altered samples for each gene–subtype combination. Consider a matrix-based summary augmented by oncogenic role, anatomic grouping, and proportional alteration-type compositions—AMP, DEL, MUT, FUSION, EPISIL, or Multiple—by gene and subtype.",
+  "data_ids": [
+    "supplied_gene_alterations",
+    "supplied_specific_alterations",
+    "supplied_pathway_alterations",
+    "sample_disease_subtypes",
+    "gene_roles",
+    "source_anatomic_groups"
+  ]
+}

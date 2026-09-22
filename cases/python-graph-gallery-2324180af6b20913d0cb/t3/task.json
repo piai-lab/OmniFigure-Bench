@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-2324180af6b20913d0cb",
+  "prompt": "Prioritize the geographic variation in Belgium’s municipal unemployment rate in December 2024, while also conveying how rates are distributed across municipalities. Consider a municipality-level choropleth paired with a compact histogram using the same continuous percentage scale to reveal regional clustering and uncommon high values.",
+  "data_ids": [
+    "municipality_observations"
+  ]
+}

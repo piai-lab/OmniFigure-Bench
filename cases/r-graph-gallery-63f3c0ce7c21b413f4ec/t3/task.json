@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-63f3c0ce7c21b413f4ec",
+  "prompt": "Prioritize the spatial distribution and regional contrasts in population density across metropolitan France and Corsica. Consider mapping raster-cell observations at their x–y coordinates with graduated symbols or density classes, while department geometries may provide geographic context and help reveal concentrated and sparsely populated areas.",
+  "data_ids": [
+    "primary_population_raster",
+    "primary_france_departments"
+  ]
+}

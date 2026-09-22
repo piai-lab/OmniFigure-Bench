@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f0836987a0c02099a181",
+  "prompt": "Prioritize the pairwise correlation structure among mpg, cyl, disp, hp, drat, wt, qsec, vs, am, gear, and carb, emphasizing both direction and magnitude. Consider a correlation matrix with scaled symbols and a diverging encoding, while clearly marking associations that lack statistical significance.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

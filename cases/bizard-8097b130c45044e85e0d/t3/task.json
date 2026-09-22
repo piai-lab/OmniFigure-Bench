@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-8097b130c45044e85e0d",
+  "prompt": "Prioritize the genomic organization of each genome, showing gene interval positions and strand directions alongside labeled features at their genomic positions and with their feature directions. Consider aligned linear neighborhood tracks with directional gene shapes and distinct feature markers, allowing local differences in gene spacing and orientation to remain visible.",
+  "data_ids": [
+    "genes",
+    "features"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-14863a64240cc1e768f9",
+  "prompt": "Prioritize the structure and relative sizes of intersections among the named entities, alongside each entity’s overall set size. Consider an UpSet-style view using matrix_value across name and column_level for intersection membership and magnitude, with matrix_value_2 across identifier and column_level_2 providing aligned set-size context.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

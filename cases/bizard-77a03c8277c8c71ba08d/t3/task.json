@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-77a03c8277c8c71ba08d",
+  "prompt": "Prioritize the categorical structure across matrix rows and columns, highlighting recurring category patterns and how rows separate into groups defined by their category assignments. Consider a clustered categorical heatmap with visible row segmentation and dendrograms, allowing additional observations that reinforce similarities among rows or columns.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-206d16625402d4e977f6",
+  "prompt": "Prioritize the change in total passenger counts across years and how each month contributes to that annual total. Consider a stacked area chart over year, with monthly categories forming the layers, to reveal the overall growth trend and shifts in the monthly composition.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

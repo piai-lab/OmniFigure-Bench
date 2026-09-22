@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-geo_point",
+  "prompt": "Prioritize the geographic distribution and clustering of airport observations across the United States, including Alaska and Hawaii. Consider plotting each IATA location as a point positioned by longitude and latitude, allowing regional density patterns, sparse areas, and individual locations to remain visible.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

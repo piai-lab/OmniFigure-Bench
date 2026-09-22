@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-99c02dee56578c4cca5d",
+  "prompt": "Prioritize the distribution of total value across groups I, II, III, IV, and NA, emphasizing that NA and IV account for the largest shares, followed by III, II, and I. Consider a part-to-whole display with percentage annotations, while retaining group labels and values where they strengthen comparison.",
+  "data_ids": [
+    "group_values"
+  ]
+}

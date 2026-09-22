@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-143863fa2a7a8db49d36",
+  "prompt": "Prioritize the geographic variation in unemployment rates across U.S. states, calculated as averages across their counties, while preserving the percentage scale. Consider a choropleth map with grouped rate ranges; county-level patterns may also be included when they clarify how aggregation changes the apparent spatial distribution.",
+  "data_ids": [
+    "county_unemployment"
+  ]
+}

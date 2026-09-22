@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-b3bf52f1b308e7503f49",
+  "prompt": "Prioritize the parent–child hierarchy among categorical entities, emphasizing how the root divides into major branches and progressively denser groups of descendants. Consider a dendrogram or another node-link tree representation that makes branching depth, shared ancestry, and variation in subtree structure visible.",
+  "data_ids": [
+    "hierarchy"
+  ]
+}

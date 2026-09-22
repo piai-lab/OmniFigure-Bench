@@ -1,0 +1,153 @@
+{
+  "schema": "omnifigurebench.t1-metadata/v2",
+  "tables": [
+    {
+      "id": "t000",
+      "file": "data/data_000.parquet",
+      "row_count": 41,
+      "columns": [
+        {
+          "id": "f000",
+          "name": "field_000",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v000",
+          "variable_class": "dimension",
+          "levels": [
+            "value_462088369",
+            "value_803945033",
+            "value_648562786",
+            "value_299136188",
+            "value_062825911",
+            "value_905550597",
+            "value_532471537",
+            "value_238073094",
+            "value_737604622",
+            "value_798094859",
+            "value_558251063",
+            "value_615315957",
+            "value_351990176",
+            "value_026028545",
+            "value_681400301",
+            "value_310119256",
+            "value_473880993",
+            "value_920454975",
+            "value_567960752",
+            "value_273541655",
+            "value_937212637",
+            "value_752970649",
+            "value_123126799",
+            "value_522370242",
+            "value_814531267",
+            "value_957727746",
+            "value_117226126",
+            "value_089917223",
+            "value_260784545",
+            "value_045345451",
+            "value_411725946",
+            "value_525480355",
+            "value_768490928",
+            "value_473528297",
+            "value_001294996",
+            "value_211111304",
+            "value_699551950",
+            "value_735074537",
+            "value_096938039",
+            "value_641451105",
+            "value_741359666"
+          ],
+          "categorical_semantics": "identifier"
+        },
+        {
+          "id": "f001",
+          "name": "field_001",
+          "physical_type": "integer",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v001",
+          "variable_class": "dimension",
+          "levels": [
+            1066,
+            6342,
+            956,
+            4144,
+            1137,
+            3546,
+            3644,
+            1890,
+            4732,
+            6806,
+            5231,
+            1388,
+            1394,
+            3265,
+            3126,
+            8016,
+            5294,
+            5680
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f002",
+          "name": "field_002",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v002",
+          "variable_class": "dimension",
+          "levels": [
+            "value_395828495",
+            "value_298917873"
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f003",
+          "name": "field_003",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v003",
+          "variable_class": "dimension",
+          "levels": [
+            "value_947189802",
+            "value_771904560",
+            "value_093638684"
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f004",
+          "name": "field_004",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v004",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "known",
+            "class": "right_skewed"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "c000",
+      "kind": "key",
+      "fields": [
+        "t000.f000"
+      ]
+    }
+  ]
+}

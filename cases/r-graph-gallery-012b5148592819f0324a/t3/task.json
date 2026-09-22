@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-012b5148592819f0324a",
+  "prompt": "Prioritize the structure and relative weight of connections between source and target node categories, revealing which entities account for the strongest or most distributed links. Consider a chord-style network in which connection width reflects weight and grouped node segments support comparison of each source’s and target’s total connectivity.",
+  "data_ids": [
+    "bipartite_weights"
+  ]
+}

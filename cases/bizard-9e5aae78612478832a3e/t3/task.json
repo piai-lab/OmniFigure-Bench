@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-9e5aae78612478832a3e",
+  "prompt": "Prioritize the relationship between vehicle weight (wt) and fuel economy (mpg), comparing observations across cylinder categories (cyl). Consider a grouped scatterplot with category-specific trend estimates and uncertainty, supplemented by marginal distributions of wt and mpg; model labels or regression summaries may be included when they clarify group differences.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

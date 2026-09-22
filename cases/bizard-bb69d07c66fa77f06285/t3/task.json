@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-bb69d07c66fa77f06285",
+  "prompt": "Prioritize comparison of matrix_value distributions across the ordinal column_level categories for ACTG1, ARF1, ALDOA, ARHGDIA, and ACTB. Consider aligned violin distributions that reveal each entity’s density, spread, and concentration within every category while preserving direct cross-category and cross-entity comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

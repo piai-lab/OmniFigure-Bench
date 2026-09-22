@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-a95545d15d1c326b7b72",
+  "prompt": "Prioritize the branching structure defined by parent–child relationships among entities, highlighting how nodes divide into major lineages and progressively finer terminal groups. Consider a circular dendrogram or another hierarchy-focused representation that makes shared ancestry, branch depth, and variation in subgroup density readily visible.",
+  "data_ids": [
+    "hierarchy"
+  ]
+}

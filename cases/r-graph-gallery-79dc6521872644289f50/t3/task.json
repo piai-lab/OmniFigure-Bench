@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-79dc6521872644289f50",
+  "prompt": "Prioritize the spatial variation of elevation across grid_row and grid_column, emphasizing broad high-elevation regions, lower surrounding areas, and transitions between them. Consider a continuous raster, level map, or filled contours with an ordered scale, while retaining local observations that clarify the surface structure.",
+  "data_ids": [
+    "volcano_elevations"
+  ]
+}

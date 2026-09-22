@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-b276870bac1d4f39e514",
+  "prompt": "Prioritize the structure and strength of connections among media entities, while distinguishing media types and revealing which entities are most connected. Consider a labeled network in which edge prominence reflects weight, node prominence reflects total degree, and media type grouping helps expose within-type and cross-type relationships.",
+  "data_ids": [
+    "nodes",
+    "edges"
+  ]
+}

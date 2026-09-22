@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-e7167c631c2cfa48a1d4",
+  "prompt": "Prioritize variation in methylation values across methylation probes and samples, highlighting the block structure associated with probe groups A and B and sample groups C and D. Consider a clustered heatmap with dendrograms and a continuous methylation scale, while retaining probe and sample identities where legible.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

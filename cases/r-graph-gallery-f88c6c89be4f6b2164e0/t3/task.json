@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-f88c6c89be4f6b2164e0",
+  "prompt": "Prioritize the comparison of miles per gallon across vehicles, emphasizing the ranking from highest to lowest fuel economy. Consider a sorted horizontal bar chart for readable vehicle names; horsepower and weight may be included as supplementary details when they help contextualize differences in mpg.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

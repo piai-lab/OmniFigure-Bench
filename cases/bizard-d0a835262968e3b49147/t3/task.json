@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-d0a835262968e3b49147",
+  "prompt": "Prioritize comparison of gene-expression distributions across gene names and samples, highlighting differences in central tendency, spread, and unusual observations among the five represented genes. Consider grouped boxplots or another distribution-focused display, with individual sample measurements included where they clarify variability and outliers.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

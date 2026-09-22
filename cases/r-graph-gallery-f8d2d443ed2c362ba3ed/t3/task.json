@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-f8d2d443ed2c362ba3ed",
+  "prompt": "Prioritize comparing the percentage share of cereals used as animal feed across regions in 2021, while preserving the complementary type composition for each region. Consider proportional unit grids or another part-to-whole display that makes regional differences and ordering immediately visible.",
+  "data_ids": [
+    "cereal_use_percentages"
+  ]
+}

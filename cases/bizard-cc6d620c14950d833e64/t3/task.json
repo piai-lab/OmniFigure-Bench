@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-cc6d620c14950d833e64",
+  "prompt": "Prioritize variation in quantitative value across individual patients and the comparison between Control and Treatment groups. Consider a radial bar display with patient labels, group distinction, and subtle reference guides to help reveal within-group spread and which observations are relatively high or low.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

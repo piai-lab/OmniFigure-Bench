@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-0b8de58d8f4dbb82664d",
+  "prompt": "Prioritize comparison of mean expression between tumor and normal sample types across HER2, KRAS, PIK3CA, and TP53, while also conveying their combined magnitude for each gene. Consider stacked bars based on sample-level expression summaries, with clear identification of the two sample types.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

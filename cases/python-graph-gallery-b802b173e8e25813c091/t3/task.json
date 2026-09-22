@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-b802b173e8e25813c091",
+  "prompt": "Prioritize comparison of group A and group B value profiles across var1 through var5, highlighting their contrasting strengths and any overlap among features. Consider a radar-style display with connected values and light fills, while allowing relevant observations that reinforce the same multifeature comparison.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

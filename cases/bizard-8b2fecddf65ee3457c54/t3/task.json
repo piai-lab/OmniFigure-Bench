@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-8b2fecddf65ee3457c54",
+  "prompt": "Prioritize the relative sizes of intersections among named entities and the membership combinations that define each intersection, while also showing each entity’s overall set size. Consider an UpSet-style view using matrix values across ordinal column levels, ordered to make the largest intersections and recurring combinations easy to compare; corresponding identifier-level observations may reinforce the same structure.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

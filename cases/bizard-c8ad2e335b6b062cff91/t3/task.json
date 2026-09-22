@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-c8ad2e335b6b062cff91",
+  "prompt": "Prioritize the distribution of patient observations transitioning from before to after across Low, Normal, Slightly High, and High value categories. Consider a directional flow or chord representation in which category sectors summarize totals and connection widths convey the frequency of each before-to-after transition.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

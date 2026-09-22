@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-00f0308b49028d1b6fad",
+  "prompt": "Prioritize how consumer confidence changes over time across countries, emphasizing each country’s trajectory relative to the 100 reference level and the latest observed value. Consider country-focused time-series views with the remaining national trends shown as context, enabling comparison of shared declines, rebounds, and divergence.",
+  "data_ids": [
+    "consumer_confidence"
+  ]
+}

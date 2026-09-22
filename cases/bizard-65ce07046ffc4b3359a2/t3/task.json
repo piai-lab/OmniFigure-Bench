@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-65ce07046ffc4b3359a2",
+  "prompt": "Prioritize comparison of cell-type composition across patients while also conveying differences in each patient’s total count. Consider a mosaic-style display in which patient widths reflect their share of all counts, stacked cell-type heights show within-patient percentages, and segment labels provide the corresponding counts.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-d3012fa5a4f1bfc0cdcb",
+  "prompt": "Prioritize the relative sizes of individual sets and their intersections across TTN, NF1, FLG, and KEL, emphasizing which membership combinations are most prevalent. Consider an UpSet-style view linking intersection magnitudes to membership patterns, while distinguishing the NAME and Query2 selections where they strengthen comparison.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

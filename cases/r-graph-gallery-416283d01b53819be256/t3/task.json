@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-416283d01b53819be256",
+  "prompt": "Prioritize comparison of the price distributions across diamond cut categories, highlighting differences in concentration, spread, shape, and long upper tails. Consider overlapping density ridges arranged by cut, with price on a shared numeric scale, while retaining notable secondary peaks or extreme-price observations that reinforce the comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

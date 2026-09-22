@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3d22d48169b4da818882",
+  "prompt": "Prioritize the hierarchical relationship linking wool categories to tension categories and their associated break counts across loom observations. Consider a branching tree that reveals how break values are distributed beneath each tension category, while retaining wool as the higher-level grouping.",
+  "data_ids": [
+    "loom_observations"
+  ]
+}

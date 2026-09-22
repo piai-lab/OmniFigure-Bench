@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-c6b8907bbc6daaaf0dc6",
+  "prompt": "Prioritize the spatial variation of topographic_value across ordered grid columns and rows, highlighting broad elevated regions, depressions, gradients, and localized features. Consider a continuous raster or heatmap representation in which value intensity reveals the surface structure while preserving the grid’s two-dimensional ordering.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

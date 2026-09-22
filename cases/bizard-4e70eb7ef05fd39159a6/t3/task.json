@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-4e70eb7ef05fd39159a6",
+  "prompt": "Prioritize how age, sex, ph_ecog, ph_karno, pat_karno, meal_cal, and wt_loss combine into a survival prediction based on observed time and status. Consider a nomogram-like scoring display that maps predictor values to points, total score, linear predictor, 1-, 3-, and 5-year survival probabilities, and median survival time.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

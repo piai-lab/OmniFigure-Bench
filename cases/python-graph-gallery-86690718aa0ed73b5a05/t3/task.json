@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-86690718aa0ed73b5a05",
+  "prompt": "Prioritize the overall distribution of lifeexp across all observations, emphasizing its range, concentration, peaks, and sparsely represented values. Consider a frequency histogram, with country, year, or continent included only if they provide useful context for the same distributional story.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

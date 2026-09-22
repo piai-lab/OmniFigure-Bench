@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-265ed734fbc27e5c50a5",
+  "prompt": "Prioritize the distribution of artworks across artists and the gender composition of those artists, emphasizing the strong concentration of artworks among a few artists alongside the many smaller contributors. Consider an area-based view where each artist’s area reflects their artwork count and gender provides categorical grouping.",
+  "data_ids": [
+    "artwork_artist_observations"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-25db627da13fe30d3cb6",
+  "prompt": "Prioritize the relationship between vehicle mpg and displacement, including how observations fall relative to the authored mpg and displacement thresholds and the linear partition defined by its slope and intercept. Consider a scatterplot with clearly identified reference lines, while allowing vehicle-level variation to reinforce the comparison.",
+  "data_ids": [
+    "input_002_002",
+    "authored_reference_values"
+  ]
+}

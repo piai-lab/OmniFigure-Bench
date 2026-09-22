@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-ef0719e89c98d5f16a32",
+  "prompt": "Prioritize the contrasting relationships of numeric1 with numeric2 and numeric3 across observations, highlighting the strong positive association with numeric2 and the broader, weaker negative pattern with numeric3. Consider scatterplots for these comparisons, supplemented by a histogram and boxplot to summarize the distribution, spread, and outliers of numeric1.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

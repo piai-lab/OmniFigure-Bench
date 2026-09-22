@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-18fa6ea86e93bcec04d1",
+  "prompt": "Prioritize how total body water changes across running intervals and compare the trajectories of the two subjects, including where their observations coincide or diverge. Consider connected points for each subject to reveal interval-to-interval variation and differences in overall pattern.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

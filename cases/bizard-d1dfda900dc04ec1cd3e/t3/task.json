@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-d1dfda900dc04ec1cd3e",
+  "prompt": "Prioritize comparison of total value and class composition between 2019 and 2020 across months 1–12. Consider opposing stacked bars for the two years, aligned by Month and segmented by class, so differences in overall magnitude and each class’s contribution are readily visible.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

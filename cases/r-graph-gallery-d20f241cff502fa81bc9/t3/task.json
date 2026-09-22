@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-d20f241cff502fa81bc9",
+  "prompt": "Prioritize the geographic variation in restaurant counts (nb_equip) across communes in the selected southern French regions, using commune boundaries keyed by code and depcom. Consider a choropleth map that makes spatial concentrations and contrasts in restaurant availability readily visible.",
+  "data_ids": [
+    "primary_district_restaurant_counts",
+    "primary_southern_commune_boundaries"
+  ]
+}

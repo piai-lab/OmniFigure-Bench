@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-1efa0530bd3db1811bd1",
+  "prompt": "Prioritize how assay signal varies across genomic intervals and stages around the Igll1 gene, highlighting the emergence and relative magnitude of localized peaks. Consider aligned signal profiles sharing genomic position, accompanied by exon and transcript structure with strand direction to connect peak locations to gene features.",
+  "data_ids": [
+    "signal_tracks",
+    "exons",
+    "transcript"
+  ]
+}

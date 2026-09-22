@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-4400b863521c102d6c3b",
+  "prompt": "Prioritize geographic differences in total agricultural land and the share classified as arable land across countries for the selected year. Consider a world-based Dorling cartogram where country circle area represents total agricultural land and a nested area represents the crop component, while preserving approximate geographic position.",
+  "data_ids": [
+    "primary_country_land_use",
+    "primary_world_boundaries"
+  ]
+}

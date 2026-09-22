@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-cd94d5c3c2a2eae266ab",
+  "prompt": "Prioritize how iris observations cluster and separate by Species after principal component analysis of standardized Sepal_Length, Sepal_Width, Petal_Length, and Petal_Width. Consider a PC1-versus-PC2 score plot with species-distinguished observations, variance-explained percentages, and 95% confidence ellipses to convey within-species spread and overlap.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

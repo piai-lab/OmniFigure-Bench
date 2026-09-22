@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-900cd054d8b5d87586e1",
+  "prompt": "Prioritize the variation in numeric value across every row–column category combination, highlighting clusters, contrasts, and unusually high or low cells within the matrix. Consider a heatmap with ordered categorical axes and a continuous value scale, while retaining labels that support comparison across rows and columns.",
+  "data_ids": [
+    "paletteer_seeded_matrix"
+  ]
+}

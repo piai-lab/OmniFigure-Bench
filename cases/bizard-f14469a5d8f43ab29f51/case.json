@@ -51,6 +51,7 @@
     "t2": [
       "t2/base/task.json",
       "t2/paired_record_separation/task.json"
-    ]
+    ],
+    "t3": "t3/task.json"
   }
 }

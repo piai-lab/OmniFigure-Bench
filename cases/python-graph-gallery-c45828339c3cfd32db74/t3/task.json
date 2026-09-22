@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-c45828339c3cfd32db74",
+  "prompt": "Prioritize the hierarchical similarity structure among car models across mpg, cyl, disp, hp, drat, wt, qsec, vs, am, gear, and carb. Consider a labeled dendrogram using Ward linkage, with branch distinctions and a distance cutoff to suggest major clusters while preserving finer model relationships.",
+  "data_ids": [
+    "car_observations"
+  ]
+}

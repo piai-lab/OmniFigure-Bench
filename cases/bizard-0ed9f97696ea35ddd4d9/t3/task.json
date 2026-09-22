@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-0ed9f97696ea35ddd4d9",
+  "prompt": "Prioritize comparison of mean expression across genes while also conveying variation among samples for each gene. Consider a categorical summary such as bars or points for gene-level means with uncertainty intervals derived from the sample expression values, retaining gene names for identification.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

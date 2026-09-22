@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c1149583e861592981dc",
+  "prompt": "Prioritize the network’s simple cyclic structure, showing how ten entities connect sequentially through source–target edges to form a closed ring. Consider a node-link representation that makes each entity’s two-neighbor relationship and the continuity of the complete cycle immediately apparent.",
+  "data_ids": [
+    "network_edges"
+  ]
+}

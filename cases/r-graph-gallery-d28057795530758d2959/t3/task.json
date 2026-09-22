@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-d28057795530758d2959",
+  "prompt": "Prioritize how occurrence counts change across comic issues for the five highest-ranked characters, comparing depicted appearances, speech, thought, and narrative statements while distinguishing casual and costumed records. Consider layered stream-like shapes by issue and appearance type to reveal sustained presence, episodic peaks, and differences among characters and costumes.",
+  "data_ids": [
+    "original_character_occurrences"
+  ]
+}

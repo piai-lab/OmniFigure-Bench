@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-2e042258cfe848a22751",
+  "prompt": "Prioritize comparison of the numeric value across categories A through E, highlighting E as the largest, followed by D and B, while A and C are lower. Consider a categorical bar chart with distinct hatch patterns to separate names and bar heights representing values.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

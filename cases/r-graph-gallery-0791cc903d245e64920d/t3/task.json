@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-0791cc903d245e64920d",
+  "prompt": "Show how the total value is distributed across groups A–E, prioritizing their relative shares and ranking: D has 21, A 13, C 9, B 7, and E 2. Consider a proportional part-to-whole display, with labels or annotations that strengthen comparison among groups.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

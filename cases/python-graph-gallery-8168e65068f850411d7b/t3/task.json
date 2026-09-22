@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-8168e65068f850411d7b",
+  "prompt": "Prioritize comparison of the observed distributions of sepal length, sepal width, petal length, and petal width across iris observations, highlighting differences in range, concentration, skew, and modality. Consider histograms with smooth density curves for each measure, allowing notable distributional features such as clustering or multiple peaks to remain visible.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

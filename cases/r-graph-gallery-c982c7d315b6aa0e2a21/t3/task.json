@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c982c7d315b6aa0e2a21",
+  "prompt": "Prioritize the distribution of note across groups and the comparison between treatment categories within each group. Consider grouped boxplots ordered by overall group mean, while retaining medians, spread, and potential outlying observations to clarify both treatment differences and variation among groups.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-b2ebe4aa5532e5d489ce",
+  "prompt": "Prioritize the overlap structure among Action, Adventure, Children, War, and Noir movies, comparing individual set sizes with intersection sizes and membership combinations. Consider also showing how highlighted War and Noir-related observations contribute to the AvgRating distribution and the relationship between Watches and AvgRating.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

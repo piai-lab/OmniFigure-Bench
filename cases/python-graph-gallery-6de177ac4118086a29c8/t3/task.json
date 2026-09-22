@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-6de177ac4118086a29c8",
+  "prompt": "Prioritize how penguin species differ and overlap across bill length, bill depth, and flipper length in millimeters, plus body mass in grams, while revealing pairwise associations among these measurements. Consider combining species-separated scatter distributions with marginal frequency distributions to show clustering, spread, overlap, and potential outlying observations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

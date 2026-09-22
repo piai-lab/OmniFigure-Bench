@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-92ed7311d1747cd9c044",
+  "prompt": "Prioritize the parent–child hierarchy among categorical entities, emphasizing the single origin’s branching into seven groups and each group’s further branching into seven subgroups. Consider a dendrogram-like node-link representation that makes the repeated branching structure, hierarchy depth, and membership of child nodes within their parent groups easy to perceive.",
+  "data_ids": [
+    "hierarchy"
+  ]
+}

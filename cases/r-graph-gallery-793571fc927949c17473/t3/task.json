@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-793571fc927949c17473",
+  "prompt": "Prioritize comparison of the Sepal.Length distributions across Species, emphasizing differences in typical values, spread, shape, and overlap. Consider overlaid density curves or another distribution-focused representation, with species distinctions made clear and individual flower observations included only if they strengthen the comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

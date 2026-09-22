@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-34a0289e310b7693804b",
+  "prompt": "Prioritize the relationship between Sepal_Width and Sepal_Length and how it differs among Species. Consider a species-coded scatterplot with separate linear trends, uncertainty bands, and fitted equations to highlight within-species associations, separation among taxa, and the spread of individual observations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

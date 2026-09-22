@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-300cfea4a06c9163f00a",
+  "prompt": "Prioritize the hierarchical similarity structure among car observations across mpg, cyl, disp, hp, drat, wt, qsec, vs, am, gear, and carb. Consider a dendrogram that identifies observations by sample index and shows successive cluster merges against Ward distance, emphasizing the major division and lower-distance subclusters.",
+  "data_ids": [
+    "car_observations"
+  ]
+}

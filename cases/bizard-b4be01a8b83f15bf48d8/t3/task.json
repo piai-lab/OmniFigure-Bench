@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b4be01a8b83f15bf48d8",
+  "prompt": "Prioritize comparison of the distribution of highway fuel economy (hwy) across vehicle classes, highlighting differences in medians, spread, and outlying observations. Consider class-grouped boxplots or another distribution-focused display, with individual observations included where they clarify within-class variation.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

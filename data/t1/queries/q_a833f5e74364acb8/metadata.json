@@ -1,0 +1,402 @@
+{
+  "schema": "omnifigurebench.t1-metadata/v2",
+  "tables": [
+    {
+      "id": "t000",
+      "file": "data/data_000.parquet",
+      "row_count": 88,
+      "columns": [
+        {
+          "id": "f000",
+          "name": "field_000",
+          "physical_type": "integer",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v000",
+          "variable_class": "dimension",
+          "distribution": {
+            "state": "unknown",
+            "class": "unspecified"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f001",
+          "name": "field_001",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v001",
+          "variable_class": "dimension",
+          "levels": [
+            "value_600591719",
+            "value_120765444",
+            "value_877603551",
+            "value_632752317",
+            "value_687073165",
+            "value_149531572"
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f002",
+          "name": "field_002",
+          "physical_type": "integer",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v002",
+          "variable_class": "dimension",
+          "levels": [
+            51
+          ],
+          "distribution": {
+            "state": "unknown",
+            "class": "unspecified"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f003",
+          "name": "field_003",
+          "physical_type": "integer",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v003",
+          "variable_class": "dimension",
+          "levels": [
+            35,
+            140,
+            71,
+            113,
+            137
+          ],
+          "distribution": {
+            "state": "unknown",
+            "class": "unspecified"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "t001",
+      "file": "data/data_001.parquet",
+      "row_count": 79,
+      "columns": [
+        {
+          "id": "f000",
+          "name": "field_000",
+          "physical_type": "integer",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v000",
+          "variable_class": "dimension",
+          "distribution": {
+            "state": "known",
+            "class": "symmetric"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f001",
+          "name": "field_001",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v001",
+          "variable_class": "dimension",
+          "levels": [
+            "value_600591719",
+            "value_120765444",
+            "value_877603551",
+            "value_632752317",
+            "value_687073165",
+            "value_149531572"
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f002",
+          "name": "field_002",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v004",
+          "variable_class": "dimension",
+          "levels": [
+            "value_118385254",
+            "value_626960256",
+            "value_410056541",
+            "value_204872946",
+            "value_739483922",
+            "value_568325941",
+            "value_426205400",
+            "value_041372352",
+            "value_468931526",
+            "value_623035809",
+            "value_490032871",
+            "value_509388975",
+            "value_562353116",
+            "value_213129466",
+            "value_399763187",
+            "value_780158308",
+            "value_443349331",
+            "value_134696550",
+            "value_542576531",
+            "value_758374748",
+            "value_668241629"
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f003",
+          "name": "field_003",
+          "physical_type": "integer",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v005",
+          "variable_class": "dimension",
+          "levels": [
+            18,
+            116,
+            60,
+            0,
+            24,
+            97,
+            129,
+            145,
+            69
+          ],
+          "distribution": {
+            "state": "known",
+            "class": "zero_inflated"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f004",
+          "name": "field_004",
+          "physical_type": "integer",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v006",
+          "variable_class": "dimension",
+          "levels": [
+            41,
+            12,
+            30,
+            36,
+            26,
+            77,
+            74,
+            80,
+            83
+          ],
+          "distribution": {
+            "state": "known",
+            "class": "right_skewed"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "t002",
+      "file": "data/data_002.parquet",
+      "row_count": 128,
+      "columns": [
+        {
+          "id": "f000",
+          "name": "field_000",
+          "physical_type": "integer",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v000",
+          "variable_class": "dimension",
+          "distribution": {
+            "state": "known",
+            "class": "symmetric"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f001",
+          "name": "field_001",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v007",
+          "variable_class": "dimension",
+          "levels": [
+            "value_220752233",
+            "value_622774860",
+            "value_594600942",
+            "value_648924518",
+            "value_025250569",
+            "value_238393443"
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f002",
+          "name": "field_002",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v008",
+          "variable_class": "dimension",
+          "levels": [
+            16.21882333398779,
+            4.915709418642858,
+            10.713089260691236,
+            32.309051399140436,
+            14.234941303606613,
+            21.41014966589858,
+            36.17253905823927,
+            35.15930618796316,
+            35.50712187122885
+          ],
+          "distribution": {
+            "state": "known",
+            "class": "right_skewed"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f003",
+          "name": "field_003",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v009",
+          "variable_class": "dimension",
+          "levels": [
+            "value_753750428",
+            "value_762820974",
+            "value_769935103",
+            "value_903554709",
+            "value_933381101",
+            "value_096438443"
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f004",
+          "name": "field_004",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v010",
+          "variable_class": "dimension",
+          "levels": [
+            42.06846562935728,
+            4.022419942373896,
+            0.43718088970642255,
+            11.205663509934451,
+            4.002182760392898,
+            0.886517298495941,
+            11.962729112535639,
+            65.68473484645024,
+            40.23141093604857
+          ],
+          "distribution": {
+            "state": "known",
+            "class": "right_skewed"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f005",
+          "name": "field_005",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v011",
+          "variable_class": "dimension",
+          "levels": [
+            "value_640383568",
+            "value_819804057"
+          ],
+          "categorical_semantics": "factor"
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "c000",
+      "kind": "key",
+      "fields": [
+        "t000.f000"
+      ]
+    },
+    {
+      "id": "c001",
+      "kind": "key",
+      "fields": [
+        "t001.f000"
+      ]
+    },
+    {
+      "id": "c002",
+      "kind": "key",
+      "fields": [
+        "t002.f000"
+      ]
+    }
+  ]
+}

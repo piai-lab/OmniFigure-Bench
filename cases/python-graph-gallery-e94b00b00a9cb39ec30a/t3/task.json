@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-e94b00b00a9cb39ec30a",
+  "prompt": "Prioritize how the distribution of daily mean temperature in degrees Celsius changes across calendar months, revealing the seasonal shift from cooler winter observations to warmer summer observations and back. Consider overlapping monthly density curves derived from observation dates, while retaining distribution shape, spread, and possible multiple peaks.",
+  "data_ids": [
+    "temperature_observations"
+  ]
+}

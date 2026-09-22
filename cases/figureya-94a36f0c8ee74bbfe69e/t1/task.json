@@ -1,7 +1,0 @@
-{
-  "id": "t1-figureya-94a36f0c8ee74bbfe69e",
-  "inputs": [
-    "glycans.tsv",
-    "protein-glycan-edges.tsv"
-  ]
-}

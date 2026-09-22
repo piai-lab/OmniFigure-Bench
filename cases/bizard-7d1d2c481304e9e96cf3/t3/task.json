@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-7d1d2c481304e9e96cf3",
+  "prompt": "Prioritize the hierarchical similarity among samples based on their gene-expression profiles, emphasizing which samples merge at shorter versus longer Euclidean distances. Consider a dendrogram using complete-linkage clustering, with sample labels and optional group distinctions that clarify the resulting four-cluster structure.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

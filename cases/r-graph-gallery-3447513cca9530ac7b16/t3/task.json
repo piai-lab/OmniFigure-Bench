@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-3447513cca9530ac7b16",
+  "prompt": "Prioritize the hierarchical parent–child structure among nodes and the relative size of entities within each branch. Consider a nested circle-packing view where area reflects size and selected short_name labels identify prominent groups, while additional nodes may be included to clarify the hierarchy.",
+  "data_ids": [
+    "hierarchy",
+    "node_attributes"
+  ]
+}

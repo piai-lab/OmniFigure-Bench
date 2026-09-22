@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-6f9b89328965de2329c8",
+  "prompt": "Prioritize comparing each team’s won and lost shares of total matches among the ten teams with the most matches, highlighting Bayern Munich’s highest win share and lowest loss share. Consider a connected-point comparison per team, with percentage labels and an annotation noting that Eintracht Frankfurt lost slightly more matches than it won.",
+  "data_ids": [
+    "original_match_counts"
+  ]
+}

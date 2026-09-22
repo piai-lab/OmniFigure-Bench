@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-d6b252ef5f590e624985",
+  "prompt": "Prioritize the connectivity structure among nodes within a graph and how alternative node, label, and edge encodings affect its readability. Consider a network diagram that preserves source–target relationships while using node shapes, sizes, labels, or edge widths to distinguish entities and, where relevant, represent edge multiplicity.",
+  "data_ids": [
+    "nodes",
+    "edges"
+  ]
+}

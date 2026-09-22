@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-0c5f6eef2d67bdc005eb",
+  "prompt": "Prioritize the joint distribution and apparent association between value1 and value2, including the main concentration of observations and any separated high-value groups. Consider showing individual observations over density contours or bands so both local clustering and the broader distribution remain visible.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

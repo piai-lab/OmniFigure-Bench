@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-ed9c46254b0dc9192fd6",
+  "prompt": "Prioritize hierarchical structure: show how wool categories branch through tension to observed break values, and how Ensembl entities cluster by matrix-value profiles across ordered column levels. Consider dendrogram-style trees with labeled leaves and optional branch grouping or a cut indicator to clarify major clusters.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

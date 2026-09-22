@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-57bbad77ee56f522a7cb",
+  "prompt": "Prioritize the changing relationship between annual counts for the names Amanda and Ashley among female births after 1970, showing how their paired values evolve through time. Consider a connected trajectory with directional cues and selected year labels to reveal shifts, turning points, and periods when either name’s count rises or falls.",
+  "data_ids": [
+    "baby_name_observations"
+  ]
+}

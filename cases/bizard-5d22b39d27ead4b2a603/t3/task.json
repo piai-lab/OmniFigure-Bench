@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-5d22b39d27ead4b2a603",
+  "prompt": "Prioritize comparison of quantitative values across labeled individuals while making group membership, differing group sizes, and within-group value ordering apparent. Consider a grouped radial bar display with separation between groups and direct individual labels; other observations may be included when they reinforce the same distributional structure.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

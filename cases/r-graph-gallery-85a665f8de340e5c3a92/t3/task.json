@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-85a665f8de340e5c3a92",
+  "prompt": "Prioritize how the total value changes across months and how groups A–D contribute to each monthly total, including contributions that extend below zero. Consider a stacked bar representation that preserves month order and makes both group composition and the contrast between positive and negative values readily comparable.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

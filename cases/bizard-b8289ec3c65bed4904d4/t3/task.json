@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b8289ec3c65bed4904d4",
+  "prompt": "Prioritize the genome-wide distribution of variant p-values across chromosome and genomic position, while enabling comparison among traits. Consider a circular chromosome-based view with trait-specific tracks, allowing notable concentrations or recurring positional patterns to stand out; variant and observation identifiers may be included where they support interpretation.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

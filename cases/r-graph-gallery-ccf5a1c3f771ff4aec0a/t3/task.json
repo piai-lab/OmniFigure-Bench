@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-ccf5a1c3f771ff4aec0a",
+  "prompt": "Prioritize the hierarchical parent–child structure among entities, emphasizing how a single root branches into intermediate groups and then into their respective leaf nodes. Consider a tree or dendrogram representation with connected node markers to make branching patterns, shared ancestry, and group membership readily visible.",
+  "data_ids": [
+    "hierarchy"
+  ]
+}

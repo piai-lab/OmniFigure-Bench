@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-a35603bf2751417bbc84",
+  "prompt": "Prioritize the relative weights of connections among the black, blonde, brown, and red entities, including within-entity and cross-entity links. Consider a chord-style network in which connection widths convey weight and entity arcs summarize total involvement, allowing prominent source–target relationships and overall group differences to be compared.",
+  "data_ids": [
+    "group_connections"
+  ]
+}

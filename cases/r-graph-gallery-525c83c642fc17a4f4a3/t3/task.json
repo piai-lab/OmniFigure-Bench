@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-525c83c642fc17a4f4a3",
+  "prompt": "Prioritize how values from groups A–D combine and vary across months, including each group’s positive or negative contribution and the resulting monthly total. Consider a stacked bar representation centered on zero to reveal both overall month-to-month change and shifts in group composition.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

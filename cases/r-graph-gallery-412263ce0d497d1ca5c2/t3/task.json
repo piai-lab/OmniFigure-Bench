@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-412263ce0d497d1ca5c2",
+  "prompt": "Prioritize how positius_x changes across the weekly timepoints for each region, highlighting whether each trajectory is categorized as increasing, decreasing, or unchanged. Consider geographically arranged small-multiple area charts to support regional comparison, with cases, population, or month included only where they clarify the same temporal pattern.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

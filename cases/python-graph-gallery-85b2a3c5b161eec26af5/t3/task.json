@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-85b2a3c5b161eec26af5",
+  "prompt": "Prioritize comparing the frequency distributions of group_value across the categories in group, emphasizing differences in central location, spread, shape, and overlap. Consider overlaid or otherwise directly comparable histograms, while allowing distribution summaries or individual observations when they reinforce the same comparison.",
+  "data_ids": [
+    "distribution_samples",
+    "initial_groups"
+  ]
+}

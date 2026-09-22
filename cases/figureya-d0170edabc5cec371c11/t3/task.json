@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-d0170edabc5cec371c11",
+  "prompt": "Prioritize similarities and separations among samples based on their transcript-level TPM profiles, highlighting whether any samples behave as expression outliers. Consider a hierarchical clustering dendrogram with samples at the leaves and linkage height on the vertical axis, optionally indicating a candidate cut height to clarify major sample groups.",
+  "data_ids": [
+    "transcript_expression"
+  ]
+}

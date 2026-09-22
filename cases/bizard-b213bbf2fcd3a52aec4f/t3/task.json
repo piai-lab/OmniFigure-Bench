@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b213bbf2fcd3a52aec4f",
+  "prompt": "Prioritize clustered expression patterns across samples and their alignment with mutation profiles, preserving the shared sample ordering to reveal coordinated structure. Consider an expression heatmap with dendrograms alongside sample annotations for age, gender, fusion, death, and relapse, plus gene-level mutation types and mutation frequencies where these strengthen the comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

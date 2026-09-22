@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-61d7da90f4c5ab239f4b",
+  "prompt": "Prioritize the contrasting temporal trends: temperature decreases across successive days while price rises, highlighting where their trajectories cross visually despite differing scales. Consider paired time-series lines with clearly distinguished Celsius and dollar axes, while allowing annotations or observations that reinforce the opposing change over time.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

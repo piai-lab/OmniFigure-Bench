@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-d7b83a6ec9f1be34bfce",
+  "prompt": "Prioritize variation in directed communication weight across sender–receiver cell-type pairs, highlighting strong, weak, and absent interactions and any asymmetric patterns. Consider a sender-by-receiver matrix with weight encoded continuously from 0 to 1; counts or sender group sizes may be included only when they clarify the same communication structure.",
+  "data_ids": [
+    "communication_edges"
+  ]
+}

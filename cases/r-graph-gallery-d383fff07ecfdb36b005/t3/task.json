@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-d383fff07ecfdb36b005",
+  "prompt": "Prioritize the relationship between vehicle fuel economy (mpg) and displacement (disp), while also comparing the distribution of displacement across gear categories. Consider combining a point-based view of vehicle-level values with distribution summaries by gear, retaining individual observations or additional group detail when it strengthens these comparisons.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

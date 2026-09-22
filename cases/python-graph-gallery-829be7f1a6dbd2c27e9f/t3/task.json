@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-829be7f1a6dbd2c27e9f",
+  "prompt": "Prioritize the relationship between flipper length and bill length, both measured in millimeters, while revealing how observations cluster and overlap across penguin species. Consider a species-differentiated scatterplot that preserves individual samples and highlights the distinct distributions of Adelie, Chinstrap, and Gentoo penguins.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

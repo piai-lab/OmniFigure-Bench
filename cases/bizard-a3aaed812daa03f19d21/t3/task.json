@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-a3aaed812daa03f19d21",
+  "prompt": "Prioritize the hierarchical structure linking enrichment source and broad Category groupings to individual Terms, highlighting how terms are distributed across BP, MF, CC, and KEGG-related groups. Consider an alluvial-style flow representation, with Count and PValue included where they help convey term prominence or statistical significance.",
+  "data_ids": [
+    "provided_enrichment"
+  ]
+}

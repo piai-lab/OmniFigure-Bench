@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-54509395723928524f9d",
+  "prompt": "Prioritize the distribution of note values across groups and the comparison between high and low treatment observations within each group. Consider grouped boxplots or a similar distribution-focused display that reveals medians, spread, overlap, and outliers while preserving the overall change in note values across groups.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

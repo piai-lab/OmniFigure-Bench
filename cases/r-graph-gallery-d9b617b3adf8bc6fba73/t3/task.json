@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-d9b617b3adf8bc6fba73",
+  "prompt": "Prioritize the distribution of the normal-draw values, highlighting its central concentration, spread, symmetry, and tails. Consider repeated histogram views with differing presentation treatments to demonstrate visual alternatives while making clear that every view represents the same observations and measured values.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

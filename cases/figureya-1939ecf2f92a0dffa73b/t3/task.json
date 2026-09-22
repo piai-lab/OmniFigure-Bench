@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-1939ecf2f92a0dffa73b",
+  "prompt": "Prioritize the pairwise association structure among cell types based on their immune scores across samples, highlighting clusters of positively or negatively related profiles. Consider a correlation-matrix-style view, with each cell type’s supplied hazard ratio and log-rank p-value included as supporting annotations where they help connect immune-profile structure with survival results.",
+  "data_ids": [
+    "immune_profiles",
+    "supplied_survival_results"
+  ]
+}

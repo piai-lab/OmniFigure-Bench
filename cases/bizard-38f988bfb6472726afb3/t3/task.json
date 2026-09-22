@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-38f988bfb6472726afb3",
+  "prompt": "Prioritize the sizes of observed and empty intersections among the TTN, NF1, FLG, and KEL sets, alongside the overall size of each set. Consider an intersection-size display linked to a membership matrix, with set-size summaries and zero-valued combinations retained to reveal the full overlap structure.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

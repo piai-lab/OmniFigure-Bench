@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-1bb7529e0e2291af001f",
+  "prompt": "Prioritize comparison of total loss across Freeze, Wind, Flood, Quake, and Hail, while showing how observations labeled 100 year, 50 year, 20 year, 10 year, and 5 year contribute to each disaster’s total. Consider stacked bars with supporting values expressed as loss in $1000s.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

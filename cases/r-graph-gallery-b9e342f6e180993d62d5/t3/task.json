@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-b9e342f6e180993d62d5",
+  "prompt": "Prioritize the connectivity structure among entities defined by source–target edges, highlighting densely interconnected nodes, bridging relationships, and relatively peripheral entities. Consider a node-link network with clear entity labels and visible edges, allowing spatial arrangement to reveal clusters and differences in connectivity.",
+  "data_ids": [
+    "network_edges"
+  ]
+}

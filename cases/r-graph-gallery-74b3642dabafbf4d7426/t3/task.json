@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-74b3642dabafbf4d7426",
+  "prompt": "Prioritize the network structure defined by source–target connections, especially densely interconnected groups and the nodes or edges linking those groups. Consider a node-link diagram with visually distinguished connectivity-based communities, while retaining cross-community ties that reveal bridges and the broader organization of the graph.",
+  "data_ids": [
+    "network_edges"
+  ]
+}

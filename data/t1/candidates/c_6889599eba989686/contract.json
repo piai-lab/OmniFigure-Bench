@@ -1,0 +1,77 @@
+{
+  "constraints": [
+    {
+      "fields": [
+        "table_001.field_001"
+      ],
+      "id": "constraint_001",
+      "kind": "key"
+    },
+    {
+      "dependents": [
+        "table_001.field_003"
+      ],
+      "determinants": [
+        "table_001.field_002"
+      ],
+      "id": "constraint_002",
+      "kind": "functional_dependency"
+    },
+    {
+      "acyclic": true,
+      "directed": true,
+      "id": "constraint_003",
+      "kind": "graph",
+      "self_loops": "forbid",
+      "source": "table_001.field_003",
+      "target": "table_001.field_002"
+    }
+  ],
+  "schema": "omnifigurebench.t1-candidate-contract/v1",
+  "tables": [
+    {
+      "columns": [
+        {
+          "distribution": {
+            "class": "symmetric",
+            "state": "known"
+          },
+          "domain": {
+            "maximum": null,
+            "maximum_inclusive": true,
+            "minimum": 0,
+            "minimum_inclusive": true
+          },
+          "id": "field_001",
+          "logical_kind": "number",
+          "nullable": false,
+          "numeric_semantics": "nonnegative",
+          "physical_type": "integer",
+          "variable_class": "dimension",
+          "variable_id": "variable_002"
+        },
+        {
+          "categorical_semantics": "identifier",
+          "id": "field_002",
+          "incidence_role": "child",
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_001"
+        },
+        {
+          "categorical_semantics": "identifier",
+          "id": "field_003",
+          "incidence_role": "parent",
+          "logical_kind": "category",
+          "nullable": true,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_003"
+        }
+      ],
+      "id": "table_001"
+    }
+  ]
+}

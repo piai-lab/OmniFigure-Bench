@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-9282977b8c8bfeaa339d",
+  "prompt": "Prioritize the distribution of mutation presence across genes and samples, emphasizing recurrently mutated genes, per-sample mutation burden, and gene grouping by pathway. Consider an oncoprint-like matrix with marginal mutation frequencies and aligned sample annotations for type_A, type_B, and type_C to reveal clinically associated patterns.",
+  "data_ids": [
+    "mutation_classes",
+    "gene_pathways",
+    "clinical_types"
+  ]
+}

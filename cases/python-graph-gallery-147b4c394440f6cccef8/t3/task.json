@@ -1,0 +1,9 @@
+{
+  "id": "t3-python-graph-gallery-147b4c394440f6cccef8",
+  "prompt": "Prioritize the relationship between sepal length and sepal width across iris observations, emphasizing how the distribution and overlap differ by species. Consider a species-coded scatter plot that reveals clusters, ranges, and outlying observations without implying a fitted trend.",
+  "data_ids": [
+    "iris_observations",
+    "synthetic_observations_0",
+    "synthetic_observations_1"
+  ]
+}

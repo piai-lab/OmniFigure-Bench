@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-686ca17cfdbb565e7175",
+  "prompt": "Prioritize the parent–child hierarchy connecting a single origin to seven groups and each group to seven labeled subgroups, emphasizing the balanced branching structure and subgroup membership. Consider a dendrogram or similarly readable tree representation, with entity labels included where they clarify terminal nodes.",
+  "data_ids": [
+    "hierarchy"
+  ]
+}

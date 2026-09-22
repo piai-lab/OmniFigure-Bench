@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-625f0c42d4fc6b6ab923",
+  "prompt": "Prioritize how Value changes over Date and how the temporal trajectories compare across Type categories. Consider showing a separate continuous line for each Type, with clear date handling and selective emphasis of notable trajectories while retaining the remaining series for context.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-4a36c9ea2104cbe9f8bd",
+  "prompt": "Prioritize the parent–child structure linking a common root to groups and their leaf nodes, while comparing the numeric values assigned to leaves. Consider a dendrogram-like visualization with clearly labeled leaves and value-scaled markers, allowing branch organization or group distinctions to reinforce the hierarchy.",
+  "data_ids": [
+    "hierarchy",
+    "leaf_values"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-f8145c97aea46abb8f97",
+  "prompt": "Prioritize geographic variation across Asian countries in the ratio of total population to surface area in square kilometers, emphasizing contrasts between densely and sparsely populated countries. Consider a cartogram or other geometry-based map that combines country shapes with area distortion or shading to communicate this population-density pattern.",
+  "data_ids": [
+    "country_population_area"
+  ]
+}

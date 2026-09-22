@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-c4478834bb79fc56deb6",
+  "prompt": "Prioritize the structure and frequency of intersections among named entities, alongside their overall set sizes. Consider an UpSet-style view that uses matrix_value to compare entity totals and matrix_value_2 to rank identifier-defined intersections across the respective ordinal column levels, while retaining additional observations that clarify dominant and rare combinations.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-b03de6b1e27f0c191819",
+  "prompt": "Prioritize comparison of Adelie, Chinstrap, and Gentoo species across their rescaled mean bill length, bill depth, flipper length, and body mass. Consider a radial profile or another multivariate comparison that highlights each species’ relative strengths across these four measurements while preserving their shared normalized scale.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

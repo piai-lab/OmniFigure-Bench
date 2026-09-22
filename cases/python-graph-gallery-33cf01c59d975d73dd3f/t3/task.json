@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-33cf01c59d975d73dd3f",
+  "prompt": "Prioritize comparison of HB distance distributions, measured in Å, across Parallel, Bifurcated, and Zig-zag squaramide CCSD systems. Consider showing both distribution shape and individual observations so differences in spread, concentration, sample density, and unusually high or low distances remain visible.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

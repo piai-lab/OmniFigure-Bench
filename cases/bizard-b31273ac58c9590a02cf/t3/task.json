@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b31273ac58c9590a02cf",
+  "prompt": "Prioritize how COL17A1 correlation varies across cell types, emphasizing the ordering, direction, and magnitude of positive and negative associations. Consider a zero-centered lollipop or dot display, with marker size reflecting absolute correlation and p-value categories included where they clarify the strength of each gene–cell-type association.",
+  "data_ids": [
+    "gene_cell_association"
+  ]
+}

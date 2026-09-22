@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-e9fc3d1a0175977b3549",
+  "prompt": "Prioritize comparison of gene organization across genomes, emphasizing conserved or differing gene order, genomic intervals, and directional orientation. Consider aligned genome tracks with interval-spanning arrows keyed by gene category, while allowing coordinate ranges and authored direction flags to clarify structural similarities, insertions, omissions, or rearrangements.",
+  "data_ids": [
+    "genes"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f661be532a26152004dc",
+  "prompt": "Prioritize the structure learned by the self-organizing map: how observations and categorical classes occupy neighboring hexagonal units, where clusters separate, and how unit counts and quality vary. Consider complementary unit-level code profiles to show which quantitative input patterns distinguish regions, while retaining relevant class mappings and cluster boundaries.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

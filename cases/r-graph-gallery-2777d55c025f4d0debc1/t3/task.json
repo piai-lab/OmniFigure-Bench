@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-2777d55c025f4d0debc1",
+  "prompt": "Prioritize how EU countries’ rankings by private-sector gross fixed capital formation as a percentage of GDP changed across 2000, 2010, and 2020, especially the contrasting trajectories of Austria, Germany, France, and Ireland. Consider a bump-style ranking view with country labels and subdued context for the remaining countries.",
+  "data_ids": [
+    "ameco_raw"
+  ]
+}

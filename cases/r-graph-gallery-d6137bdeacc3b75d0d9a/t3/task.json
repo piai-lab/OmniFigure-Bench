@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-d6137bdeacc3b75d0d9a",
+  "prompt": "Prioritize the hierarchical parent–child structure and the relative size measure associated with each node. Consider a space-filling enclosure such as a treemap, where nested regions communicate ancestry and area reflects node size; broader grouping or hierarchy depth may also be indicated when it reinforces the structure.",
+  "data_ids": [
+    "hierarchy",
+    "node_attributes"
+  ]
+}

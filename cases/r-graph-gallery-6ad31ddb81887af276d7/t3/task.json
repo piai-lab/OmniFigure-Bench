@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-6ad31ddb81887af276d7",
+  "prompt": "Prioritize how female baby-name counts for Amanda and Ashley change in relation to one another across years after 1970. Consider a connected scatter trajectory with Amanda count and Ashley count on opposing axes, where successive yearly observations reveal shifts in their relative popularity; year annotations may be included to clarify chronology.",
+  "data_ids": [
+    "baby_name_observations"
+  ]
+}

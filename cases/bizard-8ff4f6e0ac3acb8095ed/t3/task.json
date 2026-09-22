@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-8ff4f6e0ac3acb8095ed",
+  "prompt": "Prioritize comparison of enriched biological-process terms by statistical significance and normalized enrichment score (NES). Consider a compact circle-packing view with each term labeled, circle area reflecting −log10(pvalue), and fill encoding NES, while allowing term identifiers or additional annotations that reinforce the same enrichment pattern.",
+  "data_ids": [
+    "provided_enrichment"
+  ]
+}

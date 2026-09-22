@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-50f70dfda65cd2667b4d",
+  "prompt": "Prioritize the relationship between wt and mpg, comparing how its direction and strength vary across cyl categories. Consider a grouped scatterplot with fitted trends and uncertainty, supplemented by marginal distributions to show the observed ranges and concentration of both quantitative variables.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

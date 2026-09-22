@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-41d8f5422cbec865a974",
+  "prompt": "Prioritize comparison of enriched GO terms by gene count and z-score while showing the distribution and direction of gene-level log fold changes within each term. Consider a circular enrichment view with term identifiers linked to descriptions, and include adjusted p-values or category annotations when they reinforce the same enrichment story.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-08fc90d3ab41c26b351a",
+  "prompt": "Prioritize the hierarchical structure linking wool categories to tension categories and their observed breaks counts. Consider a circular tree or dendrogram that emphasizes branching from categorical groups to distinct count values, while allowing repeated observations or shared values to strengthen the depiction of the hierarchy.",
+  "data_ids": [
+    "loom_observations"
+  ]
+}

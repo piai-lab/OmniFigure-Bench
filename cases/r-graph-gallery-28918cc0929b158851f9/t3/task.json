@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-28918cc0929b158851f9",
+  "prompt": "Prioritize the spatial distribution of Barcelona’s neighborhood population within the municipal boundary, emphasizing geographic concentrations and sparsely populated areas. Consider a dot-density map using neighborhood geometries, where each dot represents 100 people, with neighborhood divisions and the city boundary providing geographic context.",
+  "data_ids": [
+    "primary_barcelona_neighborhood_population",
+    "primary_barcelona_boundary"
+  ]
+}

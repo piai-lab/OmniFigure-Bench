@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-rect_heatmap_weather_temporal_center_band",
+  "prompt": "Prioritize the seasonal and day-to-day variation in Seattle’s daily maximum temperature in degrees Celsius across months and calendar days. Consider a calendar-like heatmap with month and day derived from each date, using cell intensity to convey temperature while preserving gaps for calendar dates without observations.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

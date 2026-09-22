@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-9dffe4057561ef46dae9",
+  "prompt": "Prioritize comparison of the numeric height across categories A through E, emphasizing that D is highest at 12, C is lowest at 3, and A, B, and E have heights 8, 7, and 9. Consider a categorical bar display, with distinct fill patterns helping differentiate the five bars.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

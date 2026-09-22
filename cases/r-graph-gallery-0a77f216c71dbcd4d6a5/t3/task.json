@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-0a77f216c71dbcd4d6a5",
+  "prompt": "Prioritize how each region’s dollar_price changes over time relative to its value in the 2008 reference_year, emphasizing differences in trajectories among Argentina, Brazil, Switzerland, Denmark, the euro area, Great Britain, Sweden, and the United States. Consider time-series lines with other regions included as subdued context.",
+  "data_ids": [
+    "raw_big_mac_prices"
+  ]
+}

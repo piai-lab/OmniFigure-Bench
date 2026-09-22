@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-f7b6482b4b2d2d8efad9",
+  "prompt": "Prioritize the hierarchical similarity structure among vehicles based jointly on mpg, cylinder count, and displacement. Consider a labeled dendrogram that distinguishes major clusters and aligns each vehicle with its am category, allowing the transmission-category distribution across clusters to reinforce the clustering story.",
+  "data_ids": [
+    "vehicle_observations"
+  ]
+}

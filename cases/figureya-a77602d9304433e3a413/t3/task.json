@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-a77602d9304433e3a413",
+  "prompt": "Prioritize the gene-expression classifier’s ability to distinguish the binary group by showing sensitivity across false-positive rates. Consider ROC curves for both training and test observations, with a chance-discrimination reference, so differences in predictive performance between dataset splits can be assessed.",
+  "data_ids": [
+    "primary_predictors_train",
+    "primary_predictors_test"
+  ]
+}

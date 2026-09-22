@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f0ef25dd3c98418f93f7",
+  "prompt": "Prioritize the change in passenger counts across years and how individual months contribute to the overall annual pattern. Consider a stacked area representation by month over year to reveal sustained growth, seasonal composition, and any periods where the trajectory shifts.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

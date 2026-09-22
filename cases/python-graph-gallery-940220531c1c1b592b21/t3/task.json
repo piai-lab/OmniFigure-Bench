@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-940220531c1c1b592b21",
+  "prompt": "Prioritize comparison of the relative composition of the three series across groups A through E, showing how each series’ share varies while every group totals 100%. Consider normalized stacked bars to emphasize differences in proportional makeup, with series identities clearly distinguishable.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

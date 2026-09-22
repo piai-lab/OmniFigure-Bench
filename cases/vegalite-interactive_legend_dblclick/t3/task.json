@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-interactive_legend_dblclick",
+  "prompt": "Prioritize how monthly counts evolve across categorical series, emphasizing changes in each series’ relative contribution and the pronounced shifts near the end of the period. Consider a centered stacked area or stream-style display over date, with a legend that may support highlighting individual series while retaining the overall temporal context.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

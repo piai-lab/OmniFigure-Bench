@@ -1,0 +1,9 @@
+{
+  "id": "t3-bizard-71ebd7e85fbff343220d",
+  "prompt": "Prioritize the structure of pairwise matrix values across row and column levels, emphasizing the direction and magnitude of associations and any clusters of strongly related variables. Consider a correlation-style matrix using symbol size and a diverging scale, while including species, head, or tips observations only if they reinforce this relationship story.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002",
+    "input_003_003"
+  ]
+}

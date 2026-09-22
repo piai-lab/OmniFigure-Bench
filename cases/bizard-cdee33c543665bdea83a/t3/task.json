@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-cdee33c543665bdea83a",
+  "prompt": "Prioritize the pattern of quantitative values across gene–cell combinations and compare whether those patterns differ between groups. Consider a matrix bubble visualization with genes and cells defining positions, marker size representing value, and grouping or gene distinctions helping reveal shared peaks, low values, and consistency across groups.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

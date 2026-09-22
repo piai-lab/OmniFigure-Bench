@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-f2d4c8cf3baf1f8f7ba0",
+  "prompt": "Show the connectivity structure among categorical entities, prioritizing which nodes are directly linked and revealing hubs, bridges, clusters, or peripheral nodes. Consider a node-link network with undirected connections, optionally reflecting adjacency multiplicity through edge prominence when repeated or stronger relationships are present.",
+  "data_ids": [
+    "adjacency"
+  ]
+}

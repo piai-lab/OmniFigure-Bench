@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-9164ceb38ce2e1d5b910",
+  "prompt": "Prioritize comparison of TP53 expression distributions between normal and tumor groups across tissue categories, while revealing within-tissue variability and individual observations. Consider grouped boxplots with overlaid jittered points and per-tissue significance annotations from Holm-adjusted Wilcoxon comparisons, including other observations only when they reinforce this cross-tissue group comparison.",
+  "data_ids": [
+    "primary_pancancer_tp53"
+  ]
+}

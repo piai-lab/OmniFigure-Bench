@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-2efb6e8ac293118f1215",
+  "prompt": "Prioritize comparison of cell types across patient groups, jointly showing group-level enrichment residuals and relative abundance derived from specimen cell counts. Consider a cell-type-by-group matrix combining an enrichment encoding with proportionally sized markers, while retaining notable variation or annotations that strengthen the same comparison.",
+  "data_ids": [
+    "cell_counts",
+    "supplied_enrichment",
+    "specimen_groups"
+  ]
+}

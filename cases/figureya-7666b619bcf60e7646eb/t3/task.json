@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-7666b619bcf60e7646eb",
+  "prompt": "Prioritize the change in the black module’s mean transcript expression across ordered sample blocks, highlighting the pronounced rise toward the fourth block and subsequent decline. Consider a smoothed trend of log2-aggregated TPM, with the first block’s expression included as a baseline for comparison.",
+  "data_ids": [
+    "module_expression",
+    "source_sample_blocks"
+  ]
+}

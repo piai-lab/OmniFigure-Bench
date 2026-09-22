@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-956e8852005a896ecf78",
+  "prompt": "Prioritize the distribution of people across monthly net salary ranges in France, emphasizing the concentration in lower and middle ranges and the decline toward higher ranges. Consider comparing people counts with horizontal bars ordered by salary interval, while including percentage annotations only where supported by the observations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

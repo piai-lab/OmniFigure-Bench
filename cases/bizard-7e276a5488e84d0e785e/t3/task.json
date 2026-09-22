@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-7e276a5488e84d0e785e",
+  "prompt": "Prioritize comparison of the value distributions across groups A, B, C, and D, emphasizing differences in center, spread, and distribution shape. Consider violin-style density summaries that reveal A’s broad variability, B’s clustered structure, C’s higher values, and D’s narrow concentration.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-b66dd596435c776392b3",
+  "prompt": "Prioritize comparison of the value distributions across Group A and Group B, emphasizing differences in median, interquartile spread, overall range, and outlying observations. Consider grouped boxplots or a similarly concise distribution summary, with individual observations included only if they reinforce the comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

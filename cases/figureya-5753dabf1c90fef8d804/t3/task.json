@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-5753dabf1c90fef8d804",
+  "prompt": "Prioritize how samples separate by PAM50 subtype and cohort in the first two principal coordinate axes derived from Euclidean distances among gene-expression profiles. Consider showing each subtype–cohort group by its mean PCoA1 and PCoA2 position with horizontal and vertical variability, while distinguishing cohorts within corresponding subtypes.",
+  "data_ids": [
+    "expression",
+    "sample_metadata"
+  ]
+}

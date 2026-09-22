@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-c3f76d14312e1b378afe",
+  "prompt": "Prioritize comparison of reported COVID-19 case counts across the geographic areas Africa, Asia, Europe, North America, and South America for a selected date. Consider a categorical bar chart to emphasize differences in magnitude, while allowing the date context or observations from another available date to reinforce the comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

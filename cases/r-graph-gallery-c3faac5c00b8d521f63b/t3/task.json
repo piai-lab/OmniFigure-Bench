@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c3faac5c00b8d521f63b",
+  "prompt": "Prioritize comparison of subgroup values within each group, while also revealing differences in total value across groups and the presence or absence of particular subgroups. Consider proportional unit-grid displays separated by group, with consistent subgroup encoding so both composition and overall magnitude remain readily comparable.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

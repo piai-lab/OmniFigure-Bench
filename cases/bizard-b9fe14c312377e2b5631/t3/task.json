@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-b9fe14c312377e2b5631",
+  "prompt": "Prioritize variation in standardized methylation levels across Composite identifiers and ordered Sample categories, highlighting unusually high or low values and recurring cross-sample patterns. Consider a heatmap encoding each Composite–Sample matrix value, with clear labels and a continuous scale centered around standardized zero.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

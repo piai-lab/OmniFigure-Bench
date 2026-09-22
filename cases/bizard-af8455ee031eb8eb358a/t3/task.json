@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-af8455ee031eb8eb358a",
+  "prompt": "Prioritize variation in expression across gene-labeled observations, making high, low, and near-zero measurements easy to compare. Consider a circular bar display with gene labels arranged around the perimeter, while allowing ordering or annotation that strengthens recognition of expression differences.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

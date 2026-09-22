@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-a5f9bffafee083889bed",
+  "prompt": "Prioritize comparison of copy-number gain and loss frequencies for each gene across cancer types, while preserving the genes’ regulator-class grouping. Consider a matrix-based view in which paired gain and loss proportions share each gene–cancer position, with class annotation helping reveal broad patterns and contrasts across genes and cancers.",
+  "data_ids": [
+    "supplied_gain",
+    "supplied_loss",
+    "regulator_classes"
+  ]
+}

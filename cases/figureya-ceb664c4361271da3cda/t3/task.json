@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-ceb664c4361271da3cda",
+  "prompt": "Prioritize the distribution of variant classes across genes and samples, emphasizing recurrent alterations, sample mutation burden, and differences among pathway-grouped genes. Consider an oncoprint-like matrix with gene and sample summaries, accompanied by aligned type_A, type_B, and type_C clinical annotations to reveal associations with alteration patterns.",
+  "data_ids": [
+    "mutation_classes",
+    "gene_pathways",
+    "clinical_types"
+  ]
+}

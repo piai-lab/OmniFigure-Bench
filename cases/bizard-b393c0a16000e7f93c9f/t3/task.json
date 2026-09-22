@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b393c0a16000e7f93c9f",
+  "prompt": "Prioritize the joint distribution and association between matrix values for the TP53 and MDM2 Ensembl entities across shared column levels. Consider a two-dimensional binned density view that emphasizes where observations concentrate, while allowing sparse regions and the overall spread of paired values to remain visible.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

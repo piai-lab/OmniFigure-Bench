@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-88b9196dad84d8737977",
+  "prompt": "Prioritize comparing the distributions of bill length in millimeters across Adelie, Gentoo, and Chinstrap penguin observations, including differences in center, spread, density, overlap, and unusual values. Consider combining distribution shapes with individual observations and compact box-and-whisker summaries for each species.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-4589bcd790a391d9c737",
+  "prompt": "Prioritize variation in methylation values across methylation probes and biological samples, emphasizing groups of probes with consistently lower or higher values and sample clusters sharing similar profiles. Consider a clustered heatmap with dendrograms and segmented probe and sample groups, while retaining labels that help identify observations driving the structure.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

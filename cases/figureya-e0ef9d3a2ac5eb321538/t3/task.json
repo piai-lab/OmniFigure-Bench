@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-e0ef9d3a2ac5eb321538",
+  "prompt": "Prioritize how relative gene expression (log2) varies across stages 1–3 for each gene, while distinguishing the up and down selection groups. Consider grouped distribution summaries such as boxplots to reveal medians, spread, outliers, and stage-dependent differences, with statistical annotations where supported.",
+  "data_ids": [
+    "primary_sample_gene_expression"
+  ]
+}

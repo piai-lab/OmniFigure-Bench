@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-1496cf7b9a0be8066acc",
+  "prompt": "Prioritize comparison of London boroughs by the percentage of household waste sent for dry or green recycling in 2022/23, while retaining the split between those waste types and the non-recycled share. Consider compact proportional-unit displays arranged to suggest borough geography, with display names and combined recycling percentages supporting rapid comparison.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

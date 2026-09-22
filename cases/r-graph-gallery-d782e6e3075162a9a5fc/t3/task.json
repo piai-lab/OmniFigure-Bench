@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-d782e6e3075162a9a5fc",
+  "prompt": "Prioritize variation in the numeric value across every row–column category combination, revealing high, low, and intermediate cells as well as broader cross-category patterns. Consider a matrix-style heatmap with row and column labels and a continuous value scale.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

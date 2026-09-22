@@ -1,0 +1,10 @@
+{
+  "id": "t3-python-graph-gallery-469ed0555eb15b8a946d",
+  "prompt": "Prioritize the comparison of walk_value trajectories from walk_0 and walk_1 across step, emphasizing where the cumulative paths move together, diverge, reach local extremes, and finish at different levels; consider overlaid continuous lines to reveal fluctuations and changing separation over time.",
+  "data_ids": [
+    "walk_0",
+    "walk_1",
+    "iris_observations",
+    "indexed_series"
+  ]
+}

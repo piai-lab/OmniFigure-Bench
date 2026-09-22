@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-dbd6f2b3573eef75440d",
+  "prompt": "Prioritize the relationship between sepal_length and sepal_width across individual iris observations, including the overall association, concentration of observations, and any distinct clusters or outliers. Consider a scatter-based display with one mark per observation, while allowing supporting summaries that clarify the same bivariate pattern.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

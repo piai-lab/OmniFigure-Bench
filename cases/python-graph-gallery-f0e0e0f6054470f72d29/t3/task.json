@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-f0e0e0f6054470f72d29",
+  "prompt": "Prioritize how income and expenses vary across time, especially the intervals where one exceeds the other and the magnitude of their gap. Consider paired lines with the intervening area distinguished according to whether income is above or at or below expenses, while retaining visible crossings and changes over observations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

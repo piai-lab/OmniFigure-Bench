@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-207a58ca118c78f310ca",
+  "prompt": "Prioritize gene-by-gene differences in relative expression (log2) across stages 1, 2, and 3 for the selected genes. Consider compact boxplots showing each stage’s sample distribution, with gene labels and statistical summaries of overall stage variation and the stage 3 versus stage 1 comparison where relevant.",
+  "data_ids": [
+    "primary_sample_gene_expression"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-e9267fb32cc5d4a58a36",
+  "prompt": "Prioritize how COL17A1 correlation varies across cell types, emphasizing the direction and magnitude of associations together with their p-values. Consider a zero-centered lollipop-style comparison ordered by correlation, with point size reflecting absolute correlation and adjacent labels distinguishing smaller from larger p-values.",
+  "data_ids": [
+    "gene_cell_association"
+  ]
+}

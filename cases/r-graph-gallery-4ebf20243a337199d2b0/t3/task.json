@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-4ebf20243a337199d2b0",
+  "prompt": "Prioritize how the numeric measure z varies jointly across x and y for individual observations, including nonlinear gradients and localized extremes. Consider showing observations within a smoothed two-dimensional surface over the x–y domain, with a shared quantitative encoding of z that preserves both measured values and the broader pattern.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

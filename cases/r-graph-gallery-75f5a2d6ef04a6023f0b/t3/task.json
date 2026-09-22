@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-75f5a2d6ef04a6023f0b",
+  "prompt": "Prioritize comparison of the numeric y values across the categorical x entries, making both prominent peaks and values near zero easy to identify. Consider a lollipop-style display with each category connected to a baseline, while allowing annotations or ordering cues that strengthen the same comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-6ad8f8de4fb1d37103a7",
+  "prompt": "Prioritize the hierarchical parent–child structure among nodes and the variation in their size measure. Consider a nested circle-packing representation in which enclosure conveys hierarchy, circle area reflects size, and short_name labels identify entities; additional hierarchy levels or node observations may be included when they clarify the same structure.",
+  "data_ids": [
+    "hierarchy",
+    "node_attributes"
+  ]
+}

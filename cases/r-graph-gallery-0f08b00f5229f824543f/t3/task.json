@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-0f08b00f5229f824543f",
+  "prompt": "Prioritize how occurrences of the five highest-ranked characters change across comic issue order, comparing depicted appearances, speech bubbles, thought bubbles, and narrative statements. Consider flowing frequency bands or another temporal display that distinguishes characters and casual versus costumed appearances while revealing sustained presence, intermittent activity, introductions, and notable peaks.",
+  "data_ids": [
+    "original_character_occurrences"
+  ]
+}

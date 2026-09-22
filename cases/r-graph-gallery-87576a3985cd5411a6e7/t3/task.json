@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-87576a3985cd5411a6e7",
+  "prompt": "Prioritize the change in percent from 2008 to 2020 across Sub-Saharan Africa, Asia and the Pacific, and Latin America and the Caribbean, emphasizing differences in their trajectories and relative levels. Consider connected time-series observations that make the decline, partial rebound, and convergence patterns easy to compare.",
+  "data_ids": [
+    "literal_line_values"
+  ]
+}

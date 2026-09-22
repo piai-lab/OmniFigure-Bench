@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-d60d32e99a39f043fbaf",
+  "prompt": "Prioritize variation in standardized methylation levels across composite loci and ordered samples, including the grouping of loci and samples with similar profiles. Consider a clustered heatmap paired with average methylation values for each locus, allowing notable high, low, or contrasting patterns to reinforce the same structure.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

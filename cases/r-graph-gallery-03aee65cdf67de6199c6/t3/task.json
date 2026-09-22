@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-03aee65cdf67de6199c6",
+  "prompt": "Prioritize the spatial distribution and regional variation of population density across metropolitan France, measured in inhabitants per km². Consider mapping raster-cell observations as graduated points over department boundaries, using density classes below 20, 20–69, 70–139, 140–199, and at least 200 inhabitants per km².",
+  "data_ids": [
+    "primary_population_raster",
+    "primary_france_departments"
+  ]
+}

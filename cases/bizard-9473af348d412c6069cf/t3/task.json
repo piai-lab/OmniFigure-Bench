@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-9473af348d412c6069cf",
+  "prompt": "Prioritize the month-by-month change in minimum and maximum temperature from January through December, emphasizing both the seasonal trajectory and the width of the interval between them. Consider showing the two bounds as connected series with a shaded range, while including the mean as a contrasting line and value annotations where helpful.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

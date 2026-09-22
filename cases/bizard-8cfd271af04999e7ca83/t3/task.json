@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-8cfd271af04999e7ca83",
+  "prompt": "Prioritize comparison of genomic interval spans across genes, showing how each gene extends from interval_start to interval_end and indicating strand or authored direction where informative. Consider arrow-like interval marks aligned by gene, with genome identity included if multiple genomes strengthen the comparison.",
+  "data_ids": [
+    "genes"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-852292d98ebeb09c37d0",
+  "prompt": "Prioritize comparison of numeric value across named observations, emphasizing the ordered progression from lower to higher values and the standout largest items. Consider a circular bar representation with categories arranged by value and clearly labeled, while preserving each observation’s individual identity.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

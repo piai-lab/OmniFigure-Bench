@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-69666b0908ec0dab1f3e",
+  "prompt": "Prioritize comparison of women’s tennis players by total singles championship titles and how those titles are distributed across the Australian Open, French Open, US Open, and Wimbledon. Consider a ranked table or matrix combining event-level counts with total-title bars, while including country code and first-to-last title years as supporting context.",
+  "data_ids": [
+    "tennis_primary_records"
+  ]
+}

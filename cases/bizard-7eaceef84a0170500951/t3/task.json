@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-7eaceef84a0170500951",
+  "prompt": "Prioritize the joint distribution and association of TP53 and MDM2 expression across samples, including the concentration of observations and any sparse extremes. Consider a binned density or similar aggregation that reveals where paired STAR-count expression values are most common.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

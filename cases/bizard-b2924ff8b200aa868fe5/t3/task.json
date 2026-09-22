@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-b2924ff8b200aa868fe5",
+  "prompt": "Prioritize comparison of individual set sizes and the quantitative sizes of their intersections across the named entities, using the ordinal column levels and identifiers to define membership patterns. Consider an UpSet-style display with aligned set-size bars, intersection-value bars, and a connected membership matrix, including additional patterns that reinforce the same structure.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

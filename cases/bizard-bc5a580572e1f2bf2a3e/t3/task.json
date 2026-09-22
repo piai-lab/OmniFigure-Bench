@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-bc5a580572e1f2bf2a3e",
+  "prompt": "Prioritize the relationship between vehicle weight (wt) and fuel economy (mpg), emphasizing their overall negative association while retaining each observation. Consider a scatter plot with a fitted linear trend and uncertainty, using cylinder category (cyl) to distinguish points by size or another visual encoding; model labels may be included when informative.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

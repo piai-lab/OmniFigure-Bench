@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-92cb36c643b22ba676d7",
+  "prompt": "Prioritize comparison of the observed value distributions for Sepal_Length, Sepal_Width, Petal_Length, and Petal_Width across observations, including their differing ranges and shapes. Consider violin-style summaries with pairwise statistical comparison annotations to highlight evidence of differences among the four measures.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

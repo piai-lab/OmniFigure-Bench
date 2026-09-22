@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-5c86bd29582cfb85ef38",
+  "prompt": "Prioritize comparison of the Sepal_Length distributions across Species, highlighting differences in range, concentration, overlap, and typical values among setosa, versicolor, and virginica observations. Consider overlapping binned ridgelines or another distribution-focused form that preserves each species category while supporting direct comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

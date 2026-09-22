@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-4a7d118229d433c1b316",
+  "prompt": "Prioritize the relationship between Sepal_Width and Sepal_Length among setosa observations, including the spread, clustering, and any unusual cases. Consider a scatter plot with observation identifiers placed near points to support individual lookup while preserving the overall association.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

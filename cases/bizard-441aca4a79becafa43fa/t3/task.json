@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-441aca4a79becafa43fa",
+  "prompt": "Prioritize differences in mean expression across the selected gene names, preserving each gene’s observed value and ordering. Consider a lollipop-style display that may use either orientation and stems extending from zero or an expression baseline of 5 to clarify relative magnitudes.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

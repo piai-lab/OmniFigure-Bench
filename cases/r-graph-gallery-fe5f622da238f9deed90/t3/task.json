@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-fe5f622da238f9deed90",
+  "prompt": "Prioritize the variation in numeric value across every row–column category combination, highlighting contrasts, clusters, and unusually high or low cells. Consider a matrix heatmap with categorical row and column labels and a continuous value scale, while allowing annotations or summaries that reinforce the same structural pattern.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

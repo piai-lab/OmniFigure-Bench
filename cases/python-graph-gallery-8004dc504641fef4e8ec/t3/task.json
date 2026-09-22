@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-8004dc504641fef4e8ec",
+  "prompt": "Prioritize how vehicle production changes from 2018 through 2022 and how cars, trucks, and motorcycles contribute to each year’s total. Consider a repeated unit-icon or proportional composition display by year, while retaining vehicle counts or other observations that reinforce differences in scale and category mix.",
+  "data_ids": [
+    "vehicle_production"
+  ]
+}

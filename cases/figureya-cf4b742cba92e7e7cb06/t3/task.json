@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-cf4b742cba92e7e7cb06",
+  "prompt": "Prioritize comparison of the patient-category distributions for status, stage, M, N, and T between the high-risk (n=100) and low-risk (n=200) groups. Consider proportional summaries for each clinical variable, accompanied by Fisher test p-values, to highlight how category composition differs by risk group.",
+  "data_ids": [
+    "primary_patient_clinical_categories"
+  ]
+}

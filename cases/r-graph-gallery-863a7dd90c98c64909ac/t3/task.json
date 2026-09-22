@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-863a7dd90c98c64909ac",
+  "prompt": "Prioritize the change in Bitcoin price over time, especially the rapid 2017 surge to roughly $20,000 near year-end and the subsequent decline. Consider a continuous time-series line with a $5,000 reference level and a restrained annotation highlighting the late-2017 peak.",
+  "data_ids": [
+    "bitcoin_original"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-16ac533870d80966eb26",
+  "prompt": "Prioritize how annual rescue incident counts for cats versus other animal groups changed from 2009 to 2020 across London boroughs, highlighting years when either group was more numerous. Consider borough-level time-series comparisons organized geographically, allowing notable crossings, gaps, and contrasting local trends to emerge.",
+  "data_ids": [
+    "rescue_incidents"
+  ]
+}

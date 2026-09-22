@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-cc4defbffc73b34a532d",
+  "prompt": "Prioritize the structure of the correlation network, highlighting densely connected groups, prominent hubs, and the balance of positive versus negative associations among categorical entities. Consider a node-link representation derived from the two row-by-column matrices, with additional category annotations or quantitative matrix values included when they clarify connectivity patterns.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

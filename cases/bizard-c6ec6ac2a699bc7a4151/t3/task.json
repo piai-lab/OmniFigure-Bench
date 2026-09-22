@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-c6ec6ac2a699bc7a4151",
+  "prompt": "Prioritize how the distribution of note values differs between high and low treatments within each variety, while also revealing shifts across varieties A–D. Consider grouped boxplots or another distribution-focused comparison that shows medians, spread, and notable observations for each variety–treatment combination.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

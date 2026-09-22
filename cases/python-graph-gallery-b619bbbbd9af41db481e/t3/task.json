@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-b619bbbbd9af41db481e",
+  "prompt": "Prioritize comparison of the distribution shapes, centers, spreads, and tails of var1 and var2 across observations. Consider mirrored density histograms with smooth density curves around a shared zero baseline, reflecting var2 to create a directly comparable opposing silhouette.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "t3-bizard-0b7058f6d411d58d3c40",
+  "prompt": "Prioritize the relationship between vehicle displacement and quarter-mile time, alongside the comparison of miles per gallon across named cars. Consider a scatter-based view for displacement versus quarter-mile performance and an ordered bar-based view for fuel economy, allowing car identities to connect observations across both comparisons.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002",
+    "input_003_003"
+  ]
+}

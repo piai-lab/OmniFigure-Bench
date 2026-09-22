@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-ffafda3756aef80eefc6",
+  "prompt": "Prioritize how each student’s value changes across temporal timepoints, highlighting distinct trajectories, rises, declines, and fluctuations while preserving comparison with the full group. Consider separate student-focused line views with the other students’ series shown subtly as context, using consistent value and time scales to support direct comparison.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

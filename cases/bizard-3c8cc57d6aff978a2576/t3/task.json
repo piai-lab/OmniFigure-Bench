@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3c8cc57d6aff978a2576",
+  "prompt": "Prioritize variation in methylation values across methylation probes and samples, highlighting probes with consistently high, intermediate, or low values and samples with similar profiles. Consider an annotated heatmap with hierarchical clustering of probes and samples, while retaining individual methylation values where they clarify the observed structure.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

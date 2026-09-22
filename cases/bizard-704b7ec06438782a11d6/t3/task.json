@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-704b7ec06438782a11d6",
+  "prompt": "Prioritize comparison of the distributions of Sepal_Length, Sepal_Width, Petal_Length, and Petal_Width across setosa, versicolor, and virginica observations. Consider grouped or faceted histograms with frequency on the vertical axis, allowing differences in range, concentration, spread, and overlap among species to remain visible.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

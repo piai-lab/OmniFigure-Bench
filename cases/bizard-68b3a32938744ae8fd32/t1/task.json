@@ -1,8 +1,0 @@
-{
-  "id": "t1-bizard-68b3a32938744ae8fd32",
-  "inputs": [
-    "node-registry.csv",
-    "edge-incidence.csv",
-    "edge-attributes.csv"
-  ]
-}

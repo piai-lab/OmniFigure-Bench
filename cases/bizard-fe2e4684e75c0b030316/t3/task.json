@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-fe2e4684e75c0b030316",
+  "prompt": "Prioritize how annual passenger totals change from 1949 through 1960 while showing each month’s contribution to those totals and the recurring seasonal structure. Consider a stacked area representation over year, with months kept in calendar order and passenger counts determining each band’s magnitude.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

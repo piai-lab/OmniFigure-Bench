@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-188a0d751e6dc51b0c98",
+  "prompt": "Prioritize the spatial variation of values across the example-data matrix, emphasizing the main high-value region and surrounding gradients over row and column positions. Consider contour lines, filled value bands, or both to reveal nested structure, local peaks and depressions, and broader transitions across the matrix.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

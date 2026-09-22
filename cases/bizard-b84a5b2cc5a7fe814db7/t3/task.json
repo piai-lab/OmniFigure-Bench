@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-b84a5b2cc5a7fe814db7",
+  "prompt": "Prioritize the hierarchical clustering structure revealed by matrix_value profiles across column_level, emphasizing which entities join into close groups and the relative levels at which larger clusters merge. Consider a dendrogram with ensembl_id labels at the leaves and a quantitative merge-height scale.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

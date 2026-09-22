@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-71a9227d2efa06ad9a4d",
+  "prompt": "Prioritize comparison of daily values across 2025 and 2024, revealing differences in intensity, frequency, and seasonal timing over the calendar year. Consider a calendar-based encoding organized by weekday and month, with value magnitude shown through shading and missing observations kept visually distinct.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

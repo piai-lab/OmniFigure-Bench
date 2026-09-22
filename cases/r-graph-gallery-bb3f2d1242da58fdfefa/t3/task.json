@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-bb3f2d1242da58fdfefa",
+  "prompt": "Prioritize geographic differences in total agricultural land and its composition across countries, especially the relative contributions of arable land and permanent meadows and pastures. Consider a world map with country-positioned symbols scaled by total value and proportional components for crop, grass, and the remaining agricultural land.",
+  "data_ids": [
+    "primary_country_land_use",
+    "primary_world_boundaries"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-5b09ed628e9c7f606cfd",
+  "prompt": "Prioritize the network structure among entities, emphasizing which nodes are connected and revealing hubs, peripheral nodes, and interconnected groups. Consider a node-link representation with undirected source–target relationships, allowing connection multiplicity to influence edge prominence when it strengthens the depiction of adjacency.",
+  "data_ids": [
+    "adjacency"
+  ]
+}

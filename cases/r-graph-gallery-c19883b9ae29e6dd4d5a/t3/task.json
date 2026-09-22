@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c19883b9ae29e6dd4d5a",
+  "prompt": "Prioritize how products sold change from 2019 to 2021 for Stores A, B, and C, emphasizing shifts in their relative performance and where their trajectories cross. Consider smooth connected series with observations marked at each year, while retaining the products-sold values and store identities.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

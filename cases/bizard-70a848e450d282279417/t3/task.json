@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-70a848e450d282279417",
+  "prompt": "Prioritize how chick weights change across repeated time points, highlighting both overall growth and differences among individual chicks. Consider a flowing stacked display with one band per chick, while diet categories may be included if they help explain variation in the longitudinal weight patterns.",
+  "data_ids": [
+    "chick_weights"
+  ]
+}

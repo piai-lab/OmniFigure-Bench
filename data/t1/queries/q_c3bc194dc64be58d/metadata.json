@@ -1,0 +1,159 @@
+{
+  "schema": "omnifigurebench.t1-metadata/v2",
+  "tables": [
+    {
+      "id": "t000",
+      "file": "data/data_000.parquet",
+      "row_count": 40,
+      "columns": [
+        {
+          "id": "f000",
+          "name": "field_000",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v000",
+          "variable_class": "dimension",
+          "levels": [
+            "value_054623625",
+            "value_840734345",
+            "value_673798682",
+            "value_466446956",
+            "value_569828774",
+            "value_975595798",
+            "value_938792044",
+            "value_497284593",
+            "value_911753033",
+            "value_907397523",
+            "value_122106027",
+            "value_812168938",
+            "value_100192625",
+            "value_424115667",
+            "value_124895462",
+            "value_670046290",
+            "value_497729095",
+            "value_106547092",
+            "value_374643178",
+            "value_025136804",
+            "value_965613169",
+            "value_325871451",
+            "value_338212497",
+            "value_852874426",
+            "value_921462375",
+            "value_835724499",
+            "value_830135271",
+            "value_379157843",
+            "value_248334506",
+            "value_570649079",
+            "value_200634236",
+            "value_564567300",
+            "value_859623458",
+            "value_346353130",
+            "value_626758698",
+            "value_234265280",
+            "value_118782639",
+            "value_715386430",
+            "value_866873458",
+            "value_219871263"
+          ],
+          "categorical_semantics": "identifier"
+        },
+        {
+          "id": "f001",
+          "name": "field_001",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v001",
+          "variable_class": "dimension",
+          "levels": [
+            "value_169420713",
+            "value_944858149"
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f002",
+          "name": "field_002",
+          "physical_type": "integer",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v002",
+          "variable_class": "dimension",
+          "levels": [
+            -26,
+            6,
+            27,
+            -25,
+            -1,
+            2,
+            -24,
+            -5,
+            26,
+            25
+          ],
+          "distribution": {
+            "state": "known",
+            "class": "symmetric"
+          },
+          "numeric_semantics": "coordinate",
+          "domain": {
+            "minimum": null,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f003",
+          "name": "field_003",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v003",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "known",
+            "class": "symmetric"
+          },
+          "numeric_semantics": "generic",
+          "domain": {
+            "minimum": null,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f004",
+          "name": "field_004",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v004",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "known",
+            "class": "symmetric"
+          },
+          "numeric_semantics": "generic",
+          "domain": {
+            "minimum": null,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "c000",
+      "kind": "key",
+      "fields": [
+        "t000.f000"
+      ]
+    }
+  ]
+}

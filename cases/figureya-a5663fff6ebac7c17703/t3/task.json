@@ -1,0 +1,13 @@
+{
+  "id": "t3-figureya-a5663fff6ebac7c17703",
+  "prompt": "Prioritize the relationship between pairwise immunologic distance, derived from immune-signature expression, and pairwise genomic distance based on mutation profiles, comparing lung adenocarcinoma with lung squamous cell carcinoma. Consider an overlaid scatter distribution with cohort distinctions and Pearson correlation statistics to convey the weak or absent associations.",
+  "data_ids": [
+    "luad_expression",
+    "luad_mutations",
+    "luad_samples",
+    "lusc_expression",
+    "lusc_mutations",
+    "lusc_samples",
+    "immune_signature_members"
+  ]
+}

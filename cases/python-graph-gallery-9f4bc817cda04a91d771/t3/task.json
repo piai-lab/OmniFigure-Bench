@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-9f4bc817cda04a91d771",
+  "prompt": "Prioritize how measured z values vary jointly across the x and y coordinates, revealing the dominant peaks, ridges, slopes, and low regions among observations. Consider a continuous three-dimensional surface or comparable spatial representation, with value encoding that helps distinguish elevation changes across the coordinate domain.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

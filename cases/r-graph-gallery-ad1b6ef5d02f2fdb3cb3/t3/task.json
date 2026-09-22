@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-ad1b6ef5d02f2fdb3cb3",
+  "prompt": "Prioritize the weighted bipartite relationships between source entities S1–S3 and target entities E1–E6, emphasizing which connections carry greater or lesser weight. Consider a circular chord representation with ribbon widths reflecting weight and sector extents summarizing each entity’s total connectivity.",
+  "data_ids": [
+    "bipartite_weights"
+  ]
+}

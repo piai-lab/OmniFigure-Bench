@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-908762c20d29b9662991",
+  "prompt": "Prioritize how temperature varies by hour and day, and how these daily cycles change across months and years for a station. Consider a sequence of month-level day-by-hour temperature maps using a shared scale, with station identity or additional observations included when they reinforce the temporal comparison.",
+  "data_ids": [
+    "temperature_observations"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-9097680892c905b55a9b",
+  "prompt": "Prioritize patterns of high and low quantitative values across categorical rows and ordered column levels, while enabling comparison with the analogous composite-by-column_level_2 matrix. Consider heatmap-like encodings that reveal localized extremes, recurring bands, and broader variation across both matrices.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

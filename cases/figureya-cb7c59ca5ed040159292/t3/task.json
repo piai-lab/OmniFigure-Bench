@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-cb7c59ca5ed040159292",
+  "prompt": "Prioritize the relationship between log-transformed input_one_value and input_two_value across timepoints for the groups with the strongest adjusted correlations, emphasizing how trends differ among groups. Consider a grouped scatterplot with group-specific fitted trends and an overall FDR-adjusted q-value annotation; additional observations may reinforce the same comparison.",
+  "data_ids": [
+    "input_one",
+    "input_two"
+  ]
+}

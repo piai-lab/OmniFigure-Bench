@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-2ac29a84b872485168da",
+  "prompt": "Prioritize comparison of Consumer, Corporate, and Home office values within and across Central, East, South, and West, while also revealing each category’s combined total. Consider grouped bars for sub-categories with a broader background bar or similar contextual mark showing the corresponding total.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

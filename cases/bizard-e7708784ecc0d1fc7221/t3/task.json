@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-e7708784ecc0d1fc7221",
+  "prompt": "Prioritize the network structure among nodes within each graph, emphasizing which nodes participate in more connections and which source–target links carry stronger association scores. Consider a circular network view with node size reflecting connection count and edge prominence varying with association score, while retaining clear node labels.",
+  "data_ids": [
+    "nodes",
+    "edges"
+  ]
+}

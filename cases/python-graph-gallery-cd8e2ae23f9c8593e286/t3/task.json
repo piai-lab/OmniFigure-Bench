@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-cd8e2ae23f9c8593e286",
+  "prompt": "Prioritize comparison of sepal-length distributions across iris species, emphasizing differences in central tendency, spread, and potential outliers. Consider grouped box plots, possibly with notches to convey median uncertainty, while retaining observation-level variation when it strengthens the comparison.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

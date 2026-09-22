@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-82b58412e57dad962ddd",
+  "prompt": "Prioritize the similarity structure among vehicles based on their combined mpg, displacement, horsepower, rear axle ratio, and weight observations, emphasizing clusters and isolated vehicles connected by very high correlation. Consider a vehicle network with cylinder category encoded at the node level, while allowing labels or other observations to clarify notable groupings.",
+  "data_ids": [
+    "vehicle_observations"
+  ]
+}

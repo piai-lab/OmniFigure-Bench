@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-2505ab7290a97fb1b7d4",
+  "prompt": "Prioritize differences in multivariate vehicle profiles across mpg, cyl, disp, hp, drat, wt, qsec, vs, am, gear, and carb. Consider a column-standardized heatmap with vehicles as rows and variables as columns, allowing clusters or contrasting patterns among vehicles and coded categories to emerge.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-4f7a6a971fe84ec7dd23",
+  "prompt": "Prioritize the relationship between sepal length and sepal width, both measured in centimeters, while revealing how observations cluster and overlap across Species. Consider a scatterplot with species-distinguishing markers to show the joint distribution, including individual flower observations where they clarify within-species variation.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

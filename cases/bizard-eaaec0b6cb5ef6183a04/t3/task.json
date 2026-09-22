@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-eaaec0b6cb5ef6183a04",
+  "prompt": "Prioritize the relationship between Sepal_Width and Sepal_Length across individual observations, emphasizing how the distributions and trends compare among Species. Consider a scatterplot with species-distinguished observations and separate fitted linear trends, optionally labeled directly, to reveal clustering, overlap, and differences in association.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-cade971590f5f3fcf98c",
+  "prompt": "Prioritize the relationship between vehicle weight (wt) and fuel economy (mpg), emphasizing the overall decline in mpg as wt increases and the spread of individual vehicles. Consider a scatter plot, with cylinder category (cyl) optionally distinguished to reveal whether groups reinforce the same pattern.",
+  "data_ids": [
+    "mtcars_observations"
+  ]
+}

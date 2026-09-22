@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-48ae8be93277b1d574ea",
+  "prompt": "Prioritize the relationship among the numeric x, y, and z values across observations, highlighting their coordinated increase and the near-diagonal progression of x versus y. Consider a tile-based plot of x against y with z represented through a continuous visual encoding.",
+  "data_ids": [
+    "literal_tiles"
+  ]
+}

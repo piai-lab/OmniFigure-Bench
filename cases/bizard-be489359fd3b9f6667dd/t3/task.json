@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-be489359fd3b9f6667dd",
+  "prompt": "Prioritize the change in total air-passenger counts across years and each month’s contribution to that total, revealing the strong overall growth and seasonal composition. Consider a stacked area chart with year on the horizontal axis, passenger count on the vertical axis, and distinct bands for months.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

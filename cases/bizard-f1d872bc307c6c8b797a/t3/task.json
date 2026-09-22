@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f1d872bc307c6c8b797a",
+  "prompt": "Prioritize the relationship between log2 fold change and p-value across gene observations, emphasizing the distribution of strongly positive, strongly negative, and smaller changes at varying significance levels. Consider a volcano-style scatterplot using −log10(p-value), with categories based on p-value below 0.05 and log2 fold-change thresholds above 2 or below −2.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

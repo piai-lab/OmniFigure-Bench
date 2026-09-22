@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-cace6f8258dedf82a10b",
+  "prompt": "Prioritize comparison of y across the x categories, highlighting the relative levels for Groups A through D, while also showing the distribution of sample_value observations as supporting context. Consider a categorical bar display accompanied by a compact histogram, allowing additional observations only when they reinforce these comparisons.",
+  "data_ids": [
+    "category_values",
+    "inset_samples"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-c71e4ea848ee1555ae11",
+  "prompt": "Prioritize how the popularity counts of the selected American female names change over time, highlighting distinct periods of rise, peak, and decline. Consider a stacked area treatment across years to compare each name’s contribution while preserving the overall popularity trend.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

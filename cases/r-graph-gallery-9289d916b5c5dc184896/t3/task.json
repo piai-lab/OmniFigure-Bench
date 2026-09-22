@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-9289d916b5c5dc184896",
+  "prompt": "Prioritize the connection structure between source and target nodes, including how repeated edge-occurrence records reveal stronger or more frequent links. Consider a circular chord-style network in which connection prominence reflects occurrence frequency, while node labels and other relevant observations may clarify the overall distribution of relationships.",
+  "data_ids": [
+    "edge_occurrences"
+  ]
+}

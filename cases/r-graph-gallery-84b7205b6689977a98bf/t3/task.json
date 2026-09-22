@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-84b7205b6689977a98bf",
+  "prompt": "Prioritize comparison of the height distributions for the Ixos and Primadur varieties, emphasizing differences in their central values, spread, and overlap across observations. Consider frequency histograms on a common height range and count scale, with clear variety identification.",
+  "data_ids": [
+    "wheat_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-area_temperature_range",
+  "prompt": "Prioritize the seasonal change in Seattle’s daily temperature range across the calendar year from 2012–2015, comparing the maximum temp_max with the minimum temp_min for each month-date in degrees Celsius. Consider a continuous band between these bounds to emphasize both the annual warming-and-cooling pattern and short-term variability.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

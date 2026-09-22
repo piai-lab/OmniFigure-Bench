@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-2d8bfa7021fe5b600acf",
+  "prompt": "Prioritize the relationship between Sepal_Width and Sepal_Length across observations, while also revealing each measure’s marginal distribution. Consider a scatterplot supported by aligned histograms, allowing concentration, spread, unusual observations, and the overall association between the two quantitative measures to be assessed together.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

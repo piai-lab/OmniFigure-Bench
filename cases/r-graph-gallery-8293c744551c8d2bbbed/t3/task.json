@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-8293c744551c8d2bbbed",
+  "prompt": "Prioritize the structure of the friendship network among nodes and how its source-to-target ties compare across the recorded years, especially 1957 and 1958. Consider a node-link representation with friendship edges distinguished by year, allowing shared connectivity, clusters, and differences in the temporal distribution of ties to emerge.",
+  "data_ids": [
+    "friendship"
+  ]
+}

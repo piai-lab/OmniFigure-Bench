@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-6fcf3712e3eb05346700",
+  "prompt": "Prioritize how the proportions of hombres and mujeres vary across federated sports in Spain in 2022, while conveying each deporte’s contribution to the total number of licenses. Consider a mosaic-like display with sports ordered by the difference between female and male percentage shares.",
+  "data_ids": [
+    "sport_licence_counts"
+  ]
+}

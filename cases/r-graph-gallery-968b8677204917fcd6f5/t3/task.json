@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-968b8677204917fcd6f5",
+  "prompt": "Prioritize how annual counts of female babies vary over time for each selected American name, emphasizing differences in the timing, magnitude, duration, and shape of popularity peaks. Consider separate area-based time-series views with independently suitable count scales so each name’s historical rise and decline remains visible and comparable.",
+  "data_ids": [
+    "baby_name_counts"
+  ]
+}

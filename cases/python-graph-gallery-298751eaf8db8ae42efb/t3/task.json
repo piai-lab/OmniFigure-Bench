@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-298751eaf8db8ae42efb",
+  "prompt": "Prioritize comparison of the percentage composition of amount sold between products within each segment, highlighting how product shares vary across segments rather than emphasizing absolute totals. Consider a normalized stacked bar chart with each segment summing to 100%, while retaining clear product identification.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

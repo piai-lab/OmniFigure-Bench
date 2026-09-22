@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-da391b8edb2eba07cd21",
+  "prompt": "Prioritize the spatial variation of elevation across grid-row and grid-column coordinates, emphasizing the broad high-elevation region, its internal variation, and surrounding lower values. Consider a continuous level or heatmap representation that makes gradients, localized peaks, and the overall surface structure easy to compare.",
+  "data_ids": [
+    "native_volcano"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-ab0b1755a42c3b8c3e2d",
+  "prompt": "Prioritize the hierarchical similarity structure among samples based jointly on variable4 through variable8. Consider a dendrogram that groups samples using Euclidean distances and indicates the height at which branches merge, making close sample groupings, broader clusters, and comparatively distinct observations readily visible.",
+  "data_ids": [
+    "sample_features"
+  ]
+}

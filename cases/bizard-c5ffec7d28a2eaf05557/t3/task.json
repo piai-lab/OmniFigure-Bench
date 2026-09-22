@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-c5ffec7d28a2eaf05557",
+  "prompt": "Prioritize the hierarchical similarity among ensembl_id entities based on matrix_value profiles across ordered column_level categories, with branch height conveying dissimilarity. Consider a labeled dendrogram, while wool–tension groupings and associated breaks values may provide a secondary nested-structure comparison without distracting from the clustering pattern.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

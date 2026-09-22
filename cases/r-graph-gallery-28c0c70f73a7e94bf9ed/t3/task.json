@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-28c0c70f73a7e94bf9ed",
+  "prompt": "Prioritize the distribution of countries across integer bins of their mean Value divided by 10,000, comparing Wheat with Maize corn and showing how continent composition changes across bins. Consider a count-based waffle or similarly discrete display, with each bin summarizing country counts by continent.",
+  "data_ids": [
+    "original_annual_yields"
+  ]
+}

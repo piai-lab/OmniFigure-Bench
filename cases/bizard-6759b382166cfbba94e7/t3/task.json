@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-6759b382166cfbba94e7",
+  "prompt": "Prioritize the comparison of signed stat values across genes, emphasizing their direction and magnitude relative to zero and the distinction between up and down categories. Consider an ordered diverging bar display that makes the progression from the largest positive to the largest negative observations easy to assess.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

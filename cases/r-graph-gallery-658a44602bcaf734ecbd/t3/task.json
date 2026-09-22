@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-658a44602bcaf734ecbd",
+  "prompt": "Prioritize the relationship between vehicle fuel economy (mpg) and displacement (disp), alongside differences in the distribution of displacement across gear categories. Consider combining an observation-level scatterplot with grouped distribution summaries, allowing individual vehicles and within-group spread or outliers to reinforce the comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

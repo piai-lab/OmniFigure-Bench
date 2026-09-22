@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-a18d2834a8bf301b30d9",
+  "prompt": "Prioritize the distribution of variant p-values for trait1 by comparing observed and expected −log10(p) values, emphasizing departures in the upper tail. Consider a quantile–quantile plot with a reference line and confidence envelope, while allowing annotations for observations that show the strongest deviations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

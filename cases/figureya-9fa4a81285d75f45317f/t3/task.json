@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-9fa4a81285d75f45317f",
+  "prompt": "Prioritize comparison of how well miRNA1, miRNA2, miRNA3, and miRNA4 distinguish the observation groups across sensitivity and 1 − specificity. Consider overlaid ROC curves with a chance-reference diagonal and AUC annotations, optionally including confidence intervals to reinforce differences in discriminatory performance.",
+  "data_ids": [
+    "primary_patient_roc_markers"
+  ]
+}

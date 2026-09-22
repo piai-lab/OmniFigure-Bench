@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-23bb5c006ca7ee253f44",
+  "prompt": "Prioritize the comparison of values across groups A, B, and C, showing C as highest at 4, A at 3, and B at 2. Consider a straightforward categorical bar display that makes relative magnitudes easy to assess.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-64f7f8bf83649b3319b8",
+  "prompt": "Prioritize patterns of high and low matrix values across categorical rows or composites and their ordinal column levels, especially groups with similar profiles. Consider clustered heatmap representations for matrix_value and matrix_value_2, with dendrograms or reordered categories to reveal shared structure and contrasting value patterns across both datasets.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

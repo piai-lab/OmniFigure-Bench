@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-af5071ad425b9aa507bf",
+  "prompt": "Prioritize the relationship between vehicle weight (wt) and fuel economy (mpg), highlighting the broad decline in mpg as wt increases and identifying individual vehicles. Consider a labeled scatter plot that preserves each vehicle observation while making unusual combinations and overlap among similarly positioned vehicles apparent.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

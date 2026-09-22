@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-cc337d7c58b28001d1ad",
+  "prompt": "Prioritize how the relationship between personal saving rate (psavert) and median unemployment duration (uempmed) changes across successive dated observations. Consider a two-variable trajectory with points connected chronologically and labeled by year, allowing turns, clusters, and revisited regions to reveal the temporal path through the joint values.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

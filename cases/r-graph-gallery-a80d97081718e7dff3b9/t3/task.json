@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-a80d97081718e7dff3b9",
+  "prompt": "Prioritize the relationship between fuel economy (mpg) and vehicle weight (wt), comparing how the distribution and association differ across cylinder categories (cyl). Consider a grouped or faceted scatterplot in which each point represents a vehicle, while retaining individual observations and any notable within-group patterns.",
+  "data_ids": [
+    "mtcars_observations"
+  ]
+}

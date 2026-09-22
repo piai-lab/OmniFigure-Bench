@@ -1,0 +1,126 @@
+{
+  "schema": "omnifigurebench.t1-metadata/v2",
+  "tables": [
+    {
+      "id": "t000",
+      "file": "data/data_000.parquet",
+      "row_count": 100,
+      "columns": [
+        {
+          "id": "f000",
+          "name": "field_000",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v000",
+          "variable_class": "dimension",
+          "levels": [
+            -62.01938273227145,
+            -15.190482776404806,
+            -56.06628867773073,
+            -149.9046151684439,
+            -148.071399669906,
+            -20.518578439476364,
+            -150.91628418671633,
+            -151.51077537436646,
+            -138.14930556706236,
+            -16.796642982327356,
+            -146.1826797112949,
+            -15.784973964054927,
+            -31.772306122701735,
+            -18.629858480865252,
+            -28.55195258370891,
+            -47.95852071860533,
+            -104.6818754184998,
+            -118.74273743216592,
+            -110.63496947304051,
+            -134.92895202806952
+          ],
+          "distribution": {
+            "state": "known",
+            "class": "symmetric"
+          },
+          "numeric_semantics": "coordinate",
+          "domain": {
+            "minimum": null,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f001",
+          "name": "field_001",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v001",
+          "variable_class": "dimension",
+          "levels": [
+            -1.7626011956809506,
+            -22.748835542865148,
+            -37.83337154496857,
+            -52.49899261299129,
+            -1.9819553140962505,
+            -52.718346731406584,
+            -6.451977380229195,
+            -3.440527241797117,
+            -31.732112384222386,
+            -16.647576382118967,
+            -17.03770160844658,
+            -44.878095099228624,
+            -47.199129806735655,
+            -48.02897054685834,
+            -51.040420685290414,
+            -21.532949953162102,
+            -32.94799797392543,
+            -7.2818181203518755,
+            -37.44324631864096,
+            -9.60285282785891
+          ],
+          "distribution": {
+            "state": "known",
+            "class": "symmetric"
+          },
+          "numeric_semantics": "coordinate",
+          "domain": {
+            "minimum": null,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        },
+        {
+          "id": "f002",
+          "name": "field_002",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v002",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "known",
+            "class": "symmetric"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          }
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "c000",
+      "kind": "key",
+      "fields": [
+        "t000.f000",
+        "t000.f001"
+      ]
+    }
+  ]
+}

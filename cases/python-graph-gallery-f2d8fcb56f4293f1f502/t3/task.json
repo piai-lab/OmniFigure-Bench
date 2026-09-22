@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-f2d8fcb56f4293f1f502",
+  "prompt": "Prioritize how value changes across successive numeric steps for the observed series, emphasizing its alternating peaks, dips, and short plateaus. Consider a connected line with subtle shading toward a zero baseline to convey both the stepwise trajectory and the magnitude of each observation.",
+  "data_ids": [
+    "series_samples"
+  ]
+}

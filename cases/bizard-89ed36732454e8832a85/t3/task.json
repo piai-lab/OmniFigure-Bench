@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-89ed36732454e8832a85",
+  "prompt": "Prioritize the distribution of intersection sizes across combinations of TTN, NF1, FLG, and KEL, while also comparing each set’s overall size. Consider an intersection-size display linked to a membership matrix, with combinations ordered by their quantitative matrix values and set-size summaries providing context.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

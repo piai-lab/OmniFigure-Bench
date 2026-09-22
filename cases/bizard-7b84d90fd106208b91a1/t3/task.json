@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-7b84d90fd106208b91a1",
+  "prompt": "Prioritize the relationship between Sepal_Width and Sepal_Length among setosa observations, including the spread and repeated values across the measured range. Consider a point-based display with observations connected in Sepal_Width order to emphasize the overall positive association and local variation.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

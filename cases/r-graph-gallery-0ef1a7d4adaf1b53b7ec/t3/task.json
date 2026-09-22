@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-0ef1a7d4adaf1b53b7ec",
+  "prompt": "Prioritize how France’s energy consumption mix changes across decades from the 1960s through the 2020s, comparing each energy source’s share of total consumption. Consider proportional decade-by-decade displays that make shifts among coal, oil, gas, hydro, nuclear, biofuel, solar, wind, and other renewables easy to assess.",
+  "data_ids": [
+    "france_annual_energy"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-44c8ac84223a640e4f11",
+  "prompt": "Prioritize comparison of each individual’s numeric value while revealing the categorical structure of groups A–D. Consider a circular bar display with individuals arranged within group sectors, outward bar extent representing value, direct individual labels, group annotations, and subtle reference guides to support comparisons across the full set.",
+  "data_ids": [
+    "named_magnitudes"
+  ]
+}

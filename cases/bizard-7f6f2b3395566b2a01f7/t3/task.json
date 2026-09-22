@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-7f6f2b3395566b2a01f7",
+  "prompt": "Prioritize the relational structure linking categorical rows to ordinal column levels in both quantitative matrices, highlighting hubs, clusters, isolated components, and differences between positive and negative matrix values. Consider bipartite network representations with distinct node types and value-sensitive edges, while including magnitude variation where it strengthens comparison of the two relation sets.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "constraints": [
+    {
+      "fields": [
+        "table_001.field_001"
+      ],
+      "id": "constraint_001",
+      "kind": "key"
+    }
+  ],
+  "schema": "omnifigurebench.t1-candidate-contract/v1",
+  "tables": [
+    {
+      "columns": [
+        {
+          "categorical_semantics": "identifier",
+          "id": "field_001",
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_007"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_002",
+          "levels_count": 3,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_008"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_003",
+          "levels_count": 2,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_006"
+        },
+        {
+          "distribution": {
+            "class": "symmetric",
+            "state": "known"
+          },
+          "domain": {
+            "maximum": null,
+            "maximum_inclusive": true,
+            "minimum": null,
+            "minimum_inclusive": true
+          },
+          "id": "field_004",
+          "logical_kind": "number",
+          "nullable": false,
+          "numeric_semantics": "generic",
+          "physical_type": "integer",
+          "variable_class": "measure",
+          "variable_id": "variable_001"
+        },
+        {
+          "distribution": {
+            "class": "symmetric",
+            "state": "known"
+          },
+          "domain": {
+            "maximum": null,
+            "maximum_inclusive": true,
+            "minimum": null,
+            "minimum_inclusive": true
+          },
+          "id": "field_005",
+          "logical_kind": "number",
+          "nullable": false,
+          "numeric_semantics": "generic",
+          "physical_type": "integer",
+          "variable_class": "measure",
+          "variable_id": "variable_002"
+        },
+        {
+          "distribution": {
+            "class": "symmetric",
+            "state": "known"
+          },
+          "domain": {
+            "maximum": null,
+            "maximum_inclusive": true,
+            "minimum": null,
+            "minimum_inclusive": true
+          },
+          "id": "field_006",
+          "logical_kind": "number",
+          "nullable": false,
+          "numeric_semantics": "generic",
+          "physical_type": "integer",
+          "variable_class": "measure",
+          "variable_id": "variable_003"
+        },
+        {
+          "distribution": {
+            "class": "symmetric",
+            "state": "known"
+          },
+          "domain": {
+            "maximum": null,
+            "maximum_inclusive": true,
+            "minimum": null,
+            "minimum_inclusive": true
+          },
+          "id": "field_007",
+          "logical_kind": "number",
+          "nullable": false,
+          "numeric_semantics": "generic",
+          "physical_type": "integer",
+          "variable_class": "measure",
+          "variable_id": "variable_004"
+        },
+        {
+          "distribution": {
+            "class": "symmetric",
+            "state": "known"
+          },
+          "domain": {
+            "maximum": null,
+            "maximum_inclusive": true,
+            "minimum": null,
+            "minimum_inclusive": true
+          },
+          "id": "field_008",
+          "logical_kind": "number",
+          "nullable": false,
+          "numeric_semantics": "generic",
+          "physical_type": "integer",
+          "variable_class": "measure",
+          "variable_id": "variable_005"
+        }
+      ],
+      "id": "table_001"
+    }
+  ]
+}

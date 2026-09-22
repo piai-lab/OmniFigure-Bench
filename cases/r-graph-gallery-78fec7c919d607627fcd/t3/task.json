@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-78fec7c919d607627fcd",
+  "prompt": "Prioritize the structure of connections among nodes and the variation in edge weight, revealing highly connected entities and stronger versus weaker links. Consider a node-link network in which connection prominence reflects weight, while node labels support identification and comparison.",
+  "data_ids": [
+    "network_edges"
+  ]
+}

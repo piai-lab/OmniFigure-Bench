@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-9f2d843d04b533cdd622",
+  "prompt": "Prioritize how annual counts changed from 1900 onward for the 50 female names with the largest total counts across all years, revealing each name’s periods of greatest popularity and broader generational waves. Consider stacked ridgeline-like time profiles ordered by count, with a notable Mary peak optionally annotated.",
+  "data_ids": [
+    "selected_original_name_counts"
+  ]
+}

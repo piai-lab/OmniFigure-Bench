@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-0ab505a18cb7d4580cd4",
+  "prompt": "Prioritize comparison of value distributions across groups A, B, C, and D, emphasizing differences in central tendency, spread, sample density, and potential outliers. Consider combining distribution summaries with jittered observation-level points so both group-level structure and individual variation remain visible.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

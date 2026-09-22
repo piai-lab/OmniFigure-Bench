@@ -71,6 +71,6 @@
     }
   ],
   "tasks": {
-    "t1": "t1/task.json"
+    "t3": "t3/task.json"
   }
 }

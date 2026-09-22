@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-eefa388a7e91ebd483c6",
+  "prompt": "Prioritize comparison of the height measure across categories A through E, emphasizing E as the largest observation, followed by D and B, while A and C are lower. Consider a categorical bar chart with clearly differentiated bars to make the magnitude differences easy to assess.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

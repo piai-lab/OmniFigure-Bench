@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-ad8b20cd264d83f293a0",
+  "prompt": "Prioritize how cumulative event occurrence over follow-up time differs between patient groups with higher versus lower expression of each selected gene. Consider paired step curves for each gene, with expression cutoffs and group sample counts, while including p-values or hazard ratios where available to clarify the strength of the survival association.",
+  "data_ids": [
+    "primary_patient_survival",
+    "primary_patient_gene_expression"
+  ]
+}

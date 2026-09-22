@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-55c72df973287ecec236",
+  "prompt": "Prioritize how standardized mpg varies across named observations, emphasizing the ranking and direction of each deviation from the overall mean. Consider a sorted diverging bar display centered at zero, distinguishing below-average and above-average groups while retaining names for comparison.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

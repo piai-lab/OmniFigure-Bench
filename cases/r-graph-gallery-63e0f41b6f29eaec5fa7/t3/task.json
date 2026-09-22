@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-63e0f41b6f29eaec5fa7",
+  "prompt": "Prioritize the pairwise relationships and distributions among mpg, disp, hp, drat, and wt across vehicle observations, highlighting positive, negative, nonlinear, or weak associations. Consider a scatterplot-matrix approach with variable labels, while allowing observation order or individual vehicle patterns to appear when they reinforce the multivariate comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

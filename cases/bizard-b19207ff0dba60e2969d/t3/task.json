@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b19207ff0dba60e2969d",
+  "prompt": "Prioritize the distribution of quantitative value across name-defined rows and column_entity categories, emphasizing coherent high- and low-value regions and any embedded shapes or transitions. Consider a matrix-like dot heatmap with value encoded continuously, while retaining row and column labels so localized patterns remain identifiable.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

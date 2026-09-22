@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-ca37b9741bc81a9732c3",
+  "prompt": "Prioritize comparison of cross-validated logistic regression and random forest performance for classifying patient group from probe values. Consider overlaid ROC curves showing sensitivity versus 1 − specificity, with a chance reference and AUC summaries for LR (0.720) and RF (0.684).",
+  "data_ids": [
+    "primary_patient_probe_predictors"
+  ]
+}

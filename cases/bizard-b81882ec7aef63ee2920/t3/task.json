@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-b81882ec7aef63ee2920",
+  "prompt": "Prioritize comparison of the two quantitative matrices across categorical row or composite labels and ordered column levels, emphasizing shared patterns, differences in magnitude, and clustered structure. Consider aligned heatmaps with dendrograms to reveal groups of rows and columns exhibiting similar matrix_value and matrix_value_2 profiles.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

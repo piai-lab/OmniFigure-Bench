@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-bc92474882efe8baf144",
+  "prompt": "Prioritize how precipitation at the NW and SW lysimeters varies across March 2019, comparing the timing and magnitude of major storms, smaller showers, and light events in millimeters. Consider overlapping temporal traces with focused views of low-intensity periods and sharp peaks where they clarify differences between the two sites.",
+  "data_ids": [
+    "lysimeter_precipitation"
+  ]
+}

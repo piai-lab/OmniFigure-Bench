@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-2423c0bb327b73d49c61",
+  "prompt": "Prioritize the distribution of cell counts across patients and cell types, showing both differences in each patient’s total count and variation in cellular composition. Consider a mosaic-style display where patient width reflects total count and subdivisions represent Macrophage, Epithelial, T cells, and B cells within each patient.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

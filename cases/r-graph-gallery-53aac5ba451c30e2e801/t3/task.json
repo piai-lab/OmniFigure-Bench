@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-53aac5ba451c30e2e801",
+  "prompt": "Prioritize comparison of the numeric value across named entities while clearly conveying the associated variability represented by sd. Consider bars or another category-based magnitude display accompanied by intervals spanning value minus sd to value plus sd, allowing observations that strengthen interpretation of differences and uncertainty.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

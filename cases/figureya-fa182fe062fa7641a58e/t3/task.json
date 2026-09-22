@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-fa182fe062fa7641a58e",
+  "prompt": "Prioritize the difference in survival probability over time in months between the high- and low-expression patient groups. Consider stepwise survival curves with event-status information reflected through censoring marks, and an appropriate statistical comparison to convey the separation between groups.",
+  "data_ids": [
+    "primary_patient_survival_groups"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-e1a6abbca52ba5ca6af2",
+  "prompt": "Prioritize the relationship between value1 and value2 and how that linear association differs between groups G1 and G2. Consider showing observation-level points, separate fitted linear trends with uncertainty and fit summaries, and marginal value distributions where they help reveal each group’s range and overlap.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

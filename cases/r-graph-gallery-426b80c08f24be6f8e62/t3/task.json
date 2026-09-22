@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-426b80c08f24be6f8e62",
+  "prompt": "Prioritize comparison of the hwy distributions across vehicle classes, especially how the subcompact class differs in median, spread, and outlying observations. Consider grouped boxplots with the subcompact distribution emphasized while retaining the other classes as context.",
+  "data_ids": [
+    "input_002_002"
+  ]
+}

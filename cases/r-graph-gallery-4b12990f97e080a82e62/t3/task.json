@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-4b12990f97e080a82e62",
+  "prompt": "Prioritize the network structure among labeled nodes, showing which nodes are connected and how connectivity clusters around prominent nodes, while distinguishing each node’s young, adult, or old age class. Consider a node-link diagram with categorical node encoding, retaining repeated edges or self-links where they occur.",
+  "data_ids": [
+    "network_edges",
+    "node_classes"
+  ]
+}

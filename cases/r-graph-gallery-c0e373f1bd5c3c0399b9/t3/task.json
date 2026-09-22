@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c0e373f1bd5c3c0399b9",
+  "prompt": "Prioritize comparison of the value distributions across groups A, B, C, and D, including differences in median, spread, range, and potential outliers. Consider boxplots whose widths or annotations convey the unequal observation counts of 20, 5, 30, and 100 for the respective groups.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

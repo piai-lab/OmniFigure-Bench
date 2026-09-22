@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-25e7331c7a23513661de",
+  "prompt": "Prioritize comparison of enrichment terms by statistical significance and NES, highlighting which terms combine smaller p-values with strongly positive or negative NES. Consider a compact bubble display with term labels, circle area representing −log10(p-value), and a diverging fill scale representing NES.",
+  "data_ids": [
+    "provided_enrichment"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-0296cc8fef76cfe1cbb3",
+  "prompt": "Prioritize the relationship between numeric x and y values across observations, while revealing how their positions overlap, cluster, or separate among the categorical z groups. Consider a scatterplot with group distinction, allowing notable observations and the overall spread of each group to remain visible.",
+  "data_ids": [
+    "paletteer_seeded_points"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-855c2d094f71ee0d0660",
+  "prompt": "Prioritize the relative sizes of intersections among TTN, NF1, FLG, and KEL, while retaining each set’s overall size for context. Consider an intersection matrix linked to quantitative bars, using the categorical and ordinal levels with their matrix values to reveal dominant single-set and multi-set combinations.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

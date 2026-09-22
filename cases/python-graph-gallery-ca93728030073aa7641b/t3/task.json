@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-ca93728030073aa7641b",
+  "prompt": "Prioritize how each group’s share of the total value changes across ordered steps, emphasizing shifts in composition rather than absolute magnitude. Consider a proportional stacked area representation in which group shares sum to 100% at every step, while retaining observations that reinforce the same compositional pattern.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

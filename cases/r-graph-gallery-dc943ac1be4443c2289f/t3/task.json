@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-dc943ac1be4443c2289f",
+  "prompt": "Prioritize the pattern of connections among leaf entities while preserving how those leaves are organized by parent–child hierarchy. Consider a circular hierarchical view with bundled curves between source and target leaves, allowing connection concentration, cross-group links, and the broader branching structure to remain perceptible.",
+  "data_ids": [
+    "hierarchy",
+    "leaf_connections"
+  ]
+}

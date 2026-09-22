@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-69f045662d67611e600d",
+  "prompt": "Prioritize the joint distribution of x and y across observations, revealing areas of concentration, overlap, spread, and any distinct group-like structure. Consider a scatter-based view with transparency or density-aware treatment to reduce overplotting, while retaining unusual observations when they clarify the overall pattern.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

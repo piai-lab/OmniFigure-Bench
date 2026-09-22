@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-cde5ae481c76fc604076",
+  "prompt": "Prioritize the network structure among labeled nodes and how connections span or remain within node groups. Consider a node-link diagram that distinguishes node_group categories while preserving all source–target edges, allowing central, peripheral, repeated, or self-referential connections to remain visible where present.",
+  "data_ids": [
+    "nodes",
+    "edges"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-1cf711ddff17cd1146e7",
+  "prompt": "Prioritize how survival time, event status, and standardized TAGLN2, PDPN, TIMP1, and EMP3 expression vary across observations ordered by increasing risk score and divided into low- and high-risk groups at the median. Consider aligned point distributions, a group indicator, and an expression heatmap to reveal coordinated changes around the risk-group boundary.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

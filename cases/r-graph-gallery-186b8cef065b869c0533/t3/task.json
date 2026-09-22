@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-186b8cef065b869c0533",
+  "prompt": "Prioritize the relationship between Sepal.Width and Sepal.Length across individual flowers, emphasizing how observations cluster and overlap by Species. Consider a labeled scatterplot that identifies each flower’s species while preserving the continuous variation and comparative structure among taxa.",
+  "data_ids": [
+    "input_002_002"
+  ]
+}

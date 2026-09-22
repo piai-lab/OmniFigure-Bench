@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-88e79adcff21ed038634",
+  "prompt": "Prioritize the joint distribution and association of TP53 and MDM2 expression across samples, including the dense central concentration and sparser peripheral observations. Consider a binned two-dimensional density display in which position represents paired gene-expression values and shading indicates the number of observations within each bin.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-849331da9b3218c63efe",
+  "prompt": "Prioritize how the proportional composition of goods varies across the ordered days Monday through Sunday, emphasizing shifts in each good’s share of the daily total. Consider normalized stacked bars by day with percentage annotations, while retaining zero or minor shares when they help reveal changes in composition.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

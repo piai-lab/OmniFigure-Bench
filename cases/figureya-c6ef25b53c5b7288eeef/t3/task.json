@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-c6ef25b53c5b7288eeef",
+  "prompt": "Prioritize the joint distribution linking gene categories to mutation categories and subtypes, emphasizing which pathways are most frequent across observations. Consider an alluvial or Sankey-style view with flow widths representing record counts, while retaining category labels and gene identity to clarify dominant and uncommon connections.",
+  "data_ids": [
+    "primary_joint_categorical_records"
+  ]
+}

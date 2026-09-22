@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-a9696642ef63dfc29a67",
+  "prompt": "Prioritize the hierarchical parent–child structure among entities, emphasizing how nodes are nested into branches and how branch complexity varies through differing numbers of descendants. Consider an enclosure-based circle-packing view, where parent circles contain their children and additional hierarchy observations may reinforce the overall nesting structure.",
+  "data_ids": [
+    "hierarchy"
+  ]
+}

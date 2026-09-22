@@ -1,7 +1,0 @@
-{
-  "id": "t1-r-graph-gallery-0a77f216c71dbcd4d6a5",
-  "inputs": [
-    "price_context.csv",
-    "price_values.csv"
-  ]
-}

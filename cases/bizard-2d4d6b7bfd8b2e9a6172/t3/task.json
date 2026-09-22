@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-2d4d6b7bfd8b2e9a6172",
+  "prompt": "Prioritize comparison of gene order, genomic intervals, and strand direction across genomes, emphasizing where shared genes recur within otherwise differing neighborhoods. Consider aligned genome tracks with directional gene markers positioned by interval start and end, while distinguishing gene identities and optionally using the authored direction flag when it clarifies orientation.",
+  "data_ids": [
+    "genes"
+  ]
+}

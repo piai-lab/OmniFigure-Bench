@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-ec81c3bf01cd19995df7",
+  "prompt": "Prioritize comparison of the proportional composition of audited plastic waste across leading parent companies, distinguishing empty, HDPE, LDPE, O, PET, PP, PS, and PVC categories. Consider an overview across the top companies alongside more detailed composition profiles for selected companies, with an aggregated Other group where useful.",
+  "data_ids": [
+    "plastic_audit_observations"
+  ]
+}

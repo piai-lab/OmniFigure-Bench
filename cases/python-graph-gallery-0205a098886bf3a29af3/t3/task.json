@@ -1,0 +1,9 @@
+{
+  "id": "t3-python-graph-gallery-0205a098886bf3a29af3",
+  "prompt": "Prioritize how value changes across ordered step for multiple observations, emphasizing the shared rises and falls and consistent vertical separation among trajectories. Consider connected markers to reveal each sequence, while grouped or initial x–y points may be included only if they reinforce the same comparative pattern.",
+  "data_ids": [
+    "grouped_points",
+    "initial_points",
+    "literal_series"
+  ]
+}

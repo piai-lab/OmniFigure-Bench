@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-d958455183f223e6c911",
+  "prompt": "Prioritize how energy consumption in MWh varies across regional observations and years, highlighting persistent high- and low-consumption regions as well as temporal shifts. Consider a heatmap-based comparison that makes regional rankings and year-to-year patterns easy to scan, with additional observations included when they reinforce these contrasts.",
+  "data_ids": [
+    "regional_energy"
+  ]
+}

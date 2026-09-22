@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-76474dee8ec87a4482e1",
+  "prompt": "Prioritize the distribution of intersection counts across combinations of the six species, emphasizing the dominant all-species intersection and how rapidly counts decline among other combinations. Consider an UpSet-style view linking ranked counts to species-membership patterns, with individual set sizes included to support comparison.",
+  "data_ids": [
+    "supplied_intersection_counts"
+  ]
+}

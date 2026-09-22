@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-28545d82635e92e36b0a",
+  "prompt": "Prioritize the localization-evidence structure linking PD-L1 with associated proteins, emphasizing how each protein may have evidence across cytosol, extracellular space, membrane, mitochondrion, nucleus, or secretory pathway. Consider a hub-centered network with location-distinguished connections, allowing localization scores to convey evidence strength where useful.",
+  "data_ids": [
+    "protein_localization_evidence"
+  ]
+}

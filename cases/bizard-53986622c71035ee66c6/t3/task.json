@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-53986622c71035ee66c6",
+  "prompt": "Prioritize comparison of gene order, interval lengths, genomic positions, and strand orientation across genomes, highlighting conserved neighborhoods and rearrangements. Consider aligned genome tracks with directional gene markers labeled by gene identity, while allowing authored direction flags or additional interval observations to reinforce the structural comparison.",
+  "data_ids": [
+    "genes"
+  ]
+}

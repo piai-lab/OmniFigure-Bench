@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b22f0ec218a20b68745c",
+  "prompt": "Prioritize the genome-wide distribution of variant associations, comparing −log10(p-value) across genomic positions and chromosomes to reveal prominent association peaks and chromosome-level patterns. Consider a Manhattan-style display with variants ordered by position within chromosome, while allowing trait distinctions or variant labels where they strengthen interpretation.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

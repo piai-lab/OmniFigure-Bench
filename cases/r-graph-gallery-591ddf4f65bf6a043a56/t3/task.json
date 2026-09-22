@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-591ddf4f65bf6a043a56",
+  "prompt": "Prioritize the relationship between xvalue and yvalue across observations, emphasizing those where yvalue exceeds 1.5 while xvalue is below 1. Consider a scatter plot that highlights these qualifying observations against the remaining points as subdued context, preserving the overall distribution and potential association.",
+  "data_ids": [
+    "author_seed1_points"
+  ]
+}

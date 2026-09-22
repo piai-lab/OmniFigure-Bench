@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-1a7536484addbeb5126c",
+  "prompt": "Prioritize the relationship between GDP per capita and life expectancy for the displayed year, while revealing differences among continents and variation in population. Consider a scatter-based view with GDP per capita on a logarithmic scale, using point grouping and size to convey continent and population.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

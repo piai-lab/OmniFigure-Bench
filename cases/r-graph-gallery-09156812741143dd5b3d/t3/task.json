@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-09156812741143dd5b3d",
+  "prompt": "Prioritize the distribution of countries across integer bins of their mean Wheat Value divided by 10,000, while comparing each bin’s continent composition. Consider a unit-based count display that reveals how country frequency and regional representation change from lower to higher bins.",
+  "data_ids": [
+    "original_annual_yields"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-9aff7a5ffbc3a6e834b5",
+  "prompt": "Prioritize the pattern of pairwise Pearson correlations among the named variables, especially the strongly positive within-group relationships and negative relationships separating major clusters. Consider a clustered correlation matrix using symbol size and a diverging scale to convey correlation magnitude and direction, while retaining weaker or near-zero associations.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

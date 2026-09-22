@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-08c061258be35665b73d",
+  "prompt": "Prioritize how yValue changes across the ordered xValue coordinate, highlighting the sequence of rises, declines, local peaks, troughs, and the strong final increase. Consider a continuous area or line-based display that preserves each observed xValue–yValue pair and makes the overall profile easy to follow.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

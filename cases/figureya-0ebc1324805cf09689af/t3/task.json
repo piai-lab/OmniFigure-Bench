@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-0ebc1324805cf09689af",
+  "prompt": "Prioritize the gene-level relationship among upregulated expression in GBM and GSC observations, survival-reduction annotation, GBM log2 fold change, and p-value. Consider a circular gene display with aligned annotation bands and radial quantitative marks, allowing gene labels and significance variation to reinforce the shared expression-and-survival pattern.",
+  "data_ids": [
+    "primary_gbm_provided_expression_statistics",
+    "primary_gsc_provided_expression_statistics",
+    "primary_gene_survival_annotation"
+  ]
+}

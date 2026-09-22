@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-e3f44584fb0af6cb0e30",
+  "prompt": "Prioritize how observations cluster and separate by cell type according to their multicomponent profile values, which range from 0 to 1 and are comparable across observations. Consider a radial multivariate projection with profile components arranged around the boundary and observations distinguished by cell type, while retaining overlaps and outliers that clarify shared or distinctive profiles.",
+  "data_ids": [
+    "primary_cell_profile"
+  ]
+}

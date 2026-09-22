@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f5ff8906882af80ee8cc",
+  "prompt": "Prioritize the contrasting changes of data1 and data2 across x: data1 rises gradually while data2 declines steeply toward zero, with the trajectories approaching one another late in the range. Consider overlaid lines with separate quantitative scales so both differently sized measures remain legible.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

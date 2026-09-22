@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-e8d1070fb79bc3940d80",
+  "prompt": "Prioritize the proportional composition of total values across label categories A–E, making differences in each category’s share easy to compare. Consider a part-to-whole display with percentage annotations, while optionally including observation identifiers when they clarify the underlying records.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

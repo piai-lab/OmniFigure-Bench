@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-d665b25166ce2cffa763",
+  "prompt": "Prioritize the hierarchical similarity structure among column-level entities based on matrix values across Ensembl IDs, especially the sequence and heights at which nearby groups merge. Consider a dendrogram focused on a selected branch, with readable entity labels and merge height, while including additional observations only if they clarify the same clustering structure.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

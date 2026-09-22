@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-e104e80f7878bc047a79",
+  "prompt": "Prioritize comparison of the cumulative distributions of log2 effect across the Non-target, CLIP target, and CLIP + RIP target experimental groups. Consider empirical cumulative distribution curves to reveal shifts and differences in spread, with relevant pairwise statistical comparison results included when they strengthen the distributional story.",
+  "data_ids": [
+    "primary_author_simulated_log2_effect"
+  ]
+}

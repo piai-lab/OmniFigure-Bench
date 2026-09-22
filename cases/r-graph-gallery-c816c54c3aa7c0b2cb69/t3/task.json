@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c816c54c3aa7c0b2cb69",
+  "prompt": "Prioritize comparison of each individual’s value while revealing membership in groups A–D and the within-group ordering of values. Consider a grouped radial bar display with labeled individuals and visual separation between groups, allowing differences in group size and value distribution to remain apparent.",
+  "data_ids": [
+    "named_magnitudes"
+  ]
+}

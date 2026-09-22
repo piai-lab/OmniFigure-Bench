@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-69e70a5106d08633a97d",
+  "prompt": "Prioritize the distribution of observations across cylinder categories, emphasizing their relative shares and counts. Consider a circular proportion display or another compact categorical summary, with direct count labels to make the differences among the three observed groups clear.",
+  "data_ids": [
+    "car_cylinders"
+  ]
+}

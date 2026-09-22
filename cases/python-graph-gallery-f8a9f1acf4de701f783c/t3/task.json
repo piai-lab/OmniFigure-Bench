@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-f8a9f1acf4de701f783c",
+  "prompt": "Prioritize the geographic variation and regional clustering of rate across counties in the contiguous United States. Consider a county-level choropleth that joins each rate observation to its boundary by id, using ordered value classes to make contrasts among neighboring counties and broader regions visible.",
+  "data_ids": [
+    "county_rates",
+    "county_boundaries"
+  ]
+}

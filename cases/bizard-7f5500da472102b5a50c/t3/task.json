@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-7f5500da472102b5a50c",
+  "prompt": "Prioritize comparison of the quantitative value across individual patients and between Control and Treatment groups, preserving each patient label. Consider a radial bar representation that distinguishes groups and includes labeled guides at 50, 100, and 150 to support assessment of patient-level variation and group differences.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

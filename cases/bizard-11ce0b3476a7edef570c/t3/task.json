@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-11ce0b3476a7edef570c",
+  "prompt": "Prioritize how alternative spatial arrangements reveal the same graph structure among labeled nodes while preserving source–target connections. Consider comparing several network layouts, including circular and force-directed arrangements, so differences in apparent clustering, centrality, and edge crossings can be assessed; edge multiplicity may be encoded when informative.",
+  "data_ids": [
+    "nodes",
+    "edges"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-24c0532d9b3eacee577e",
+  "prompt": "Prioritize how the smoothed disease-free event hazard changes across follow-up months and differs between male and female patients, including shifts in peaks and later trajectories. Consider accompanying the hazard curves with gender-specific numbers at risk over time to clarify the diminishing patient population supporting each estimate.",
+  "data_ids": [
+    "primary_patient_disease_free_survival"
+  ]
+}

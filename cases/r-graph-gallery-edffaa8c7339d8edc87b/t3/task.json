@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-edffaa8c7339d8edc87b",
+  "prompt": "Prioritize comparison of the numeric value across item names, preserving each item’s associated group and clearly showing the progression from negative to positive values. Consider an ordered bar chart centered on zero, with item and group labels combined; visual distinctions may help identify categories while keeping value magnitude and sign dominant.",
+  "data_ids": [
+    "literal_bar_values"
+  ]
+}

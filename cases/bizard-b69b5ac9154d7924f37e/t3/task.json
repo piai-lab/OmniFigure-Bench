@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b69b5ac9154d7924f37e",
+  "prompt": "Prioritize comparison of the quantitative value across combinations of treatment group and categorical dose, revealing how dose patterns differ among groups and which combinations have relatively high or low values. Consider a grouped bar display or another categorical matrix view that keeps every observed treatment–dose combination readily comparable.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

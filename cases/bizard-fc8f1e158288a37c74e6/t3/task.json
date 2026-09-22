@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-fc8f1e158288a37c74e6",
+  "prompt": "Prioritize the change in psavert across the observed dates, highlighting the decline into 1969, subsequent rise through 1970–1971, prominent peak, and later downturn. Consider a chronological line with points and regularly spaced date labels to reveal both the overall trajectory and observation-level fluctuations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

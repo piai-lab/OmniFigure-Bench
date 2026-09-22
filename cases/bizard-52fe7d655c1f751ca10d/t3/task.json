@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-52fe7d655c1f751ca10d",
+  "prompt": "Prioritize how the joint values of psavert and uempmed change over successive dates, revealing the trajectory, reversals, and clusters across observations. Consider plotting each dated observation by the two measures, with chronological connections, directional cues, or date labels to clarify the sequence.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

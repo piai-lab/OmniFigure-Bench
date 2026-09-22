@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-17c234a8563ff52c67b4",
+  "prompt": "Prioritize the relationship between expression counts for two genes measured across the same samples, emphasizing the apparent negative linear association and the spread of observations. Consider a scatterplot with a fitted linear trend, uncertainty interval, and statistical annotation summarizing the regression equation, confidence interval, and P value.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

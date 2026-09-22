@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-f3763786537fe68034b1",
+  "prompt": "Prioritize the relationship between tumor size in millimeters and estimated 5-year mortality, treating deaths occurring after 60 months as survival through five years. Consider a smoothed trend across tumor size with a 95% confidence band to convey both the overall pattern and uncertainty.",
+  "data_ids": [
+    "primary_patient_tumor_survival"
+  ]
+}

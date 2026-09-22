@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-514f2ec92df10312ac54",
+  "prompt": "Prioritize how observations in groups A–D contribute proportionally through nb_people and size, emphasizing differences in relative magnitude among groups. Consider an area-based partition such as a treemap, with group labels and observation-level values included where they help clarify the comparison.",
+  "data_ids": [
+    "people_counts",
+    "inline_sizes"
+  ]
+}

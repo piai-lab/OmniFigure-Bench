@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-615f0abd8b60a818313b",
+  "prompt": "Prioritize the structure of matrix_value_2 across composite categories and ordered column_level_2 categories, emphasizing groups with similar quantitative profiles; consider a clustered heatmap with dendrograms. The matrix_value relationship across row and column_level may be included as a complementary comparison when it reinforces the same pattern.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

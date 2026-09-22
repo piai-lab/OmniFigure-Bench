@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-49fcb2b0caec95ce033e",
+  "prompt": "Prioritize the structure of strong positive relationships among features, based on correlations across observations, especially the separation into disconnected feature groups and differences in within-group connectivity. Consider a labeled network linking feature pairs whose correlation exceeds 0.8, while allowing additional observations that clarify clustering or central features.",
+  "data_ids": [
+    "raw_observations"
+  ]
+}

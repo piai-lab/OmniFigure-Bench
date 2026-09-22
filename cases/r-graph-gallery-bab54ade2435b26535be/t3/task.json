@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-bab54ade2435b26535be",
+  "prompt": "Prioritize comparison of the value distributions across groups A, B, C, and D, including differences in central tendency, spread, and range. Consider grouped boxplots with a distinct mean marker for each group, while allowing individual observations or other distribution details that reinforce the comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-71a0cef248ab4108847e",
+  "prompt": "Prioritize comparison of the value distributions across categories, emphasizing differences in central tendency, spread, shape, and frequency among observations. Consider category-specific histograms or another distribution-focused approach, while allowing complementary summaries that reinforce cross-category similarities and variation.",
+  "data_ids": [
+    "variable_samples",
+    "category_samples"
+  ]
+}

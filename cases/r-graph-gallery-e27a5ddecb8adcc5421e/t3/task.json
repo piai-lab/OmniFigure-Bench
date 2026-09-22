@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-e27a5ddecb8adcc5421e",
+  "prompt": "Prioritize the relationship between vehicle weight (wt) and fuel economy in miles per gallon (mpg), emphasizing how mpg varies across the observed weight range. Consider a point-based plot with one observation per vehicle to reveal the overall association, spread, clusters, and potential outliers.",
+  "data_ids": [
+    "mtcars_observations"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-073682b2f0cc69d4deac",
+  "prompt": "Prioritize hierarchical structure among ensembl_id entities using their matrix_value profiles across ordered column_level categories, emphasizing which entities join at lower versus higher dissimilarity. Consider a dendrogram-like representation, with the nested relationships among wool, tension, and quantitative breaks included only if they provide a useful complementary view of hierarchical grouping.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

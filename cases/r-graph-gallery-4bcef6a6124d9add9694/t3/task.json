@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-4bcef6a6124d9add9694",
+  "prompt": "Prioritize the relationship between vehicle weight (wt) and fuel economy (mpg), while revealing how observations differ among cylinder-count categories (cyl). Consider a scatter plot with individual vehicles represented as points and cylinder groups visually distinguished to highlight clustering, overlap, and the overall decline in mpg as wt increases.",
+  "data_ids": [
+    "mtcars_observations"
+  ]
+}

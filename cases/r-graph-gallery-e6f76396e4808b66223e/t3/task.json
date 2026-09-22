@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-e6f76396e4808b66223e",
+  "prompt": "Prioritize the year-by-year comparison of male and female enrollment from 1990 onward, emphasizing the size and evolution of the gender gap. Consider paired enrollment markers connected within each year, with difference annotations and overall gender-specific mean and standard-deviation context where it strengthens the temporal story.",
+  "data_ids": [
+    "annual_enrollment"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-7ec5246ecf9a1a476952",
+  "prompt": "Prioritize the undirected connectivity structure among categorical entities, highlighting which nodes are directly adjacent, which act as hubs or bridges, and where repeated connections occur. Consider a labeled node-link representation in which edge prominence may reflect multiplicity while preserving the overall network topology.",
+  "data_ids": [
+    "adjacency"
+  ]
+}

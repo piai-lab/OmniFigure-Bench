@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-2d32dcc9fb502b6d4766",
+  "prompt": "Prioritize the hierarchical similarity among column_level samples based on their matrix_value profiles across ensembl_id entries. Consider a labeled dendrogram that reveals close sample groupings and broader branch structure, with merge height indicating dissimilarity and additional sample observations included only when they reinforce the clustering story.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-64583a9b62889239d3de",
+  "prompt": "Prioritize the relationship between wt and mpg, comparing how the trend and strength of association vary across cyl categories. Consider a grouped scatterplot with fitted linear trends and uncertainty, complemented by marginal distributions of wt and mpg; model or observation labels may be included when informative.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

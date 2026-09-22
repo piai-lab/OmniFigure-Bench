@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3fa683044068998e61e2",
+  "prompt": "Prioritize comparison of the expression distributions across the AML, BLGG, and BIC tumor categories, including differences in central tendency, spread, density, and individual observations. Consider a half-violin or related distribution display augmented with compact box summaries, mean markers, and observed values.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-1d754e5d9ca720b57f0c",
+  "prompt": "Prioritize the pattern of source-to-target connections among leaf entities and how those links concentrate within or span branches of the parent–child hierarchy. Consider a circular hierarchical network with leaves around the perimeter and softly bundled connection paths, while allowing visible clustering or repeated links to reinforce the connectivity structure.",
+  "data_ids": [
+    "hierarchy",
+    "leaf_connections"
+  ]
+}

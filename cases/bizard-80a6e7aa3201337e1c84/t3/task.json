@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-80a6e7aa3201337e1c84",
+  "prompt": "Prioritize the relationship between mpg and displacement (disp), highlighting their overall association and the spread of individual observations. Consider a scatter-based view with gear categories visually distinguished, while car identities may be included selectively if they help clarify notable observations without obscuring the main pattern.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

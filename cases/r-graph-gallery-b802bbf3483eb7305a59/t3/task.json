@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-b802bbf3483eb7305a59",
+  "prompt": "Prioritize the spatial coverage and regular raster structure of population observations clipped to France’s department geometry, revealing the national outline and separated island territory. Consider mapping cell centroids by x and y as points, with population density optionally encoded when it strengthens the geographic pattern.",
+  "data_ids": [
+    "primary_population_raster",
+    "primary_france_departments"
+  ]
+}

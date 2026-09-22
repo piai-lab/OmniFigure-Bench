@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-4519ecd3e8c7d651e3ac",
+  "prompt": "Prioritize the connection structure among categories A–E, showing how each observed from–to pair links entities and which categories serve as shared connection points. Consider a labeled node-link network, with visual emphasis on nodes and edges to clarify the overall topology.",
+  "data_ids": [
+    "connections"
+  ]
+}

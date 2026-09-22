@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-bf9324adf15d679776af",
+  "prompt": "Prioritize comparison of multivariate vehicle profiles across models, spanning mpg, cyl, disp, hp, drat, wt, qsec, vs, am, gear, and carb. Consider a column-standardized heatmap to reveal relative highs, lows, and clusters among observations, with categorical annotations such as vs or am where they reinforce these patterns.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

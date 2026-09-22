@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-5f3ef6e583886e7d40a3",
+  "prompt": "Prioritize how each month’s percentage share of annual passenger counts changes across years, emphasizing the relative stability or variation in seasonal composition. Consider a proportional stacked area view over year, with months distinguished so their contributions sum to 100% annually.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

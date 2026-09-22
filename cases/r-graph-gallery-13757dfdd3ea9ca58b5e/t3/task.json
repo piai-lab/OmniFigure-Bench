@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-13757dfdd3ea9ca58b5e",
+  "prompt": "Prioritize the relationship between flipper length and bill length, measured in millimeters, while revealing how individual penguins cluster and overlap by species. Consider a scatterplot with species-distinguishing markers so differences in each group’s range, association, and separation remain clear.",
+  "data_ids": [
+    "observed_penguins"
+  ]
+}

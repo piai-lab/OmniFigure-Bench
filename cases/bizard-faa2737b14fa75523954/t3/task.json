@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-faa2737b14fa75523954",
+  "prompt": "Prioritize the pattern of pairwise associations among mpg, cyl, disp, hp, drat, wt, qsec, gear, carb, vs, and am across observations. Consider a correlation matrix that conveys direction and strength, making prominent the strong positive relationships among engine and size measures and their negative relationships with mpg.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-9b95d8fa93b5607b6adb",
+  "prompt": "Prioritize the relationship between temporal x_pos and measured y_pos across observations, emphasizing the overall increase alongside substantial point-to-point variability and occasional extremes. Consider showing observations as connected markers, with overlapping traces or additional observations included only where they reinforce the shared trend and dispersion.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

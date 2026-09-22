@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-4e873c2d1f160a00ff41",
+  "prompt": "Prioritize comparison of penguin species by their species-level mean bill length, bill depth, flipper length, and body mass, with each measure rescaled across species to show relative profiles. Consider a radar-style display or another multivariate approach that makes contrasting strengths across the four measurements easy to identify.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

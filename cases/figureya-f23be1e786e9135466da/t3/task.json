@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-f23be1e786e9135466da",
+  "prompt": "Prioritize comparison of pairwise cell-type correlations between the two cohorts, emphasizing how correlation direction and magnitude differ across the same cell-type combinations. Consider a correlation matrix using opposite triangular regions for cohorts, with symbol size encoding absolute correlation and a diverging scale encoding sign; nonsignificant relationships based on supplied p-values may be omitted.",
+  "data_ids": [
+    "supplied_correlations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-d7f5bbef8a91fc0ba3cb",
+  "prompt": "Prioritize pairwise relationships in expression across samples for miR.450d, BCL6, MYBL2, PDK1, and PDK2, emphasizing the direction and strength of association. Consider a correlation matrix combining Pearson coefficients with expression scatterplots and fitted trends, while retaining observations that reveal spread or outliers.",
+  "data_ids": [
+    "expression"
+  ]
+}

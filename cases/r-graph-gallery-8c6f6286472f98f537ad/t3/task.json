@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-8c6f6286472f98f537ad",
+  "prompt": "Prioritize comparison of magnitude across groups, making the largest and smallest entities readily apparent. Consider a compact circle-packing display in which each labeled group is represented by a circle whose area reflects its magnitude, with optional tonal variation reinforcing the same quantitative ordering.",
+  "data_ids": [
+    "group_magnitudes"
+  ]
+}

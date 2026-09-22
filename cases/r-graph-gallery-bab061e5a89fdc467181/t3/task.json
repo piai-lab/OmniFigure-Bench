@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-bab061e5a89fdc467181",
+  "prompt": "Prioritize the weighted connections among the black, blonde, brown, and red entities, revealing which source-target relationships dominate and how each entity’s total connection volume compares. Consider a chord-style network in which arc extent and ribbon width encode weight, including within-entity connections where present.",
+  "data_ids": [
+    "group_connections"
+  ]
+}

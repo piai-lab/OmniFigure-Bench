@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-9192935bae2776cb843f",
+  "prompt": "Prioritize the distribution and ranking of provided t-statistics across pathways for endothelial cells, emphasizing the direction and magnitude of tumor-versus-non-malignant differences. Consider a diverging bar display centered on zero, with pathway labels and visual grouping of positive, near-zero, and negative values; related observations may be included if they reinforce this comparison.",
+  "data_ids": [
+    "primary_tumor_change",
+    "primary_provided_pathway_t"
+  ]
+}

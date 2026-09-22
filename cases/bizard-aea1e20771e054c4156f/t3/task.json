@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-aea1e20771e054c4156f",
+  "prompt": "Prioritize the changes in psavert and uempmed over date, highlighting their distinct fluctuations, turning points, peaks, and declines across the observed period. Consider aligned time-series views that preserve each measure’s scale while supporting comparison of whether their broader temporal patterns coincide or diverge.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

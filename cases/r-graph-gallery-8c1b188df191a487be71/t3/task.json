@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-8c1b188df191a487be71",
+  "prompt": "Prioritize the global geographic distribution and concentration of recorded #Surf tweet locations over eight months, using homelon and homelat against world polygon boundaries. Consider spatial binning with count intensity on a logarithmic scale to reveal both major hotspots and sparse activity, while retaining continental and regional context.",
+  "data_ids": [
+    "primary_tweet_locations",
+    "primary_world_polygon_vertices"
+  ]
+}

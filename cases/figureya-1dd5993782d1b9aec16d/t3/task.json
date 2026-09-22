@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-1dd5993782d1b9aec16d",
+  "prompt": "Prioritize the relationship between enrichment score and the provided significance axis across features, distinguishing pathway categories and emphasizing observations with especially strong significance or extreme positive or negative enrichment. Consider a volcano-style scatterplot, with selective feature labels and p-value-based significance guides where these clarify the main pattern.",
+  "data_ids": [
+    "primary_provided_pathway_enrichment"
+  ]
+}

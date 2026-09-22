@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c29dcc09a31b7570fc75",
+  "prompt": "Prioritize the structure of very strong correlations among vehicles based on their mpg, disp, hp, drat, and wt profiles, especially the contrast between the densely interconnected main group and the small peripheral chain. Consider a network representation, with cylinder category included only if it clarifies clustering.",
+  "data_ids": [
+    "vehicle_observations"
+  ]
+}

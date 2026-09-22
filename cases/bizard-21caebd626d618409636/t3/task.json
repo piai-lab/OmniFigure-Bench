@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-21caebd626d618409636",
+  "prompt": "Prioritize comparison of cell-type composition and total observation counts across patients, showing how Macrophage, Epithelial, T-cell, and B-cell contributions vary within and between patients. Consider a mosaic-style display where patient extent reflects overall count and cell-type subdivisions reflect percentages, with counts included to support interpretation.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

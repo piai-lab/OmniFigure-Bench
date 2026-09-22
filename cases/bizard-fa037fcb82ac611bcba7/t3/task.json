@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-fa037fcb82ac611bcba7",
+  "prompt": "Prioritize the relationship between paired genomic-bin positions and contact frequency, emphasizing diagonal bands of elevated counts, low-frequency regions, and discontinuities between genomic blocks. Consider a heatmap of index_bin1 versus index_bin2 at 500 Kb resolution, with genomic positions labeled in Mb and frequency encoded by intensity.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

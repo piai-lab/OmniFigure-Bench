@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-4c9fec668c37cd1c8ab9",
+  "prompt": "Prioritize how the mean randvals vary across x_axis and y_axis coordinates and how these spatial patterns differ among groups. Consider grouped wafer-map heatmaps that preserve coordinate positions, revealing gradients, localized extremes, coverage shapes, and recurring structures while allowing relevant observations to support the comparison.",
+  "data_ids": [
+    "primary_wafer_observations"
+  ]
+}

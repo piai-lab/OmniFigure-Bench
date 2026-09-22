@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-64c9a9c48ca8f1fa4e9b",
+  "prompt": "Prioritize how candidate soft-threshold powers derived from the feature-by-sample expression matrix affect scale-free topology model fit and mean connectivity, highlighting the trade-off used for power selection. Consider labeled power values and a 0.90 fit reference to reveal where fit stabilizes while connectivity declines.",
+  "data_ids": [
+    "expression"
+  ]
+}

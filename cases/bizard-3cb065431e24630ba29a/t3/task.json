@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3cb065431e24630ba29a",
+  "prompt": "Prioritize comparison of value distributions across groups, emphasizing differences in medians, variability, and ranges while communicating the number of observations in each group. Consider grouped boxplots whose widths or accompanying labels reflect group sample sizes, with other distributional details included when they reinforce the comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

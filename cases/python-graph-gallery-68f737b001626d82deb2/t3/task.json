@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-68f737b001626d82deb2",
+  "prompt": "Prioritize the comparison and descending ranking of sales across products, highlighting Product B at 220, Product C at 180, and Product A at 150. Consider a bar chart with products ordered from highest to lowest sales so differences in magnitude are immediately apparent.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

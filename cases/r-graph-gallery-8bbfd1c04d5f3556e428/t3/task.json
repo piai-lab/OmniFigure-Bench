@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-8bbfd1c04d5f3556e428",
+  "prompt": "Prioritize the relationship between sepal length and sepal width across flower observations, while showing how petal width varies along that relationship. Consider a scatterplot with point size representing petal width, allowing clustering, spread, and unusually large or small measurements to remain visible.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

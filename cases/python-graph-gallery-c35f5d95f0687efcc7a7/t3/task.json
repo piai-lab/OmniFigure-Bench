@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-c35f5d95f0687efcc7a7",
+  "prompt": "Prioritize the structure of entities defined by the from-to connections, emphasizing which categories participate in the network. Consider a node-link representation that keeps nodes prominent while using connection value or edge_type, when available, to clarify meaningful differences among edges.",
+  "data_ids": [
+    "connections"
+  ]
+}

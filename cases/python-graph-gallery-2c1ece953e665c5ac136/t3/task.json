@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-2c1ece953e665c5ac136",
+  "prompt": "Prioritize geographic variation in average 2025 salary across U.S. states, identifying regional patterns and differences between lower- and higher-salary states. Consider a state-level map keyed to salary in thousands of dollars, complemented by a compact distribution of state salary values and selective state labels where they aid comparison.",
+  "data_ids": [
+    "state_salaries"
+  ]
+}

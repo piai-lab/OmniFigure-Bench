@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f14469a5d8f43ab29f51",
+  "prompt": "Prioritize how patients transition between Low, Normal, Slightly High, and High categories from before to after measurements, emphasizing both dominant and uncommon flows. Consider a chord or alluvial-style representation with connection widths reflecting patient counts, while including category totals when they reinforce the comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

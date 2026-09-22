@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-d8dd1e040a6144197574",
+  "prompt": "Show the distribution of observations across the 4-, 6-, and 8-cylinder categories, prioritizing comparison of each category’s share of the total. Consider a part-to-whole display such as a ring chart, with clear category identification; counts or proportions may be included to strengthen the comparison.",
+  "data_ids": [
+    "car_cylinders"
+  ]
+}

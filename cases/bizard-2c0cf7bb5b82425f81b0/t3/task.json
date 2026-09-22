@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-2c0cf7bb5b82425f81b0",
+  "prompt": "Emphasize the distribution and observation-level variation of Sepal_Length across the three Species categories, preserving each individual measurement rather than only summaries. Consider grouping observations by Species and encoding Sepal_Length through bar extent, potentially in a radial arrangement, to support comparison within and between taxa.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

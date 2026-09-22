@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-7a672c8bbe8c90b2c4e3",
+  "prompt": "Prioritize how time-dependent predictive discrimination, measured by AUC(t), changes across survival time for models based on markers a, b, and c, with age and sex as adjustment variables and marker b direction reversed. Consider overlaid trajectories that facilitate model comparison and show performance relative to an AUC of 0.5.",
+  "data_ids": [
+    "primary_patient_time_roc_predictors"
+  ]
+}

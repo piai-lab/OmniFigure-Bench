@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-bc4f37be342d345aab79",
+  "prompt": "Prioritize the 2007 relationship between GDP per capita and life expectancy across countries, highlighting the broad rise in life expectancy and its apparent leveling at higher GDP per capita. Consider a country-level scatterplot in which population influences point size and continent distinguishes regional patterns, while retaining notable outliers.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

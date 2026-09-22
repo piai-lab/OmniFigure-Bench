@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-e77407a740409a585a97",
+  "prompt": "Prioritize comparison of mean expression across samples for the five genes, highlighting the large differences among gene categories, including the highest expression for A2M and lowest for A1CF. Consider a categorical bar-based display with direct value annotations; alternative color treatments may reinforce gene distinctions without changing the underlying comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

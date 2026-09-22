@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-87202b59ea818bf77b91",
+  "prompt": "Prioritize the hierarchical parent–child structure linking a single origin to seven group nodes and each group to seven subgroup leaves. Consider a dendrogram or tree representation that clearly reveals branching, group membership, and the labels of all terminal subgroup entities.",
+  "data_ids": [
+    "hierarchy"
+  ]
+}

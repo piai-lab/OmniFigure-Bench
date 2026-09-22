@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-93f742c7d1c3e7ade370",
+  "prompt": "Prioritize how the midpoint between lower and upper values changes across x for each group, especially where group trajectories cross and diverge. Consider lines for the midpoint with surrounding bands or boundary curves showing the lower-to-upper range, allowing observations that clarify overlap and changing separation.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

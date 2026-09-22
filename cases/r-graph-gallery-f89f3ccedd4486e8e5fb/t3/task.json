@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-f89f3ccedd4486e8e5fb",
+  "prompt": "Prioritize how yValue changes across the ordered xValue coordinates, highlighting the early decline, intermediate peak and trough, and strong rise at the highest xValue. Consider a continuous area or line-based depiction that preserves each observed coordinate and emphasizes the overall profile.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

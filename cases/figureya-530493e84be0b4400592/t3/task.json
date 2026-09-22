@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-530493e84be0b4400592",
+  "prompt": "Prioritize the relationship between gene log2 fold change and statistical significance, expressed as −log10(p-value), distinguishing positive and negative differential expression. Consider a volcano-style scatterplot that highlights and labels selected genes, associates them with their pathways, and indicates relevant fold-change and p-value reference thresholds.",
+  "data_ids": [
+    "primary_provided_limma_contrasts",
+    "primary_selected_gene_pathways"
+  ]
+}

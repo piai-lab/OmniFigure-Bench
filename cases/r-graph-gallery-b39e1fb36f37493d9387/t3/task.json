@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-b39e1fb36f37493d9387",
+  "prompt": "Prioritize the structure and relative frequency of pathways from education level through field to job category, showing how records split, continue, and recombine across the three categorical stages. Consider a flow-based representation with band widths reflecting record counts, while including category labels or totals where they clarify the same progression.",
+  "data_ids": [
+    "career_records"
+  ]
+}

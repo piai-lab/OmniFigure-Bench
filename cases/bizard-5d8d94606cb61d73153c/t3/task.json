@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-5d8d94606cb61d73153c",
+  "prompt": "Prioritize comparison of mean expression across the five gene names, while conveying the sample-to-sample variability associated with each mean. Consider bars or points for average expression with standard-deviation intervals, allowing gene identifiers or individual sample observations to supplement the comparison where they clarify the same pattern.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

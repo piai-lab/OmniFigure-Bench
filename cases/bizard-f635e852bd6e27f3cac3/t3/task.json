@@ -1,0 +1,9 @@
+{
+  "id": "t3-bizard-f635e852bd6e27f3cac3",
+  "prompt": "Prioritize patterns of methylation values across samples and methylation probes, especially the clustered structure and contrasting probe groups. Consider a clustered heatmap with sample and probe dendrograms, supplemented by illustrative sample-value and probe-value annotations aligned to their corresponding samples and probes.",
+  "data_ids": [
+    "primary_observations",
+    "sample_annotations",
+    "probe_annotations"
+  ]
+}

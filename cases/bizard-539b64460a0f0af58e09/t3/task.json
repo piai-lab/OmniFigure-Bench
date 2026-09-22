@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-539b64460a0f0af58e09",
+  "prompt": "Prioritize the relationship between Sepal_Width and Sepal_Length across individual observations, emphasizing how the distribution and overlap differ among Species. Consider a scatter plot with species-distinguishing markers or encodings to reveal clustering, separation, and within-species variation.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

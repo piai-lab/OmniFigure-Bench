@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-3c3b8b221504ef989f0f",
+  "prompt": "Prioritize the distribution and change in measles cases per million across US states from 1928 to 2011, especially the broad temporal contrast around the 1963 vaccine-introduction event. Consider a state-by-year heatmap with value intensity encoding incidence and a clearly marked reference year.",
+  "data_ids": [
+    "input_001_001",
+    "authored_vaccine_reference"
+  ]
+}

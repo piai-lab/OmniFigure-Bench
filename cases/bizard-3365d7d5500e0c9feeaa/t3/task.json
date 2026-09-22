@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3365d7d5500e0c9feeaa",
+  "prompt": "Prioritize the changing relationship between psavert and uempmed across yearly observations, emphasizing how their joint position moves over time rather than treating years as independent points. Consider a labeled scatter trajectory with observations connected chronologically so shifts, reversals, clusters, and unusual years remain visible.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

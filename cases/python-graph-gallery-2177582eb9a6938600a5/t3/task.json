@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-2177582eb9a6938600a5",
+  "prompt": "Prioritize the relationship between countries’ 2015 Corruption Perceptions Index values (100 = least corrupt) and Human Development Index values (1.0 = most developed). Consider a country-level scatterplot differentiated by region, with a logarithmic trend curve and selected country labels to clarify regional patterns and notable observations.",
+  "data_ids": [
+    "country_observations"
+  ]
+}

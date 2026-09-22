@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-49718ef91b5095ea9c07",
+  "prompt": "Prioritize how individual iris observations vary across sepal length, sepal width, petal length, and petal width, and how these multivariate profiles differ among species. Consider a parallel-coordinate view grouped by species to reveal clustering, overlap, within-species variation, and the especially strong species separation in petal measurements.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

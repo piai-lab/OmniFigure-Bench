@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-e6cdd3f6779cee2ee59c",
+  "prompt": "Prioritize comparison of val across the five name categories—north, north-west, south, south-east, and south-west—so differences in magnitude and ranking are immediately apparent. Consider a categorical bar chart, with distinct patterns helping identify categories while preserving a clear common numeric scale.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

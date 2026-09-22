@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-5688fffa7009812c5c3c",
+  "prompt": "Prioritize how the distribution of len differs between supp categories at each dose, while also revealing how len changes across doses. Consider grouped boxplots or another distribution-focused comparison, with observations supporting the medians, spread, outliers, and statistical comparison between supp groups within each dose.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-b731454fed2668dd831d",
+  "prompt": "Prioritize how low_values and high_values differ across the labeled observations, emphasizing the magnitude and direction of each pair relative to the model-output midpoint of 20. Consider a tornado-style comparison ordered by absolute low–high spread, while retaining endpoint values and the category labels describing each variable’s low and high settings.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

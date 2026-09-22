@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-72a71ffd79c5fed64c8f",
+  "prompt": "Prioritize the relative strength and structure of weighted source-to-target connections among black, blonde, brown, and red, including within-category links. Consider a chord-style network in which category spans convey total connection weight and ribbon widths reveal the dominant pairwise flows.",
+  "data_ids": [
+    "group_connections"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-f89f9c0c5fb66af6c409",
+  "prompt": "Prioritize how each country’s rank by number of recorded water-source installations changes across decades from the 1970s through the 2020s. Consider highlighting each country’s trajectory against the other countries’ ranking paths, with endpoint ranks or notable shifts included where they clarify the comparison.",
+  "data_ids": [
+    "water_installations"
+  ]
+}

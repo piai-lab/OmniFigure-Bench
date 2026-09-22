@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-72b6c568c2a7de684591",
+  "prompt": "Prioritize comparison of the total_bill distribution across day categories, separating observations by smoker status within each day. Consider grouped box plots that reveal medians, quartiles, spread, means, and outlying bills, making both day-to-day variation and smoker versus non-smoker differences easy to assess.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

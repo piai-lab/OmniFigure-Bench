@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-e3f5a181344ee4ec9cd3",
+  "prompt": "Prioritize the distribution of word frequencies, making the most frequent terms immediately prominent while retaining enough lower-frequency words to convey the broader vocabulary. Consider a compact, silhouette-based word cloud in which label size reflects freq and each word remains legible.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

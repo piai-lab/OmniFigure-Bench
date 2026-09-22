@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-ac943a2e1b57c9075389",
+  "prompt": "Prioritize the pattern of supplied pairwise correlations among genes, emphasizing both correlation direction from −1 to 1 and relative magnitude. Consider a circular gene-link representation in which connection width reflects absolute correlation strength and sign is visually distinguishable; expression measurements across samples may provide supporting context for the same gene relationships.",
+  "data_ids": [
+    "expression",
+    "supplied_v2_correlations"
+  ]
+}

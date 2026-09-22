@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-0b454bffe19898a3f7f8",
+  "prompt": "Prioritize comparison of value across taxa and conditions, highlighting how the condition-specific values differ within each taxon and how those patterns vary among taxa. Consider grouped bars or another categorical comparison that keeps each taxon–condition observation distinct.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

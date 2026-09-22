@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-7eb59e39069b49cd9aba",
+  "prompt": "Prioritize the proportional distribution of value across groups I, II, III, IV, and NA, highlighting the dominance of NA and IV relative to the smaller shares of I, II, and III. Consider a part-to-whole display with percentage annotations and clear group identification, while retaining the underlying values where helpful.",
+  "data_ids": [
+    "group_values"
+  ]
+}

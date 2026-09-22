@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-3d83451cbb8b8060912a",
+  "prompt": "Prioritize how the total number of Atlantic cyclones changes by year from 2010 onward and how each annual total divides among status categories, especially the prevalence of tropical storms relative to hurricanes, tropical depressions, and tropical waves. Consider stacked columns or unit blocks that support comparisons of both totals and composition over time.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

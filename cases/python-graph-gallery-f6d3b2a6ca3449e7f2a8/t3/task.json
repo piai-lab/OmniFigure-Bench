@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-f6d3b2a6ca3449e7f2a8",
+  "prompt": "Prioritize how user counts narrow across successive purchase stages while comparing male and female participation at each stage. Consider a population-pyramid-style bar display centered on a common baseline to emphasize both funnel attrition and gender differences, while retaining the ordered stage labels from browsers through repeated purchases.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

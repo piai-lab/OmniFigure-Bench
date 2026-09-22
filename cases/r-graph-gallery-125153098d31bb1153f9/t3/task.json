@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-125153098d31bb1153f9",
+  "prompt": "Prioritize comparison of the value distributions across groups A, B, C, and D, including differences in central tendency, spread, and distribution shape such as the distinct clustering within B. Consider a violin-style distribution display, with individual groups clearly distinguished and other observations included only if they reinforce these contrasts.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

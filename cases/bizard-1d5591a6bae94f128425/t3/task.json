@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-1d5591a6bae94f128425",
+  "prompt": "Prioritize the distribution of intersection sizes across combinations of Action, Adventure, Children, War, and Noir, while also showing each category’s overall set size. Consider an UpSet-style view linking matrix_value to set membership by name and column_level, with matrix_value_2 providing the corresponding marginal totals by identifier and column_level_2.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

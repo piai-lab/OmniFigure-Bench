@@ -1,8 +1,0 @@
-{
-  "id": "t1-bizard-a2cc9daa3b8e83d58c36",
-  "inputs": [
-    "sample-registry.csv",
-    "domain-a.csv",
-    "domain-b.csv"
-  ]
-}

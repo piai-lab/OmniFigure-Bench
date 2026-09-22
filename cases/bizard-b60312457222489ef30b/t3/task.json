@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b60312457222489ef30b",
+  "prompt": "Prioritize comparison of height, weight, math, biology, English, and Chinese values across ages, highlighting how each measure varies between age groups and how measures differ within an age group. Consider grouped bars by age, while including observation-level detail only if it strengthens these comparisons.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-7cdca4441f4d6ec5585d",
+  "prompt": "Prioritize how the distribution of daily mean temperature varies across months, revealing the annual seasonal progression from cooler winter conditions to warmer summer conditions and back. Consider overlapping density ridges by Month to compare each month’s range, concentration, and distribution shape in degrees Fahrenheit.",
+  "data_ids": [
+    "lincoln_daily_weather"
+  ]
+}

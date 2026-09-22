@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-93d0bab97bcd08aea3a7",
+  "prompt": "Prioritize the hierarchical parent–child structure among entities, emphasizing how a single origin branches into five groups and how each group divides into five subgroups. Consider a dendrogram-like tree with connected nodes to make shared ancestry, branching levels, and balanced group structure clear.",
+  "data_ids": [
+    "hierarchy"
+  ]
+}

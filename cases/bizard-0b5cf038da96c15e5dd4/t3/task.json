@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-0b5cf038da96c15e5dd4",
+  "prompt": "Prioritize the joint distribution and association of TP53 and MDM2 expression across samples, including dense regions, spread, and sparse observations. Consider a two-dimensional binned density view using the paired expression values, with bin intensity indicating the number of sample observations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

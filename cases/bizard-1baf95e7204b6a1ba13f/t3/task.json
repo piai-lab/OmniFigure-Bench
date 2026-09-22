@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-1baf95e7204b6a1ba13f",
+  "prompt": "Prioritize the connectivity structure among named entities, showing how node1_string_id and node2_string_id pairs span grouped or ordinal positions and where connections concentrate. Consider an arc-based network in which matrix_value or matrix_value_2 may convey prominence, while interaction, shared attributes, and selected status can reinforce meaningful distinctions.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

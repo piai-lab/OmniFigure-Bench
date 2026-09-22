@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-56be1367031408eeb51f",
+  "prompt": "Emphasize the undirected connectivity structure among categorical entities, highlighting central, peripheral, and disconnected groupings while preserving each source–target adjacency. Consider a node-link network in which connection prominence may reflect edge multiplicity, allowing additional structural observations that reinforce the pattern of relationships.",
+  "data_ids": [
+    "adjacency"
+  ]
+}

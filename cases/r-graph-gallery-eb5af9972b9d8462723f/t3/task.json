@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-eb5af9972b9d8462723f",
+  "prompt": "Prioritize the distribution of total count across categories A, B, and C, emphasizing that B has the largest count at 60, followed by C at 30 and A at 10. Consider a circular part-to-whole display with category and count labels to make both proportions and values readily comparable.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

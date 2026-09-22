@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-6dced5815848e3ba00b8",
+  "prompt": "Prioritize the distribution of SNP association strength across chromosomes and genomic positions, emphasizing localized peaks such as the prominent cluster on chromosome 3. Consider a Manhattan-style scatterplot of cumulative BP position against −log10(P), with chromosome identity visually distinguished and additional notable peaks retained when they reinforce the genome-wide comparison.",
+  "data_ids": [
+    "simulated_gwas_inputs"
+  ]
+}

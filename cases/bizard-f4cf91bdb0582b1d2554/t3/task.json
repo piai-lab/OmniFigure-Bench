@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f4cf91bdb0582b1d2554",
+  "prompt": "Prioritize comparison of expression levels among genes, summarizing each gene’s observations across samples to reveal the strongest and weakest expression values. Consider a point-and-stem display by gene, with gene names clearly identifiable; sample-level variation may also be included when it reinforces the cross-gene comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

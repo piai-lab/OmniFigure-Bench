@@ -1,0 +1,9 @@
+{
+  "id": "t3-python-graph-gallery-ed3db8065c3c94d4ae8c",
+  "prompt": "Prioritize how predicted fractions for the four fraud-frequency responses change across the authoritarianism predictor grid and differ by program, especially the broad rise in “very common” responses. Consider probability curves with repeated model draws to convey uncertainty, while retaining the contrasting trajectories of the other response categories.",
+  "data_ids": [
+    "author_model_parameters",
+    "model_coefficient_draws",
+    "model_predictor_grid"
+  ]
+}

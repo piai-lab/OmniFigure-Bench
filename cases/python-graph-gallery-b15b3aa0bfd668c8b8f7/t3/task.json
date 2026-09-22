@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-b15b3aa0bfd668c8b8f7",
+  "prompt": "Prioritize the positive relationship between variable1 and variable2 across observations, while showing how the two categorical groups occupy different portions of that relationship. Consider a scatter plot with observations distinguished by categorical_variable, allowing overlap, spread, and unusual observations within each group to remain visible.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

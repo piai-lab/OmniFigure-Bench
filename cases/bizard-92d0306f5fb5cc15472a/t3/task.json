@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-92d0306f5fb5cc15472a",
+  "prompt": "Prioritize comparison of Ratio across the displayed Terms while also conveying each term’s Count and PValue significance. Consider a bubble-style plot with Term categories against Ratio, using marker size for Count and a continuous encoding of −log10(PValue) to reveal prominent observations.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

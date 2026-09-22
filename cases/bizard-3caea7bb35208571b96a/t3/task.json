@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3caea7bb35208571b96a",
+  "prompt": "Prioritize comparison of gene order, interval lengths, spacing, and direction across genomes using interval_start and interval_end along genomic position. Consider genome-separated linear maps with arrow-like gene intervals, allowing strand or authored_direction_flag to indicate orientation while retaining each gene’s identity and each genome’s relevant coordinate range.",
+  "data_ids": [
+    "genes"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-df6e5e794143e27f6145",
+  "prompt": "Prioritize comparison of pathways by the ratio of population_hits to count, while also conveying count magnitude and p_value for each observation. Consider a pathway-level bubble plot ordered by this ratio, with point size representing count and a continuous visual encoding indicating p_value; complementary ordering may reinforce the enrichment pattern.",
+  "data_ids": [
+    "primary_provided_enrichment"
+  ]
+}

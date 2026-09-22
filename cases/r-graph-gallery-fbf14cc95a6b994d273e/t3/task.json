@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-fbf14cc95a6b994d273e",
+  "prompt": "Prioritize the network structure defined by source–target records, emphasizing node A’s central connectivity to B, C, D, and F, the extension from B to E, and repeated edges between the same nodes. Consider a node-link graph that preserves parallel connections and clearly labels each node.",
+  "data_ids": [
+    "network_edges"
+  ]
+}

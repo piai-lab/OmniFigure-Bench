@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-2e1b27f8d0fbb566d579",
+  "prompt": "Prioritize the relationship between Sepal.Width and Sepal.Length across individual flowers, emphasizing how observations cluster and overlap by Species. A scatter-based view could distinguish taxa and include selective species labels to clarify the distribution while preserving the continuous variation in both measurements.",
+  "data_ids": [
+    "input_002_002"
+  ]
+}

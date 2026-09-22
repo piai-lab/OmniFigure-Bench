@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f88f35d36d878ec9a64e",
+  "prompt": "Prioritize comparison of matrix_value across enriched terms, organized by category, so the strongest terms and category-level patterns are immediately apparent. Consider bar-like encodings, with associated genes and ordinal column_level annotations included where they clarify each term’s underlying structure.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

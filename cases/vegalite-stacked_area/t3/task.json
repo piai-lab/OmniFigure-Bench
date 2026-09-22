@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-stacked_area",
+  "prompt": "Prioritize how the total count changes over year-month and how each categorical series contributes to that changing total, including major rises, declines, and shifts in composition. Consider a stacked area time series, while allowing annotations or supplementary observations that clarify notable temporal patterns.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

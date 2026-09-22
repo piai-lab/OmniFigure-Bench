@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-ed0ff7151206635c8daf",
+  "prompt": "Prioritize comparison of the augmented sepal-length distributions across Species, revealing each group’s range, concentration, overlap, and individual observations. Consider a beeswarm-style categorical scatter display, with flower and replica observations retained to show the density and variability within each species.",
+  "data_ids": [
+    "augmented_primary_iris"
+  ]
+}

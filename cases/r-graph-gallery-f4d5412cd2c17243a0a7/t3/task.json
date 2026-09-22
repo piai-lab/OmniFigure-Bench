@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-f4d5412cd2c17243a0a7",
+  "prompt": "Prioritize the ordered spatial trajectory defined by x and y, emphasizing how it expands into a spiral as vertex order progresses. Consider placing the associated text category directly along the path so the annotation follows and reinforces the structure, while preserving the continuous coordinate relationship.",
+  "data_ids": [
+    "authored_spiral"
+  ]
+}

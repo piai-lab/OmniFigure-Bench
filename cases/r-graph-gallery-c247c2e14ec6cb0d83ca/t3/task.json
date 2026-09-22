@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c247c2e14ec6cb0d83ca",
+  "prompt": "Compare the total value across taxa and the contribution of each condition—normal, stress, and Nitrogen—to those totals. Consider stacked bars by taxon to foreground both overall differences and within-taxon composition, while allowing condition-specific contrasts that reinforce the same comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

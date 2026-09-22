@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-1fc802f4050c575a4971",
+  "prompt": "Prioritize multivariate similarity among vehicle models and the clustering of automotive attributes across mpg, cylinders, displacement, horsepower, rear-axle ratio, weight, quarter-mile time, gears, carburetors, engine configuration, and transmission. Consider a clustered heatmap that reveals groups of models and variables with comparable value patterns.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

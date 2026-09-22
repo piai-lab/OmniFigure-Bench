@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-562d0457527c080573dc",
+  "prompt": "Prioritize how often each leading character’s dialogue mentions other leading characters, revealing differences in whom Michael, Dwight, Jim, Pam, Andy, Angela, Kevin, Erin, and Oscar speak about. Consider character-focused chord or network views, with connection prominence reflecting mention counts derived from text; season or episode patterns may supplement this relationship.",
+  "data_ids": [
+    "native_dialogue"
+  ]
+}

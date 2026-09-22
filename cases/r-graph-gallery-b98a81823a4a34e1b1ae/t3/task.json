@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-b98a81823a4a34e1b1ae",
+  "prompt": "Prioritize changes in country rankings based on private gross fixed capital formation as a percentage of GDP across 2000, 2010, and 2020, especially for AUT, DEU, FRA, and IRL. Consider connected rank trajectories that clarify shifts, crossings, and relative positions, with other countries providing context where useful.",
+  "data_ids": [
+    "ameco_raw"
+  ]
+}

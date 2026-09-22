@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-583fa03daff0f7be1554",
+  "prompt": "Prioritize how each iris species contributes proportionally to the combined species mean for sepal length, sepal width, petal length, and petal width. Consider normalized stacked bars by measurement to compare species composition across the four traits, while retaining clear trait and species labels.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

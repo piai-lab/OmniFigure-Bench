@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-efad78757495960cc063",
+  "prompt": "Prioritize the weighted connection structure among the black, blonde, brown, and red entities, comparing both within-entity and between-entity source-to-target flows. Consider a chord-style representation where band widths encode connection weight and entity arcs summarize total connectivity, while retaining directional distinctions where they strengthen interpretation.",
+  "data_ids": [
+    "group_connections"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3f70e6d62b4eda185bf1",
+  "prompt": "Prioritize variation in flipper length, measured in millimeters, across individual observations and its comparison by sex. Consider a point-and-stem display indexed by observation, with sex visually distinguished, to reveal the range, ordering, and overlap of flipper lengths between categories.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

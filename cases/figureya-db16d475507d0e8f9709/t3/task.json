@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-db16d475507d0e8f9709",
+  "prompt": "Prioritize the distribution of observations linking each subtype category to each gene category, emphasizing both category frequencies and the relative strength of their associations. Consider an alluvial or flow-based representation with band widths reflecting record counts; mutation may be included only if it reinforces this categorical structure.",
+  "data_ids": [
+    "primary_joint_categorical_records"
+  ]
+}

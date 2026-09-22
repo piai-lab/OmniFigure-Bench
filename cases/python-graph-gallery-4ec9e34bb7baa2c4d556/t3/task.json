@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-4ec9e34bb7baa2c4d556",
+  "prompt": "Prioritize the record-level association among observation index, score, value, and comment, with particular emphasis on comparing scores across observations and noting the distinctive second record. Consider a clear table that preserves each row’s paired measurements and category while using subtle emphasis to support comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

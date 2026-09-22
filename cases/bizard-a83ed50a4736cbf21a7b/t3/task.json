@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-a83ed50a4736cbf21a7b",
+  "prompt": "Prioritize comparison of the survival_time distributions across the four T categories, highlighting differences in peak locations, spread, and possible secondary modes. Consider overlapping ridgeline-style density curves by T, while allowing observation or sample information to support the same distributional story.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

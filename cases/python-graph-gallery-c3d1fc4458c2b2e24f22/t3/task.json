@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-c3d1fc4458c2b2e24f22",
+  "prompt": "Prioritize comparison of Washington hiking locations by cumulative track length, mean elevation gain, and number of tracks. Consider a radial summary ordered by total length, with bar extent representing cumulative length in feet, points indicating mean elevation gain in FASL, and shading conveying track count.",
+  "data_ids": [
+    "hiking_tracks"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-e58100c920f903a805ec",
+  "prompt": "Prioritize the change in survival probability over months across high-, medium-, and low-expression observation groups. Consider Kaplan–Meier-style step curves with censoring indicators and an overall group-comparison statistic, allowing uncertainty or at-risk information when it strengthens interpretation of differences among expression groups.",
+  "data_ids": [
+    "primary_patient_survival_groups"
+  ]
+}

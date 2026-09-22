@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-dd5cf512db24070a202a",
+  "prompt": "Prioritize the distribution and comparison of quantitative values across individuals, while preserving their membership in groups A–D. Consider a circular bar display with individuals and values labeled, grouped into clearly separated sectors, so within-group variation, standout observations, and differences in group composition remain visible.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

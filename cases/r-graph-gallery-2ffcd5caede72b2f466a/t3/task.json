@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-2ffcd5caede72b2f466a",
+  "prompt": "Prioritize the hierarchical structure among parent and child entities and the relative size of each node. Consider a treemap-like representation in which node area reflects size and visual variation indicates depth, while preserving nested relationships and allowing notable branches or size imbalances to stand out.",
+  "data_ids": [
+    "hierarchy",
+    "node_attributes"
+  ]
+}

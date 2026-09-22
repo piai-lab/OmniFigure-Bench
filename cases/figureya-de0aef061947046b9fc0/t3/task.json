@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-de0aef061947046b9fc0",
+  "prompt": "Prioritize the variation in gene log fold change across cancer categories, while distinguishing values with supplied p-values at or above 0.05 and preserving each gene’s MMP subtype. Consider a gene-by-cancer heatmap with categorized fold-change direction and magnitude, numeric values, and subtype annotation to reveal coherent cross-cancer patterns.",
+  "data_ids": [
+    "supplied_logfc",
+    "supplied_pvalues",
+    "gene_types"
+  ]
+}

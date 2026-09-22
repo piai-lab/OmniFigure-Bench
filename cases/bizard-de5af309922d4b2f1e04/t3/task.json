@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-de5af309922d4b2f1e04",
+  "prompt": "Prioritize comparison of enriched terms by statistical significance and normalized enrichment score (NES), while keeping each term identifiable. Consider a compact circle-packing view in which area reflects −log10(p-value) and shading reflects NES, allowing other annotations only when they reinforce these contrasts.",
+  "data_ids": [
+    "provided_enrichment"
+  ]
+}

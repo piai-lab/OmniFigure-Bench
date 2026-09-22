@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-999f52cd77e5a0e9ea03",
+  "prompt": "Prioritize comparison of Score across observations while retaining each observation’s Value and Comment for context. Consider a compact table in which Score magnitude is visually encoded to reveal low and high entries, with observation identifiers, numeric values, and category comments remaining clearly readable.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

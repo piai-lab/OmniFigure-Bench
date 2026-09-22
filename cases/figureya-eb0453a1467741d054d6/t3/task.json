@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-eb0453a1467741d054d6",
+  "prompt": "Prioritize the change in overall survival over time across the four CMOIC patient groups, including censored observations. Consider Kaplan–Meier curves with survival time expressed in months and a marker at 3 months to support comparison of early and longer-term survival patterns.",
+  "data_ids": [
+    "primary_patient_survival_subtype"
+  ]
+}

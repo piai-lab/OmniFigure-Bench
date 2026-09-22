@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-9c79a0ca125f010fc288",
+  "prompt": "Prioritize comparison of gene order, genomic position, interval length, and direction across genomes, while revealing each gene’s internal subgene structure. Consider aligned genomic tracks with directional interval shapes and nested subgene segments, distinguishing gene or subgene identities where this strengthens recognition of conserved or differing neighborhood structure.",
+  "data_ids": [
+    "genes",
+    "subgenes"
+  ]
+}

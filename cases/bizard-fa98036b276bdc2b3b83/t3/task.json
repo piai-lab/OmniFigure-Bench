@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-fa98036b276bdc2b3b83",
+  "prompt": "Prioritize the joint distribution of Survived, PassengerClass, and Gender, highlighting how survival outcomes vary across class and gender categories. Consider a mosaic-style display where area conveys category frequency and shading indicates the direction and magnitude of Pearson residuals from independence.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

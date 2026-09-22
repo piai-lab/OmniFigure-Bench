@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-49b49a092b89181dbc2a",
+  "prompt": "Prioritize variation in matrix_value_2 across composite categories and ordered column_level_2 categories, especially contrasting high and low values and recurring row-wise patterns. Consider a matrix heatmap, with matrix_value across row and column_level included as a complementary comparison when it strengthens the same structural story.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

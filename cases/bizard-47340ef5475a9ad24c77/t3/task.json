@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-47340ef5475a9ad24c77",
+  "prompt": "Prioritize comparison of score distributions across the math, Chinese, and English classes, highlighting differences in class averages and within-class variability. Consider showing class summaries with uncertainty alongside individual observation scores, and may include the available class-level p-value annotations to support the comparison.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

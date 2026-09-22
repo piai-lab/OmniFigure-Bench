@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b3815f60c36947870fbd",
+  "prompt": "Prioritize how age, gender, and AJCC pathologic stage jointly relate to modeled vital status in liver cancer cases, emphasizing the relative contribution and uncertainty of each predictor for a selected observation. Consider a regression nomogram that connects predictor values to term effects, an overall score, and the corresponding predicted mean status.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

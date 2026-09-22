@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-34f42ac9f92389cd5bff",
+  "prompt": "Prioritize how the three iris species contribute proportionally to the combined species mean for sepal length, sepal width, petal length, and petal width. Consider a percentage-based composition display that makes shifts in species share across the four measurements easy to compare.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

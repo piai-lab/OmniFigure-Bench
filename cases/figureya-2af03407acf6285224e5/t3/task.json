@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-2af03407acf6285224e5",
+  "prompt": "Prioritize the relationship between methylation beta difference and −log10(provided p-value), distinguishing hypermethylated from hypomethylated probes and highlighting the most significant labeled probes. Consider a volcano-style scatterplot categorized by genomic feature, complemented by a summary of each feature’s frequency or percentage to show the composition of observed contrasts.",
+  "data_ids": [
+    "primary_provided_methylation_contrasts"
+  ]
+}

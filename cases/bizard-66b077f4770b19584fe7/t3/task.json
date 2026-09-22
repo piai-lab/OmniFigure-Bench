@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-66b077f4770b19584fe7",
+  "prompt": "Prioritize how survival probability changes over survival time in months across the illustrative groups, highlighting differences in the trajectories and their uncertainty. Consider stepwise survival curves with confidence bands, supplemented by observation counts at risk across time intervals when they reinforce the group comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

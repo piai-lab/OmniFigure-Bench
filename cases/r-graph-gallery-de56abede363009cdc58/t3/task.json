@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-de56abede363009cdc58",
+  "prompt": "Prioritize comparison of the value distributions for var1 and var2, highlighting differences in location, spread, shape, and overlap. Consider mirrored density-normalized histograms around a shared baseline, with clear labels distinguishing the two samples while preserving direct comparison along the common value axis.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

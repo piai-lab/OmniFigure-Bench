@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-337874a1983644a3944b",
+  "prompt": "Prioritize comparison of revenue trajectories for Companies A, B, and C from 2019 through 2021, highlighting the steady increases for A and C versus B’s rise and subsequent decline. Consider distinct connected curves with observations marked at each year to clarify changes, crossings, and relative revenue levels.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

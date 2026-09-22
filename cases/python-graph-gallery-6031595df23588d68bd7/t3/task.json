@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-6031595df23588d68bd7",
+  "prompt": "Prioritize comparison of how the five numeric series evolve across step and how alternative stacking baselines—zero, symmetric, wiggle, and weighted wiggle—change the apparent collective shape while preserving the same observations. Consider stacked area views that reveal both total variation and each series’ contribution over time.",
+  "data_ids": [
+    "raw_series"
+  ]
+}

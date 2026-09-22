@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-4fea740ca886b3274254",
+  "prompt": "Prioritize the annual number and status composition of Atlantic cyclones since 2010, emphasizing how tropical storms compare with hurricanes, tropical depressions, and tropical waves. Consider a year-by-year stacked count display that also reveals variation in total cyclone observations over time.",
+  "data_ids": [
+    "native_storm_observations"
+  ]
+}

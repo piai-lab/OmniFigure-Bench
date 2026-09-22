@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-f0faa9ad1af82259b6ef",
+  "prompt": "Prioritize comparison of how value changes across dates for the three series, emphasizing their distinct overall levels and short-term fluctuations from observation to observation. Consider overlaid time-oriented lines with point markers to preserve individual observations and reveal whether the series move similarly or diverge over the full date range.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

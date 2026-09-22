@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-f3e4b061fda6a4ec6fa4",
+  "prompt": "Prioritize the network structure defined by from–to connections and how connected nodes differ in node_group and node_value. Consider a labeled node-link diagram, using visual encodings to distinguish groups and represent numeric values while preserving the visibility of central, peripheral, and bridging nodes.",
+  "data_ids": [
+    "connections",
+    "node_attributes"
+  ]
+}

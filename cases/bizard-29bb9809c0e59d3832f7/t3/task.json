@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-29bb9809c0e59d3832f7",
+  "prompt": "Prioritize similarities and differences among vehicle models across mpg, cyl, disp, hp, drat, wt, qsec, gear, carb, vs, and am. Consider a clustered heatmap of standardized variable profiles with dendrograms to reveal groups of models and related measures while accommodating their differing numeric scales and categorical encodings.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

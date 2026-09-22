@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f8bf05c29df055e09542",
+  "prompt": "Prioritize the variation in monthly temperature ranges and how the mean changes across the ordered months. Consider showing each month’s minimum-to-maximum interval alongside a connected mean series, allowing notable differences in range width, seasonal rise and fall, and peak or low values to remain visible.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

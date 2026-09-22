@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-6014aeeccbdb01d7bba6",
+  "prompt": "Prioritize how revenue is distributed from each customer across goods, revealing both each customer’s total contribution and each good’s customer mix. Consider a Sankey or alluvial view connecting customer and good categories, with flow widths representing revenue and all observed customer–good relationships retained.",
+  "data_ids": [
+    "primary_observations",
+    "fruit_predictions"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-34225fa6291f308eb766",
+  "prompt": "Prioritize how daily mean temperatures across 2022 differ from the seasonal historical mean for 1961–1990, measured in °C. Consider a continuous annual timeline with deviations emphasized around the historical mean and a smoothed 5th-to-95th-percentile reference range to contextualize unusually warm or cool days.",
+  "data_ids": [
+    "daily_temperature"
+  ]
+}

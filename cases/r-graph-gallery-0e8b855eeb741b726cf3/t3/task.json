@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-0e8b855eeb741b726cf3",
+  "prompt": "Prioritize the parent–child structure among entities while showing how node size varies across branches and nested groups. Consider a circle-packing representation with areas reflecting the size measure and short_name labels identifying nodes, allowing smaller descendants and broader group structure to remain visible where useful.",
+  "data_ids": [
+    "hierarchy",
+    "node_attributes"
+  ]
+}

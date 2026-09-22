@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-46c421880a258c965bad",
+  "prompt": "Prioritize the change in total air-passenger counts across years and the contribution of each month to that annual total. Consider a stacked area chart over year, with monthly layers ordered by their passenger counts in 1949, while preserving month identities and highlighting the strong overall growth through 1960.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

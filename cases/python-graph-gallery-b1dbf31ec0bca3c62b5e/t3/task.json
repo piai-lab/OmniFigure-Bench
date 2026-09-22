@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-b1dbf31ec0bca3c62b5e",
+  "prompt": "Prioritize the joint distribution of x and y across observations, emphasizing where observations concentrate and how density declines away from the central region. Consider comparing coarser and finer hexagonal binning to show how aggregation resolution changes the apparent detail while preserving the same overall relationship.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

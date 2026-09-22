@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-cf6a77bb8ee0cef9dfea",
+  "prompt": "Prioritize comparison of Adonis R2 values for management, moisture, and a1 as factors associated with variation in sample taxon abundance. Consider an ordered bar chart that distinguishes numeric factors from categorical factors through their factor-group classifications, while allowing other relevant factors to reinforce the same comparison.",
+  "data_ids": [
+    "primary_sample_taxon_abundance",
+    "primary_sample_environment",
+    "primary_factor_groups"
+  ]
+}

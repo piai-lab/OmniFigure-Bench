@@ -1,0 +1,12 @@
+{
+  "id": "t3-figureya-8a80dfb27530fbef3209",
+  "prompt": "Prioritize how gene-level copy-number alteration states vary across samples and subtypes CS1–CS4 for CDKN2A, CDKN2B, MTAP, and IFNA1. Consider a sample-by-gene matrix distinguishing gain, high-balanced gain, loss, and high-balanced loss, with alteration frequencies providing context for each gene.",
+  "data_ids": [
+    "mutations",
+    "supplied_tmb",
+    "supplied_signatures",
+    "sample_subtypes",
+    "gene_cna",
+    "regional_cna"
+  ]
+}

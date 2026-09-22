@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-786f09728eccee347d3d",
+  "prompt": "Prioritize the relationship between life expectancy and GDP per capita across observations, emphasizing the dense concentration at lower GDP per capita, the broader upward pattern, increasing spread, and extreme high-value observations. Consider a scatter-based view, with country, year, or continent included only when they clarify this same relationship.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

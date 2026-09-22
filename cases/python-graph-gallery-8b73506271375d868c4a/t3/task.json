@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-8b73506271375d868c4a",
+  "prompt": "Prioritize how the annual number of adopted animals changes across outcome_year and how each year’s total is distributed among animal_type categories, particularly the dominance of cats and dogs. Consider stacked or unit-based representations that preserve yearly totals while including smaller animal categories when they strengthen the comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

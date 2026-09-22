@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-36943668bbf3f65739cd",
+  "prompt": "Prioritize the relationship between numeric x and y across observations, emphasizing the overall positive association and the dispersion of individual samples around that pattern. Consider a scatterplot that preserves each paired observation and may include a subtle trend summary if it strengthens interpretation without obscuring variability.",
+  "data_ids": [
+    "paired_samples",
+    "category_values"
+  ]
+}

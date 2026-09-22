@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-a3d7b9e477e8c4bc4b56",
+  "prompt": "Prioritize the variation and distribution of x across observations, highlighting its spread, density, and any unusually high or low values. Consider a point display with observations along one axis and x on the other; y may be included only if it strengthens this same distributional story.",
+  "data_ids": [
+    "primary_xy_with_new_y"
+  ]
+}

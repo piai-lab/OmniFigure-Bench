@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-b65a53177e77b05f51f9",
+  "prompt": "Prioritize how each group’s share of the total value compares and changes across time. Consider a normalized stacked area display with group contributions summing to 100% at every timepoint, while allowing absolute values or totals to be included only if they clarify the same compositional story.",
+  "data_ids": [
+    "original_area_values"
+  ]
+}

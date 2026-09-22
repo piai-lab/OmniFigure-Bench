@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-f5bfef9c5b15a2613957",
+  "prompt": "Prioritize the relationship between paired mRNA and protein log2 ratios across observations, highlighting concordant and discordant changes among genes. Consider a gene-level scatterplot with threshold-defined regions, selective gene labels, and marginal distributions to reveal concentration, spread, asymmetry, and notable outliers in each measurement.",
+  "data_ids": [
+    "primary_paired_rna_protein_contrasts"
+  ]
+}

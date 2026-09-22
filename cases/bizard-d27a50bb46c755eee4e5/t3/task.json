@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-d27a50bb46c755eee4e5",
+  "prompt": "Prioritize comparison of mean expression between tumor and normal sample types across HER2, KRAS, PIK3CA, and TP53, highlighting how the difference varies by gene. Consider paired or grouped bars for each gene, with expression summarized across samples and clearly distinguished by sample type.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

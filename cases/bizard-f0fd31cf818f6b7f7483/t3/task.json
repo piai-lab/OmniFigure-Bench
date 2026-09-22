@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f0fd31cf818f6b7f7483",
+  "prompt": "Prioritize comparing mean flipper length in millimeters between female and male penguins within each species, while also revealing differences among Adelie, Chinstrap, and Gentoo. Consider connected sex-specific summary points for each species, with an overall species mean and statistical significance annotations where they strengthen the comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-3916d148b70717959494",
+  "prompt": "Prioritize the hierarchical parent–child structure defined by source-to-target links, emphasizing how entities branch from a common root into major groups and their descendant nodes. Consider a radial dendrogram or similarly compact tree representation that makes branching patterns, depth, and group sizes easy to compare.",
+  "data_ids": [
+    "hierarchy"
+  ]
+}

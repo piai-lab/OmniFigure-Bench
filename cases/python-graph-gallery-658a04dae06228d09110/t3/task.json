@@ -1,0 +1,9 @@
+{
+  "id": "t3-python-graph-gallery-658a04dae06228d09110",
+  "prompt": "Prioritize the contrasting observation structures: the relationship between x and y in both synthetic datasets, with z conveyed through point size, alongside the distribution of iris sepal length versus sepal width by species. Consider scatter-based encodings that reveal trends, overlap, relative magnitude, and species clustering.",
+  "data_ids": [
+    "iris_observations",
+    "synthetic_observations_0",
+    "synthetic_observations_1"
+  ]
+}

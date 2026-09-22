@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-30cbf2f8acc5bc52da46",
+  "prompt": "Prioritize comparing the distribution of estimated IC50 for Paclitaxel between the DNAmAge-ACC and DNAmAge-DCC groups across observations. Consider showing distribution shape, individual values, and central tendency or spread, with the Wilcoxon comparison significance included to clarify the group difference.",
+  "data_ids": [
+    "primary_provided_drug_sensitivity"
+  ]
+}

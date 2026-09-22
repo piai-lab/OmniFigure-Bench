@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-32096c2beae382de0448",
+  "prompt": "Prioritize the spatial variation of elevation across grid_row and grid_column, highlighting major high-elevation regions, lower surrounding areas, and transitions between them. Consider a continuous level or heatmap representation that preserves the grid structure and may reveal secondary peaks, depressions, and gradients.",
+  "data_ids": [
+    "native_volcano"
+  ]
+}

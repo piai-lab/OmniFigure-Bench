@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-b99986b53156d48f4d65",
+  "prompt": "Prioritize the distribution of maximum tumor size change (%) across individual observations, ordered from the largest increase to the largest decrease, while distinguishing tumor types. Consider a waterfall-style bar display with a zero baseline and reference lines that help contextualize the range of positive and negative changes.",
+  "data_ids": [
+    "primary_tumor_change"
+  ]
+}

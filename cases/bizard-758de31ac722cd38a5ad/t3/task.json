@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-758de31ac722cd38a5ad",
+  "prompt": "Prioritize how glucose values are distributed among high, low, and normal categories at the before and after occasions, including the magnitude of movement between categories. Consider a weighted flow-style visualization linking category strata across occasions, with subject-level or observation-level transitions included when they reinforce the comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

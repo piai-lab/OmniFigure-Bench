@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-9f4b0a2be785fc8e16fd",
+  "prompt": "Prioritize variation in methylation values across methylation probes and samples, highlighting where individual samples show relatively higher or lower levels for each probe. Consider a heatmap with probes and samples as the two categorical axes and standardized methylation values encoded continuously, allowing coherent cross-sample patterns or notable observations to emerge.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

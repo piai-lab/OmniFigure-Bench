@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-a1c647a58e8d7a8669de",
+  "prompt": "Prioritize how glucose values in mg/dL change across the observation sequence, emphasizing the stage containing the highest peak above 125 while retaining the other stages for comparison. Consider connected trajectories with the peak-containing stage highlighted and the remaining stage patterns visually de-emphasized.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

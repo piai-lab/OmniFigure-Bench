@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c07e36da4949bdd40cbe",
+  "prompt": "Prioritize comparison of the two series’ numeric values within each x category, emphasizing both the direction and magnitude of their gaps and the variation across categories. Consider paired points connected within categories, with category ordering chosen to make the overall pattern easy to assess.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

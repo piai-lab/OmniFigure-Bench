@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-e8100a69cce5c343fd3a",
+  "prompt": "Prioritize how COVID-19 infection counts changed over time during 2020 and how locations contributed to the combined trajectory, including the initial rise, midyear moderation, and late-year surge. Consider a stacked area or stream-style display that preserves regional comparisons while emphasizing the overall temporal pattern.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

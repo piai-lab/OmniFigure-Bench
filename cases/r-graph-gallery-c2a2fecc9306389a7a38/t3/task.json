@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c2a2fecc9306389a7a38",
+  "prompt": "Prioritize how revenue changes from 2019 to 2021 for Companies A, B, and C, highlighting their contrasting trajectories: sustained increases for A and C versus B’s rise followed by decline. Consider smooth connected trends across yearly observations to support direct comparison among companies.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

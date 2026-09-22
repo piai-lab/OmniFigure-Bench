@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-f220be15b0959b68656b",
+  "prompt": "Prioritize the distribution of observations across Group1, Group2, and Group3, emphasizing their differing category counts. Consider a bar-based comparison with categories clearly identified and counts directly comparable; additional annotations may highlight the relative frequency of each group.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

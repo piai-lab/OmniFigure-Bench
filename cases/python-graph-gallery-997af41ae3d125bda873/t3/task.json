@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-997af41ae3d125bda873",
+  "prompt": "Prioritize comparison of sales across product categories, making the relative ranking and magnitude of Product A, Product B, and Product C easy to assess. Consider a bar-based display with product categories on one axis and sales values on the other.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

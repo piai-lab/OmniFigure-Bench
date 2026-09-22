@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-6c3adcafdb3346f1b837",
+  "prompt": "Emphasize how yValue changes across the ordered xValue coordinates, including the early fluctuations, the pronounced dip near the middle, and the subsequent rise to the highest endpoint. Consider a connected line with visible observations and a softly filled area beneath it to reinforce the overall profile.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

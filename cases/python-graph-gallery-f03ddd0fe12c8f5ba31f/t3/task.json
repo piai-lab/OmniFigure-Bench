@@ -1,0 +1,10 @@
+{
+  "id": "t3-python-graph-gallery-f03ddd0fe12c8f5ba31f",
+  "prompt": "Prioritize how the same 6-by-6 matrix of numeric measures 0–5 across observations changes in visual emphasis under alternative color encodings. Consider repeated heatmaps with a consistent value range so viewers can compare how low, intermediate, and high values remain structurally identical while appearing differently.",
+  "data_ids": [
+    "raw_six_by_six",
+    "uniform_five_by_five",
+    "normal_matrix_0",
+    "normal_matrix_1"
+  ]
+}

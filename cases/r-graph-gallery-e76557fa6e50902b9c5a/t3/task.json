@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-e76557fa6e50902b9c5a",
+  "prompt": "Prioritize how Value changes over Date for each Type, emphasizing the series that reaches values above 10 while keeping the other temporal trajectories available for comparison. Consider a time-series treatment with selective highlighting and a relevant date annotation near the standout observation.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

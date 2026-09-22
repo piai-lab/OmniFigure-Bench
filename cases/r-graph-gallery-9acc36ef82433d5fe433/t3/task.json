@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-9acc36ef82433d5fe433",
+  "prompt": "Prioritize how country counts are distributed across integer bins of average Value for maize and wheat, emphasizing differences in the continental composition of each bin. Consider a waffle-style or similarly count-based display that supports comparison between items and reveals how representation changes from lower to higher bins.",
+  "data_ids": [
+    "original_annual_yields"
+  ]
+}

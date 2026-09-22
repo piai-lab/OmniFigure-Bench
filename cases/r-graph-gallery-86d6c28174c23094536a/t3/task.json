@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-86d6c28174c23094536a",
+  "prompt": "Prioritize the genome-wide relationship between SNP position, chromosome, and statistical significance measured as −log10(P), emphasizing the pronounced concentration of highly significant variants on chromosome 3 against the broader background distribution. Consider a Manhattan-style view with cumulative within-chromosome positions, chromosome distinctions, and unobtrusive horizontal significance guides.",
+  "data_ids": [
+    "simulated_gwas_inputs"
+  ]
+}

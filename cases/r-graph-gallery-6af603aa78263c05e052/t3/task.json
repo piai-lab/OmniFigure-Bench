@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-6af603aa78263c05e052",
+  "prompt": "Prioritize the structure of friendship connections between source and target nodes and how those ties differ between 1957 and 1958. Consider a network view with nodes arranged for clear edge tracing and friendship links distinguished by year, while retaining dense connectivity patterns that reveal shared or changing social structure.",
+  "data_ids": [
+    "friendship"
+  ]
+}

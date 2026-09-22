@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-1f2eb949c00f0c9aeba0",
+  "prompt": "Prioritize how time-dependent concordance changes over survival time in years across Cox models using risk score, age, stage, and their specified combinations. Consider overlaid trajectories that make relative predictive discrimination and its stability apparent, including the 0.6 concordance reference where relevant.",
+  "data_ids": [
+    "primary_patient_cindex_predictors"
+  ]
+}

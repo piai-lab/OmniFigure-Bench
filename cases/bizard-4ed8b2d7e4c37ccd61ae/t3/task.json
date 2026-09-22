@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-4ed8b2d7e4c37ccd61ae",
+  "prompt": "Prioritize the pairwise Pearson correlations of gene expression across samples, emphasizing groups of genes with strong positive association and opposing groups with negative association. Consider a clustered correlation matrix that preserves gene labels and a correlation scale, while allowing intermediate or weak relationships to remain visible.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

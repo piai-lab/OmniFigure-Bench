@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-0f9452bb766934fad61d",
+  "prompt": "Prioritize how annual counts for the most popular male names vary over time from 1900 onward, highlighting distinct periods of popularity and differences among names. Consider stacked ridgeline-like time profiles by name, with a notable peak such as the 1947 count for James optionally annotated.",
+  "data_ids": [
+    "selected_original_name_counts"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-04c8cc50bbbdd8a1d032",
+  "prompt": "Prioritize the species-level comparison of maximum observed age in years between female and male lemurs, revealing which sex has the higher value and the size of each gap. Consider connected paired points labeled by Latin name, with point size indicating the number of individual lemurs represented for each species and sex.",
+  "data_ids": [
+    "individual_lemurs",
+    "input_002_002"
+  ]
+}

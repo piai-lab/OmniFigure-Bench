@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-6aa21fc9168ff1cc9dd0",
+  "prompt": "Prioritize the relationship between yearly counts for the female names Amanda and Ashley after 1970, emphasizing how their paired values change together over time. Consider a connected scatterplot with selected year annotations to reveal the trajectory, turning points, and periods when one count changes more sharply than the other.",
+  "data_ids": [
+    "name_year_counts"
+  ]
+}

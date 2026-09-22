@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-0c31902ae7fc49b52890",
+  "prompt": "Prioritize how IMDb ratings vary across episodes within each season and how individual episode ratings differ from their season’s average. Consider an ordered episode display with season grouping, episode-level marks, and connecting segments or summary lines that make within-season spread and shifts between seasons easy to compare.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

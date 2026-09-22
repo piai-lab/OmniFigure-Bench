@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-94a36f0c8ee74bbfe69e",
+  "prompt": "Prioritize the many-to-many connectivity between proteins and glycans, while revealing how linked glycans group by glycan class and how proteins differ in glycan_count. Consider a network representation with class-aware glycan grouping and a count-based protein encoding, allowing dense or shared linkage patterns to remain visible.",
+  "data_ids": [
+    "glycans",
+    "proteins",
+    "glycan_protein_links"
+  ]
+}

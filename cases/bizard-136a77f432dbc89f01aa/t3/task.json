@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-136a77f432dbc89f01aa",
+  "prompt": "Prioritize how the distribution of price changes across observations grouped into successive 0.5-wide carat intervals. Consider boxplots that reveal median price, spread, and outliers within each interval, emphasizing the broad rise in price with carat while retaining variability among observations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

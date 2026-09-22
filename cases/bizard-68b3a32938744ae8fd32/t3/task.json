@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-68b3a32938744ae8fd32",
+  "prompt": "Prioritize the source-to-target connection structure among nodes A–J, while distinguishing node membership in group-one and group-two and highlighting the link between groups through F and G. Consider a labeled node-link diagram with curved connections that keeps group affiliation and highly connected nodes easy to compare.",
+  "data_ids": [
+    "nodes",
+    "edges"
+  ]
+}

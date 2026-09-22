@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-f53bf7e843c211ce8405",
+  "prompt": "Show the bipartite incidence structure between source and target node categories, prioritizing which entities are connected and how links organize the two node sets. Consider a node-link representation that distinguishes source and target roles, with edge strength or repetition optionally reflecting multiplicity where present.",
+  "data_ids": [
+    "bipartite_incidence"
+  ]
+}

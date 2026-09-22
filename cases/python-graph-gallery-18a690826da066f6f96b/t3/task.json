@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-18a690826da066f6f96b",
+  "prompt": "Prioritize comparison and descending rank of group_value across groups A through G, emphasizing the large values for F and C and the much smaller values for E and A. Consider a sorted bar chart to make differences in magnitude and ordering easy to assess.",
+  "data_ids": [
+    "primary_observations",
+    "hardcoded_group_values"
+  ]
+}

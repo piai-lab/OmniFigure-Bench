@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-7bbac6ba8d38cdcced2e",
+  "prompt": "Prioritize the hierarchical structure defined by source–target parent-child relationships, making nested group membership and differences in branching visually clear. Consider a circle-packing representation in which each node appears as a contained region within its parent, while allowing additional structural observations that reinforce the hierarchy.",
+  "data_ids": [
+    "hierarchy"
+  ]
+}

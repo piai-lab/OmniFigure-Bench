@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-6f60b46a7a47d721ce36",
+  "prompt": "Prioritize the distribution of variant density across genomic position and its comparison among chromosomes, including Chr1–Chr18, ChrX, and ChrY. Consider chromosome-aligned tracks with positions shown in Mb and variant counts summarized in 1 Mb bins to reveal dense regions, sparse intervals, and differing chromosome extents.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

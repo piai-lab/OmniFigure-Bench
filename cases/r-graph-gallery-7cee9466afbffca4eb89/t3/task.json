@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-7cee9466afbffca4eb89",
+  "prompt": "Prioritize the magnitude and direction of the percentage-point difference between Democratic and Republican values for each topic, highlighting which group has the higher proportion. Consider a compact, ordered difference display with signed annotations such as +14R or +6D, while retaining topic labels where they clarify each comparison.",
+  "data_ids": [
+    "party_percentages"
+  ]
+}

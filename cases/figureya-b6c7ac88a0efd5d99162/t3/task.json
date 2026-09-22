@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-b6c7ac88a0efd5d99162",
+  "prompt": "Prioritize the relationship between chronological age and DNA methylation age, comparing tumour and normal tissue classes and their differing association strengths. Consider a grouped scatterplot with fitted trends, point size reflecting the absolute vertical difference between paired ages, and marginal observations or correlation summaries to reinforce the distributions and comparison.",
+  "data_ids": [
+    "primary_paired_patient_ages"
+  ]
+}

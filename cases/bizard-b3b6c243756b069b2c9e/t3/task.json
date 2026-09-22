@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-b3b6c243756b069b2c9e",
+  "prompt": "Prioritize how miRNA regulation direction varies across compounds and organs, highlighting patterns of upregulation, downregulation, and unchanged status for each miRNA–compound combination. Consider a matrix in which each cell groups organ-specific categorical marks, allowing consistent responses and differences among organs, compounds, miRNAs, and the control to be compared.",
+  "data_ids": [
+    "regulation"
+  ]
+}

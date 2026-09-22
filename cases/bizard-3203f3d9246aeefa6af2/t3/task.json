@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-3203f3d9246aeefa6af2",
+  "prompt": "Prioritize the structure of the multi-omics association network, highlighting positive versus negative connections and how microbiome, metabolome, and transcriptome categories interconnect. Consider a node-link representation informed by both quantitative matrices across their categorical rows and ordinal column levels, with node classification and abundance variation included where they strengthen the connectivity story.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

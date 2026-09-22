@@ -1,0 +1,8 @@
+{
+  "id": "t3-python-graph-gallery-cc2217783045a2af7391",
+  "prompt": "Prioritize how temperature changes over time for each country and the persistent differences among France, Germany, and Italy. Consider separate country trajectories on a shared time scale to support comparison of fluctuations, relative levels, and any periods where the series approach or diverge from one another.",
+  "data_ids": [
+    "country_temperature",
+    "multivariable_series"
+  ]
+}

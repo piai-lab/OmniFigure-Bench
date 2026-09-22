@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-76908617c0914ef4cba2",
+  "prompt": "Prioritize the similarity structure among car models across mpg, displacement, horsepower, rear axle ratio, and weight, highlighting dense clusters and isolated observations. Consider a model-level network with connections representing strong multivariate similarity and cylinder category distinguishing 4-, 6-, and 8-cylinder vehicles.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

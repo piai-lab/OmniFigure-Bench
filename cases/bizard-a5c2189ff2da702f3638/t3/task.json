@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-a5c2189ff2da702f3638",
+  "prompt": "Prioritize the relationship between Sepal_Width and Sepal_Length among setosa observations, including the overall tendency and repeated or closely clustered measurements. Consider a point-based display with connected observations to reveal how sepal length varies across the observed range of sepal widths.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

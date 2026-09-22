@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-54e22a4c4d39fec9f334",
+  "prompt": "Prioritize the comparison of income and expenses across successive steps, highlighting their shared rises and falls and the gap between the two measures at each observation. Consider connected markers or another temporal comparison that makes peaks, troughs, and relative differences easy to follow.",
+  "data_ids": [
+    "income_expenses"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-340b2dddd8a68daabac1",
+  "prompt": "Prioritize the change in psavert across successive dates, highlighting short-term fluctuations, the early decline, subsequent recovery and peak, and later downturn. Consider a chronological line with observation markers and readable date labels, while allowing annotations or summaries that clarify notable turning points in the same time series.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

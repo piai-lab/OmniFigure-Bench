@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-a53e6d7e5e0a2c340023",
+  "prompt": "Prioritize the geographic variation in the percentage of people who are members of a sport association across French departments, including mainland France and Corsica. Consider a gridded choropleth based on department geometry, grouping the value measure into interpretable percentage ranges from below 18% through 26% or higher.",
+  "data_ids": [
+    "primary_department_sport_membership"
+  ]
+}

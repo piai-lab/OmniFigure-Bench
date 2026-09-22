@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-6870d3eae3d9e6251703",
+  "prompt": "Prioritize the relationship between x and y across observations while revealing variation in z and differences among categories A, B, and C. Consider a bubble scatterplot with position representing x and y, bubble size reflecting z, and category distinctions helping expose clustering, overlap, or separation.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

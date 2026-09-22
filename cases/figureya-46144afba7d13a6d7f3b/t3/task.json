@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-46144afba7d13a6d7f3b",
+  "prompt": "Prioritize how signal varies across genomic intervals at the Igll1 locus, comparing the two assays across stages and highlighting the emergence and strengthening of localized peaks. Consider aligned genomic signal tracks with the exon-defined transcript structure and strand direction included as positional context.",
+  "data_ids": [
+    "signal_tracks",
+    "exons",
+    "transcript"
+  ]
+}

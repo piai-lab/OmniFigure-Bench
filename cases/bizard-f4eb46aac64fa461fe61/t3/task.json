@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-f4eb46aac64fa461fe61",
+  "prompt": "Prioritize how observations transition between Low, Normal, Slightly High, and High categories from before to after, emphasizing the relative frequency and direction of category changes. Consider a flow-based circular visualization with band widths representing transition counts, while retaining stable-category flows when they clarify the overall pattern.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

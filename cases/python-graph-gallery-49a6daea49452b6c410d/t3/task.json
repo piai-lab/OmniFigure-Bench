@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-49a6daea49452b6c410d",
+  "prompt": "Prioritize the distribution of numerical_variable across observations, revealing its concentration, spread, range, and sparse extremes. Consider a beeswarm-style point display in which horizontal displacement indicates local density without representing another measured quantity; categorical_variable may be included only if it strengthens the distributional comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

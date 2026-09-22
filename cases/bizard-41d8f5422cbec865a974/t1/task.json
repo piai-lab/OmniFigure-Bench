@@ -1,7 +1,0 @@
-{
-  "id": "t1-bizard-41d8f5422cbec865a974",
-  "inputs": [
-    "term-membership.csv",
-    "term-measures.csv"
-  ]
-}

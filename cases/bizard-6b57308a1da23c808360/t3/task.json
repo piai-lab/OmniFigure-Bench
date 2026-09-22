@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-6b57308a1da23c808360",
+  "prompt": "Prioritize how observation counts and response distributions vary across intersections of Timepoint categories, KO status, and DrugA status. Consider an intersection-based summary showing set sizes and combination frequencies, with aligned response boxplots that enable comparison among individual conditions and their combinations, especially the DrugA and Timepoint 48 intersection.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

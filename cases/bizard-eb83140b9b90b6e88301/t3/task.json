@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-eb83140b9b90b6e88301",
+  "prompt": "Prioritize how the number of death events varies across survival time grouped into months, emphasizing peaks, troughs, and changes in event frequency rather than implying a cumulative total. Consider an area or line-based time series, with patient, sample, or observation details included only if they reinforce this temporal pattern.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

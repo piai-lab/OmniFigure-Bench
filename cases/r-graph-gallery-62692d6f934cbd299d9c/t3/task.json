@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-62692d6f934cbd299d9c",
+  "prompt": "Emphasize the spatial structure and geographic coverage of raster-cell centroids across the x and y coordinate extent, including the dense, regular sampling grid. Consider a point-based map that reveals cell spacing and boundary shape, while population density may be encoded if it strengthens interpretation of the same spatial field.",
+  "data_ids": [
+    "primary_population_raster"
+  ]
+}

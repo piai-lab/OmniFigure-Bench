@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-6f06e6366371383c825f",
+  "prompt": "Prioritize the relative sizes and overlap structure of the Action, Adventure, Children, War, and Noir sets, including which individual or combined memberships have the largest intersection values. Consider an UpSet-style view using both quantitative matrices to compare overall set sizes, intersection sizes, and the highlighted continuous-variable subset.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

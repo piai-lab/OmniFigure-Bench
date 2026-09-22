@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-edafb001a54ae9d02100",
+  "prompt": "Prioritize the relationship between Sepal_Width and Sepal_Length across individual observations, while also revealing how values are distributed along each measure. Consider a scatterplot with subtle marginal marks or rugs to show concentration, spread, clusters, and unusual observations without implying categorical groupings.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

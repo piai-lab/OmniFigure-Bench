@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-45a936a38f1c98cdbaac",
+  "prompt": "Prioritize how population varies across age categories, comparing male and female distributions and their change among years. Consider a mirrored population-pyramid approach with male values extending left and female values right from a shared zero baseline, while distinguishing years so shifts in the age structure remain visible.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

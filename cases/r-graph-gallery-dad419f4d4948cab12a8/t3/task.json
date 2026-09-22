@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-dad419f4d4948cab12a8",
+  "prompt": "Prioritize the hierarchical parent–child structure among entities while also conveying differences in each node’s numeric size. Consider a nested circle-packing representation in which containment reflects hierarchy and circle area reflects size, with additional nodes included where they clarify the same multilevel organization.",
+  "data_ids": [
+    "hierarchy",
+    "node_attributes"
+  ]
+}

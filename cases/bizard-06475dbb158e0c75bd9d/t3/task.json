@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-06475dbb158e0c75bd9d",
+  "prompt": "Prioritize comparison of gene order, genomic interval lengths, spacing, and direction across genomes, revealing conserved and differing neighborhood structures. Consider aligned genomic tracks with arrow-like intervals positioned by interval_start and interval_end, labeled or distinguished by gene, while using strand and authored_direction_flag to communicate orientation.",
+  "data_ids": [
+    "genes"
+  ]
+}

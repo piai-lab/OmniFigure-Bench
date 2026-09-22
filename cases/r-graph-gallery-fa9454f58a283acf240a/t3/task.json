@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-fa9454f58a283acf240a",
+  "prompt": "Prioritize the weighted connections among the black, blonde, brown, and red nodes, emphasizing how connection strength varies across source–target pairs and contributes to each node’s total. Consider a circular flow representation with band widths and perimeter scales reflecting weight, while retaining directional distinctions where supported.",
+  "data_ids": [
+    "group_connections",
+    "titanic_counts"
+  ]
+}

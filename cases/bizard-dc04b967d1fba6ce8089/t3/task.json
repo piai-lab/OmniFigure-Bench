@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-dc04b967d1fba6ce8089",
+  "prompt": "Prioritize the percentage distribution across alteration categories, emphasizing the dominant KRAS share and the substantial None category, followed by EGFR, NF1, and BRAF relative to rarer alterations. Consider a part-to-whole display with direct percentage labels for major categories and a legend or annotations for smaller observations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

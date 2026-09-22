@@ -1,0 +1,9 @@
+{
+  "id": "t3-figureya-7295ec7f5b4d01426c56",
+  "prompt": "Prioritize the structure of positive and negative associations linking specific genomic positions across gene intervals, while showing how labeled subgroup features partition each gene. Consider a circular genomic-link representation that preserves feature start and end positions and distinguishes association sign, with additional labels where they clarify within- and between-gene connectivity.",
+  "data_ids": [
+    "primary_gene_intervals",
+    "primary_gene_features",
+    "primary_gene_links"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-6f89c15339080f3ee52b",
+  "prompt": "Prioritize the relationship between vehicle weight (wt) and fuel economy (mpg), highlighting the apparent decline in mpg as wt increases. Consider a scatterplot in which cylinder count (cyl) is conveyed through point size or color, allowing cylinder-related clustering and individual vehicle observations to reinforce the same comparison.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

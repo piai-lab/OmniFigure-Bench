@@ -1,0 +1,152 @@
+{
+  "schema": "omnifigurebench.t1-metadata/v2",
+  "tables": [
+    {
+      "id": "t000",
+      "file": "data/data_000.parquet",
+      "row_count": 108,
+      "columns": [
+        {
+          "id": "f000",
+          "name": "field_000",
+          "physical_type": "integer",
+          "logical_kind": "ordinal",
+          "nullable": false,
+          "variable_id": "v000",
+          "variable_class": "dimension",
+          "levels": [
+            4100,
+            11494,
+            6810,
+            4223,
+            1808,
+            9032,
+            6759,
+            2963,
+            9177,
+            7337
+          ],
+          "categorical_semantics": "factor",
+          "order": [
+            1808,
+            2963,
+            4100,
+            4223,
+            6759,
+            6810,
+            7337,
+            9032,
+            9177,
+            11494
+          ],
+          "unit_id": "u001"
+        },
+        {
+          "id": "f001",
+          "name": "field_001",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v001",
+          "variable_class": "dimension",
+          "levels": [
+            "value_868616676",
+            "value_866571110",
+            "value_205437447",
+            "value_138196925",
+            "value_010309817",
+            "value_922967427",
+            "value_595201331",
+            "value_949889654",
+            "value_547540960",
+            "value_218534826",
+            "value_622076347",
+            "value_101268400",
+            "value_650387011",
+            "value_786018426",
+            "value_673577319",
+            "value_774996755",
+            "value_635748812",
+            "value_690013735",
+            "value_734699559",
+            "value_226008705",
+            "value_658121584",
+            "value_437325422",
+            "value_755257800",
+            "value_504689700",
+            "value_333768231",
+            "value_517459905",
+            "value_948087651",
+            "value_870181107",
+            "value_389504436",
+            "value_639914815",
+            "value_235717836",
+            "value_560088202",
+            "value_155128638",
+            "value_996221690",
+            "value_250746591",
+            "value_697091173",
+            "value_436720679",
+            "value_358336505",
+            "value_225381091",
+            "value_297495960",
+            "value_171862664",
+            "value_094798702",
+            "value_760398537",
+            "value_217429375",
+            "value_755437884",
+            "value_791388789",
+            "value_837207671",
+            "value_290422544",
+            "value_720346643",
+            "value_012690216",
+            "value_688731899",
+            "value_709743449",
+            "value_602599591",
+            "value_568155479",
+            "value_715980426",
+            "value_583569422",
+            "value_446730421",
+            "value_641658755",
+            "value_083100286",
+            "value_778751987",
+            "value_852298753",
+            "value_716992411"
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f002",
+          "name": "field_002",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v002",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "known",
+            "class": "left_skewed"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          },
+          "unit_id": "u001"
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "c000",
+      "kind": "key",
+      "fields": [
+        "t000.f001",
+        "t000.f000"
+      ]
+    }
+  ]
+}

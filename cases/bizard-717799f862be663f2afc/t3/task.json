@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-717799f862be663f2afc",
+  "prompt": "Prioritize how the paired values of psavert and uempmed change from year to year, revealing the chronological trajectory and reversals in their relationship. Consider a connected scatterplot with year labels and directional cues, while retaining individual observations that clarify transitions over time.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

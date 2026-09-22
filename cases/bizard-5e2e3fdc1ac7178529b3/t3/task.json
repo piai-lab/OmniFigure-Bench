@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-5e2e3fdc1ac7178529b3",
+  "prompt": "Prioritize calibration between nomogram-predicted survival and actual survival for the status model using age, sex, ph_ecog, ph_karno, pat_karno, meal_cal, and wt_loss. Consider comparing apparent and bias-corrected calibration curves with an ideal agreement line, confidence limits, and the distribution of predicted values.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

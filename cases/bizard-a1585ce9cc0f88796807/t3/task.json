@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-a1585ce9cc0f88796807",
+  "prompt": "Prioritize the distinct temporal patterns of standardized gene expression changes across Time1, Time2, and Time3 for six fuzzy clusters. Consider showing individual gene trajectories within each cluster alongside a prominent cluster-center trend, allowing within-cluster variation and contrasting increasing, decreasing, peaked, or trough-shaped profiles to remain visible.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

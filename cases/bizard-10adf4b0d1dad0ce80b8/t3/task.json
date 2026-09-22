@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-10adf4b0d1dad0ce80b8",
+  "prompt": "Prioritize comparison of mean sepal length, sepal width, petal length, and petal width across the three iris species. Consider stacked bars by measurement to show each species’ mean contribution and the overall magnitude, while retaining clear identification of setosa, versicolor, and virginica.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

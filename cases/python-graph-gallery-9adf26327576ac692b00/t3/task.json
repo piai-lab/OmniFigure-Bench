@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-9adf26327576ac692b00",
+  "prompt": "Compare the distribution of sepal length across versicolor, virginica, and setosa observations, prioritizing differences in central tendency, spread, density, and overlap among species. Consider distribution shapes such as violins with embedded summary statistics, and order the species by decreasing median sepal length to clarify the comparison.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

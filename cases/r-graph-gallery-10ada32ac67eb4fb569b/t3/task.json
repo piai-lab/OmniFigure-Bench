@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-10ada32ac67eb4fb569b",
+  "prompt": "Prioritize the distribution of countries across integer-binned mean Value levels, comparing Wheat with Maize and revealing each bin’s continental composition. Consider compact unit-square stacks or similar frequency displays by Item and bin, with continent distinguished within each stack; additional year-level observations may be included if they reinforce the same comparison.",
+  "data_ids": [
+    "original_annual_yields"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-77e2d53aec2e12eaac0f",
+  "prompt": "Prioritize how weight changes over Time for each Chick, emphasizing both the overall increase and differences in individual growth trajectories. Consider layered or adjacent area-like trends distinguished by Chick, while retaining observed discontinuities or unequal Time coverage when they help clarify the recorded measurements.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

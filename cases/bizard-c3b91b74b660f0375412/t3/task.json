@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-c3b91b74b660f0375412",
+  "prompt": "Prioritize comparing mean flipper length in millimeters between female and male penguins within each species, while also revealing differences among species. Consider paired points connected within species to emphasize the sex-specific gaps; supporting summaries of the underlying observations may be included if they reinforce this comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

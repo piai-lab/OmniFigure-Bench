@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-00be36091fe453f3d0ab",
+  "prompt": "Prioritize the relationship between temporal position x_pos and measured y_pos across observations, emphasizing the overall positive association, variability around it, and any unusually high or low values. Consider a scatter-based view that preserves individual observations and makes the changing spread across x_pos easy to assess.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-17d9f7d30af4ce14e404",
+  "prompt": "Prioritize calibration of the MetaScore- and MLL2-based model by comparing nomogram-predicted probability with the actual LN metastasis rate across the probability range. Consider a calibration curve against an ideal agreement line, with the Hosmer–Lemeshow P value included as supporting goodness-of-fit information.",
+  "data_ids": [
+    "primary_patient_predictors"
+  ]
+}

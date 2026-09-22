@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-a922fd9081f808ffa75a",
+  "prompt": "Prioritize the differences in proportion between the two groups across categories such as spirituality, health, recreation, independence, COVID-19, pets, and nature. Consider paired points connected within each category to emphasize both the direction and magnitude of each group gap, while retaining the percentage scale.",
+  "data_ids": [
+    "party_percentages"
+  ]
+}

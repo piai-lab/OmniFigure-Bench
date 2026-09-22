@@ -1,0 +1,9 @@
+{
+  "id": "t3-bizard-fe3bb2c8b703d4238670",
+  "prompt": "Prioritize how count changes across ordered time, comparing it with count_2 where their timepoints align and emphasizing any notably steep rises, peaks, or reversals. Consider connected time-series trajectories, while sample-level item, composite, methylation_level, and standardized_level observations may provide supporting context without displacing the temporal comparison.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002",
+    "input_003_003"
+  ]
+}

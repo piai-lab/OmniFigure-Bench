@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-5ef42fa17557b457e62c",
+  "prompt": "Prioritize comparison of the price distributions across cut categories—Fair, Good, Very Good, Premium, and Ideal—highlighting differences in concentration, peaks, spread, skew, and tails. Consider separate density views for each cut while retaining a common price scale to support direct comparison.",
+  "data_ids": [
+    "diamonds_observations"
+  ]
+}

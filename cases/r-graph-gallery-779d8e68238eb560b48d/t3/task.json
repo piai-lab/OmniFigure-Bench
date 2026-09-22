@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-779d8e68238eb560b48d",
+  "prompt": "Prioritize the hierarchical parent–child structure among entities and the variation in each node’s size measure. Consider a nested circle-packing representation in which containment communicates ancestry and circle area reflects size, while grouping and hierarchy depth may provide additional context for the same structural story.",
+  "data_ids": [
+    "hierarchy",
+    "node_attributes"
+  ]
+}

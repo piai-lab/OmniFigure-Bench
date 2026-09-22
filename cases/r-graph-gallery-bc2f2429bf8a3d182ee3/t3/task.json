@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-bc2f2429bf8a3d182ee3",
+  "prompt": "Prioritize country-level differences in Happiness Score and its relationship with GDP per capita across the represented continents. Consider combining a GDP-per-capita versus Happiness Score comparison with a ranked country view and geographic context from world boundaries, allowing consistent country identification across these complementary perspectives.",
+  "data_ids": [
+    "author_seed123_happiness",
+    "source_world_boundaries"
+  ]
+}

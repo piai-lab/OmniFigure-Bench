@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-3de00f24d56773763fd6",
+  "prompt": "Prioritize the branching parent–child structure among entities, emphasizing how a central origin divides into groups and then into many subgroups. Consider a circular dendrogram or radial tree with source–target links, allowing branch density and the repeated hierarchical pattern to remain visually clear.",
+  "data_ids": [
+    "hierarchy"
+  ]
+}

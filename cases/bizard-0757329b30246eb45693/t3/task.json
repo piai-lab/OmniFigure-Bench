@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-0757329b30246eb45693",
+  "prompt": "Prioritize the relationship between GO-term z-score and adjusted-p-value significance across Biological Process, Cellular Component, and Molecular Function categories. Consider a bubble plot using gene count for marker size, with GO identifiers and term descriptions available to identify notable enriched terms and clarify category-specific patterns.",
+  "data_ids": [
+    "source_subject"
+  ]
+}

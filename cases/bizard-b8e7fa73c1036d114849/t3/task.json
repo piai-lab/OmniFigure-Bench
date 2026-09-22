@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-b8e7fa73c1036d114849",
+  "prompt": "Prioritize the interaction structure among named entities, emphasizing which node pairs connect and how matrix_value_2 varies across those links. Consider a linear arc network where connection weight, node prominence, interaction category, selected status, shared attributes, and ordinal levels may reinforce the same structural story, with matrix_value context included where relevant.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

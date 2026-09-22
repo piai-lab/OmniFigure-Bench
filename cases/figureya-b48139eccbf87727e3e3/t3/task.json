@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-b48139eccbf87727e3e3",
+  "prompt": "Prioritize the genome-wide relationship between variant position across chromosomes and association significance measured as −log10(p_value), emphasizing variants above the reference level of 4. Consider a Manhattan-style display using chromosome lengths to form the genomic axis, with variant type distinctions and gene/SNP labels for prominent associations.",
+  "data_ids": [
+    "primary_provided_variant_associations",
+    "primary_chromosome_lengths"
+  ]
+}

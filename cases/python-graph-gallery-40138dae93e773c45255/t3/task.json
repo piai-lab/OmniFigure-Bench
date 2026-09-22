@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-40138dae93e773c45255",
+  "prompt": "Prioritize the bivariate relationship between value and paired_y across observations, including their positive association, overlap, concentration, and spread. Consider comparing point-based views with binned or smoothed two-dimensional density representations, such as hexagonal bins, histograms, density shading, or contours, to reveal structure in crowded regions.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

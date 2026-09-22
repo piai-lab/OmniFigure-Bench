@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-repeat_child_layer",
+  "prompt": "Prioritize the month-by-month seasonal patterns in mean maximum temperature, precipitation, and wind, comparing locations across the calendar year. Consider showing location-level monthly averages alongside lighter individual-year trajectories so recurring differences and year-to-year variability remain visible for each weather measure.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

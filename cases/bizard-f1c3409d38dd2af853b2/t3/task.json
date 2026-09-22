@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-f1c3409d38dd2af853b2",
+  "prompt": "Prioritize the subnetwork structure linking microbiome and metabolome observations, emphasizing clustered components and the balance of positive versus negative intra-group associations. Consider a node-link view that distinguishes the two domains and their categorical classes, while allowing node magnitude and disconnected or weakly connected components to reinforce the network story.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-d96406d4ced36c4be061",
+  "prompt": "Prioritize comparison of numeric values across the observation-by-feature matrix, highlighting high and low cells and any recurring patterns among observations or features. Consider an annotated heatmap with a continuous value scale, while allowing labels or summaries that strengthen interpretation of the same matrix structure.",
+  "data_ids": [
+    "series_observations"
+  ]
+}

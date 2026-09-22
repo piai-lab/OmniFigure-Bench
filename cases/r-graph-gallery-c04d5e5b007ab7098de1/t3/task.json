@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-c04d5e5b007ab7098de1",
+  "prompt": "Prioritize the geographic variation in population concentration across Barcelona neighborhoods, highlighting where residents cluster most strongly, including around Badal. Consider a dot-density map within neighborhood geometry, with each point representing 100 people, while using neighborhood outlines and the Barcelona boundary to preserve spatial context.",
+  "data_ids": [
+    "primary_barcelona_neighborhood_population",
+    "primary_barcelona_boundary"
+  ]
+}

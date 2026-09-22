@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-754156b9472e12d06936",
+  "prompt": "Prioritize how the distribution of assigned probability (%) varies across phrases, revealing their progression from low-probability expressions such as “Almost No Chance” to high-probability expressions such as “Almost Certainly,” along with overlap and disagreement among observations. Consider ordered ridgeline histograms or density-like distributions on a shared 0–100% probability scale.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

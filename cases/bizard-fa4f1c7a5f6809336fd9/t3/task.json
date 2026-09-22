@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-fa4f1c7a5f6809336fd9",
+  "prompt": "Prioritize the dense pattern of pairwise associations among entities, highlighting which nodes participate in many connections and which links span distant parts of the entity set. Consider a linear node arrangement with curved connections, while association values and node connectivity may provide additional emphasis where informative.",
+  "data_ids": [
+    "nodes",
+    "edges"
+  ]
+}

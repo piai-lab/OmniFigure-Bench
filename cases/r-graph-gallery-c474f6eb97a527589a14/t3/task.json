@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-c474f6eb97a527589a14",
+  "prompt": "Prioritize comparison of numeric values across groups A, B, and C within each frame, highlighting their relative magnitudes. Consider a categorical bar display, with transitions or additional observations across frame categories included when they help reveal how each group’s value changes between states.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

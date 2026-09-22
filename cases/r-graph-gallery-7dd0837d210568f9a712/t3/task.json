@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-7dd0837d210568f9a712",
+  "prompt": "Prioritize the geographic distribution and population variation of UK cities, revealing major urban concentrations and differences between densely and sparsely populated areas. Consider mapping cities by longitude and latitude within the UK boundary, with point size and color reflecting population; city names may be included when they clarify prominent locations.",
+  "data_ids": [
+    "primary_uk_cities",
+    "primary_uk_boundary"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-1888c6970ba999e37419",
+  "prompt": "Prioritize the distribution of p-values across chromosomes, emphasizing observations with unusually large −log10(p-value) values and their chromosomal locations. Consider a Manhattan-style scatter plot with observations grouped and ordered by chromosome, while gene identities or other relevant annotations may be included to clarify notable peaks.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-33c29a6a17b2d2fdd6b4",
+  "prompt": "Prioritize the nested parent–child structure among categorical nodes, showing how branches divide into increasingly detailed descendants and how branch breadth varies across the hierarchy. Consider a circular partition or similarly compact hierarchical representation, with visual differentiation by depth and optional node observations only when they clarify the same structure.",
+  "data_ids": [
+    "hierarchy"
+  ]
+}

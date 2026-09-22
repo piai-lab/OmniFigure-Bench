@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-79ca76854a38c6fe06bf",
+  "prompt": "Prioritize the relative magnitude of value across named observations while preserving their parent-category structure. Consider a treemap in which area represents value, each observation is labeled by name and value, and parent categories are visually distinguished to support comparisons both within and across groups.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

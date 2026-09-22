@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-4eb1abfc660f96bcaea5",
+  "prompt": "Prioritize how password duration varies across rank, highlighting the broad range of values and prominent extremes while preserving category distinctions. Consider an ordered radial stem-and-point display with a logarithmic duration scale, and optionally identify notable passwords when this strengthens the rank-based comparison.",
+  "data_ids": [
+    "password_durations"
+  ]
+}

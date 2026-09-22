@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-9f37bd0b53979080c9a1",
+  "prompt": "Prioritize the comparison of male and female enrollment at Historically Black Colleges and Universities for each year from 1990 onward, emphasizing how the gap changes over time. Consider paired points connected within each year to reveal both enrollment trends and the magnitude of gender differences.",
+  "data_ids": [
+    "annual_enrollment"
+  ]
+}

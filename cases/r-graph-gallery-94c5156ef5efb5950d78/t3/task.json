@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-94c5156ef5efb5950d78",
+  "prompt": "Prioritize the country-level relationship between GDP per capita and Happiness Score, while also revealing the ranking of countries by Happiness Score and their geographic distribution. Consider linked scatter, ranked, and world-map views, with continent grouping used to clarify regional patterns across the highlighted countries.",
+  "data_ids": [
+    "author_seed123_happiness",
+    "source_world_boundaries"
+  ]
+}

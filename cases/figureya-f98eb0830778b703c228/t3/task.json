@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-f98eb0830778b703c228",
+  "prompt": "Prioritize observation-level differences between high and low F. nucleatum abundance groups in the presence or absence of AJCC stage III, tumor size over 15 cm3, and serosal penetration. Consider a grouped binary heatmap that preserves individual patterns and includes chi-square association p-values for the three clinical characteristics.",
+  "data_ids": [
+    "clinical_observations"
+  ]
+}

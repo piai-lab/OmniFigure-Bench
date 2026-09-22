@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-0d77397f3f55cbfcc350",
+  "prompt": "Prioritize the hierarchical relationship linking wool category to tension categories and their observed break counts. Consider a tree-like representation that makes branching structure and individual break values visible, while allowing repeated observations or additional category labels to clarify how counts are distributed within each tension group.",
+  "data_ids": [
+    "loom_observations"
+  ]
+}

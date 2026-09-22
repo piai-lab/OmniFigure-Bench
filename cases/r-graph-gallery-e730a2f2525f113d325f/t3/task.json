@@ -1,0 +1,8 @@
+{
+  "id": "t3-r-graph-gallery-e730a2f2525f113d325f",
+  "prompt": "Prioritize the geographic distribution of UK cities and the prominence of the most populous places. Consider plotting cities at their longitude and latitude within the UK boundary, using population to convey relative importance and labeling a limited set of the largest cities by name; other locations may remain visible to provide spatial context.",
+  "data_ids": [
+    "primary_uk_cities",
+    "primary_uk_boundary"
+  ]
+}

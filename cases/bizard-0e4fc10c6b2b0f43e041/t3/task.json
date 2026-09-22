@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-0e4fc10c6b2b0f43e041",
+  "prompt": "Prioritize the relationship between Sepal_Length and Sepal_Width across individual observations, while revealing how the distribution and overlap differ among Species. Consider a scatter-based view with species visually distinguished, allowing clusters, ranges, and unusual observations to strengthen the comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

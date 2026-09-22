@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-fc930d82c23d250e9d5e",
+  "prompt": "Prioritize pairwise relationships among genes based on their sample-level mutation states, distinguishing positive from negative mutation associations and indicating statistical significance. Consider a compact gene-by-gene matrix of log2 odds ratios, with mutation records and variant classes included only where they clarify the association analysis.",
+  "data_ids": [
+    "multiple_gene_mutations",
+    "two_gene_mutation_records"
+  ]
+}

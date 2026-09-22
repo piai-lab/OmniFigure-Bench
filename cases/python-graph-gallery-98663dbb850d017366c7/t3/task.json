@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-98663dbb850d017366c7",
+  "prompt": "Prioritize the change in France’s life expectancy across the recorded years, emphasizing the sustained upward trajectory and the sequence of observed values. Consider a time-series line with markers for each observation, while allowing annotations or contextual country and continent fields only if they reinforce this temporal story.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

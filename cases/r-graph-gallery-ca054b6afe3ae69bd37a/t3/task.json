@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-ca054b6afe3ae69bd37a",
+  "prompt": "Prioritize the ordered spatial trajectory defined by x and y, emphasizing how the text category follows and reveals the structure of the curved path across successive vertices. Consider rendering the text directly along the continuous spiral-like course, with coordinate context retained to communicate its extent and orientation.",
+  "data_ids": [
+    "authored_spiral"
+  ]
+}

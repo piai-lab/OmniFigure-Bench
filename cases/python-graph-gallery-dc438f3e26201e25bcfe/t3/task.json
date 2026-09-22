@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-dc438f3e26201e25bcfe",
+  "prompt": "Prioritize the distribution of sepal length across iris observations, highlighting where values are concentrated, the overall spread, and the relative scarcity of extreme lengths. Consider a count-based histogram, potentially using complementary bin widths to reveal both broad structure and finer variation.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

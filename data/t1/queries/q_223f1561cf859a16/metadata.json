@@ -1,0 +1,151 @@
+{
+  "schema": "omnifigurebench.t1-metadata/v2",
+  "tables": [
+    {
+      "id": "t000",
+      "file": "data/data_000.parquet",
+      "row_count": 61,
+      "columns": [
+        {
+          "id": "f000",
+          "name": "field_000",
+          "physical_type": "string",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v000",
+          "variable_class": "dimension",
+          "levels": [
+            "value_608108941",
+            "value_688574344",
+            "value_343722702",
+            "value_980507927",
+            "value_377277730",
+            "value_456185382",
+            "value_283506003",
+            "value_317313453",
+            "value_234272167",
+            "value_416497805",
+            "value_352708426",
+            "value_068596536",
+            "value_564229308",
+            "value_277216076",
+            "value_489994068",
+            "value_889032741",
+            "value_189622783",
+            "value_494349978",
+            "value_088040012",
+            "value_564637088",
+            "value_236665556",
+            "value_559749452",
+            "value_138061729",
+            "value_703607071",
+            "value_331836719",
+            "value_342623525",
+            "value_799717432",
+            "value_090835716",
+            "value_137563682",
+            "value_373433846",
+            "value_453072196",
+            "value_508080875",
+            "value_283865985",
+            "value_701545294",
+            "value_162212813",
+            "value_039658941",
+            "value_927592095",
+            "value_194222155",
+            "value_547019727",
+            "value_630489203",
+            "value_156621063",
+            "value_140992069",
+            "value_698345932",
+            "value_868453989",
+            "value_369156299",
+            "value_714790328",
+            "value_764379410",
+            "value_568272776",
+            "value_749390466",
+            "value_562540598",
+            "value_516523109",
+            "value_328917199",
+            "value_198620572",
+            "value_730426173",
+            "value_567191925",
+            "value_039150366",
+            "value_391238815",
+            "value_864996916",
+            "value_749466287",
+            "value_299867735",
+            "value_316560456"
+          ],
+          "categorical_semantics": "identifier"
+        },
+        {
+          "id": "f001",
+          "name": "field_001",
+          "physical_type": "integer",
+          "logical_kind": "category",
+          "nullable": false,
+          "variable_id": "v001",
+          "variable_class": "dimension",
+          "levels": [
+            8865,
+            7320,
+            2166
+          ],
+          "categorical_semantics": "factor"
+        },
+        {
+          "id": "f002",
+          "name": "field_002",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v002",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "known",
+            "class": "right_skewed"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          },
+          "unit_id": "u001"
+        },
+        {
+          "id": "f003",
+          "name": "field_003",
+          "physical_type": "real",
+          "logical_kind": "number",
+          "nullable": false,
+          "variable_id": "v003",
+          "variable_class": "measure",
+          "distribution": {
+            "state": "unknown",
+            "class": "unspecified"
+          },
+          "numeric_semantics": "nonnegative",
+          "domain": {
+            "minimum": 0,
+            "maximum": null,
+            "minimum_inclusive": true,
+            "maximum_inclusive": true
+          },
+          "unit_id": "u002"
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "c000",
+      "kind": "key",
+      "fields": [
+        "t000.f000"
+      ]
+    }
+  ]
+}

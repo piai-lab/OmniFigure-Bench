@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-b1945eae3b9699041f3e",
+  "prompt": "Prioritize comparison of value across groups A–D while also conveying each group’s number_of_obs. Consider variable-width bars or rectangles, with height representing value and width representing observation count, so differences in both measured magnitude and group sample size remain visible in one coherent view.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-08a2d6e46dd6dfb9c629",
+  "prompt": "Prioritize comparison of pathway enrichment through the gene ratio, calculated as population_hits divided by count, while retaining count and p_value as complementary evidence. Consider a pathway-level dot display ordered by gene ratio, with point size conveying count and another visual channel indicating p_value.",
+  "data_ids": [
+    "primary_provided_enrichment"
+  ]
+}

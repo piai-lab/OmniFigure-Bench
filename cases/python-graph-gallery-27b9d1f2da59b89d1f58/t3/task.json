@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-27b9d1f2da59b89d1f58",
+  "prompt": "Prioritize how y_values and z_values change across the numeric x_values timepoints, highlighting their overall upward patterns, local variability, and differing value ranges. Consider connected observations or point-based views for comparison, with repeated views included only when they reinforce the same temporal relationships.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

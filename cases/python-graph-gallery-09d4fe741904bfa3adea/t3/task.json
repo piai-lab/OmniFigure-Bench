@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-09d4fe741904bfa3adea",
+  "prompt": "Prioritize the relationship between countries’ biocapacity and ecological footprint, both measured in global hectares per person, while revealing how Earths required varies across observations. Consider a scatter plot with Earths required encoded continuously, allowing notable countries and high-footprint, low-biocapacity outliers to be identified where they strengthen the comparison.",
+  "data_ids": [
+    "country_footprints"
+  ]
+}

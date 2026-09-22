@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-e57b820bf405efcc75bb",
+  "prompt": "Prioritize the distribution of discrete categories 1–5 across matrix rows and columns, highlighting groups with similar category patterns. Consider a categorical matrix heatmap with row and column clustering to reveal block structure, repeated profiles, contrasts, and isolated observations.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

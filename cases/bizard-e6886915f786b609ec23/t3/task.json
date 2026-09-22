@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-e6886915f786b609ec23",
+  "prompt": "Prioritize how gene density varies across genomic positions and differs among chromosomes Chr5, Chr8, Chr9, Chr10, and Chr12. Consider aligned chromosome tracks combining a continuous density profile with a position-matched density strip, using genomic position in Mb and a continuous density scale to reveal regional peaks, troughs, and broad patterns.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

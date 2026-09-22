@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-d24e2d8d9c75caae2780",
+  "prompt": "Prioritize the contrasting sample-wise expression patterns of SRGN and AP1M2 when samples are ordered by SRGN expression, emphasizing their apparent inverse relationship. Consider overlaid log2 expression points with aligned immune-cell enrichment annotations, allowing relevant enrichment scores or sample observations to reinforce the comparison.",
+  "data_ids": [
+    "primary_provided_immune_enrichment",
+    "primary_paired_gene_expression"
+  ]
+}

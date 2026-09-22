@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-46fe9efde32d11e7170d",
+  "prompt": "Prioritize comparison of the survival_time distributions across categories of T, highlighting differences in distribution shape, concentration, spread, and possible multiple peaks. Consider overlapping density ridges ordered by T, with survival_time also mapped continuously along each ridge; sample or observation details may be included when they reinforce this comparison.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-vegalite-interactive_multi_line_tooltip",
+  "prompt": "Prioritize how temp_max and temp_min change together across dates, highlighting their recurring temporal patterns, peaks, troughs, and the varying gap between them. Consider paired time-series lines with date-level interactive details that reveal both quantitative values for individual observations.",
+  "data_ids": [
+    "query_001_001"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-94236f2760b4b40717d5",
+  "prompt": "Prioritize the hierarchical similarity structure among vehicles based jointly on mpg, cylinder count, and displacement, emphasizing which vehicles cluster closely and how broader groups merge at increasing distances. Consider a labeled dendrogram or another hierarchy-focused representation, with vehicle identities retained to support interpretation of individual branches.",
+  "data_ids": [
+    "vehicle_observations"
+  ]
+}

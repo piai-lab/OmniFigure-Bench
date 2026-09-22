@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3b96e4d1e9e182de8766",
+  "prompt": "Prioritize how the relationship between GDP per capita and life expectancy varies across continents and changes by year, with countries represented as observations and population reflected through point size. Consider a faceted animated scatter or bubble view, using a logarithmic GDP-per-capita axis to clarify the broad cross-country pattern.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

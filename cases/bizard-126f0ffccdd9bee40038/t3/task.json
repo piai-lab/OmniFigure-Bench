@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-126f0ffccdd9bee40038",
+  "prompt": "Prioritize the distribution of association significance, measured as −log10(P), across genomic positions grouped by chromosomes 1–22, emphasizing the pronounced peak on chromosome 3 and other threshold-crossing signals. Consider a bidirectional Manhattan-style view with chromosome categories aligned centrally and horizontal Bonferroni and FDR significance guides.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

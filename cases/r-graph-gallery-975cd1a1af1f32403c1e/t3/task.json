@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-975cd1a1af1f32403c1e",
+  "prompt": "Prioritize who speaks about whom among the ten characters with the most dialogue lines, using character-name mentions found within each speaker’s text and emphasizing differences in total mention frequency. Consider a chord-style relationship view where connection widths convey counts, while character totals or season and episode context may support the same interaction story.",
+  "data_ids": [
+    "native_dialogue"
+  ]
+}

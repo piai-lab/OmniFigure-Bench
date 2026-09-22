@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-c1c4ccec0abb657ee13b",
+  "prompt": "Prioritize the structure of matrix values across row categories and ordered column levels, especially broad high-value regions, local peaks, and surrounding gradients. Consider a continuous heatmap or filled-contour treatment, with the second composite-by-column-level matrix included for comparison where it reinforces similarities or differences in these patterns.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

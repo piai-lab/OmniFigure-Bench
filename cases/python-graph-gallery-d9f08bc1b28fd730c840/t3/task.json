@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-d9f08bc1b28fd730c840",
+  "prompt": "Prioritize comparison of the sepal-length distributions across iris species, highlighting differences in central tendency, spread, and distribution shape. Consider a density-based categorical display with embedded summary statistics and species-level observation counts, while retaining individual observations or other distribution details if they reinforce the comparison.",
+  "data_ids": [
+    "iris_observations"
+  ]
+}

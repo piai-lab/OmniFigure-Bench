@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-7a05066fd4761b222faa",
+  "prompt": "Prioritize comparison of gene order, interval length, genomic position, and direction across genomes, highlighting conserved arrangements and structural differences. Consider showing each genome as a separate positional track with gene intervals represented by directional arrows, distinguishing gene categories while allowing strand and authored direction flags to reinforce orientation.",
+  "data_ids": [
+    "genes"
+  ]
+}

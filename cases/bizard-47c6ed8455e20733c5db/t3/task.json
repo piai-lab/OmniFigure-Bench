@@ -1,0 +1,8 @@
+{
+  "id": "t3-bizard-47c6ed8455e20733c5db",
+  "prompt": "Prioritize patterns of high and low quantitative values across the row-by-column_level and composite-by-column_level_2 matrices, including similarities among categorical rows and contrasts across ordered columns. Consider heatmap representations with row clustering and visible column grouping, allowing both matrix_value measures to reinforce shared structure or reveal distinct patterns.",
+  "data_ids": [
+    "input_001_001",
+    "input_002_002"
+  ]
+}

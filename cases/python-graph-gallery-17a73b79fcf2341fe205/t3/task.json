@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-17a73b79fcf2341fe205",
+  "prompt": "Prioritize the directed parent–child hierarchy from Company to Sales, Marketing, and Tech, and from each department to its two subordinate categories. Consider nested labeled regions or another hierarchical view that clearly communicates grouping and ancestry without implying an unsupported quantitative magnitude.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}

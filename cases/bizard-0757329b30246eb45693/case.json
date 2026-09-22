@@ -58,5 +58,7 @@
       }
     }
   ],
-  "tasks": {}
+  "tasks": {
+    "t3": "t3/task.json"
+  }
 }

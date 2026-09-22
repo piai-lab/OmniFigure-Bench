@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-ccb82df176b724222517",
+  "prompt": "Prioritize the geographic variation in the numeric value across French departments, including Corsica, and make regional contrasts and spatial clustering easy to discern. Consider a choropleth using the department geometries, with department identifiers or names included where they strengthen interpretation of the distribution.",
+  "data_ids": [
+    "primary_department_sport_membership"
+  ]
+}

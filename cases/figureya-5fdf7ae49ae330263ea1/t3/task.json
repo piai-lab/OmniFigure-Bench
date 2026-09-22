@@ -1,0 +1,7 @@
+{
+  "id": "t3-figureya-5fdf7ae49ae330263ea1",
+  "prompt": "Prioritize the distribution of maximum tumor-size change (%) across individual observations and how these ranked changes vary by tumor type, spanning increases and decreases. Consider a waterfall-style sequence ordered from greatest increase to greatest decrease, with tumor type distinguished categorically and a zero baseline plus selected horizontal guides to aid comparison.",
+  "data_ids": [
+    "primary_tumor_change"
+  ]
+}

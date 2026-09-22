@@ -1,0 +1,7 @@
+{
+  "id": "t3-bizard-3f158ba1569037346bca",
+  "prompt": "Prioritize comparison of gene order, interval length, spacing, and directional orientation across genomes using interval_start, interval_end, strand, and authored_direction_flag. Consider aligned genomic tracks with arrow-like gene intervals, allowing gene identities and position scales to clarify conserved or differing organizational structures.",
+  "data_ids": [
+    "genes"
+  ]
+}

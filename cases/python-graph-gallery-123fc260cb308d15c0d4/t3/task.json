@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-123fc260cb308d15c0d4",
+  "prompt": "Prioritize how presidential election participation shares changed from 1976 to 2020 within each state, comparing Republican, Democrat, other, and did-not-vote categories. Consider geographically arranged state-level stacked time series to reveal regional patterns and shifts in the composition of the electorate.",
+  "data_ids": [
+    "election_shares"
+  ]
+}

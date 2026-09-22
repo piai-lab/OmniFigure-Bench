@@ -1,0 +1,8 @@
+{
+  "id": "t3-figureya-04d689c0c628e8404e27",
+  "prompt": "Prioritize differences in survival over months from diagnosis among patients grouped by low or high expression combinations of AKAP12 and MAP2K6. Consider Kaplan–Meier curves with censoring marks, accompanied by group hazard ratios and relevant pairwise survival comparisons to clarify separation among the four expression-defined groups.",
+  "data_ids": [
+    "primary_patient_survival",
+    "primary_patient_gene_expression"
+  ]
+}

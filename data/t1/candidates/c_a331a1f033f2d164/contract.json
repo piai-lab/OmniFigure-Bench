@@ -1,0 +1,256 @@
+{
+  "constraints": [
+    {
+      "fields": [
+        "table_001.field_001",
+        "table_001.field_002"
+      ],
+      "id": "constraint_001",
+      "kind": "key"
+    },
+    {
+      "fields": [
+        "table_002.field_001",
+        "table_002.field_002",
+        "table_002.field_003"
+      ],
+      "id": "constraint_002",
+      "kind": "key"
+    },
+    {
+      "fields": [
+        "table_003.field_001"
+      ],
+      "id": "constraint_003",
+      "kind": "key"
+    },
+    {
+      "fields": [
+        "table_004.field_001"
+      ],
+      "id": "constraint_004",
+      "kind": "key"
+    },
+    {
+      "fields": [
+        "table_005.field_001"
+      ],
+      "id": "constraint_005",
+      "kind": "key"
+    },
+    {
+      "fields": [
+        "table_006.field_001",
+        "table_006.field_002"
+      ],
+      "id": "constraint_006",
+      "kind": "key"
+    }
+  ],
+  "schema": "omnifigurebench.t1-candidate-contract/v1",
+  "tables": [
+    {
+      "columns": [
+        {
+          "categorical_semantics": "identifier",
+          "id": "field_001",
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_010"
+        },
+        {
+          "categorical_semantics": "identifier",
+          "id": "field_002",
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_005"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_003",
+          "levels_count": 2,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "integer",
+          "variable_class": "dimension",
+          "variable_id": "variable_006"
+        }
+      ],
+      "id": "table_001"
+    },
+    {
+      "columns": [
+        {
+          "categorical_semantics": "identifier",
+          "id": "field_001",
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_010"
+        },
+        {
+          "categorical_semantics": "identifier",
+          "id": "field_002",
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_005"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_003",
+          "levels_count": 4,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_001"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_004",
+          "levels_count": 2,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "integer",
+          "variable_class": "dimension",
+          "variable_id": "variable_002"
+        }
+      ],
+      "id": "table_002"
+    },
+    {
+      "columns": [
+        {
+          "categorical_semantics": "identifier",
+          "id": "field_001",
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_010"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_002",
+          "levels_count": 2,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "integer",
+          "variable_class": "dimension",
+          "variable_id": "variable_009"
+        }
+      ],
+      "id": "table_003"
+    },
+    {
+      "columns": [
+        {
+          "categorical_semantics": "identifier",
+          "id": "field_001",
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_010"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_002",
+          "levels_count": 9125,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_008"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_003",
+          "levels_count": 33,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_004"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_004",
+          "levels_count": 27,
+          "logical_kind": "category",
+          "nullable": true,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_011"
+        }
+      ],
+      "id": "table_004"
+    },
+    {
+      "columns": [
+        {
+          "categorical_semantics": "identifier",
+          "id": "field_001",
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_005"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_002",
+          "levels_count": 2,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_007"
+        }
+      ],
+      "id": "table_005"
+    },
+    {
+      "columns": [
+        {
+          "categorical_semantics": "factor",
+          "id": "field_001",
+          "levels_count": 33,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_004"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_002",
+          "levels_count": 27,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_011"
+        },
+        {
+          "categorical_semantics": "factor",
+          "id": "field_003",
+          "levels_count": 14,
+          "logical_kind": "category",
+          "nullable": false,
+          "physical_type": "string",
+          "variable_class": "dimension",
+          "variable_id": "variable_003"
+        }
+      ],
+      "id": "table_006"
+    }
+  ]
+}

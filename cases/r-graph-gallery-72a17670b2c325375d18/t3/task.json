@@ -1,0 +1,7 @@
+{
+  "id": "t3-r-graph-gallery-72a17670b2c325375d18",
+  "prompt": "Prioritize how temperature changes across sequential calendar days, revealing the overall temporal trend and any notable short-term fluctuations. Consider a continuous time-series display with day and temperature clearly identified, while allowing annotations or observations that strengthen interpretation of the same pattern.",
+  "data_ids": [
+    "input_001_001"
+  ]
+}

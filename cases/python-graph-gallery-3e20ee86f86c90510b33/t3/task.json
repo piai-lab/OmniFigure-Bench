@@ -1,0 +1,7 @@
+{
+  "id": "t3-python-graph-gallery-3e20ee86f86c90510b33",
+  "prompt": "Prioritize how value changes from 2000 through 2009 within each country and how those temporal patterns compare across the 16 countries. Consider separate, consistently scaled time-series views with lines or lightly filled areas to reveal peaks, troughs, volatility, and contrasting trajectories.",
+  "data_ids": [
+    "primary_observations"
+  ]
+}
